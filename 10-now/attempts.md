@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 18:46 EAT, Sat 28 Nov 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 548 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 20:47 EAT, Sat 28 Nov 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 549 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 11-28 15:51 | jev-judge | Jev 1.14 can pick the more-viewed of two same-channel videos from title and thumbnail (pass 65%, kill 56%, written before the first call); none: measurement only, 360 pairs, 9 channels, both orders, DeepSeek and dumb rules as base | untested | Jev title+thumb 44.2% (39.1-49.3); titles 43.5%; thumbs 49.7%; DeepSeek titles 55.0%; shorter-title rule 57.5%; older upload wins 65.3%; 0.113 US | reverted |
 | 11-26 14:41 | phone | the APK makes a real Juju film on the phone with juju-core; juju-core f256bed9 behind engine::draw, kept answers, packs by sha | stand-in drawer | wealth film 215.2 s, -14.4 LUFS, made on the emulator in 11.4 min, Shelf + gallery, 0 FATAL | kept |
 | 11-26 14:15 | route-place | a licensed war-table track replaces Grieg on the War Room film; earshot music search/fetch/tags/listen/pick for money-map, trade-road, war-table | Grieg (orchestra) on sty-war-room | Taiko drums (jobro, CC BY 3.0) for the whole film; Earshot: drums, aggressive/heroic, no orchestra; -14.02 LUFS; 13.6 s wall at load 16 | kept |
 | 11-26 14:02 | route-place | one background track per film ends the two-songs fault; tmsound one_track() over the per-act beds; earshot music in the fork | 4 bed switches per film (nx-korea, ix-khmer, sty-war-room) | 1 bed per film; test_tmsound PASS; -14.02 LUFS; 39 s wall for 90 s at load 65 | kept |
@@ -163,4 +164,3 @@ As of 18:46 EAT, Sat 28 Nov 2026. One row for each change a worker measured (one
 | 11-25 19:08 | maps-changes | correction of the row above; the baseline's share of the 12 pairs is 4, not 0; a pairwise pick has no zero | 4 of 12 | 8 of 12 with the card (12 pairs, 1 blind judge) | inconclusive |
 | 11-25 19:08 | maps-changes | a rule against zoom states and unsourced prices fixes the 4 losses; two lines of depict.md changed (v2), same baseline answers, fresh judge | 8 of 12, 5 clear | 8 of 12, 2 clear | reverted |
 | 11-25 19:08 | maps-changes | the card and the lists give the sheet seat better pictures; depict.md + kinds menu + niche entry added to the sheet context (deepseek medium, 12 titles, blind judge) | 0 of 12 (baseline alone) | 8 of 12, 5 clear to 0 clear; under the 10 that would be past noise | inconclusive |
-| 11-25 18:57 | maps-move | motion must be read from the engine's own numbers; window.timeline(); stretch; mask box; eye-facing lines; zone on the line; section labels by words | marmara2 fill cut, dashes, oval, odd labels | timeline 2.4 to 2.9 s, 0 pops on marmara2 and kivu3; stills clean | kept |

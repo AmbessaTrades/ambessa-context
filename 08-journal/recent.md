@@ -1,6 +1,55 @@
 # Juju day log, newest first
 
-Rebuilt 18:46 EAT, Sat 28 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:47 EAT, Sat 28 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-28 19:39 EAT — TEHUTI — Juju art: one carved hand for all art, channel faces, price breakdown; look fleet relaunched
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju art: one carved hand for all art, channel faces, price breakdown; look fleet relaunched
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked that card faces, pots, seals and flames get the same dedication as the jars, with the flow "absolutely excellent".
+- Added amendment A9 to flow/amend.json: each channel shows its YouTube profile picture, with a state flame badge; blanks get a seed-drawn sigil.
+- Stopped the first look fleet (thin line icons) and relaunched it with his notes. The brief adds a 30-50 channel shelf, tappable prices, and light/dark skins.
+- Mojo Bag refresh every 30 s while open, a sound cue per motion, and post-upload film numbers (1h, 24h, 48h, 7d, 28d) on Juju's seal.
+- Not yet verified: the relaunched fleet's output has not been checked against the rendered screens in the transcript.
+- Files changed: mockups/ART-BRIEF.md; flow/amend.json
+- Status: in-progress — look fleet relaunched with amendments; output not yet checked
+
+---
+
+## 2026-11-28 18:52 EAT — MUNGURA — Juju flow redesigned as charts and plan; Jev killed as judge; three build fleets running
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju flow redesigned as charts and plan; Jev killed as judge; three build fleets running
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for a real review: is the UI good enough, is the flow sound, and what to do next to make money. Critique of 36 robot screenshots: desktop is a stretched phone layout, ideas are only titles.
+- Ruled on three independent flow designs (19 rooms, 106 controls, 93 states) and merged them into one plan with a build order, not 19 rooms of design first.
+- Ambi said to get Juju built and shipped tonight and to make the visuals 'live in the app'. Launched a look-and-life design fleet ('Look 0.5') alongside the six-room fixes and the flow merge.
+- Plan saved as flow/plan.mmd and flow/plan.md in the juju repo. Not verified against a running app; nothing built, released or deployed this session.
+- Ambi's question on LOT is parked: he said build the design system so it can take LOT and other channels later. LOT's Thursday promise is already missed.
+- Files changed: flow/plan.mmd; flow/plan.md; ~/AUH/AUDIT-2026-11-28/design/skeleton-loop.json; ~/AUH/AUDIT-2026-11-28/studies/jev-calibration.json
+- Status: in-progress — three fleets still running; no build, release or deploy yet
+
+---
+
+## 2026-11-28 18:51 EAT — MUNGURA — Juju: Jev killed as a click judge (44% on 360 real pairs); plan corrected; look-and-life fleet started
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju: Jev killed as a click judge (44% on 360 real pairs); plan corrected; look-and-life fleet started
+- Harness: Claude Code (claude-fable-5-2)
+- What happened: **Changed:** Measurement only, 0.113 US spent through the purse (cap was 1.00). Files: ~/AUH/AUDIT-2026-11-28/studies/jev-calibration.json (+ plan file written before the first call, data folder). Row 549 in juju/runs/decision.tsv (lane jev-judge, reverted). juju/flow/plan.mmd corrected. Started workflow juju-look-and-life (alive layer as data in flow/life.json, new visual system in mockups/v5/, finished-looking rooms at 390 and 1440, Doop page "Look 0.5"). Harness: Claude Code, Fable 5.2 lead, Opus 5.5 medium workers.
+
+**Why/verdict (Measured):** 360 same-channel pairs from 9 channels (4x view gap, newest 10 uploads excluded, series parts excluded, both orders). Jev 1.14 with title and thumbnail picked the more-viewed video 44.2% (95% 39.1 to 49.3); titles only 43.5%; thumbnails only 49.7%; DeepSeek Flash titles 55.0%; the rule "shorter title wins" 57.5%; "older upload wins" 65.3%. Kill line was 56%. Decision by the lead: Jev does not rank ideas, titles or thumbnails by click appeal; ranking is code (the form's measured lift, shorter title, new against the last five) plus the person's pick, which teaches. Any other Jev question (does a frame show its subject, does a title keep its donor's form, routing) decides nothing until it passes its own test. Limit: no positive control was run, so this may also mean packaging alone cannot predict views in such pairs.
+
+**Status/open:** running: flow merge and canvas (juju-flow-0-5), six-room fixes (juju-fix-the-real-rooms), look and life. Their Jev rows must be marked unproven when they land. Ambi 28 Nov evening: do not worry about LOT now; keep formats and design systems as data so LOT and other ventures can be added later; he wants the app beautiful and alive, charts kept current, and minimal text in replies.
+
+**Related:** studies/seats.json (the judge-layer design this test corrects), juju/flow/complaints.json rows C53 to C57.
+- Status: in-progress: three fleets running
 
 ---
 
