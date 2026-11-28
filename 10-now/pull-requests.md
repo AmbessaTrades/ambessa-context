@@ -1,11 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 23:59 EAT, Sat 28 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 02:01 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 29 | open | ?, cancelled, failure, in_progress, queued, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +85 -21 |
+| 29 | open | cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +97 -21 |
 | 28 | open | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
 | 27 | open | ?, success | Rules agents read: WORKER.md, Ambi's eye, the film-harvest row | +21 -0 |
 | 26 | open | ?, failure, skipped, success | juju-sound: a film's sound, heard by Earshot | +1240 -0 |
@@ -62,6 +62,7 @@ This edits gate files (gate.yml, train.yml, pr-state.yml, gate-body.yml), so `ga
 - **pr-state.yml**: same `scripts/pr_state.py sync` from main's copy, same triggers and permissions. Changed: the machine, `timeout-minutes: 30`.
 - **gate-body.yml**: same `gate_checks.py body --base`. Changed: the machine, `timeout-minutes: 30`.
 - **Concurrency**: every group is unchanged (`gate-<pr or ref>` cancels only the same pull request's older run, `train` and `pr-state` queue, `gate-body-<pr>`). No Mac-wide group is added on purpose. GitHub keeps only one pending run per group, and a newer pending run cancels the older one even with `cancel-in-progress: false`, so a shared group would cancel other pull requests' runs. One runner already takes one job at a time.
+- **Build scripts**: on the Mac the build folder outlives each checkout, and `actions/checkout` cleans the checkout. So the Mac steps `touch` every tracked `build.rs` first, and cargo runs each build script again, as on a fresh GitHub machine. Without this, `juju-shell` failed to compile in the train's `full` variant (`frontendDist ./ui` missing; its build.rs writes `ui/`). That failure was the Mac's.
 - **No** `continue-on-error`, `|| true`, `exit 0`, `--skip`, `if: false` or `#[ignore]` was added. No count and no threshold moved. `.github/gate/*`, `gate_checks.py`, `train.py` and `action.yml` are untouched.
 - **Toolchain**: GitHub used `dtolnay/rust-toolchain@stable`. The Mac now uses rustup's `stable` too (rustc 1.100.1, installed 28 Nov with `--profile minimal`; the rustup default and Homebrew's rust are unchanged). The Mac steps select it with `RUSTUP_TOOLCHAIN=stable` and `~/.cargo/bin` first on PATH. Homebrew's 1.88 could not build `juju-shell` (tauri and muda need 1.90) or `juju-cli` (`file_lock`), so that was the Mac's fault, not a test's.
 
@@ -72,8 +73,22 @@ This edits gate files (gate.yml, train.yml, pr-state.yml, gate-body.yml), so `ga
 - All four files parse as YAML.
 - This pull request's own gate, train and gate-body runs on `auh-mac` are the proof. Their result per job is in the thread.
 
+## Results on auh-mac
+
+Last complete run, head `faddec3e` (main `7008b053`):
+- gate-body/body, gate/skills, train/plan, run (main), run (full), decide: success.
+- gate/tests (conduct), gate/tests (rest), gate/shipped: failure. Main does not compile: `juju-conduct` and `juju-script` call `juju_skills::raw`, which is not on main.
+- gate/checks: failure. `gate_checks.py tree` shut on skills versions and line counts, file sizes and new Python under apps. `test_money.py` failed (4 failures, 11 errors: `reserve() got an unexpected keyword argument 'job'`, inside the checkout). `test_meter.py` (47 tests) and `test_gate_checks.py` (6 tests) passed.
+- gate/rust: failure, as the tests failed. train/report: failure (#29 "not proven green: compile:juju-shell", see the build-scripts item above).
+- In train's main variant, `juju-cli` `make.rs` `a_paragraph_that_never_gets_better_is_a_hold_and_the_draft_stands` and `juju-shell` `every_skill_is_inside_the_app_with_its_rules` failed on the Mac at main `7008b053`. Their cause is not separated.
+
+Head `98c75cf2` (the build-script touch): the gate cargo jobs hit the same `raw` error. Gate and train were then cancelled by hand, because the Mac had about 4 GB of disk left.
+- pr-state, dispatched on this branch: success on auh-mac.
+
 ## Not verified
 
+- The build-script touch is unproven: no run reached a `juju-shell` compile after it.
+- Disk: this Mac had about 4 to 5 GB free on 28 Nov. The runner uses about 3.2 GB of clones in its work folder, 451 MB of toolchain and up to 0.6 GB of build output. Free disk before merging.
 - `pr-state.yml` runs from main's copy (`pull_request_target`, `workflow_run`), so this pull request cannot run its new version before merge.
 - Every push to main (about every 30 min) starts gate and train on this Mac. That is steady cargo load at nice 19.
 

@@ -4,6 +4,96 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 02:01 EAT, Sun 29 Nov 2026
+
+## Changed since the last sheet
+- Covers 23:59 Sat 28 Nov to 02:01 Sun 29 Nov EAT (the FACTS NOW time). Messages run to 02:03.
+- Main: no new commit since 13ff4192 (15:50, 0.4.4). No release or deploy.
+- Pull requests: 9 open, 19 merged, 1 closed. PR 29 (checks run on this Mac) is open and not merged. PR 28 still has a failing check.
+- Ambi approved the Mac as the check runner (28 Nov). The GitHub Actions budget stays at $0.
+- Ambi handed decisions to the lead (lead, 01:54).
+- Check runner on the Mac: the body, skills, train and decide jobs and the pr-state job are green (01:12 report). Main is red: a missing function (juju_skills::raw), a missing gate_checks part and a money test with a wrong field (01:12 report).
+- Spacing rebuilt. Five automatic checks found 2,216 faults before and 0 after (lead, 00:49).
+- Juju Motion (a fork of HyperFrames) and Juju Board (a fork of Excalidraw) are named as powers. Juju Slate (math) is built. The rulebook checker reports 0 of 17 powers passing (00:44; the 00:47 run shows none offered yet).
+- Juju Cut takes 90.6 seconds per picture; a second model takes 30.4 seconds. Edge quality is not checked yet.
+- Motion check: the math proof is frozen 45 of 46 seconds. A map test has 84 flat seconds of 563 (01:54 report).
+- Disk: 14 GB free at 01:54, up from 3.6 GB. About 175 old test videos and the build cache were deleted (01:44 report).
+- Craft rules rewritten as six checked steps. The checker catches 13 of 13 planted faults (01:34).
+- Lead corrected itself at 02:01. The "60 to 120 pictures" figure came from another channel setup, not from Juju measurements. It is removed.
+
+## What worked and what failed
+**Worked (reported; the measures are as stated):**
+- Juju Slate proof: 1080p at 30 fps, all laws pass, 11 of 11 planted faults caught, 2.8 seconds of render per film second (Measured by its builder), writer cost 0.0078 US.
+- Spacing checks: 0 faults after the rebuild (00:49).
+- Merge test: all 8 branches merge into main one at a time (01:44). Together, one clash, in the Door's HTTP file.
+- Impeccable's detector ran on 522 frame files (01:50). Its results are not yet reported.
+- Worker reports two fixes proven on a real frame copy (02:03). Not yet checked by a lead.
+
+**Failed:**
+- Math look: the Slate proof is a generic chalkboard next to M4thFun's reference (01:32). Ambi's verdict: "goofy" (lead, 01:15). The lead approved a switch to code-built symbol characters (01:34). Not redone yet.
+- Ambi's verdict on the craft rules: "simplistic generic" (29 Nov). A list of banned shapes did not say why a donor won.
+- Juju Hand: the spark is paler and smaller than the donor; the word looks too even (01:44).
+- Hand-drawn spirit frames stopped. They no longer count as proof (00:19).
+- Flow faults fell from 14 to 3 (01:30). The three are lanes without targets.
+
+## App engine and films
+- No new film run on disk. Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD. Newest is still ottoman12f, HOLD 25 Nov 11:25.
+- Finish check: 1 of 23 clauses true. Not done.
+- Engines: Juju Motion is the one motion engine for spirit and math films. It is forked but not proven. Juju Board draws diagrams. Juju Slate draws math. Slate's output looks generic (see above).
+- Owed: a one-minute spirit proof at 1080p rendered three times, and a 45-second math proof rendered three times, each with a planted bad case that must fail.
+- Speed: 2.8 seconds per film second on Slate. The whole-run figure is about 3.2. Target 1.0.
+- Next task for the lead: lane 1, one film from a tap on the phone. Not started.
+- Not proven: a voiced film over 10 minutes; any film on 0.4.4; the 95 of 100 taste bar; cheap models filling recipes at 95% legal first answers.
+
+## Web app and rooms
+- Web is at 0.4.4 and live. Six of 22 rooms are reachable by tapping (18:19 measure, still the last known figure).
+- Spacing rebuilt: the gate and Crossroads sit in one centred group (lead, 00:49).
+- Titles still carry old AI-flavoured examples ("Salt = Gold", "A person's road"). A word-fix agent was set on them. Not reported after.
+- A refusal such as "Not that code" still looks like an ordinary label.
+- 143 first-tier buttons have no robot journey (23:11).
+- Ambi cannot open the Doop canvas. He gets snapshots of real screens instead (23:33).
+- Gate rooms and card-face pictures still need review.
+
+## Mac app and APK
+- Mac: 0.4.4, unchanged since 15:52.
+- APK: one file, built earlier. No new build reported.
+- Last combined robot result: web 28 pass, 14 fail; Android 24 pass, 18 fail (22:03). Not rerun since.
+- Android: emulator only. No real phone is plugged in.
+- Not tested: real phone; sound playback on iPhone and Safari.
+- Proposed, not built: a release lock that refuses unless the robot has pressed that exact build.
+
+## Agents running now
+- The live agent page did not answer, so the running count is not confirmed. The lead reported twenty agents running at 01:42, the session limit.
+- Four labs started as separate tasks (01:44, 01:54): math engines (Motion Canvas, Manim, Slate, judged beside M4thFun); hand-drawn styles; Remotion against Juju Motion, plus Theatre.js; Impeccable and taste rules.
+- Also running per reports: a map lab (numbers and motion checks); a bend lab (examples that beat real winners); harness and script agents; a feels set and four design systems; a tools agent with four sub-agents; Juju Cut tests; Gather still being built.
+- Worker at 02:03: a Blender render queued behind 14 heavy jobs; the layer cut queued; GSAP and Theatre takes being written.
+- Not reported since 23:45 on 28 Nov: the look fleet, fix joining and the four systems fleet.
+
+## Money spent on services
+- Ledger: $36.55 across 13,543 calls (was $36.54 at the last sheet).
+- DeepSeek $11.13 (last answer 29 Nov 01:59). OpenRouter $12.37 (last answer 28 Nov 18:45). Google $8.70, unchanged (last answer 28 Nov 22:22). Inworld $3.92 (last answer 26 Nov). WaveSpeed $0.29 (last answer 25 Nov). Unsettled $0.14.
+- GitHub Actions: $0 budget. Checks run on the Mac.
+- Paid math film harvest: 0.317 US. Slate writer: 0.0078 US.
+- Spend cap: $35 (last sheet) against 10 US (audit). No ruling.
+
+## Broken, blocked or open
+- PR 29 not merged. Main red (see above). A merge would make every main push run builds on this Mac.
+- Mac load 80, 91, 86 at 02:01 (was 38 to 39). Heavy render queue.
+- Math look generic. Motion frozen. Map has dead seconds. Spark pale.
+- 213 taste words have no number.
+- Instruction cards: 2,300 to 6,600 tokens (estimated), untested on the cheap writer. The script pr_state.py named in WORKER.md is not on the Mac.
+- Slate: proof file not written. Takes 1 and 3 and the spirit proof are queued.
+- Titles and gate rooms still need review.
+
+## Waiting on Ambi
+1. Yes or no on the wax-seal sketch. The Approve sound is a drawer and the first-numbers sound is a water drop. The seal is not wired.
+2. Listen to the sound set on the listen page. Not yet done.
+3. Look at the flow and look charts side by side (snapshots). Not yet sent.
+4. Name the first proof channel and the phone model. Plug in a real phone.
+5. Rule on the spend cap: $35 or 10 US.
+6. Rule on Neon as the planner without a side-by-side test.
+7. Remove the extra Spiral channel: tap its bin, type DELETE, tap Delete.
+
 # Sheet of 23:59 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -97,6 +187,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Rule on Neon as the planner without the side-by-side test.
 8. Remove the extra Spiral channel: tap its bin, type DELETE, tap Delete.
 
+
 # Sheet of 20:47 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -189,6 +280,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Lead asks: may Neon become the planner without the side-by-side test?
 8. Play the wax-seal file approve_seal_sketch.ogg and say yes or no.
 9. Plug in a real phone so the Android build can be pressed.
+
 
 
 # Sheet of 18:46 EAT, Sat 28 Nov 2026
@@ -288,6 +380,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 16:44 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -374,6 +467,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 6. Rule on the cap: $35, or the audit's 10 US.
 7. Rule on "forget Neon if expensive" against the learn route.
 8. Plug in a real phone. No real-device test is on record.
+
 
 
 
@@ -467,6 +561,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Say whether to build colours and films for the five High Juju looks now.
 8. Plug in a real Galaxy. Phone tests have run on an emulator only.
 9. Rule on night on two grounds: parked, no ruling.
+
 
 
 
@@ -577,6 +672,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 18:05 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -673,6 +769,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Approve or change the outlier and flop cut-offs.
 8. Night on two grounds: parked, no ruling yet.
 9. The no-tell-frames subtitle call. 18 canon faults wait on it.
+
 
 
 
@@ -801,6 +898,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 09:00 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -918,6 +1016,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 04:46 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -1004,6 +1103,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 9. Plug in the Galaxy.
 10. Tehuti's five questions are unanswered (01:41): odds in counts, hatched own record, outside dating, banners, Night keeps the globe.
 11. Critique the 12-minute Africa film, the US states film and Night round two.
+
 
 
 
@@ -1120,6 +1220,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 8. Plug in the Galaxy.
 9. Tehuti's five questions (odds in counts, hatched own record, outside dating, banners, Night keeps the globe) are unanswered (Tehuti, 01:41).
 10. Critique the new time-map films (Asia, South America, North America, Europe, World) and the Night round-two films.
+
 
 
 
@@ -1248,6 +1349,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 22:39 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -1345,6 +1447,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 6. Decide whether to lift the cap above 30 US. About $2.87 is left.
 7. Fix GitHub billing so seven pull requests can merge.
 8. Plug in the Galaxy.
+
 
 
 
@@ -1478,6 +1581,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 18:36 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -1597,6 +1701,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 16:34 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -1681,6 +1786,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 6. Answer whether a film always finishes (10:50).
 7. Plug in the Galaxy.
 8. Decide the 0.2 questions: raise the cap from the app, length per channel, and where niches go.
+
 
 
 
@@ -1789,6 +1895,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 5. Juju Maps: judge the kivu take and the dam film, pick the look, judge the pictures and voice of the Ottoman take. No verdict yet on terra.
 6. Answer whether a film always finishes (Mungura, 10:50; Tehuti, 10:51). No answer recorded.
 7. Plug in the Galaxy for the phone job.
+
 
 
 
@@ -1915,6 +2022,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 10:27 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -1999,6 +2107,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 5. **Sound:** rule on the 1.28 s hush, and say whether the three sound fixes wait for the watcher fix.
 6. **Plug in the Galaxy** for the phone job.
 7. **Personal check-in:** a worker asked Ambi a personal question at 09:28 and 09:31. No reply is recorded.
+
 
 
 
@@ -2111,6 +2220,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 - **Ear table:** holds one refused line; the script checker needs about five.
 - **Packaging:** his eye and ear decide. Bend facts still unopened.
 - **Phone:** plug in the Galaxy.
+
 
 
 
@@ -2247,6 +2357,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 08:16 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -2339,6 +2450,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 - **LINE-RULE items 7 to 20** (vault): awaiting countersign.
 - **Phone job:** plug in the Galaxy.
 - **Standing advice** (lead, 12:48 Tue): keep Inworld permissions read-only.
+
 
 
 
@@ -2481,6 +2593,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 13:45 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -2562,6 +2675,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 - ADR 0010 (20-minute plan) is a candidate. Acceptance not reported.
 - Replacement 90/70/50 wording is a candidate for Ambi (packaging worker, 13:46).
 - Standing advice (lead, 12:48): keep Inworld permissions on Read only.
+
 
 
 
@@ -2689,6 +2803,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 13:27 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -2750,6 +2865,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ## Waiting on Ambi
 - No request to Ambi is stated in the messages or facts.
+
 
 
 

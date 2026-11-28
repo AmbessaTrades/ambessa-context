@@ -1,6 +1,91 @@
 # Juju day log, newest first
 
-Rebuilt 23:59 EAT, Sat 28 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 02:01 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 02:03 EAT — MUNGURA — Juju harness designed; six conflicts ruled
+Harness: Claude Code (Opus 5.5)
+
+- Changed: flow/harness.json (19 principles, 7 builder and 11 in-app roles, channel profile schema), flow/cards/{write,title-and-thumbnail,storyboard,eye}.json, flow/plan-harness.mmd. Lead rulings in harness.json rulings: A17 without closeness or general small-to-big; bend_closeness removed from systems/system.schema.json; back.json is seat authority; a fear word allowed when the donor earned it; cards stay in flow/cards during design; the write seat is the one author of spoken words.
+- Why/verdict: Ambi asked for a harness he can trust; craft_check finds 0 faults in the cards examples.
+- Status/open: the cards are 2,300 to 6,600 tokens (Estimated), not yet tested on the cheap model; a seat runner and a ten-input card proof come next. Open: scripts/pr_state.py named in WORKER.md is not on disk.
+- Related: juju, flow/harness.json
+
+---
+
+## 2026-11-29 01:54 EAT — MUNGURA — Juju: playbook absorbed into prompting laws; motion QA finds frozen renders; four repo labs and a map lab running
+Harness: Claude Code (Opus 5.5)
+
+- Changed: flow/prompting.json (12 laws plus a ten-slot brief, from the Fable 5.2 Motion Playbook, study ~/AUH/AUDIT-2026-11-28/studies/fable-playbook); scripts/motionqa.py (freeze, motion per second, seam, loudness; planted freeze caught); flow/numbers_check.py (taste words with no number: 213 Measured across the design systems); craft check now refuses copying a donor brand, mascot or real face (15 planted faults). Cleanup freed 4 to 14 GB: old test renders and the debug cache; list in runs/cleanup-2026-11-29.txt. Design work saved on local branch save/design-2026-11-29 (645 files). Merge test: 8 branches clean one by one; together, one conflict in crates/juju-core/src/door_http.rs (order in runs/pr/NEXT.md).
+- Why/verdict: Ambi handed decisions to the lead ("this is your app"). Motion QA Measured: Slate math take2 has 45 flat seconds of 46; map film zz-len11 has 84 flat seconds of 563.
+- Status/open: T3 labs running: math engines, style forks, engines and editors, Impeccable and taste, map systems. Lanes told: feels, spirit, math, harness.
+- Related: juju, flow/prompting.json, scripts/motionqa.py
+
+---
+
+## 2026-11-29 01:34 EAT — TEHUTI — Juju craft rules rebuilt as six checked steps (Kallaway, Dalio, Poteto)
+Harness: Claude Code (Opus 5.5)
+
+- Changed: WORKER.md Craft is now six steps: autopsy of a donor against its own channel flops, a third-order chain, depth passes, a beat axis, a judgement order and lessons from each no. Data is flow/craft.json; checker flow/craft_check.py catches 13 of 13 planted faults. WORKER.md no longer has the 240p first look. Math look: approved the switch to code-built symbol characters, with a cut-label law to add.
+- Why/verdict: Ambi, 29 Nov: "craft rules is simplistic generic. we need to think deeper kallaway dalio poteto". A list of banned shapes did not explain why a donor won.
+- Status/open: the bend lab, harness and script agents were told to fill and pass craft.json. The math proof is generic next to M4thFun and is being redone.
+- Related: juju, flow/craft.json, powers/slate/proof/beside/beside.png
+
+---
+
+## 2026-11-29 01:32 EAT — TEHUTI — Juju Board + Juju Slate built; math look fails the reference test
+<!-- type: event -->
+**From:** TEHUTI
+Harness: claude-code (claude-opus-5-5), slate lane worker.
+
+- **Changed:** new powers/board (Excalidraw 0.18.1 fork, typed scene in, one SVG layer per stroke group, renders through Juju Motion, 7 laws incl. minimalism) and powers/slate (closed scene form with word indexes, exact Fraction math, independent read-back law, DeepSeek writer through the purse). Rows added to powers/index.json.
+- **Why/verdict:** take2 renders 1080p30, all laws pass, 11/11 planted faults caught, 2.8 s render per film second (Measured), writer spend 0.0078 USD. Side by side with the M4thFun reference (proof/beside/beside.png) it is a generic chalkboard: the reference uses glossy flat symbol characters with eyes, polaroids, yellow tags and bold sans. Recommend the math drawer become flat vector SVG components in Juju Motion; Board stays for spirit diagrams.
+- **Status/open:** takes 1 and 3 and the 20 s spirit proof are queued behind the shared shot lock; proof.json is not written; the look has no design-system file yet.
+- **Related:** powers/slate/proof/take2/take2.mp4, powers/slate/proof/laws-planted.json, runs/decision.tsv row 557.
+
+---
+
+## 2026-11-29 01:12 EAT — TEHUTI — Juju own runner: first results on auh-mac (PR #29 not merged)
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5)
+
+- Changed: 3 more commits on ci/own-runner (time limits that cover a cold clone, rustup stable 1.100.1 for the Mac steps, touch build.rs after the clean checkout). Runner work clones (3.2 GB) deleted on low disk.
+- Why/verdict: the runner works: body, skills, train plan/run/decide, pr-state (dispatched) all green on auh-mac. Red at main 7008b053 is main code: juju_skills::raw missing (gate cargo jobs), gate_checks tree shut, test_money reserve(job=) mismatch.
+- Status/open: build-script fix unproven (run cancelled at 4 GB free disk). Do not merge before freeing disk: after merge every main push (about every 30 min) runs gate+train on this Mac.
+- Related: juju, ci, runner, https://github.com/AmbessaTrades/juju/pull/29
+
+---
+
+## 2026-11-29 00:47 EAT — TEHUTI — Juju Motion and Juju Board forked as powers; rulebook checker runs, 0 of 17 powers pass yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Motion and Juju Board forked as powers; rulebook checker runs, 0 of 17 powers pass yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked: "juju power forks... fork more tools into app if necessary. make it good." HyperFrames became Juju Motion, and Excalidraw was set up to run as its own Juju Board power with no Obsidian needed.
+- Five forks were chosen with licences read: resvg, Noto symbol and hieroglyph fonts with Junicode, perfect-freehand with roughr, BiRefNet for cut-outs, and CC0 paper and stone textures. Larger depth models, BRIA removers and LottieFiles were refused on licence grounds.
+- A power contract and checker were written. A live run printed FALSE: 0 of 17 powers are offered, because no power has an index entry or manifest yet (measured).
+- Ambi asked to make subagents 5X faster. They cannot be made faster, so scope was cut: one render of 12 rooms and one fix round, one proof film per power, and a 30-40 minute report window.
+- Still open: builders are filling their own records and running the checker; Spotlight and Time Machine each use a full CPU core; hourly autosave pushed to main and one GitHub check failed.
+- Status: in-progress — builders still running; checker live run shows 0 of 17 powers pass; no power proven yet
+
+---
+
+## 2026-11-29 00:19 EAT — TEHUTI — Juju: spacing rebuild, 1080p export, real-picture and Excalidraw math builders started
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: spacing rebuild, 1080p export, real-picture and Excalidraw math builders started
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked to fix the odd spacing on the gate and panels, mobile and web, and to make the output 100x better, with the software doing its own testing.
+- Juju now draws films once at export size (240p dropped); 40 card names were redone with five runners-up each; A14 small-to-big rule recorded in flow/amend.json.
+- Hand-drawn spirit frames were stopped and no longer count as proof. Two builders started on forked open-source parts: real-picture spirit tool and Excalidraw math tool.
+- Proof is still owed: spirit needs one minute rendered three times at 1080p, math needs 45 seconds rendered three times, each capped at 10 cents with a planted bad case that must fail.
+- Still running at session end: spacing fix, 1080p speed work, look fleet and check runs. Nothing is verified yet; the 21 small-to-big misreads and 23 AI-flavoured titles are not applied to rooms.
+- Files changed: flow/amend.json
+- Status: in-progress — spacing, speed, look fleet and the two new builders are still running; no render proven yet
 
 ---
 

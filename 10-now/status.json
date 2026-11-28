@@ -1,5 +1,5 @@
 {
- "as_of": "23:59 EAT, Sat 28 Nov 2026",
+ "as_of": "02:01 EAT, Sun 29 Nov 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -8,16 +8,13 @@
    "title": "THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened",
    "state": "OPEN",
    "checks": [
-    "",
     "CANCELLED",
     "FAILURE",
-    "IN_PROGRESS",
-    "QUEUED",
     "SUCCESS"
    ],
    "opened": "2026-11-28T19:49:54Z",
    "merged": null,
-   "added": 85,
+   "added": 97,
    "removed": 21
   },
   {
@@ -398,10 +395,10 @@
   }
  ],
  "ledger": {
-  "calls": 13518,
-  "usd_total": 36.5384,
+  "calls": 13543,
+  "usd_total": 36.55,
   "usd_by_service": {
-   "deepseek": 11.1203,
+   "deepseek": 11.1319,
    "openrouter": 12.368,
    "google": 8.7024,
    "inworld": 3.9231,
@@ -412,9 +409,9 @@
  },
  "service_calls": {
   "deepseek": {
-   "ok": 7257,
+   "ok": 7282,
    "refused_or_failed": 23,
-   "last_ok": "28 Nov 18:47 EAT"
+   "last_ok": "29 Nov 01:59 EAT"
   },
   "openrouter": {
    "ok": 5574,
@@ -552,7 +549,7 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "437 kept, 64 reverted, 52 inconclusive",
+ "attempts": "444 kept, 65 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -562,7 +559,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 181, uncommitted files outside runs/ 311"
+   "detail": "branch main, ahead 0, behind 185, uncommitted files outside runs/ 313"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -607,7 +604,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 13ff419 with 311, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 13ff419 with 313, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -622,7 +619,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "36.5384 spent and 0.0000 held of 10.00 US over 13518 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "36.5500 spent and 0.0000 held of 10.00 US over 13543 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -671,11 +668,11 @@
   }
  ],
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
- "live_agents": 10,
+ "live_agents": 15,
  "load": [
-  38,
-  39,
-  37
+  80,
+  91,
+  86
  ],
  "sheet_written": true
 }
