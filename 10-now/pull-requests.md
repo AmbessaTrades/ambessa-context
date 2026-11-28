@@ -1,11 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 20:47 EAT, Sat 28 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 23:59 EAT, Sat 28 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 28 | open | failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
+| 29 | open | ?, cancelled, failure, in_progress, queued, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +85 -21 |
+| 28 | open | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
 | 27 | open | ?, success | Rules agents read: WORKER.md, Ambi's eye, the film-harvest row | +21 -0 |
 | 26 | open | ?, failure, skipped, success | juju-sound: a film's sound, heard by Earshot | +1240 -0 |
 | 25 | open | ?, success | juju-gather: a bare card to sourced facts, tables, pictures | +2503 -0 |
@@ -33,6 +34,50 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 29. THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened
+
+## What it adds
+
+Every check of this private repo now runs on our own Mac, which costs nothing. GitHub's machines have refused every check since 25 Nov 2026 because the paid minutes ran out. Ambi approved this on 28 Nov 2026: "set up the Mac as the check runner".
+
+- A self-hosted runner `auh-mac` (labels `self-hosted, macOS, ARM64, juju-mac`) is registered for AmbessaTrades/juju only. It lives in `~/AUH/actions-runner-juju` and runs as a launchd agent of this user that starts at login.
+- Every job in `gate.yml`, `train.yml`, `pr-state.yml` and `gate-body.yml` has `runs-on: [self-hosted, macOS, ARM64, juju-mac]`.
+- The GitHub-only steps are kept behind `if: runner.os == 'Linux'`: the `apt-get` of the web view and ffmpeg, `dtolnay/rust-toolchain`, `Swatinem/rust-cache`, the bare `cargo test`, and the `train-variant` action. The file still works on a GitHub machine if `runs-on` is switched back.
+- On the Mac, every cargo command runs through `scripts/heavy` with `/usr/bin/nice -n 11`. Heavy adds nice 8, so cargo runs at nice 19.
+  - In `train.yml`, `train.py run` runs inside heavy, so every cargo it starts runs under heavy too.
+  - `.github/actions/train-variant/action.yml` is unchanged and is still what Linux uses.
+- Every job has a `timeout-minutes`. A job that checks out gets at least 30, because the first full clone of this repo into the runner's work folder takes about 10 minutes. The cargo jobs set `JUJU_HEAVY_MAX_S` a little under their job limit.
+
+## THRESHOLD CHANGE
+
+This edits gate files (gate.yml, train.yml, pr-state.yml, gate-body.yml), so `gate_checks.py` counts every replaced line as a removed line. **Nothing is loosened.** Check by check:
+
+- **gate.yml / tests**: same matrix (`conduct`: `-p juju-conduct -p juju-stage`; `rest`: `--workspace --exclude juju-conduct --exclude juju-stage`), same `cargo test ... --no-fail-fast`, `fail-fast: false`. No test is skipped, ignored or excluded beyond what was excluded before. Changed: the machine, the toolchain (see below), cargo through heavy at nice 19, `timeout-minutes: 150`.
+- **gate.yml / shipped**: same `cargo test --release -p juju-conduct --test attacks2 panic`. Changed: the machine, heavy, `timeout-minutes: 120`.
+- **gate.yml / rust**: same test that `tests` and `shipped` are both `success`, same `if: always()`. Changed: the machine, `timeout-minutes: 5`.
+- **gate.yml / skills**: same Python, byte for byte (the skill.json id must match its folder; SKILL.md must start with `---`). Changed: the machine, `timeout-minutes: 30`.
+- **gate.yml / checks**: same five commands with the same conditions: `gate_checks.py tree`, `gate_checks.py diff --base` on pull requests, `test_money.py`, `runs/fresh/test_meter.py`, `test_gate_checks.py`. Changed: the machine, `timeout-minutes: 40`.
+- **train.yml / plan, run, decide, bisect, report**: the same `train.py` commands with the same arguments, the same matrix (`main`, `full`), the same bisect condition, statuses and artifacts. Changed: the machine; on the Mac the action's last step (`git fetch` of the pull heads, `train.py run`) is inlined with `train.py` inside heavy; timeouts 40 / 180 / 30 / 180 / 30 minutes.
+- **pr-state.yml**: same `scripts/pr_state.py sync` from main's copy, same triggers and permissions. Changed: the machine, `timeout-minutes: 30`.
+- **gate-body.yml**: same `gate_checks.py body --base`. Changed: the machine, `timeout-minutes: 30`.
+- **Concurrency**: every group is unchanged (`gate-<pr or ref>` cancels only the same pull request's older run, `train` and `pr-state` queue, `gate-body-<pr>`). No Mac-wide group is added on purpose. GitHub keeps only one pending run per group, and a newer pending run cancels the older one even with `cancel-in-progress: false`, so a shared group would cancel other pull requests' runs. One runner already takes one job at a time.
+- **No** `continue-on-error`, `|| true`, `exit 0`, `--skip`, `if: false` or `#[ignore]` was added. No count and no threshold moved. `.github/gate/*`, `gate_checks.py`, `train.py` and `action.yml` are untouched.
+- **Toolchain**: GitHub used `dtolnay/rust-toolchain@stable`. The Mac now uses rustup's `stable` too (rustc 1.100.1, installed 28 Nov with `--profile minimal`; the rustup default and Homebrew's rust are unchanged). The Mac steps select it with `RUSTUP_TOOLCHAIN=stable` and `~/.cargo/bin` first on PATH. Homebrew's 1.88 could not build `juju-shell` (tauri and muda need 1.90) or `juju-cli` (`file_lock`), so that was the Mac's fault, not a test's.
+
+## How it was checked
+
+- `gh repo view` reports the repo as PRIVATE. `gh api repos/AmbessaTrades/juju/actions/runners` lists `auh-mac` as online with the four labels.
+- The runner tarball's sha256 matches the one on the v2.338.2 release page.
+- All four files parse as YAML.
+- This pull request's own gate, train and gate-body runs on `auh-mac` are the proof. Their result per job is in the thread.
+
+## Not verified
+
+- `pr-state.yml` runs from main's copy (`pull_request_target`, `workflow_run`), so this pull request cannot run its new version before merge.
+- Every push to main (about every 30 min) starts gate and train on this Mac. That is steady cargo load at nice 19.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 28. High Juju: two modes, the 20% plan gate, Check High Juju
 

@@ -1,13 +1,31 @@
 {
- "as_of": "20:47 EAT, Sat 28 Nov 2026",
+ "as_of": "23:59 EAT, Sat 28 Nov 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 29,
+   "title": "THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened",
+   "state": "OPEN",
+   "checks": [
+    "",
+    "CANCELLED",
+    "FAILURE",
+    "IN_PROGRESS",
+    "QUEUED",
+    "SUCCESS"
+   ],
+   "opened": "2026-11-28T19:49:54Z",
+   "merged": null,
+   "added": 85,
+   "removed": 21
+  },
   {
    "number": 28,
    "title": "High Juju: two modes, the 20% plan gate, Check High Juju",
    "state": "OPEN",
    "checks": [
+    "",
     "FAILURE",
     "SKIPPED"
    ],
@@ -380,12 +398,12 @@
   }
  ],
  "ledger": {
-  "calls": 13517,
-  "usd_total": 36.2211,
+  "calls": 13518,
+  "usd_total": 36.5384,
   "usd_by_service": {
    "deepseek": 11.1203,
    "openrouter": 12.368,
-   "google": 8.3851,
+   "google": 8.7024,
    "inworld": 3.9231,
    "unsettled": 0.1365,
    "lead-test": 0.0,
@@ -404,9 +422,9 @@
    "last_ok": "28 Nov 18:45 EAT"
   },
   "google": {
-   "ok": 119,
+   "ok": 120,
    "refused_or_failed": 16,
-   "last_ok": "26 Nov 13:59 EAT"
+   "last_ok": "28 Nov 22:22 EAT"
   },
   "inworld": {
    "ok": 458,
@@ -534,17 +552,17 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "433 kept, 64 reverted, 52 inconclusive",
+ "attempts": "437 kept, 64 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "8 open pull requests"
+   "detail": "9 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 175, uncommitted files outside runs/ 310"
+   "detail": "branch main, ahead 0, behind 181, uncommitted files outside runs/ 311"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -589,7 +607,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 13ff419 with 310, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 13ff419 with 311, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -604,7 +622,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "36.2211 spent and 0.0000 held of 10.00 US over 13517 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "36.5384 spent and 0.0000 held of 10.00 US over 13518 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -653,11 +671,11 @@
   }
  ],
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
- "live_agents": 3,
+ "live_agents": 10,
  "load": [
-  4,
-  4,
-  4
+  38,
+  39,
+  37
  ],
  "sheet_written": true
 }

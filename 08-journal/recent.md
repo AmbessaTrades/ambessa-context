@@ -1,6 +1,146 @@
 # Juju day log, newest first
 
-Rebuilt 20:47 EAT, Sat 28 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 23:59 EAT, Sat 28 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-28 23:44 EAT — TEHUTI — Juju checks now run on our own Mac (runner auh-mac, PR #29)
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), worker under JUJU IMPROVE IT NOW CHAT #3
+
+- Changed: self-hosted runner auh-mac (labels juju-mac) registered for private AmbessaTrades/juju only, in ~/AUH/actions-runner-juju, launchd agent actions.runner.AmbessaTrades-juju.auh-mac (starts at login). Work copy ~/AUH/AMBESSA/intel/juju-ci branch ci/own-runner: the four workflows run on the Mac, cargo through scripts/heavy at nice 19, timeouts on every job, Linux steps kept behind runner.os. rustup stable 1.100.1 installed (minimal; default unchanged) because Homebrew rustc 1.88 cannot build juju-shell/juju-cli.
+- Why/verdict: Ambi 28 Nov "set up the Mac as the check runner"; GitHub refused every check since 25 Nov (minutes spent).
+- Status/open: PR https://github.com/AmbessaTrades/juju/pull/29 (THRESHOLD CHANGE, nothing loosened), not merged. Main itself does not compile: juju-conduct/juju-script call juju_skills::raw which is not on origin/main. pr-state new copy runs only after merge.
+- Related: juju, ci, runner
+
+---
+
+## 2026-11-28 23:34 EAT — TEHUTI — Juju design lead: built chart page builder, stopped viewer page, holding for Ambi's go to hand off
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju design lead: built chart page builder, stopped viewer page, holding for Ambi's go to hand off
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 379d9e2b)
+- Ambi asked: read WORKER.md and flow/HANDOFF.json, do first_tasks in order, design tonight then wiring; reply in two lines.
+- Built flow/see.py and flow/see-render.mjs to split flow/plan.mmd into readable charts and lay out flow, look, systems and sounds side by side.
+- Fixed room layout and a chart that dropped steps; added a node-count check so a chart cannot silently lose boxes. Systems chart label Harvest renamed to Gone in its SVG.
+- Stopped building the viewer page and switched to snapshots of the real screens. Old fleets are still writing look, systems, powers and fixes; Gate rooms need redoing. Nothing sent to the old thread yet; waiting for Ambi's go.
+- Files changed: flow/see.py; flow/see-render.mjs; flow/out/see/charts/systems--ALL.svg; ~/.claude/projects/-Users-Mungura-AUH-AMBESSA-intel-juju/memory/snapshots-not-viewer-pages.md
+- Status: in-progress — viewer page stopped, holding for Ambi's go to pass to the old thread; Gate rooms and worker images still open
+
+---
+
+## 2026-11-28 23:33 EAT — MUNGURA — Juju new lead: fleets checked, see page built then stopped on Ambi's word
+<!-- type: event -->
+**From:** MUNGURA
+- Harness: Claude Code (claude-opus-5-5), new lead after HANDOFF.json
+- **Changed:** checked fleets on disk at 23:00: flow repair done (14 faults, 39 of 57 complaints answered); look sheets, systems sheets, fixes-proof-2 not landed; powers.json landed 23:06. Built flow/see.py + flow/see-render.mjs -> flow/out/see.html (45 charts, box check proven by a planted fault).
+- **Why/verdict:** Ambi stopped it: a viewer page is a waste of tokens; snapshots of the real thing instead.
+- **Status/open:** holding; Ambi said do not message the old thread yet. His notes for it: Gate rooms look bad; channel profile picture in the jars with a small flame bubble top right; review every image the workers made; consolidate, decide, shut down, hand the rest to the new lead.
+- **Related:** juju/flow/HANDOFF.json
+
+---
+
+## 2026-11-28 23:11 EAT — TEHUTI — Juju: voice option, drawing-engine survey and film-first flow repair; 14 design faults open
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: voice option, drawing-engine survey and film-first flow repair; 14 design faults open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for Inworld ABV V9 as a voice option on the spiritual channels, not labelled in-world in the app. Recorded as his voice, offered on her channels too; he confirmed she can have it.
+- Ambi asked for no design built 'from complete scratch without any references'. An engine survey picked candidate stacks: Manim+Typst+SymPy for math, HyperFrames+Typst for words, the parked picture finder, Excalidraw boards. None installed or run yet.
+- Flow repair done: build order starts with one film from a tap on the phone (about 14 h est.), a film from nothing with the Mac off about 40 h est. 36 lanes, 18 journeys.
+- Checker still reports 14 faults in the design: 4 rooms show prices that don't open 'What it costs', 6 journeys lack wait times, 3 build jobs name no test target, 1 duplicate button. 143 first-tier buttons have no robot journey.
+- Four fleets still running (look, fix joining, four design systems, check runner). The see.html page was generated but not opened or visually checked.
+- Files changed: flow/HANDOFF.json; flow/lanes.json; flow/journeys.json; flow/plan.mmd; flow/out/see.html; flow/out/unpressed.json
+- Status: in-progress — flow repaired and redrawn, but 14 design faults and 143 unpressed buttons remain and four fleets are still running
+
+---
+
+## 2026-11-28 22:42 EAT — MUNGURA — Juju: handoff file written for a new thread; powers rule for new design systems; check runner and powers survey started
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju: handoff file written for a new thread; powers rule for new design systems; check runner and powers survey started
+- Harness: Claude Code (claude-fable-5-2)
+- What happened: **Changed:** Wrote juju/flow/HANDOFF.json (the next lead starts there: read order, Ambi's words tonight, the lead's decisions, six fleets with run ids, what each makes, how to tell it finished and what to do next, what is proven, what was never pressed, first five tasks). juju/flow/amend.json now holds 13 additions: A12 a voice registry (Juju names, never the service's; Ambi's cloned voice ABV V9 with his locked settings is a voice he owns, offered on his channels and on hers only if he shares it), A13 a design system must stand on a proven engine (a power); nothing draws from scratch. Saved juju/flow/plan-systems.mmd (proposed logic for a system from one video, a spirit-and-thought film, a math film, bend closeness). Interface sounds: Approve is now a wooden drawer pushed shut and first numbers a drop into still water, both heard by Juju Ear (mockups/v5/sounds/listen.html). Started two fleets: juju-own-check-runner (run wf_62ae4bd7-d53: a GitHub Actions runner on this Mac for the private repo only, check files moved without loosening, two countersign reviews) and juju-powers-for-new-systems (run wf_c82fba20-515: inventory of engines we hold such as HyperFrames in juju-motion and the BOARD Excalidraw engine, survey of open engines for math and for talk films with licences, one stack per family, firing order, cheap-writer test plan, in juju/systems/powers.json). Harness: Claude Code, Fable 5.2.
+
+**Why/verdict:** Ambi (28 Nov ~22:50): the map films work because they stand on two forked engines that already drew well; everything drawn from scratch in Loop "sucked"; so the new families need their own proven stacks, tested on lesser models, before design systems are trusted. He approved the Mac as the check runner (GitHub billed about 11 US for minutes; our own machine costs nothing). He cannot open Doop (its sign-in page crashed the Mac), so he needs one local page with no sign-in showing the flow and the charts side by side; that page is the next lead's task 2. Studies so far (Measured): on the math channel he sent, question-first films got 71K to 275K views against 0.8K to 3.8K for plain explainers; the one paid film harvest cost 0.317 US.
+
+**Status/open:** running: look-v2, flow-repair redraw, fixes-green-together, systems, powers, check runner. Waiting on Ambi: a listen to the sounds; his look at flow and look side by side; then his go to wire. A new thread starts next and reads HANDOFF.json.
+
+**Related:** juju/flow/HANDOFF.json, juju/flow/amend.json, juju/systems/, ~/AUH/AUDIT-2026-11-28/studies/systems/. Handoff: Changed = handoff file + two fleets / Verified = files written; fleets' journals show progress / Remaining = read each fleet's result from disk, build the one local page, fold A10 to A13 into the flow / Start from = flow/HANDOFF.json
+- Status: in-progress: six fleets running; new thread next
+
+---
+
+## 2026-11-28 22:39 EAT — TEHUTI — Juju: filled the two missing sounds, drafted design-system flow, check runner still setting up
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: filled the two missing sounds, drafted design-system flow, check runner still setting up
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked where the GitHub charge ($11 on Actions checks) came from and whether to leave GitHub. Advice: keep GitHub, run checks on this Mac, and keep the Actions budget at $0.
+- Ambi asked to fill the missing interface sounds in the same material world. Approve is now a wooden drawer shut, and first numbers is a drop in still water. Juju Ear rated both real at the set's level.
+- Ambi asked for the design-system mermaid logic with the flow shown. Proposed flow saved at flow/plan-systems.mmd: one video to a system, and the spirit and thought film. No person has verified it yet.
+- The check runner for the private Juju repo is being installed on this Mac. It is not verified or reviewed yet. The four design systems, look fleet, fix joining and canvas redraw are still running.
+- Files changed: flow/plan-systems.mmd; mockups/v5/sounds/approve.ogg; mockups/v5/sounds/first_numbers.ogg; mockups/v5/sounds/cues.json; mockups/v5/sounds/listen.html; runs/decision.tsv
+- Status: in-progress — check runner setup, four design systems, look fleet, fix joining and canvas redraw still running; GitHub billing fix not yet applied
+
+---
+
+## 2026-11-28 22:13 EAT — MUNGURA — Juju handoff for the next lead: four fleets running after the Mac restart; how to pick each up
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju handoff for the next lead: four fleets running after the Mac restart; how to pick each up
+- Harness: Claude Code (claude-fable-5-2)
+- What happened: **Changed:** Mac restarted 21:56 EAT (Ambi: his Hex program crashed it) and stopped three fleets; all resumed, and a fourth started. On his order the two-at-a-time cap on the look fleet is removed. New data: juju/flow/amend.json now has 11 additions (A10 bend closeness exact/90/70/50, A11 a design system made from one video). Harness: Claude Code T3 thread "JUJU IMPROVE IT NOW CHAT #3", Fable 5.2 lead until now; Ambi switches the lead to Opus 5.5 high next.
+
+**Running (resume with Workflow({scriptPath, resumeFromRunId}) if a run dies; scripts under ~/.claude/projects/-Users-Mungura-AUH-AMBESSA-intel-juju/8412ec98-3d83-4ea0-a355-cdf724ad55a5/workflows/scripts/):**
+1. juju-look-v2 (run wf_58c663df-946): one carved art hand (mockups/v5/art5.js), 40 craft card faces, kit5 with price breakdown, channel faces, light and dark, then six groups of finished-looking rooms, critics, Doop page "Look 0.5".
+2. juju-flow-repair (run wf_15455e9a-b2a): six repairs are done (film-first lanes.json, back.json with the Jev kill, rooms with amendments and craft cards); only the redraw is left: tool.py fixes, check, board, Doop page "Blueprint 0.5", plan.mmd generated from data.
+3. juju-fixes-green-together (run wf_42809f00-caa): joins the three fix branches (work copies ../juju-fix-door, ../juju-fix-rooms, ../juju-fix-phone) until the journey suite is green on web and on the Android program; writes ~/AUH/AUDIT-2026-11-28/studies/fixes-proof-2.json. No merge, no release, no deploy.
+4. juju-systems-spirit-and-math (run wf_c804635c-053): studies Ambi's reference films (three groups, salt., four math films; ONE paid film harvest of a math film, cap 0.60 US), writes juju/systems/ (general design-system form, three spirit-and-thought systems, two with no thumbnail words and one with, one math system, from-a-video.json), draws gold frames and thumbnails, critics.
+
+**Why/verdict:** Ambi's standing orders tonight: design and charts first, wire after; minimal replies; no .md files as answers; witch names stay; every look on every device; she has her own engine; Jev is the Eye for facts only (killed as a click judge, Measured 44% on 360 pairs); the game is the real work; one art hand; LOT is not the focus but spirit and math systems must exist as data any channel can wear. The lead decided: Door keeps counting the worst case when the watch service does not answer, says so plainly, and a retry holds no more money.
+
+**Status/open:** waiting on Ambi: GitHub billing (checks refused since 25 Nov, merges blocked); yes or no on mockups/v5/sounds/approve_seal_sketch.ogg; he has not listened to mockups/v5/sounds/listen.html. Never pressed by any tool: the Android shell itself, the live Door, a real paid watch, the Mac's server, a film being drawn. Next for the lead when fleets report: look at the contact sheets with your own eyes before telling Ambi; run python3 juju/flow/tool.py next; start lanes.json lane 1 (one film from a tap on the phone).
+
+**Related:** ~/AUH/AUDIT-REPORT-2026-11-28.md, ~/AUH/AUDIT-2026-11-28/ (evidence, asbuilt, studies, design), juju/flow/, juju/scripts/journey/, ADR 0030, 0031. Handoff: Changed = fleets resumed + systems fleet started / Verified = Doop answers 200, journals show what each run had finished / Remaining = read each fleet's result, eyes on pictures, then lane 1 / Start from = python3 flow/tool.py next
+- Status: in-progress: four fleets running; lead changes to Opus 5.5
+
+---
+
+## 2026-11-28 22:03 EAT — TEHUTI — Juju 0.5 fixes: six room faults fixed one by one, not yet green together after Mac restart
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5 fixes: six room faults fixed one by one, not yet green together after Mac restart
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi's ask: fix what the robot found red on the real build, in fresh work copies, with every fix proven by a journey that was red first. No release, no deploy.
+- Done and proven each on its own: PIN digits no longer leak, film learning is a job paid once, price shown before paid watch, phone states cards, ghost channel gone, Tell Juju hidden, Mojo Bag no NaN, Android program pressed by the robot.
+- Combined, the robot scores web 28 pass / 14 fail and Android 24 pass / 18 fail. Most fails are old New Vessel steps. Real gaps: Mojo Bag unread reason, web Shelf empty for phone films, two Android order checks.
+- The Mac restarted at 21:56 and stopped three background workflows (look v2, flow repair, green-together). Flow repair had finished; the joining pass restarted from zero. Look fleet capped at two workers.
+- Still open: the Doop canvas was restarted after the crash and not yet checked; the three fix branches are not green together; no release or deploy has happened.
+- Status: in-progress — six fixes proven alone, combined build not green, three real gaps open, nothing merged or deployed
+
+---
+
+## 2026-11-28 21:02 EAT — TEHUTI — Juju sound set built and checked by Juju Ear; flow merged onto the Doop canvas
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju sound set built and checked by Juju Ear; flow merged onto the Doop canvas
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for sound picked and heard through Juju Ear, kept quiet, and wired into the mermaid chart. flow/plan.mmd now has a SOUND section.
+- Sound set: 19 cues. 13 ship on 9 files, 4 are silent by choice, 2 are cut. Each file sits about 15 loudness units under a film's mix. Listen page: mockups/v5/sounds/listen.html.
+- Ambi has not listened yet. He must say yes or no to the wax-seal sketch approve_seal_sketch.ogg. iPhone and Safari playback are untested.
+- Three flow designs merged into one flow file with a passing checker. Whole flow drawn on the Doop canvas: 491 frames, 3,026 wired taps, 27 back-end chains.
+- Critics found the build order put the first real film last, about 184 hours in, and rooms were drawn as text. A 7-agent repair fleet is reordering and redrawing both.
+- Files changed: flow/plan.mmd; mockups/v5/sounds/cues.json; mockups/v5/sounds/listen.html; flow/skeleton.json; flow/back.json; flow/app.json; flow/journeys.json; flow/complaints.json
+- Status: in-progress — sound set and flow merge are built and checked; the look fleet, the repair fleet and the six-room fixes are still running, and the wax-seal call is open
 
 ---
 
