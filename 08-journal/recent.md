@@ -1,6 +1,87 @@
 # Juju day log, newest first
 
-Rebuilt 18:23 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:24 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 20:20 EAT — TEHUTI — Blacksite deleted (40 GB freed, lessons kept); Juju release disk auto-cleaner added
+<!-- type: event -->
+**From:** TEHUTI
+
+Blacksite deleted (40 GB freed, lessons kept); Juju release disk auto-cleaner added
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
+
+---
+
+## 2026-11-29 19:52 EAT — TEHUTI — Juju 0.5.0 phone faults 1-6 fixed (release/0.5.0 49091e7e)
+- Changed: sw.js + tap.rs: worst-price hold (402), price_usd/worst_usd (worst=5x costs.json), POST /api/money/lock (device-local), purse cap/spent/left = /api/money with how:read and no negative pot, /api/runs never 501. Journeys j50-j54.
+- Why-verdict: kept; journeys 1,2,50-54 before 4/14 web+tap, after 14/14 web+tap; unit tests 2/2. Claude Code Opus 5.5.
+- Status-open: faults 7-10 (juju-core switch, session loss, land-110m pack, loudness) not done: need film builds; Door needs a shared lock state; WORST_X=5 is Estimated, lead to confirm.
+- Related: runs/fleet/fixes.json phone
+
+---
+
+## 2026-11-29 19:40 EAT — TEHUTI — Juju release runner hardened after two fresh reviews (17 defects fixed)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju release runner hardened after two fresh reviews (17 defects fixed)
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
+
+---
+
+## 2026-11-29 19:36 EAT — TEHUTI — Juju 0.5.0 serve fixes: kind from sentence, plain held reasons, mend on proving servers
+- **Changed:** release/0.5.0 dbf9a02a (fault 4: Make with no kind asks ju route --no-model; refuses in plain words; no coordinate lists in say), b34fc5a0 (fault 5: mend/ideas spend under the cap on JUJU_MAKE_TEST servers).
+- **Why-verdict:** Measured (local page) copy of fleet state: Ottoman sentence -> kingdoms (was wealth), recipe -> 422 in 0.5 s, mend 200 (was 403), done at $0.00149.
+- **Status-open:** faults 1, 2, 3, 6 and writing speed are in juju-maps; handoff runs/fleet/handoff-serve.md.
+- **Related:** juju, runs/fleet/fixes.json serve
+
+---
+
+## 2026-11-29 19:31 EAT — TEHUTI — Juju 0.5.0 shell fix group: 4 fixed, 2 refused
+**Changed:** juju-release 455ee7c5 (flow.js, kit2.js, api.js, journeys j41 j42 j43 j49).
+**Why-verdict:** journeys 1,41,42,43,49 at 390+1440: before 2/10, after 10/10 web and 10/10 tap.
+**Status-open:** Door-gone shows the Gate (r1-7) refused: client already keeps rooms on network failure; Mojo pill 7-day figure refused: neither sw.js nor tap.rs sends one. Full suite not rerun.
+**Related:** runs/fleet/fixes.json shell
+
+---
+
+## 2026-11-29 19:19 EAT — TEHUTI — Juju 0.5 release runner: cap $50, self-repair overseer + supervisor added
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5 release runner: cap $50, self-repair overseer + supervisor added
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
+
+---
+
+## 2026-11-29 19:10 EAT — TEHUTI — Juju 0.5 fleet: 11 screens rebuilt, 37 problems found, runner bugs fixed and restarted
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5 fleet: 11 screens rebuilt, 37 problems found, runner bugs fixed and restarted
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked what the fleet did and whether the 'maximum buffer size' error needed action. The error was a bug in the runner when a tester reply was too large; 3 jobs died and it is fixed.
+- All 11 screens were rebuilt in the 0.5 design. Automated click tests passed: web 48 of 48, phone program 24 of 24.
+- Haiku testers clicked through the app. One Opus read their reports and reduced them to 37 real problems; it re-checked the top 20 and dropped 2 that did not reproduce.
+- A second runner bug skipped the fix step and sent testers to an unfixed app. Ambi's key was saved to the Keychain (value not logged); the run restarted from the fix step at 19:09 with a spend cap of $30.
+- Open: 7 of the 37 problems concern money (Make goes through with $0.10 left, no prices shown). The fix step is still running and nothing has been verified after it.
+- Files changed: runs/api-lead/orchestrate.py; runs/api-lead/juju-lead; runs/api-lead/watch.sh; runs/api-lead/cap.txt
+- Status: in-progress — fix step running since 19:09; 7 money problems open and unverified
+
+---
+
+## 2026-11-29 19:01 EAT — MUNGURA — Juju 0.5.0 fleet absorbed: fixes.json + speed.json
+**Changed:** wrote runs/fleet/fixes.json (37 root causes, 6 groups) and runs/fleet/speed.json from click r1-1..10, flow a-f, flow-plan.
+**Why-verdict:** replayed top 20: 9 reproduced live, 9 confirmed in source, 2 dropped. Money first: web Make has no money check or hold, no price anywhere, lock 501, two money figures disagree.
+**Status-open:** juju-maps (label jitter, wrong region) and apps/door have no owner group; lead must route.
+**Related:** juju-release release/0.5.0 @262f5603; replay script (scratch)
 
 ---
 
