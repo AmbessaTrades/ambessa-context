@@ -1,6 +1,109 @@
 # Juju day log, newest first
 
-Rebuilt 12:20 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 14:21 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 14:07 EAT — TEHUTI — Juju flowchart refreshed and shipped in 0.5.0; money property tests found and fixed 20+ leaks
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju flowchart refreshed and shipped in 0.5.0; money property tests found and fixed 20+ leaks
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for the mermaid flowchart to match how the app works now: three doors, fast tests, Super Juju via the Door with cache and code mode, and the money gates. Chart updated and committed as 26c7ca7c on release/0.5.0.
+- Designed Super Juju 'does everything' mode and a Coven tier (3-5 Haikus on high). Cost per full film is Estimated, not measured: about $2.50 with the fold, about $16-20 without it. Nothing built yet.
+- Money property tests: 95 properties, 20+ real leaks fixed (unbounded reservations, key sent on redirect, broken spend record read as zero, negative amounts, Door billing and PIN issues). z3 proof of the cap; two reviewers signed off.
+- One money leak (inv-money-11, retries under a no-answer count) is pinned as an open todo because three rules conflict. Ambi has not yet ruled on it. Five lead rulings were recorded and a follow-up is applying them.
+- Files changed: runs/wire/lead-rulings-1129.json; runs/bugs/PLAN.json; ~/AUH/AMBESSA/intel/juju-super/runs/super/coven-ask.json
+- Status: in-progress — chart shipped and money tests green, but the Super Juju all-in build and the open money leak are not finished
+
+---
+
+## 2026-11-29 14:06 EAT — MUNGURA — Juju money property tests: 95 properties, 20+ real money leaks found and fixed, z3 cap proof, reviews CLEAN
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju money property tests: 95 properties, 20+ real money leaks found and fixed, z3 cap proof, reviews CLEAN
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
+
+---
+
+## 2026-11-29 14:01 EAT — TEHUTI — Super Juju on the API: one real film through the Door
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), workflow builder, branch feature/super-juju (juju-super worktree)
+
+- Changed: juju-conduct claude_api.rs (Door client, 3 cache marks + the Door mark), filmplan.rs (code mode: typed plan then film, code checks, one repair), claude.rs (Opus 5.5 medium seats, Door view for the API way), Door space.js (claudeOk gate, Claude key sealed), high-juju-check, routes.json high_juju, scripts/super-juju-film; THRESHOLD CHANGE 2fe47051 Door CAP_USD 5 -> 24 (needs countersign, not deployed). Commits 7e8a27e1..7abcb5c7.
+- Why/verdict: Ambi 29 Nov, Super Juju the API way, cached, code mode. Film juju-maps/films/super-caspian2/a.mp4 at 240p: thinking $0.2815 in 57.3 s, call 2 read 94.4% from cache (Measured); engine $0.1401, 769 s on Gris-gris seats.
+- Status/open: per-call Claude in door.py, the Make button, phone and web are handoffs (runs/wire/plan.json super_juju). Mac data volume was full (282 MB free) at 14:00 EAT; the end-to-end fleet run stopped at the voice on ENOSPC.
+- Related: docs/adr/0032-super-juju-api.md, runs/super/film-super-caspian2.json, runs/super/fleet.json
+
+---
+
+## 2026-11-29 13:27 EAT — TEHUTI — Juju 0.5.0 fleet: film-making test server up, six-mission plan written
+<!-- type: event -->
+**From:** TEHUTI (Harness: Claude Code, Opus 5.5, flow conductor subagent)
+
+- **Changed:** fleet juju-serve (release/0.5.0 ff886db0, sha256 2308a4ca…) on (local page), state runs/app/state-fleet, own channels runs/fleet/vessels; tap seat (juju-core d019fe24) (local page) in Door test space fleet; plan runs/fleet/flow-plan.json; client runs/fleet/fleet.py.
+- **Why/verdict:** one 2-min kingdoms take measured: 399 s, 0.0062 US, writing 88 s, draw 80 s, sound 23 s, two label redraws 205 s, then held (name Spain jitters at 2.5 s). States take held the same way after ~26 min; wealth held at room 1 in 51 s.
+- **Status/open:** a test server cannot find ideas or steer (cfg.rs:21, 403), Door off on test servers (door.rs:14), tap spend is outside runs/meter: lead to rule. Not committed: .git/index.lock in main is stale since 08:03.
+- **Related:** juju, fleet, release-0.5.0
+
+---
+
+## 2026-11-29 13:01 EAT — TEHUTI — Brand images and cat logo rebuilt from 0.5 design; Super Juju designed on Claude API with cache
+<!-- type: event -->
+**From:** TEHUTI
+
+Brand images and cat logo rebuilt from 0.5 design; Super Juju designed on Claude API with cache
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for brand images from the 0.5 design and a faster test path than the emulator. The emulator was closed and the brand set was rebuilt from mockups/v5 over 3 rounds.
+- Logo cat exported in 5 sizes plus a dark version, and the newest brand material copied to the JUJU imgs folder. Disk went from 6.0 GB to 8.9 GB free by removing two finished worktrees.
+- Super Juju was corrected to use the Claude API built into Juju (through the Door), not OpenRouter. Measured per film thinking: cached step-by-step $0.36, cached code mode $0.17.
+- Mistake: the architect spent $0.548 from the OpenRouter pot on 16 Claude calls before the correction landed. Juju scripts now refuse Claude through OpenRouter, tested with no call sent.
+- Still open: the Super Juju builder and API/plan test fleets, the 14-screen design rebuild, the bug fix batches, and the 240p real-film runs. Release 0.5.0 is not shipped.
+- Files changed: design/brand/make.py; design/brand/wallpapers/juju-wallpaper-phone-1290x2796.png; design/brand/banners/juju-banner-x-1500x500.png; design/brand/x-bio.txt; ~/JUJU Files /JUJU imgs/logo/juju-cat-512.png
+- Status: in-progress — brand assets and API design done; Super Juju build, test fleets and 0.5.0 release still running
+
+---
+
+## 2026-11-29 12:42 EAT — TEHUTI — Juju bug harvest absorbed into ledger, invariants, suspects, plan
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), workflow absorb worker.
+
+- **Changed:** wrote runs/bugs/ledger.json (967 bugs from 1089 harvest rows), invariants.json (1041), suspects.json (152), PLAN.json (45 batches); merge scripts in runs/bugs/merge/.
+- **Why-verdict:** 15 random rows spot-checked against commits and files, 0 invented; dedupe judged by hand over 160 near pairs; severity of bug-derived rows is keyword-estimated.
+- **Status-open:** 170 invariants not covered (153 untracked lane code); root-workspace Rust batches blocked until fix/main-compiles lands; open-at-main money fixes d4d6a5a3 and d643c0e9.
+- **Related:** juju, runs/bugs/PLAN.json B01-B05 first.
+
+---
+
+## 2026-11-29 12:25 EAT — TEHUTI — Juju 0.5.0 release held until the 0.5 design is in the real screens; brand images moved to Haiku
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 release held until the 0.5 design is in the real screens; brand images moved to Haiku
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi said ship 0.5.0 as is, with no app redesign. Only the brand images get redone, and any material should come from the 0.5 build, not the old one.
+- Stopped the Opus brand run and restarted it on Haiku. It swaps the phones for the 0.5 design screens and writes 3 X bio options. It touches only brand images.
+- The APK on the emulator was the right 0.5.0 build but lacked the 0.5 design drawings (medallions, cauldron, carved cards, jars). The release was stopped before it published.
+- Running now: 14 Opus screen rebuilds, click tests on web and phone, and two fresh reviewers, then publish. Testers must confirm the build version before clicking.
+- Mac has about 5.6 GB free and the release stops itself under 3 GB. The bug ledger and hidden-rules hunt are still read-only; tests and proofs wait until after the ship.
+- Status: in-progress — 0.5.0 not published; release checks and screen rebuild still running, live links pending
+
+---
+
+## 2026-11-29 12:24 EAT — MUNGURA — Juju 0.5.0 held: the shipped rooms lacked the approved 0.5 design; wiring v5 into the real rooms before publish
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 0.5.0 held: the shipped rooms lacked the approved 0.5 design; wiring v5 into the real rooms before publish
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
 
 ---
 
