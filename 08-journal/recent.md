@@ -1,6 +1,36 @@
 # Juju day log, newest first
 
-Rebuilt 14:21 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:22 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 16:07 EAT — TEHUTI — Set up API-run release lead for Juju; blocked by empty API credit, nothing spent
+<!-- type: event -->
+**From:** TEHUTI
+
+Set up API-run release lead for Juju; blocked by empty API credit, nothing spent
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked to finish Juju with a $20-30 API cap, watchable in a terminal, so the work is not stuck on his Claude subscription.
+- Wrote the release-lead launcher (run.sh, lead.txt) and a live status page script (page.py) in runs/api-lead.
+- The new API key authenticated, but the first Opus call failed with 'Credit balance is too low'. Nothing was spent.
+- Still open: Ambi must add API credit in the Console billing page, then say done. Also delete the key pasted in chat. Build work is paused.
+- Files changed: runs/api-lead/run.sh; runs/api-lead/lead.txt; runs/api-lead/page.py
+- Status: blocked — API account needs credit before the release lead can start
+
+---
+
+## 2026-11-29 15:20 EAT — TEHUTI — Super Juju on the Claude API: shared household spend, measured 240p test films, round 2 builds started
+<!-- type: event -->
+**From:** TEHUTI
+
+Super Juju on the Claude API: shared household spend, measured 240p test films, round 2 builds started
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Spend was first set per person. The fix run was stopped and restarted on the shared rule. Its test proves two simultaneous spends are each counted once in one total.
+- Round 1 measured 2-minute 240p test films: Claude thinking $0.16 warm, $0.27-0.28 cold; whole film $0.33-0.42. The plan (Claude login) path passed only a stand-in test; a real film was blocked by 5% weekly plan left.
+- Two reviewers blocked 3 faults: plan path skipped the 20% floor check between calls; Super films defaulted to the Spiral5D profile; Super scripts skipped cross-family fact-checks. Round 2 fixes them first.
+- Disk fell to 2.8 GB; cleared 4.2 GB of old render history and an updater cache, now 7.0 GB. Still open: fold calls, household keys, $200 monthly limit, negative-number crash, real 240p films, then 0.5.0 publish.
+- Files changed: ~/AUH/AMBESSA/intel/juju-super/runs/super/coven-ask.json; runs/wire/lead-rulings-1129.json; target/debug
+- Status: in-progress — round 2 builds are running and 0.5.0 is not yet published.
 
 ---
 
