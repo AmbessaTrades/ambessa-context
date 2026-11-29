@@ -1,6 +1,56 @@
 # Juju day log, newest first
 
-Rebuilt 06:12 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 06:53 EAT — TEHUTI — Juju: map-colour regression traced to phone engine drift; speed, screen checker, and Relic built
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: map-colour regression traced to phone engine drift; speed, screen checker, and Relic built
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked that the upgrades not delete the map settings, citing same-yellow countries in the 1080p test and 'not regressing anything' before the app and web app use it.
+- Speed work measured: 1.8x cheaper on Mac (encoder chip, same frames), only 1.07x on phone. Colour drift traced to the phone's Rust engine, which never got the Mac map look.
+- Juju Cut: own-pixel fill (2.25 s vs 122 s LaMa) built; proof.json still missing, so the exit check is FALSE. Screen checker PR #31 built, fixed for fail-open cases, two clean reviews; blocked on GitHub billing for CI.
+- Trunk: main does not compile and 166 tests fail from other lanes; push blocked by disk (under 10 GB free). Spend-meter regression found and restored locally (30/30 money tests). Nothing merged.
+- Juju Relic built: 3 films rendered for $0.004; subtitle contrast and painting share still failing, a v2 fix pass is running.
+- Files changed: juju-maps/canon/regress/harvest; powers/relic/films/b/film.mp4; flow/scripts.json; scripts/screen-checks.py; flow/tool.py
+- Status: in-progress — map regression run and Relic v2 fixes are still running; PR #31 awaits green checks; trunk blocked on disk space and failing tests; nothing merged.
+
+---
+
+## 2026-11-29 06:39 EAT — TEHUTI — Juju Relic: first spirit power renders three 60 s films from cheap-writer forms
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), relic lane worker.
+
+- **Changed:** powers/relic (finder over juju-reliquary + Openverse, depth layers, scene form, compiler, 9 laws with planted faults, proof films a b c), powers/motion (Juju Motion = HyperFrames 0.8.163 fork, WAAPI only, feel and layer-kind seams), powers/depth, powers/faces, powers/index.json rows, power.json manifests.
+- **Why/verdict:** Ambi wants real pictures with motion and word-by-word subtitles, forked tools not hand drawing. All three films pass every law and motionqa; by eye a and b read as real paintings moving, c has two off-genre Openverse pictures (CG heart, garden fence).
+- **Status/open:** contract 6 of 9 parts for Relic (proof needs 10 fillings and a person eye; 3 minimalism laws; look from a design system). Feels and Juju Cut not yet applied inside Relic. Render 8.6 s per film second at 1080p (Measured, shared Mac). DeepSeek spend 0.0042 US (18 calls).
+- **Related:** powers/relic/films/{a,b,c}/film.mp4, sheet.jpg, post.json; powers/relic/runs/laws_test.json; runs/decision.tsv row 601.
+
+---
+
+## 2026-11-29 06:35 EAT — MUNGURA — Juju trunk: main rules applied locally, main red from other lanes, a main-green workflow started
+Harness: Claude Code (Opus 5.5)
+
+- Changed: trunk 3 left 8 local commits on fix/main-compiles (head e240cc69): files over 1 MB untracked and the save limit set to 1 MB; 8 Python files moved out of crates and apps; the runner fetches into one kept clone. Not pushed: under 10 GB free. cargo test --workspace: 166 red, all also red on origin/main (stale skill pins, pr-gauntlet without pins, opon-sight pack missing, 6 packs with 0 rules, juju-cli fixtures untracked, conduct and stage tests). Workflow juju-main-green (wf_f822d3b3-bc3): fixes those one cluster at a time in that worktree on Haiku high, then two Opus countersigns (pins; meter and runner). Script checks: no check separates hits from flops on the held-out films, so all are warnings (scripts.json lead_rulings); lead countersigned the F5 and S1 changes. Disk: cleared finished labs scratch (4.8 GB free). PR 31: two FINDINGS (fail-open on engine crash and timeout); fixer done, waiting on the shot lock.
+- Why/verdict: done means walk and gate pass on main; main must compile and test green first.
+- Status/open: the push needs 10 GB free; GitHub-hosted checks fail on billing, so only the Mac runner can turn checks green.
+- Related: juju, ../juju-main-compiles/runs/pr/NEXT.md
+
+---
+
+## 2026-11-29 06:32 EAT — TEHUTI — Juju PR lane: rulings applied on fix/main-compiles; push blocked by disk and by reds main already had
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), PR lane third owner
+
+- **Changed:** fix/main-compiles (worktree juju-main-compiles, head e240cc69, not pushed): 7f0a8c95 untracks 161 generated files over 1 MB and sets the juju-save limit to 1 MB; e188a80c moves the 8 Python files out of crates/ and apps/; 255f04ea + b7e87ae5 make the runner fetch into one kept clone (THRESHOLD CHANGE). 4 clean, pushed worktrees removed (+1.7 GB).
+- **Why/verdict:** lead rulings of 29 Nov. cargo build --workspace passes (rustc 1.100.0). The money door tests pass at the new path. cargo test --workspace has 166 failures, all also on main: skill pins (ghost-onions, pr-gauntlet, opon-sight), 6 packs with no rules, juju-cli fixtures under untracked runs/.
+- **Status/open:** no push: free space is about 2.5 GB (10 GB needed; design scratchpads hold 9.3 GB). The lead must route the reds to their lanes. Full list: runs/pr/NEXT.md, last section.
+- **Related:** runs/pr/fix-main-compiles-body.md, runs/pr/fix-main-compiles-build-0629.log (worktree)
 
 ---
 

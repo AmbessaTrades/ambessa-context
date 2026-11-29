@@ -1,11 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 06:12 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:00 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 31 | open | failure, skipped | unit: screen-checks | +51554 -49 |
+| 31 | open | failure, skipped | unit: screen-checks | +51578 -49 |
 | 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
 | 29 | open | ?, cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +108 -21 |
 | 28 | closed | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
