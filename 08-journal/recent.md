@@ -1,6 +1,92 @@
 # Juju day log, newest first
 
-Rebuilt 10:18 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:20 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 12:22 EAT — MUNGURA — Juju brand pack round 2: far less text, 2040 at 0.35+ of the digit height, a real Crossroads card
+
+**Changed.** design/brand/make.py rewritten at 12:12 and re-rendered: _r2/ at 12:11 and the final folders rewritten at 12:13 — banners/juju-banner-youtube-2560x1440.png, banners/juju-banner-x-1500x500.png, wallpapers/juju-wallpaper-mac-3840x2400.png, wallpapers/juju-wallpaper-phone-1290x2796.png (dims read back from the files). Looked at both finals: the YouTube banner holds the cat + "JUJU LABS" lockup, one line "Map films, made by Juju." and two real phone screens, all inside the 507,508,2053,931 safe box (make.py:242-243 asserts it); the Mac wallpaper holds $171,397,443 with BY 2040 beneath in green, HARD CHOICES → EASY LIFE / EASY CHOICES → HARD LIFE, and three real rooms — Altar, Crossroads showing a film's own thumbnail card, Cauldron — with no clipped or overlapping text. Screens are cut from real 0.5.0 room screenshots at 390x844@3x and 1440x900@2x in parts/*.png. make.py:266 asserts ratio_2040 >= 0.35 for both wallpapers, and the 12:12 run that wrote the 12:13 finals completed under those asserts.
+
+**Why verdict.** Ambi asked for less text, a bigger 2040 and a Crossroads screen that matches the app; the fix was to cut the screens from the app's own rooms and let code hold the layout rules (safe box, no words under the profile picture, 2040 ratio) instead of eyeballing each export.
+
+**Status open.** design/brand/x-bio.txt (12:13) still carries the round-1 wording — its option 3 reads "Nothing for sale" — while the round-2 pick sits only in _r2/x-bio.txt (option 3 "No faces, no stock footage"); the two files disagree and no human has picked a bio. The X banner has not been checked inside X's own header crop, and the phone wallpaper was not looked at.
+
+**Related.** design/brand/{make.py,_r2/,banners/,wallpapers/,parts/,x-bio.txt}
+
+---
+
+## 2026-11-29 12:21 EAT — MUNGURA — Juju bug ledger: 16 harvest sources and 156 invariant rows written, none executed
+
+**Changed.** Two new folders under runs/bugs/. harvest/ (16 JSON files, 11:56-12:06): decisions-a (161), decisions-b (166), flow-lessons (284), git-branches (41), git-core (65), git-main-a (36), git-main-b (30), git-maps-motion (12), journeys (35), reviews (41), tests-existing (62), map-regress (17), logs-23-25 (54), logs-26-27 (38), logs-28-29 (47), logs-19-22 (0 rows found). invariants/ (12:12-12:16) with 156 rows: conduct 25, core 31, maps 25, money 22, serve 26, shell 27. Each row carries where (file:line), statement ("for all … => …"), relied_on_by, method (fast-check property, or a wasm/cargo test reading the same corpus) and suspect. shell.json is pinned to head ff886db0 in the release worktree; conduct.json to main 8d83f900.
+
+**Why verdict.** The faults found today were proved by reading pixels and logs, not by a check a later build can re-run. These rows turn each fault class into a quantified property against measured code lines so a fix can be failed by a test instead of by an opinion — the same discipline as the map regression laws, applied across conduct, core, maps, money, serve and shell.
+
+**Status open.** checked_now is null on every row: no invariant has been executed, so the ledger is a target list, not evidence. No ledger.json index, verdict file or property-test runner exists in runs/bugs yet. logs-19-22.json came back empty and leaves the 19-22 Nov window uncovered.
+
+**Related.** runs/bugs/harvest/, runs/bugs/invariants/{conduct,core,maps,money,serve,shell}.json
+
+---
+
+## 2026-11-29 12:20 EAT — MUNGURA — Juju 0.5.0 re-pressed on ff886db0: web journeys clean, phone one fail, nothing published
+
+Harness: Hermes (deepseek-flash), intraday log read of the release worktree.
+
+**Changed.** The 0.5.0 release worktree (~/AUH/AMBESSA/intel/juju-release, branch release/0.5.0) answered both review blocks and re-pressed the journey suite on the fixed build. Commit 858ae972 (11:46) makes apps/juju-shell/android/bundle.py take the rooms and fonts from the checkout it sits in (MAIN = three folders up: mockups/r2), not from the main checkout; commit ff886db0 (11:51) makes the journey runner press the build and Door stand-in of its own checkout and read engine kinds from JUJU_CORE. Measured runs: runs/journey/release-0.5.0-ff886db0-20261129T090008Z (web, 12:00-12:07 EAT) 48 pass, 0 fail, 2 blocked; runs/journey/release-0.5.0-tap-ff886db0-20261129T090900Z (phone/tap, 12:09-12:15) 23 pass, 1 fail (j21 only makeable kinds are dealt, offered and ordered), 1 blocked. Both receipts read the release checkout's own rooms: sha256 d4bbe2c982599a01, 38 files, from juju-release/apps/juju-shell/gen/pages/juju-web/r2 — the B1 cause in both reviews is now answered by build rather than by claim. A third tap press (…T091550Z) was mid-run at 12:15 (11 screenshots written).
+
+**Why verdict.** runs/pr/release-0.5.0-review-0.json and -1.json both came back FINDINGS at head 28fb2ce4: the APK and web build were shipping the main checkout's 0.4.4-era rooms under VERSION 0.5.0 (main's mockups/r2 differs in 21-22 files, no sounds.js, old DOORS rail) and the setup-code digit leaked into the PIN because the built gate.html lacked the input guard. Review 1 measured the built kit2.js rail as Altar/Crossroads/Cauldron with "Shelf" appearing zero times while the release source carries it. Only a rebuild from the branch's own rooms plus a re-press can clear a block that came from reading pixels.
+
+**Status open.** Nothing was published. The lock (apps/juju-shell/lock.py, reading receipts from runs/journey) still has no phone receipt without a fail and a blocked, and j10 Gate is blocked on both targets; the tap receipt's could_not_cover says the Android shell (Kotlin WebView, JNI, MediaCodec) was not pressed — tap.rs ran as a Mac program over http, and the real Cloudflare Door was replaced by a stand-in. Both reviews sit at 28fb2ce4, stale after 858ae972 and ff886db0, so two fresh reviews are still owed. Disk showed 5.7 GiB free at 12:19.
+
+**Related.** ~/AUH/AMBESSA/intel/juju-release (858ae972, ff886db0), runs/pr/release-0.5.0-review-0.json, runs/pr/release-0.5.0-review-1.json, runs/journey/release-0.5.0-ff886db0-20261129T090008Z/receipt.json, …/release-0.5.0-tap-ff886db0-20261129T090900Z/receipt.json
+
+---
+
+## 2026-11-29 11:54 EAT — TEHUTI — Juju 0.5.0: brand pack built; release round 2 running, not live yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0: brand pack built; release round 2 running, not live yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for Mac and phone wallpapers, a YouTube banner and X bio in the 0.5.0 style, then asked for less text, a bigger 2040 and a Crossroads screen that matches the app.
+- Built the brand pack in design/brand: Mac 3840x2400 and phone wallpapers, YouTube 2560x1440 and X 1500x500 banners, the new icon set and 3 X bio options. make.py redraws all of it.
+- Release round 1 did not ship: it packed the old screens, a setup-code digit leaked into the PIN, and click tests failed (2 passed, 44 failed, 4 stuck). The safety lock refused to publish.
+- Round 2 is running. The PIN fix is verified with the new screens (reads 0 of 4). Fix branches merged into commit 730817a5 on release/0.5.0. It publishes only if every check and two fresh reviews pass.
+- Still open: round 2 result, 5 screen faults (phone Crossroads title cut off), the bug-ledger property tests and invariant proofs, and the 0.5.0 zero-error ship.
+- Files changed: design/brand/make.py; design/brand/wallpapers/juju-wallpaper-mac-3840x2400.png; design/brand/banners/juju-banner-x-1500x500.png
+- Status: in-progress — brand pack done; release round 2 running, nothing published yet
+
+---
+
+## 2026-11-29 11:22 EAT — TEHUTI — Juju 0.5.0 app icon redesigned and written into the release; cost map per film made
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 app icon redesigned and written into the release; cost map per film made
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for a godlike witch-forest icon: black cat with hat, muted plum and green background, spaced inside every safe zone. Done as a preview image.
+- The new icon was written into the release for every size and the Android adaptive layer; the Android background changed from white to forest green.
+- Ambi's cost question was answered: about $0.50 to $1.50 per film, roughly $30 to $90 a month, with $36.55 spent so far, mostly testing.
+- The Mac Juju Pots app icon was swapped and re-signed locally, with the old icon backed up. Not yet checked by eye on a fresh APK or web install.
+- Open: Ambi's 'no errors or glitches' check across the web app, APK and Mac is not yet run; the 0.5.0 room fixes are still going.
+- Files changed: design/icon-0.5/preview.png; design/icon-0.5/old-mac-icon.icns; ~/AUH/AMBESSA/intel/juju-release/apps/juju-shell/icons/android/values/ic_launcher_background.xml
+- Status: in-progress — icon shipped into the release and Mac app; the full no-errors check across web, APK and Mac is not yet verified.
+
+---
+
+## 2026-11-29 10:39 EAT — TEHUTI — Juju math engines judged; Juju 0.5.0 web and phone release started, not yet shipped
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju math engines judged; Juju 0.5.0 web and phone release started, not yet shipped
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Math bake-off verdict: Juju Motion keeps drawing math films; Motion Canvas refused (6.01 s per film second vs 2.35); Manim (1.85 s) used only for exact plots and number morphs. Juju Motion drifted between two identical runs, so a 3-of-3 repeatability fix is open.
+- Ambi said 'we need to ship everything as is... update the app now, both web and phone'. Build of Juju 0.5.0 started; it publishes only after fresh-tester and Android emulator checks pass and two reviewers come back clean.
+- Relic film b: solemn grade now applied inside render.py, short-word caption rule added in compose.mjs, paintings re-picked (5 of 6 verified oil). Ghosting at 24 s still visible; a third version with a ghost gate is under way.
+- Carved card art round 11 passed review: every solid object is a lit carving; flames and glows stay as line art. Only 6 of 40 cards have carved emblems, and no room uses the new art yet.
+- Ambi asked where money matters most if he tops up. Answer given: voice (Inworld, $3.92 of $36.55 spent), thinking budget (fractions of a cent per call), thumbnails (3-5 cents each); pictures are free.
+- Files changed: runs/wire/lead-rulings-1129.json; mockups/v5/art5.js; mockups/v5/art5.css; mockups/v5/art-sheet.html; powers/relic/films/b/film.mp4
+- Status: in-progress — math verdict recorded and art passed review, but Juju 0.5.0 release and relic film v3 are still building and unverified.
 
 ---
 

@@ -4,6 +4,104 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 12:20 EAT, Sun 29 Nov 2026
+
+## Changed since the last sheet
+- Covers 10:18 to 12:20 EAT, Sun 29 Nov 2026. Messages run to 12:22.
+- 0.5.0 round 1 did not ship. It packed the old screens, let a setup digit into the PIN, and failed click tests (2 pass, 44 fail, 4 stuck). The safety lock refused to publish (log, 11:54).
+- Round 2 was re-pressed at 12:20 on commit ff886db0 (log, MUNGURA). Web journeys: 48 pass, 0 fail, 2 blocked. Phone tap: 23 pass, 1 fail, 1 blocked. Nothing published. The worker's 11:53 claim that the click tests passed is superseded by this.
+- Both reviews of commit 28fb2ce4 came back FINDINGS. They are stale now. Two fresh reviews are still owed.
+- Brand pack round 2 was written at 12:13: wallpapers, banners, real 0.5.0 screens, and the 2040 ratio held by code. The X bio wording is not settled (see below).
+- The new app icon is in the 0.5.0 release and was swapped into the Mac app locally at 11:22. Not checked by eye.
+- Disk: 5.7 GiB free at 12:19 (log). The lead set a 4 GB watch line.
+- Bug ledger: 16 harvest sources and 156 invariant rows written (log, 12:21). None run. The checked field is empty on every row.
+- Attempts: 511 kept (was 506), 74 reverted, 52 inconclusive.
+- Mac load now [19, 15, 11] (1, 5, 15 min). Recently written agent transcripts: 13 (was 4).
+- Main has not moved. Newest save is 8d83f900 (03:24). Auto-save writes to a separate save branch.
+
+## What worked and what failed
+**Worked** (as stated by who measured):
+- Web journeys on 0.5.0 round 2: 48 pass, 0 fail (log, 12:20, measured run).
+- Setup-code fix: PIN reads "0 of 4" with the new screens (worker, 11:53).
+- Brand layout: safe box and 2040 ratio are asserted in code, not eyeballed (log, 12:22).
+- Spirit captions: lowest spoken word 4.56:1 (log, 09:26, measured on frames).
+- Command-line tests: 96 passed, 0 failed (log, 09:26).
+- Math bake-off verdict: Juju Motion keeps the math films; Motion Canvas refused; Manim kept for exact plots (log, 09:30).
+
+**Failed:**
+- Phone tap round 2: j21 fails (only makeable kinds are dealt, offered and ordered). j10 Gate blocked on both web and phone.
+- Juju Motion repeatability: one of three renders drifted from frame 320; cause not traced.
+- Map colour check: a fresh verifier says NOT VERIFIED (log, 08:28).
+- Spirit: ghosting still visible at 24 s (log, 10:39).
+
+**Refusals, in Ambi's sense:** title packaging refused; "shortest distances between today and tomorrow" refused.
+
+## App engine and films
+- Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Newest run is 25 Nov. No new `juju make` film reported since.
+- Finish check: 1 of 23 clauses true. Not done.
+- Math: storyboard must give one new thing to see at least every 3 seconds. A still-stretch checker is ruled, not built. Take 2 has 16 frozen stretches.
+- Map engine: zz-debt-r5 frozen time 19.5 s to 0 at 1080. The fix is on local branch ramani, not pushed.
+- Spirit: a third version re-picks pictures for paintings. Five of six verified oil in v2. Relic owes a one-minute proof rendered three times with a planted bad case. Not done.
+- Scripts: 61 films in one caption format. No check separates hits from flops. All checks are warnings.
+- Not proven: a voiced film over 10 minutes; the 95 of 100 taste bar; cheap models filling recipes at 95% legal first answers.
+
+## Web app and rooms
+- 0.5.0 (log, 12:20): merges the room fixes, the programs fixes and learn-from-film. It puts the v5 look with three doors on the rooms. The Door deploy is not in 0.5.0 (lead, 10:03).
+- The release builds rooms from its own checkout. The receipt reads 38 files from the release copy (log, 12:20).
+- Carved card art: 208 designs finished (lead, 10:12). 6 of 40 cards have their emblem. No room uses the art yet.
+- Not in the release yet: medallion channel faces, the cauldron, the jars, and the carved cards in real screens (worker, 12:09).
+- Still open, last reported, not re-measured since 10:18: every path ends at the practice minute; the five cards are placeholders; Mirror Bend and Feed Sight show broken or empty pictures; the Tank is a drawing; the Sound room is one word over the cap; Altar's main action is "pick".
+- Five screen faults found on 11:53 (title cut off on phone, "Your own" repeated, empty Crossroads in the corner, "Both" tag clipped, grey cat for a missing picture). Saved. The worker dropped the fix plan at 11:54 because the release only fixes buttons that are actually broken.
+
+## Mac app and APK
+- Mac: 0.4.4 is the last named build. The Juju icon was swapped and re-signed locally at 11:22, old icon backed up. Not checked on a fresh install.
+- APK: one file built earlier. The 0.5.0 APK is built inside the release run and tapped on the Android emulator (juju_s21).
+- Not pressed: the Android shell itself (WebView, JNI, MediaCodec). The phone tap ran as a Mac program over HTTP, with a stand-in for the real Door (log, 12:20).
+- Phone: no real phone tested. Sound on iPhone and Safari not tested.
+- Phone colours drift from the Mac map. A shared colour source is planned, not built.
+
+## Agents running now
+- The live agent page did not answer, so the running count is unknown.
+- Last reported running:
+  - the 0.5.0 release round 2 (log, 12:20; a third tap press was mid-run at 12:15);
+  - the Relic third version of the spirit film (log, 10:39);
+  - the bug ledger, invariant rows written, not yet run.
+- Finished: brand pack round 2 (log, 12:22); math bake-off verdict (log, 09:30).
+- Paused: the main repair, paused 10:01 for disk. Resumes after the release.
+
+## Money spent on services
+- Ledger: $36.56 across 13,564 calls. Unchanged since 10:18. Last DeepSeek answer 09:50.
+- DeepSeek $11.14. OpenRouter $12.37. Google $8.70. Inworld $3.92. WaveSpeed $0.29. Unsettled $0.14.
+- Spend cap: $10 US ceiling (audit) against $36.56 in the ledger. No ruling. Lead says new paid calls stay held until a number is set (10:04).
+- Per-film cost: two figures. The log at 11:22 gives $0.50 to $1.50 per film. A worker message at 10:56 claims $0.10 for a two-minute film. Neither is measured for a 20-minute film.
+
+## Broken, blocked or open
+- 0.5.0 is not published. Phone lock needs a receipt with no fail and no block; none yet. Both reviews stale. Two fresh reviews owed.
+- Door: deploy not in 0.5.0. Per-person split waits for deploy.
+- Main: does not compile in full. Engine tests: 178 of 195 pass; 17 fail from the 25 Nov merge. Juju-conduct: 17 red tests traced to the same merge. Ruling: bring reviewed code back piece by piece. Money meter port done, not pushed.
+- Disk: repeatedly low. Builds need several GB.
+- PRs 31 to 33: two clean reviews each; checks fail or are skipped (GitHub billing; Mac runner not merged). PR 29 cancelled under low disk. PR 30 checks red.
+- Map: about 4 of 10 colours used; names 22 to 26 px against 28 px minimum; stair-step terrain; Rust drawer not fixed; no debt legend; full zz-len11 re-render open; final regress run open. Commits local, not pushed.
+- Bug ledger: 156 rows with no run and no index. Nothing covers 19 to 22 Nov.
+- Brand: the two X bio files disagree. The round-2 pick ("No faces, no stock footage") is only in the round-2 folder; the main file still has the round-1 wording. No human has picked a bio. X banner not checked inside X's header crop. Phone wallpaper not looked at.
+- Math: Slate determinism after frame 796 not proven. Stamp covers the card's numbers and the eyes.
+- Spirit: ghosting at 24 s. Cut: 1 of 7 separated cleanly.
+- Keys: 12 secret-like strings were blanked from harvested messages (log, 08:04). Rotation is Ambi's.
+- Finish check: 1 of 23.
+
+## Waiting on Ambi
+1. Ship 0.5.0 now, as ordered, or hold until the drawings are in the real screens (worker, 12:09). No answer yet.
+2. The spending cap: the number and the split. New paid calls stay held until then.
+3. Deploy the Door. Rotate the secret-like strings that appeared in old messages.
+4. Pick the X bio. Two files disagree.
+5. Subtitles: word by word, or keep R0. No ruling yet.
+6. Wax-seal sketch: yes or no. Not wired.
+7. Listen to the sound set. Not done.
+8. Name the first proof channel and the phone model. Plug in a real phone.
+9. Confirm the three doors and the Door's per-person split.
+10. Five Lato font findings: waived to you as font owner.
+11. Judge the three rewritten titles; the lead says one still reads awkward.
+
 # Sheet of 10:18 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -107,6 +205,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Confirm three doors and the Door's per-person split.
 8. Five Lato font findings: waived to you as font owner.
 9. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 # Sheet of 08:16 EAT, Sun 29 Nov 2026
 
@@ -228,6 +327,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 10. Judge the lead's three rewritten titles. The lead says one still reads awkward.
 
 
+
 # Sheet of 06:12 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -339,6 +439,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 9. Three doors (Altar, Cauldron, Shelf): not decided.
 10. Five Lato font findings: waived to him as font owner.
 11. Judge the lead's three rewritten titles. The lead says one still reads awkward.
+
 
 
 
@@ -455,6 +556,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 02:01 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -544,6 +646,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 5. Rule on the spend cap: $35 or 10 US.
 6. Rule on Neon as the planner without a side-by-side test.
 7. Remove the extra Spiral channel: tap its bin, type DELETE, tap Delete.
+
 
 
 
@@ -647,6 +750,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 20:47 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -739,6 +843,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Lead asks: may Neon become the planner without the side-by-side test?
 8. Play the wax-seal file approve_seal_sketch.ogg and say yes or no.
 9. Plug in a real phone so the Android build can be pressed.
+
 
 
 
@@ -848,6 +953,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 16:44 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -934,6 +1040,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 6. Rule on the cap: $35, or the audit's 10 US.
 7. Rule on "forget Neon if expensive" against the learn route.
 8. Plug in a real phone. No real-device test is on record.
+
 
 
 
@@ -1032,6 +1139,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Say whether to build colours and films for the five High Juju looks now.
 8. Plug in a real Galaxy. Phone tests have run on an emulator only.
 9. Rule on night on two grounds: parked, no ruling.
+
 
 
 
@@ -1152,6 +1260,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 18:05 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -1248,6 +1357,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 7. Approve or change the outlier and flop cut-offs.
 8. Night on two grounds: parked, no ruling yet.
 9. The no-tell-frames subtitle call. 18 canon faults wait on it.
+
 
 
 
@@ -1386,6 +1496,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 09:00 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -1508,6 +1619,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 04:46 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -1594,6 +1706,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 9. Plug in the Galaxy.
 10. Tehuti's five questions are unanswered (01:41): odds in counts, hatched own record, outside dating, banners, Night keeps the globe.
 11. Critique the 12-minute Africa film, the US states film and Night round two.
+
 
 
 
@@ -1715,6 +1828,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 8. Plug in the Galaxy.
 9. Tehuti's five questions (odds in counts, hatched own record, outside dating, banners, Night keeps the globe) are unanswered (Tehuti, 01:41).
 10. Critique the new time-map films (Asia, South America, North America, Europe, World) and the Night round-two films.
+
 
 
 
@@ -1853,6 +1967,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 22:39 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -1950,6 +2065,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 6. Decide whether to lift the cap above 30 US. About $2.87 is left.
 7. Fix GitHub billing so seven pull requests can merge.
 8. Plug in the Galaxy.
+
 
 
 
@@ -2093,6 +2209,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 18:36 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -2197,6 +2314,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 6. Decide whether films that go out use Neon for the script (lead, 17:27); the lead has since set Neon on for the final script only.
 7. Plug in the Galaxy.
 8. Decide the 0.2 questions: raise the cap from the app, length per channel, and where niches go.
+
 
 
 
@@ -2322,6 +2440,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 14:31 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -2414,6 +2533,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 5. Juju Maps: judge the kivu take and the dam film, pick the look, judge the pictures and voice of the Ottoman take. No verdict yet on terra.
 6. Answer whether a film always finishes (Mungura, 10:50; Tehuti, 10:51). No answer recorded.
 7. Plug in the Galaxy for the phone job.
+
 
 
 
@@ -2550,6 +2670,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 10:27 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -2634,6 +2755,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 5. **Sound:** rule on the 1.28 s hush, and say whether the three sound fixes wait for the watcher fix.
 6. **Plug in the Galaxy** for the phone job.
 7. **Personal check-in:** a worker asked Ambi a personal question at 09:28 and 09:31. No reply is recorded.
+
 
 
 
@@ -2751,6 +2873,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 - **Ear table:** holds one refused line; the script checker needs about five.
 - **Packaging:** his eye and ear decide. Bend facts still unopened.
 - **Phone:** plug in the Galaxy.
+
 
 
 
@@ -2897,6 +3020,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 08:16 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -2989,6 +3113,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 - **LINE-RULE items 7 to 20** (vault): awaiting countersign.
 - **Phone job:** plug in the Galaxy.
 - **Standing advice** (lead, 12:48 Tue): keep Inworld permissions read-only.
+
 
 
 
@@ -3141,6 +3266,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 13:45 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -3222,6 +3348,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 - ADR 0010 (20-minute plan) is a candidate. Acceptance not reported.
 - Replacement 90/70/50 wording is a candidate for Ambi (packaging worker, 13:46).
 - Standing advice (lead, 12:48): keep Inworld permissions on Read only.
+
 
 
 
@@ -3359,6 +3486,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 
 
+
 # Sheet of 13:27 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -3420,6 +3548,7 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ## Waiting on Ambi
 - No request to Ambi is stated in the messages or facts.
+
 
 
 
