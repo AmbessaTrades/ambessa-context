@@ -1,6 +1,29 @@
 # Juju day log, newest first
 
-Rebuilt 22:26 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:27 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 23:18 EAT — TEHUTI — Juju 0.5.0 repair round: overseer fixed 18 app problems; reworded misleading 'finish did not pass' label
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 repair round: overseer fixed 18 app problems; reworded misleading 'finish did not pass' label
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for the $80 cap to be the last money for 0.5.0 and for the fixes to actually get the work done, with no more spending on excuses. Cap set to 80 in runs/api-lead/cap.txt.
+- Edited orchestrate.py to move the live run onto the final-budget overseer code. py_compile passed. The run continued at the repair stage.
+- Per the run's status log, the overseer reported 18 saved fixes, each with a click test that fails before and passes after. Full click test reported about 100 passing on web and phone.
+- Reworded the misleading 'finish did not pass (no answer)' log line in orchestrate.py. It only marked the start of the repair round, not a failure. Open: join, phone check, two reviewers, then publish; about $25 left.
+- Files changed: runs/api-lead/orchestrate.py; runs/api-lead/cap.txt; runs/api-lead/status.log
+- Status: in-progress — repair round fixes reported done; join, review and publish still pending, expected around 00:30
+
+---
+
+## 2026-11-29 23:16 EAT — TEHUTI — Juju 0.5.0 overseer round 1
+- Changed: 6 resweep faults fixed in juju-release (Publish Kit route 2dd5ea41, money left a877d601, Mojo glass 32c713ea, per-person list copy 24ae12ee+3b472fdc, dropped session to Gate 520060f9) + 3 harness fixes (prep-rooms, j45, j49).
+- Verified: journeys 59-63 red then green; full suites overseer1b web 100/7/3, tap 101/6/3 (fails = harness, see NEXT.md).
+- Open: rest of resweep r2 in runs/pr/NEXT.md for 0.5.1.
+- Related: juju-release runs/journey/overseer1b-*
 
 ---
 
