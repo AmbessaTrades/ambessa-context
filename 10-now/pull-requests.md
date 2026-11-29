@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 08:16 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 32 | open | failure, skipped | unit: save-off-trunk (THRESHOLD CHANGE) | +291 -34 |
 | 31 | open | failure, skipped | unit: screen-checks | +51578 -49 |
 | 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
 | 29 | open | ?, cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +108 -21 |
@@ -36,6 +37,32 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 32. unit: save-off-trunk (THRESHOLD CHANGE)
+
+THRESHOLD CHANGE: the walk limit for the save drops from 3 MB to 1 MB (lead ruling, runs/pr/NEXT.md, 29 Nov 2026). A countersign from someone who did not write this file is needed (WORKER.md, "Gates and money"). The file is scripts/juju-save.py, which is itself on the protected list, so its change is held by the save until this merges.
+
+Finding F05: the 30-minute autosave pushed the live folder, protected gate and money files included, straight to main. After this change it pushes only to refs/heads/save/live.
+
+What changed in scripts/juju-save.py
+- Pushes `HEAD:refs/heads/save/live`. No branch of main is named in the script (grep: 0 matches).
+- Each run fetches, commits what changed, merges origin/save/live and origin/main, then pushes. A merge conflict runs `git merge --abort`, prints the path, exits 1, and pushes nothing. `-X ours` is gone.
+- Held, named, never committed: the 11 protected files of WORKER.md's gate list, scripts/juju-save.py itself, and every file under .github/, when a file differs from origin/main or is absent from the live folder. Append-only: runs/meter/ledger.jsonl and runs/decision.tsv need both their origin/main copy and their last saved copy to be prefixes of the new file.
+- Size: walked files over 1 MB are named on one output line and left out (was 3 MB, silent). The fixed runs/ files stop the run before anything is written when over their limit (ledger 25 MB, others 1 MB).
+- --dry no longer commits (it used to commit before checking --dry). It prints the three paths, the held list and what it would save, and writes nothing.
+- Env overrides for proofs only: JUJU_SAVE_SRC, JUJU_SAVE_HOME, JUJU_SAVE_REPO.
+
+Proof (receipts in runs/wire/save-off-trunk/)
+- scratch-proof.txt: bars 2-9 on a synthetic origin and live folder: 13 of 13 protected paths held and named; dry run changes no HEAD; ordinary change lands on save/live; appended rows reach save/live, edited rows are held; a planted conflict exits 1 with no MERGE_HEAD and a clean status; 1.1 MB file named and skipped, 0.9 MB carried; a 1.1 MB runs/decision.tsv stops the run before any write.
+- dry-default-after.txt: the defaults resolve to the live folder, ~/.juju-save and ~/.juju-save/repo.
+- bar10-run.txt, ls-remote-before/after.txt: one real run under the held ~/.juju-save/lock. refs/heads/main stayed at dfc76c63; refs/heads/save/live was created at 476373ba. save-live-vs-main-files.txt lists the 150 files that differ; none is a protected file.
+
+Known effects, for the reviewer
+- 230 walked files are now over 1 MB and are no longer saved (they are not deleted from save/live). Film data among them, for example juju-maps/roots/data/geonames/index.json (398 MB). This is the 1 MB ruling; the big-file untrack is a separate step.
+- A conflict between the live folder and GitHub stops the save with exit 1 until someone resolves it in the live folder.
+- The real run used the real save clone (~/.juju-save/repo) and a scratch HOME with a copy of the real manifest, not a fresh clone: a fresh clone of the 943 MB main tree does not fit on the disk, which was at 90% use with about 2 GB free.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 31. unit: screen-checks
 

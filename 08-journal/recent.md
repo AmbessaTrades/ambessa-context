@@ -1,6 +1,82 @@
 # Juju day log, newest first
 
-Rebuilt 07:00 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 08:16 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 08:06 EAT — MUNGURA — Juju map regressions: 1382 decisions harvested, 27 regression laws, causes found, fix run started
+Harness: Claude Code (Opus 5.5)
+
+- Changed: workflow juju-map-canon-regression (31 agents): 1382 items harvested from the founder messages, day logs, canon, Hermes and T3; juju-maps/canon/regress/ ledger.json, 27 laws with planted faults (selftest PASS), regress.py, fixes.json (25 fix rows across juju-maps, the Rust drawer and the app chain). Causes: the yellow countries come from timemap.py:664-667 colouring by label distance (Russia 66.8 deg from China, so 10 of 19 countries share one yellow, using 4 of 10 colours); the stair-steps are relief slab levels (draw.rs:69, tm_level); names are white on yellow (1.46:1) and dimmed (page.rs:140-143). Lead rulings: real adjacency colouring with all 10 colours; one colour per country unless a measured value with legend; US and Canada distinct; smooth relief; names at least 4.5:1 and 28 px. Fix workflow wf_016a4bd6-53a: both engines read one theme file, then a fresh verifier.
+- Why/verdict: Ambi 29 Nov, no regressions of the 24 to 28 Nov map decisions.
+- Status/open: 9 kinds of fault still have no law; PRs 31 and 32 CLEAN x2, waiting on green checks (GitHub billing).
+- Related: juju-maps/canon/regress/fixes.json
+
+---
+
+## 2026-11-29 08:04 EAT — TEHUTI — Juju: auto-save moved off main, renderer decided, main test repair in progress
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: auto-save moved off main, renderer decided, main test repair in progress
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Juju cohesion review done: six lenses, 76 findings, 67 confirmed by two skeptics. The wiring plan grew from 35 to 54 units, each with a reviewed kickoff file.
+- Auto-save fix: the half-hourly save now writes to save/live, not main. main stayed at dfc76c63. PR #32 is open and unmerged, awaiting two fresh reviewers.
+- Found 12 real-looking keys in harvested chat messages and blanked them. Checked the private GitHub copies: none had the keys. Disk filled three times; cleared caches to recover.
+- Renderer ruling: Juju Motion stays (3.2 to 4.3 s per film second). Remotion not forked, GSAP refused on licence. One of three identical renders drifted, so the rule is now 3 of 3 identical.
+- Still open: caption contrast at 2.3:1 against a 4.5:1 bar; math film fullness and headline lab running; main test repair waiting on a countersign for stale fingerprints.
+- Files changed: runs/wire/lead-rulings-1129.json; flow/juju.json; flow/plan-juju.mmd; powers/relic/runs/cap/compose-before.mjs
+- Status: in-progress — the exit predicate is not yet TRUE; auto-save fix is live and main is green on pins and map-film tests only
+
+---
+
+## 08:04  EAT — TEHUTI — Caption scrim measured; one spoken word still 3.93:1
+**Changed:** powers/motion/compose.mjs caption box now hugs the line with a 40% dark feathered scrim (light for dark ink). powers/relic/runs/measure/caption_frames.py now measures the rendered colours (the old script used stale unspoken alphas 0.58/0.5; the render uses 0.85/0.8), so earlier unspoken numbers for v2/v3 are not comparable.
+**Why/verdict:** kept. v4 (rendered colours): spoken min 3.93:1, 1 word under 4.5 (word "if" at 28.23 s, light ink); unspoken min 3.32:1, 0 under 3:1. Evidence powers/relic/runs/cap/caption-v4.json. Ledger row logged (relic-caption).
+**Status/open:** spoken bar 4.5:1 missed by one word. The 40% scrim cap is reached, so the fix needs Ambi/lead decision (accept, allow 50%, or change that caption). Cut layers, grade and 1080p render not started.
+**Related:** runs/decision.tsv (relic-caption), powers/relic/runs/cap/caption-v4.json
+
+---
+
+## 2026-11-29 07:44 EAT — TEHUTI — Juju engines bake-off: correction on repeatability and Three
+Harness: Claude Code (Opus 5.5), engines lane.
+
+- **Changed:** verdict.json and juju-motion-card.json corrected. Earlier entry said Juju Motion renders are not bit-identical and a seek(t) timeline fixes it; measured truth: 2 of 3 Juju Motion renders are bit-identical (warm-a = a-2), a-1 drifted from frame 320, cause not isolated; Remotion 3 of 3. Three.js now proven on Theatre core alone (layers, captions, hand and dust on one seek), stills/three-theatre-all.
+- **Why/verdict:** advisor review caught an outlier read as a pattern. Verdict unchanged: Juju Motion renders, Remotion not taken, GSAP refused, Lottie and Three as typed options.
+- **Status/open:** theatre-2, lottie-1, three-1 renders still blocked by disk (fork needs 1,024 MB free).
+- **Related:** powers/bakeoff/engines/verdict.json
+
+---
+
+## 2026-11-29 07:38 EAT — TEHUTI — Juju engines bake-off: Juju Motion stays the renderer, Remotion not taken
+Harness: Claude Code (Opus 5.5), research sub-agent, engines lane.
+
+- **Changed:** powers/bakeoff/engines/ (beat fixture, 3 takes + Lottie/Three layers, bench harness, Theatre Studio editor proof, juju-motion-card.json, verdict.json, licence copies).
+- **Why/verdict:** 20 s 1080p30 beat, Measured on a shared Mac: Juju Motion 3.19/4.30 s per film second, Remotion 4.29/3.85, GSAP take 5.39/7.95, Theatre take 6.17; peak 2.6-2.8 GB all. Remotion is source-available (free up to 3 employees, no selling a derivative); GSAP licence refused (no modify grant, no-code-builder clause). Theatre Studio nudge works at 1440x900 and by touch at 390x844 and replays through Juju Motion. Web-Animation render path not bit-identical from frame 320; GSAP-timeline render is.
+- **Status/open:** theatre-2, lottie-1, three-1 renders refused by HyperFrames disk check (Mac under 1 GB free, other lanes); rerun with powers/bakeoff/engines/rerun_failed.sh.
+- **Related:** powers/bakeoff/engines/verdict.json, juju-motion-card.json
+
+---
+
+## 2026-11-29 07:32 EAT — MUNGURA — Juju cohesion review landed: 76 findings, 67 confirmed, plan now 54 units; lead rulings; harvest keys redacted
+Harness: Claude Code (Opus 5.5)
+
+- Changed: workflow juju-cohesion done (201 agents): flow/juju.json (57 parts, 25 links, 16 contracts, 12 god-tier mechanisms), flow/plan-juju.mmd, runs/wire/findings.json, plan 35 to 54 units, 54 kickoffs in runs/wire/kickoffs/. Blockers confirmed: autosave pushes protected files to main with -X ours; three spend caps disagree (36.55 spent against a 10.00 ceiling); one Door space shared by both people; the Door alarm wipes a space database; gate.sh checks a stale rooms folder. Lead rulings in runs/wire/lead-rulings-1129.json (encoder, schema, one drawer, three doors, purse-only, review records by run id, trust threshold, per-person split). Harvest: 12 key-like strings redacted; the autosave had held the 4 files containing them, so origin/main has none (checked; repo private). Started unit save-off-trunk (Haiku high).
+- Why/verdict: Ambi asked for cohesion and no regressions before wiring.
+- Status/open: the spend cap number and split is the one question for Ambi; the Door deploy and key rotation are his.
+- Related: juju, flow/juju.json, runs/wire/plan.json
+
+---
+
+## 2026-11-29 07:28 EAT — TEHUTI — Juju Slate switched to the case look (M4thFun device); laws catch the cut label
+<!-- type: event -->
+**From:** TEHUTI
+Harness: claude-code (claude-opus-5-5), slate lane worker.
+
+- **Changed:** powers/slate flat drawer (flat.py, plan_flat.py, schema/case-form.schema.json): Noto Sans Math glyph characters with one eye rig (calm, sly, angry, shocked), polaroid, trading card, yellow chapter tag, red stamp, timeline dot; closed-form life (breath, blink, swing, a 2.4 s glow triangle). New laws: label read back by OCR (label_whole), text inside its paper, monotonic moves only, faces only on the named symbol. Autopsy of M4thFun (2 winners vs 3 flops) in powers/slate/proof/autopsy.json, craft_check 0 faults. systems/math-1.json: 14 taste words numbered from M4thFun frames, bend_closeness removed. Voice normalised to -14 LUFS.
+- **Why/verdict:** case take2 1080p30: all laws pass, 11 of 11 planted faults caught including the cut 1/ label; motion QA 9 short freezes (was 12 freezes and 45 flat seconds), 0 flat seconds, loudness -12.8 LUFS; render 139 s for 46.7 s (Measured). Beside the reference: the accused polaroid now reads as the same family; scenes still sparser than the donor, no arrows or stakes.
+- **Status/open:** 9 freezes left on card pages; takes 1 and 3 queued (powers/slate/proof/case/all.sh); proof n=3 of 10; no eye from a person.
+- **Related:** powers/slate/proof/case/take2/take2.mp4, proof/case/beside/beside-take2.png, runs/decision.tsv rows 557 and 586.
 
 ---
 
