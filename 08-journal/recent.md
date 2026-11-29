@@ -1,6 +1,14 @@
 # Juju day log, newest first
 
-Rebuilt 00:27 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 02:28 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 00:36 EAT — TEHUTI — Juju 0.5.0 integration r1: suites green, dry run lock open
+**Changed:** harness fixes in juju-release 42ab3673 (j49->j89 runs last; j34 fetch stub scoped to its journey; j39 measures on-screen head). runs/fleet/targets.json written.
+**Why-verdict:** web 107 pass/0 fail (3 blocked by design: j10 passes 2/2 with rooms-shim, j45 is 390-only); tap 54/0 (+j10 1/1). release.sh --dry-run at 42ab3673: lock OK, APK 29ceaaab…abba; web r2 == prep-rooms(mockups/r2) byte for byte; APK kit2.css same hash, crossroads.html differs only by the phone.js line.
+**Status-open:** NODE_OPTIONS=--preserve-symlinks needed (juju-maps/node_modules now a link into .juju-store). Appearance room uses tiles where v5 shows rows. Sheet (scratch)
+**Related:** juju, release/0.5.0 (Claude Code, Opus 5.5)
 
 ---
 
