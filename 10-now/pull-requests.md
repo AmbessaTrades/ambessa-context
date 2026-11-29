@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 04:07 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 06:12 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 31 | open | failure, skipped | unit: screen-checks | +51554 -49 |
 | 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
 | 29 | open | ?, cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +108 -21 |
 | 28 | closed | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
@@ -35,6 +36,41 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 31. unit: screen-checks
+
+Unit `screen-checks` of `runs/wire/plan.json`. The owned paths are `scripts/screen-checks.py`, `flow/tool.py` and `runs/wire/screen-checks/`.
+
+**What it adds**
+- `scripts/screen-checks.py` checks the rendered page at 390x844 and 1440x900 with two passes:
+  - **The engine:** Impeccable's detector, engine 0.1.32 (Apache-2.0), at its sha256 pin. Its LICENSE and NOTICE are in `runs/wire/screen-checks/`. Project config and DESIGN.md are off, so `waivers.json` is the only way to waive a finding. A missing or changed engine stops the run with exit 3.
+  - **Our own laws:** text at 12 px or more; no template tokens on screen; contrast measured on the pixels under each text box (4.5:1, or 3:1 for large text); at most one primary; spacing on the 4–64 scale; no overshooting ease; and the quiet law at rest, with the caps (24 words at 390, 30 at 1440) read from the `impeccable-juju-ui` pack.
+  - It also has a `--cdp` mode that checks a page as it stands, for press-journey.
+- `flow/tool.py board` calls it on every frame and counts its faults as board faults.
+
+**Fixes in `flow/tool.py`**
+- No text under 12 px, including fit step 7.
+- `<price>`, `<left>` and `<phone name>` are filled with examples; the catch-all "…" is gone, so a token with no example now fails the check.
+- Glows replaced by rings.
+- Faces are a flat colour; the letters are white or dark, whichever reads, and the face darkens a step at a time until white reads.
+- No neon purple.
+- At 1440, no outer card around the room.
+- Buttons are real `<button>` elements.
+- Inside sheets and dialogs, rows are flat with dividers.
+- The dimmed room behind a sheet keeps its shapes but not its words.
+- A line that only repeats a name already drawn is cut, along with the line describing it.
+
+**Proof (Measured)**
+- `scripts/screen-checks.py --plant`: 9 of 9 planted cases caught, and the clean page has 0 faults.
+- The lab's old frames had 2,545 faults: `runs/wire/screen-checks/before-frames/report.json`. `parts.html` shows the faults the verdict lists for it: `before-parts/report.json`.
+- `python3 flow/tool.py board`: browser checks 0 at 390 and 0 at 1440; screen checks 0 faults on 522 frames, 5 waived (the Lato font, Ambi's call), 483 s: `runs/wire/screen-checks/board/`.
+- `python3 flow/tool.py check`: 3 faults, the same as the base.
+
+**Open**
+- `parts.html` belongs to the kit unit and still has its faults.
+- One engine pass over 522 frames takes about 8 minutes.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 30. Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes
 

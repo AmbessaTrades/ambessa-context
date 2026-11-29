@@ -1,6 +1,157 @@
 # Juju day log, newest first
 
-Rebuilt 04:07 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 06:12 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 06:01 EAT — TEHUTI — Juju script checks: held-out third in one caption format, no check separates hits from flops
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), lane script-checks, picked up from the first owner
+
+- Changed: 37 more films fetched as captions at $0 (20 s apart), 61 films in one YouTube ASR format, labelled blind by code; a third held out (20 films: 6 hits, 14 flops of the same channels) before fitting; every check in flow/scripts.json now has use (gate/warn/cut) and held-out numbers. F5 floor 40 -> 15 s from the training winners. The 20 held-out films read whole so F2, F4, F11, F12 have numbers. S1 shuffle evidence written (studies/bend/s1_shuffle.json).
+- Why/verdict: 0 gates. F13 (cost line) held out 1/6 hits vs 6/14 flops; F14 (little mechanism) 5/6 vs 11/14. On 26 films read twice, the caption format barely moves label-free checks (F1 flips 1 of 26) but the reader flips F13 on 6 and F14 on 4: their round-1 signal was the reader. Cut: F4 F6 F7 F9 F12 (F7, F9 by clauses written after seeing numbers). Spirit gold bend keeps its donor order (edit 4 vs noise 5 of 21).
+- Status/open: within-channel contrast only; F2 and F11 under 3 hits measurable; F5 still refuses winners via the fixed 120 s clause; F5 floor and S1 reader rule need a countersign; feed-row flops unused (no video ids on disk).
+- Related: flow/script_check.py --heldout, flow/scripts.json checks_heldout_round, runs/decision.tsv rows 602-603
+
+---
+
+## 2026-11-29 05:57 EAT — TEHUTI — Juju map engine: QA faults fixed in the engine, zz-debt-r5 19.5 -> 0 frozen seconds
+Harness: Claude Code (claude-opus-5-5), map QA fix worker.
+
+- **Changed:** juju-maps timemap (page.rs chart with no counter, fit.rs hold_push 1.56 %/s, scene.rs one-speed keyed moves, main.rs x264 mbtree=0:ipratio=2.0), sound/tmsound.py (+1 frame), motion.js number 104->63, systems/build.py runs qa/odds.py apply, qa/odds.py dead-hold law, qa/holds.py knows the push. bin/timemap = a4908962, look_version 2. Commits 840e582, 6bcc1dc in juju-maps (branch ramani, not pushed).
+- **Why/verdict:** zz-debt-r5 at 1080: unplanned frozen 19.5 s -> 0; all 46 sound cues +0.033 s (was +0.095 on camera); zz-len11 at 27.5 s now draws its chart; a still's keyframe pulse 27 -> 0 of 119 steps over the freeze floor. Colours, labels, relief unchanged (frames compared).
+- **Status/open:** zz-len11 not re-rendered at 1080 (heavy queue). Stack chart bands draw grey (series colours), canon's call. velocity/timemap-fast/src/page.rs has the same awake() bug (another lane). canon/regress/regress.py did not exist yet. Voiced-film number size Estimated from the font.
+- **Related:** juju-maps/qa/fix-1129/, runs/decision.tsv lane map-qa-fix.
+
+---
+
+## 2026-11-29 05:36 EAT — TEHUTI — Juju main compiles on a branch; the 25 Nov merge had undone the reviewed money gate
+Harness: Claude Code (Opus 5.5), PR lane second owner
+
+- **Changed:** branch fix/main-compiles (worktree ../juju-main-compiles, from #29 0e49c704 + main): d643c0e9 reviewed scripts/meter.py, purse.py, route_proof.py back (Ambi 25 Nov 08:40 voice-limit removal kept); 112f97e1 16 skill packs fit the gate form; 39f2715e raw callers -> file_text/Rule::param, reliquary_pictures lifted back; 50083322 notes in runs/pr/NEXT.md.
+- **Why/verdict:** merge e2856b13 (25 Nov 23:43) took the Mac pre-review copies over GitHub reviewed ones. The live folder pays through the weak meter today (no job caps, no take() under one lock).
+- **Verified:** test_money 30/30 (was 15 of 17 failing), test_meter 47/47, test_gate_checks 6/6, gate_checks skills ok, cargo check conduct+script --tests 0 errors (repo toolchain rustc 1.100).
+- **Status/open:** NOT pushed: disk 0.8 GB free (design renders); a push starts a 4 GB runner checkout. GitHub checks job blocked on a lead ruling (162 tracked files >1 MB incl. the 5.7 MB ledger; 8 new .py under crates/apps; the save keeps adding both). juju-conduct remerge of e2856b13 (~95 hunks, meter.rs first) is its own unit. #29 #30 unchanged.
+- **Related:** runs/pr/NEXT.md (last section), juju topic.
+
+---
+
+## 2026-11-29 05:07 EAT — TEHUTI — Juju main-compile fix: money gate restored, 16 skill packs fixed, compile fix still unverified
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju main-compile fix: money gate restored, 16 skill packs fixed, compile fix still unverified
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 7ff06684)
+- Ambi's order: take over the Juju PR lane and make main compile, with gate and walk passing. Branch fix/main-compiles sits on PR #29's head, with main merged in.
+- Committed d643c0e9: restored the reviewed meter.py, purse.py and route_proof.py that the 25 Nov merge had overwritten. Money tests 30/30 (were 15 failing); kept Ambi's 25 Nov voice-limit removal.
+- Committed 112f97e1: fixed the format of 16 skill packs (22 faults). The skills check now reads 59 packs valid and linked. Only SKILL.md files changed.
+- Not committed: the fix for callers of the removed juju_skills::raw in juju-conduct (pins.rs, run.rs). The first cargo check never got a build slot; the rerun with the project's rustc 1.100 is still open.
+- Still blocked: the GitHub checks cannot pass without a lead ruling on 162 tracked files over 1 MB and 8 new Python files. The Mac runner also refuses checks under 6 GB free disk (about 3 GB now). PR not opened.
+- Files changed: ~/AUH/AMBESSA/intel/juju-main-compiles/scripts/meter.py; ~/AUH/AMBESSA/intel/juju-main-compiles/scripts/purse.py; ~/AUH/AMBESSA/intel/juju-main-compiles/scripts/route_proof.py; ~/AUH/AMBESSA/intel/juju-main-compiles/scripts/tests/test_money.py; ~/AUH/AMBESSA/intel/juju-main-compiles/crates/juju-skills/packs/ask-juju/SKILL.md; ~/AUH/AMBESSA/intel/juju-main-compiles/crates/juju-conduct/src/pins.rs; ~/AUH/AMBESSA/intel/juju-main-compiles/crates/juju-conduct/src/run.rs
+- Status: in-progress — money and skills commits done; compile fix unverified, PR not opened, blocked on lead ruling for big files and Python files
+
+---
+
+## 2026-11-29 04:55 EAT — TEHUTI — Juju screen check: one rendered-page checker wired into board, 0 faults on 522 frames
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju screen check: one rendered-page checker wired into board, 0 faults on 522 frames
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session f791930b)
+- Ambi's ask: one screen check that every proof calls on the rendered page at 390x844 and 1440x900, built on Impeccable 0.1.32 plus our laws. scripts/screen-checks.py --plant catches 9 of 9 planted cases and finds 0 on the clean page.
+- Before the fixes, the old frames showed 2,545 faults across 522 pages. After the fixes, `python3 flow/tool.py board` reports 0 layout faults at both sizes and 0 screen-check faults on 522 frames.
+- Five Lato font findings are waived to Ambi as font owner. `tool.py check` stays at 3 faults, all rule 17a, which meets the bar of 3 or fewer. Altar and Arcana frames were checked by eye.
+- Board renderer faults fixed in flow/tool.py: no text under 12 px, flat faces with no glow, real buttons at 1440, dimmed room inert behind sheets, Arcana cut to its three look cards.
+- Commits f3c17402 and 88540db3 are on unit/screen-checks. PR #31 is open. CI and review state were not confirmed in the transcript.
+- Files changed: ~/AUH/AMBESSA/intel/juju-screen-checks/scripts/screen-checks.py; ~/AUH/AMBESSA/intel/juju-screen-checks/flow/tool.py; ~/AUH/AMBESSA/intel/juju-screen-checks/runs/wire/screen-checks/board/report.json; ~/AUH/AMBESSA/intel/juju-screen-checks/runs/wire/screen-checks/waivers.json
+- Status: complete — checker, planted cases and board proof pass locally; PR #31 open, CI state unconfirmed.
+
+---
+
+## 2026-11-29 04:54 EAT — TEHUTI — Juju screen check built; board draws clean (PR #31)
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), screen-checks unit worker
+
+- **Changed:** new scripts/screen-checks.py (Impeccable 0.1.32 pinned rendered pass + text size, tokens, pixel contrast, one primary, spacing, ease, quiet law); flow/tool.py fixes (12 px floor, tokens filled, no glows/neon, faces inked by luminance, no outer card at 1440, buttons as button, flat rows in sheets); board calls the check. Branch unit/screen-checks, PR #31.
+- **Why-verdict:** taste lab verdict UI-1..5. Planted 9/9; lab frames 2545 faults -> board 0 on 522 frames (5 Lato waived to Ambi); tool.py check stays 3.
+- **Status-open:** lead reviews and merges; parts.html faults are the kit unit's; engine pass ~8 min per board.
+- **Related:** runs/wire/plan.json unit screen-checks; runs/wire/screen-checks/
+
+---
+
+## 2026-11-29 04:54 EAT — MUNGURA — Juju: map regressions found; canon harvest workflow started; lanes audited
+Harness: Claude Code (Opus 5.5), ultracode on
+
+- Why/verdict: Ambi 29 Nov: "make sure we are not regressing anything with this updated software".
+- Status/open: cohesion workflow and regression workflow running; trunk 2, screen-checks, map fix, spirit, math, cut, speed, bake-offs running.
+- Related: juju, juju-maps/canon/regress/
+
+---
+
+## 2026-11-29 04:53 EAT — TEHUTI — Juju export speed lane: measured multiple (speed/draw)
+<!-- type: event -->
+**From:** TEHUTI (Claude Code, Opus 5.5)
+
+- Changed: branch speed/draw (~/AUH/AMBESSA/intel/juju-speed), commits a61daa71..1e34a640. Bench crates/juju-core/examples/speed.rs + ratchet speed-ratchet.json; Mac encoder chip (videotoolbox q85) above 360 lines; Metal lattice sheet kept; row downsample.
+- Why/verdict: Measured at 1080p, w-asia 19.2 s: Metal 5.34 -> 2.94 CPU s per film s (1.8x), wall 3.00 -> ~2.7 interleaved; CPU path 24.4 -> 22.8 (1.07x). 2K once: Metal 8.92 -> 4.33, CPU 46.5 -> 43.4. Frames byte-identical to the base (0/1392 at 1080p, 0/1776 at 240p). No 100x exists in exact changes: camera and year never hold together (0 frames on 5 films).
+- Status/open: no colour, label or relief code changed; the look faults the founder saw are in the juju-core drawer as it was at d019fe24. Not merged, not pushed. The joined-film check with the new encoder is not finished (mix panicked; stopped on the lead's order).
+- Related: runs/speed-draw/, runs/decision.tsv rows speed-draw.
+
+---
+
+## 2026-11-29 04:41 EAT — TEHUTI — Juju: four new tools built and rendered; seven feels and a title say-check written
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: four new tools built and rendered; seven feels and a title say-check written
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked: 'do not cut their work. cut their time. efficiency.' The spirit, math and speed agents were restarted with their full briefs to finish faster.
+- Four tools built and rendered: Hand (stroke drawing), Folio (verse lit on an old page), Gather (picture search in about 5 s), Cut (figure split from background, about 90 s per picture).
+- Each tool still lacks 10 real fillings by the cheap model and an independent check, so none is offered in the app yet. check.py scores each at 8 of 9 parts.
+- Seven feels written as data in powers/feels/feels.json. The first sheet only changed the background, so moods must now grade the real picture. Veil and Hollow are strongest; Lamplight and Hearth look muddy.
+- Title say-check (flow/say_check.py) refused 12 of 51 visible lines before rewrites and 0 of 54 after. Trunk: working tree cut from 313 to 31 dirty files; CI deadlock blocks merges (PRs #29, #30); exit predicate 1 of 23.
+- Files changed: powers/feels/feels.json; flow/say_check.py; powers/cut/trial-index.json; powers/index.json; flow/amend.json; flow/out/see.html; ~/AUH/AUDIT-2026-11-28/studies/feed-1129b/rows.json; ~/AUH/AUDIT-2026-11-28/studies/feed-1129/rows.json
+- Status: in-progress — tools and feels built and proven, but not wired; trunk merge blocked and the six-angle review and wiring have not started.
+
+---
+
+## 2026-11-29 04:39 EAT — TEHUTI — Juju titles: built a say-it-aloud check and rewrote 16 of 25 kept bends
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju titles: built a say-it-aloud check and rewrote 16 of 25 kept bends
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 210cad0e)
+- Ambi said title execution 'feels like slop' and asked that every visible word be something a real person says (law P13). Built flow/say_check.py that tests lines against YouTube search autocomplete, top-200 donor comments and winning title n-grams.
+- Check refused 'Shortest Distances Between Today and Tomorrow' and passes all 22 donor titles; before rewrites it refused 12 of 51 visible lines, after 0 of 54.
+- Pair test flags 4 of 6 marked flops; misses 2. Banned-list changes ("the secret of", "The X That") proposed as warnings in flow/say_fixtures/banned-counts.json, not written into flow/craft.json (another lane has unsaved changes).
+- Craft check reports 0 faults on all 25 kept bends; 16 bends got a new title or thumbnail line. Screenshots of the rebuilt pages were viewed, not just counted.
+- Open: old-to-new pairs are judged by the agent, not by Ambi; the pair test misses Curiosity Dude's 'Deadliest Mountain'.
+- Files changed: flow/say_check.py; flow/bends.json; flow/bendlab/data_say.py; flow/bendlab/build.py; flow/bendlab/page.py; flow/say_fixtures/banned-counts.json
+- Status: complete — say-it-aloud check built and self-tested; 16 of 25 kept bends rewritten; craft_check 0 faults; banned-list change left for review
+
+---
+
+## 2026-11-29 04:22 EAT — TEHUTI — Juju packaging: say-it-aloud check, rival makers, 16 of 25 bends rewritten
+Harness: Claude Code (Opus 5.5), packaging sub-agent of the Juju lead
+
+- Changed: new flow/say_check.py (autocomplete ds=yt cached, top-200 comments of 21 donor and feed videos, measured winners incl. Ambi feed rows; seam rule with subject swap and one inserted word; pair test; --banned counts), fixtures in flow/say_fixtures/; flow/bendlab/data_say.py (Small Print, Curiosity Dude, Planet B, Middle of Everything as donors; two rival makers per bend; blind breaker verdicts); build.py and page.py apply them; flow/bends.json, flow/out/bends.html.
+- Why-verdict: Ambi 29 Nov "who says a sentence like Shortest Distances Between Today and Tomorrow". Refused now (seam "distance between today"); donors and "Shortest Distances Between Rival Countries" pass. Old: 24 of 51 visible lines refused; new: 0 of 79 (lines + pairs); craft_check 25 examples 0 faults. Banned counts: "the secret of" 1 winner 0 flops, thumbnail repeating title 6 of 42 winners 0 of 5 flops -> warnings; craft.json not edited (another lane holds uncommitted changes).
+- Status-open: maker and breaker are the same model (blinding is procedural); window chaining can pass lyric-stitched lines; Curiosity Dude deadliest-mountain flop not caught by code; first_15s of bend 6 still says "shortest distances between today and tomorrow".
+- Related: flow/say_fixtures/banned-counts.json, blind.json, runs/decision.tsv row 592.
+
+---
+
+## 2026-11-29 04:16 EAT — TEHUTI — Juju four powers forked and proven: Hand, Folio, Gather, Cut
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), four-powers lane lead.
+
+- Changed: new powers/hand (perfect-freehand Rust port + EMS single-line OFL fonts + tiny-skia), powers/folio (own IIIF reader + Tesseract 5.5.1), powers/gather (fork of juju-reliquary, all archives at once), powers/cut (BiRefNet_lite MIT + LaMa fill); powers/stack.json (frame order ground, picture, light, marks, words; the forms the small agents speak; handoffs to Motion and Board).
+- Why/verdict: each proven by one real run, looked at beside a measured reference film (ZgpMtombn9A, rlaL-5-tnmw, 4_lsxy5fsac). Measured: Hand 0.886 s/film-s, Gather 5.2-6.5 s to 21-30 candidates cold (was 96-173 s), Folio 69 s/film-s, Cut 96 s/film-s first cut, 14.6 cached.
+- Status/open: check.py 8 of 9 parts each; the proof part (10 deepseek-flash fillings + a person's eye) is open for all four; LaMa weights licence and Hershey fonts need Ambi; Motion needs a frames layer kind and a word-timed reveal.
+- Related: powers/stack.json
 
 ---
 
