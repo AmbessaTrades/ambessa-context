@@ -1,99 +1,111 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 16:22 EAT, Sun 29 Nov 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 18:23 EAT, Sun 29 Nov 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
 <ul>
-<li>Covers 14:21 EAT to 16:22 EAT, Sun 29 Nov 2026. Newest message is 16:22.</li>
-<li>0.5.0 is not published. The lead says the release run is working on the API credit: crossroads, shelf, gate and Mojo Bag are being rebuilt (16:22, lead). A worker reports the shelf room (tank.html) is written and under a browser probe (16:22, worker). Not tested end to end.</li>
-<li>API credit: the first Opus call was refused on 16:06 ("Credit balance is too low"). Lead reports (16:12) the lead now runs through the Agent SDK, which the credit covers. Lead reports $197.70 left in Console at 16:12. Nothing else confirmed.</li>
-<li>Super Juju round 2 (Coven, "does everything" mode, keys) and the money follow-up are paused until 0.5.0 ships (16:12, lead). Their work sits on their own branches.</li>
-<li>Lead reports one earlier run cost about $1 to $2, outside the $30 board count (16:16, lead).</li>
-<li>Disk: 9.6 GB free (16:22, lead). Lead deleted old builds and caches; kept the phone toolchain. Disk was 282 MB at 14:00 and 2.8 GB at 15:20.</li>
-<li>Super Juju: lead reports real Claude calls through the Door, about $2.30 total (16:12, lead).</li>
-<li>Mojo Bag: the Mojo Bag pill goes to the tank room (flow/app.json, read by a worker, 16:16). Not confirmed built.</li>
-<li>Fact check: money property tests 95 properties, two reviews signed (MUNGURA 14:06). Not re-run by me.</li>
-<li>Ledger after 15:... : Anthropic 6 calls ok, last 15:34 EAT. Total paid calls 14038, $40.0187 in all.</li>
-<li>Attempts: 527 kept (was 519), 75 reverted, 52 inconclusive.</li>
-<li>Mac load now [10, 12, 14] (was [3, 3, 6]).</li>
-<li>Main has not moved. Newest save is still 8d83f900 (03:24).</li>
-<li>Pull requests unchanged: 5 open, 19 merged, 9 closed. PRs 31 to 33 still have failing or skipped checks.</li>
+<li>Covers 16:22 EAT to 18:23 EAT, Sun 29 Nov 2026.</li>
+<li>Release 0.5.0 is built on <code>release/0.5.0</code> at commit 262f5603 (17:54, TEHUTI). Build matches on the checkout and targets.json (18:06, lead). Not published.</li>
+<li>Gate room committed c19b6419 (17:23, TEHUTI). Crossroads ported to v5, committed 43c26826 (16:54, TEHUTI). Both pass some journeys; see Web app.</li>
+<li>Shelf room (tank.html) written and under a browser probe at 16:22 (worker). Not tested end to end.</li>
+<li>Click sweep, round 1 (18:22, worker): 9 faults recorded in <code>runs/fleet/click/r1-1.json</code>. Round 1 is partial.</li>
+<li>Click sweep, round 1, lead (18:13): 4 wrong-result faults at 1440 on web, same 3 wrong-result faults on tap. 0 dead controls on both targets (49 presses each). The 390x844 runs and the film controls were not run. The lead's receipt is <code>runs/fleet/click/r1-3.json</code>, uncommitted.</li>
+<li>Lead's fault list (18:13): Cauldron shows "Nothing cooking" while a planted failed film is in the Door. Conjuring with a run id returns 501. Conjuring and Spell Strip return 404 on a channel route. Cause not proven.</li>
+<li>Worker's fault list (18:11 to 18:13, <code>r1-2.json</code>): 3 money faults, 3 wrong-result, 4 dead-control, 0 layout. Includes "Make" with no price on the sheet, "More ideas" with no price, Pact unreachable from Crossroads, Open button needs name and a confirm box.</li>
+<li>Correction to the sheet at 16:22: the last sheet said Mojo Bag pill was going to the tank room; not confirmed.</li>
+<li>Disk: 4.7 GB free at 17:54 (TEHUTI). Earlier 9.6 GB at 16:22 is stale.</li>
+<li>Money: API credit issue at 16:06 (blocked). Lead reports $197.70 left in Console at 16:12. Lead reports real Super Juju calls about $2.30 total (16:12). Not re-checked here.</li>
+<li>Super Juju round 2 and money follow-up remain paused until 0.5.0 ships (16:12, lead).</li>
+<li>Mac load last seen [14, 11, 8] (18:23). Main has not moved: newest save 8d83f900 (29 Nov 03:24).</li>
+<li>Pull requests: 5 open, 19 merged, 9 closed. PRs 31 to 33 still show failing or skipped checks.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked</b> (as stated by who measured):</p>
 <ul>
 <li>Super Juju on the API: one 240p film, thinking $0.2815, cache read 94.4% on call 2 (TEHUTI 14:01, measured).</li>
-<li>Super Juju round 1 at 240p (lead, 15:19): thinking $0.16 warm, $0.27 to $0.28 cold; whole film $0.33 to $0.42. Cache reused 90 to 94%.</li>
-<li>Money fixes: 95 property tests, z3 cap proof, two reviews signed (MUNGURA 14:06; not re-run by me).</li>
-<li>Brand pack round 2 (12:22) reported done.</li>
+<li>Super Juju round 1 at 240p: thinking $0.16 warm, $0.27 to $0.28 cold; whole film $0.33 to $0.42 (TEHUTI 15:20, measured).</li>
+<li>Money property tests: 95 properties, 20+ leaks fixed, z3 cap proof, two reviews signed (MUNGURA 14:06). Not re-run here.</li>
+<li>Web journeys at 12:20: 48 pass, 0 fail, 2 blocked on the release checkout (MUNGURA, measured). Phone: 23 pass, 1 fail, 1 blocked (same receipt).</li>
+<li>Gate: journeys 1 and 10 pass at 390 and 1440 on web, and at 390 on tap (TEHUTI 17:23, measured).</li>
+<li>Crossroads v5: web journeys 16 of 16 at 390 and 1440, tap 8 of 8 at 390 (TEHUTI 16:54, measured).</li>
+<li>Integration suites at 17:54 (TEHUTI): web 48 pass, 0 fail, plus j10 2 of 2; tap 24 pass, 0 fail, plus j10 1 of 1. Dry-run release rc 0.</li>
 </ul>
 <p><b>Failed:</b></p>
 <ul>
-<li>Phone tap round 2 (12:20 receipt): j21 fails (only makeable kinds dealt, offered and ordered). j10 Gate blocked on web and phone.</li>
-<li>First API release lead: refused, "Credit balance is too low" (16:06, TEHUTI). Nothing spent.</li>
-<li>Super Juju end-to-end run: stopped at the voice on a full disk (14:01).</li>
-<li>Test server: cannot find ideas or steer (cfg.rs:21, 403); Door off on test servers (door.rs:14) (13:27).</li>
-<li>Juju Motion repeatability: one of three renders drifted from frame 320 (cause not traced).</li>
+<li>Phone j21 fails: only makeable kinds are dealt, offered and ordered (12:20 receipt).</li>
+<li>Round 1 release: packed old screens, PIN digit leak, click tests 2 pass, 44 fail, 4 stuck (TEHUTI 11:54). Safety lock refused publish.</li>
+<li>First API release lead refused: "Credit balance is too low" (16:06). Nothing spent.</li>
+<li>Super Juju end-to-end run stopped at the voice on a full disk (14:01).</li>
+<li>Test server cannot find ideas or steer (cfg.rs:21, 403); Door off on test servers (door.rs:14) (13:27).</li>
+<li>Juju Motion one of three renders drifted from frame 320 (cause not traced).</li>
 <li>Spirit: ghosting still visible at 24 s (10:39).</li>
+<li>Click sweep (18:13, lead; 18:22, worker): wrong results and dead or missing controls listed in the sections below. Verified by screenshots, per the worker.</li>
+<li>Architect spent $0.548 from the OpenRouter pot on Claude calls before the correction (13:01, TEHUTI). Refusal added: Claude through OpenRouter is now blocked.</li>
 </ul>
-<p><b>Refusals, in Ambi's sense:</b> title packaging refused; "shortest distances between today and tomorrow" refused. Motion Canvas refused by the lead's verdict, not by Ambi.</p>
+<p><b>Refusals, in Ambi's sense:</b> title packaging refused; "shortest distances between today and tomorrow" refused. Ambi said ship 0.5.0 as is, no app redesign, then the release was held until the 0.5 design reached the real screens (12:25, TEHUTI).</p>
 <h2>App engine and films</h2>
 <ul>
-<li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Newest run 25 Nov. No new <code>juju make</code> film reported since.</li>
-<li>Super Juju films: super-caspian2, 240p, one measured run (14:01). Round 1 test films reported at 240p (15:19). Not finished full films.</li>
+<li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Newest run 25 Nov. No new <code>juju make</code> film since.</li>
+<li>Super Juju films: super-caspian2 at 240p, one measured run (14:01). Round 1 test films at 240p (15:20). Not finished full films.</li>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
-<li>Map engine: frozen time 19.5 s to 0 at 1080p (08:43). Fix is in the engine, not yet in the app's Rust drawer. Local, not pushed.</li>
-<li>Spirit: captions pass contrast 4.5:1 (TEHUTI 09:26). Ghosting still visible at 24 s (10:39). Not done.</li>
-<li>Math: Juju Motion keeps the math films; Manim for exact plots; Motion Canvas refused (09:30). Juju Motion drifts; determinism open.</li>
+<li>Math: Juju Motion keeps the math films; Manim for exact plots; Motion Canvas refused (10:39, TEHUTI). Juju Motion drifts between identical runs; determinism open.</li>
+<li>Bug ledger: 967 bugs, 1041 invariants, 152 suspects, 45 plan batches (12:42 and 12:21). No invariant executed.</li>
+<li>Cauldron, planted failed film: "Nothing cooking" shown while the film is in the Door (lead, 18:13). Cause not proven.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>0.5.0 (12:20): web 48 pass, 0 fail, 2 blocked. Measured on the release checkout.</li>
-<li>Hold (12:24, MUNGURA): shipped rooms lacked the approved 0.5 design. The lead ordered 14 screen rebuilds before publish.</li>
-<li>Lead (16:16): 11 screens, 4 at a time, then a join step, 12 click testers, Opus fixers, a second fleet, emulator check, two reviewers, publish. Not reported done.</li>
-<li>Shelf room (worker, 16:19 to 16:22): rewritten on live data at <code>tank.html</code>; the Read again and hold controls are wired to <code>/api/purse</code>. Lock write is a stub on the Mac, so a lock the server does not confirm shows a failed state. Journey 22 probe in progress; one setup-code field missing in the scratch copy, being fixed (16:22). Not tested.</li>
-<li>Flow chart committed 26c7ca7c on release/0.5.0 (14:07). Lead ruling: chart ships with the app.</li>
-<li>Still open, last reported at 12:20: every path ends at the practice minute; five cards are placeholders; Mirror Bend and Feed Sight show broken or empty pictures; the Tank is a drawing.</li>
-<li>Carved card art: 208 designs finished. 6 of 40 cards have their emblem. No room uses the art yet.</li>
+<li>0.5.0 on <code>release/0.5.0</code>, commit 262f5603 (17:54). Web and tap suites green at that commit (see Worked). Not published.</li>
+<li>Shelf room (tank.html) rewritten on live data; Read again and hold wired to <code>/api/purse</code>. Lock write is a stub on the Mac. Not tested end to end (worker, 16:22).</li>
+<li>Click sweep, round 1 (lead, 18:13; worker 18:22):</li>
+<li>Money: Make button has no price on the Make sheet; "More ideas" has no price; Pact has "What it costs" only.</li>
+<li>Wrong results: Altar ⋯ Settings opens New Vessel's reshape, not the Vessel. Gris-gris press under open card navigates away. Pact unreachable from Crossroads and shows "No film is waiting here" when opened directly. "More ideas" changes the top leaf.</li>
+<li>Dead or missing: first-time Shelf door does nothing (no channel); locked look cards are silent; four look cards have no still; Your own has no "What it is about" or "Title" boxes and no paste box; Crossroads lacks the spec's Why, Outliers, Plan the week, See price and related controls.</li>
+<li>Lead's totals on web at 1440: 4 faults (3 wrong-result, 1 slow borderline). Tap at 1440: same 3 wrong-result. Dead controls: 0 on both (49 presses each).</li>
+<li>Typed-DELETE works and persists (worker, 18:21).</li>
+<li>Looks: "Ready-made" chart label differs from approved "From a look" wording (worker, 18:08).</li>
+<li>Not run: the Vessel room on both targets; New Vessel "From a channel" and "One line" tabs; tap card, receipt and Vessel stages; 390x844 controls and film controls (Approve, Play, Stop, Carry on, comment).</li>
+<li>Carved card art: 208 designs finished. 6 of 40 cards have their emblem. No room uses the art yet (13:01, TEHUTI).</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
-<li>Mac: 0.4.4 is the last named build. Juju icon swapped and re-signed locally at 11:22. Not checked on a fresh install.</li>
-<li>APK: one file built earlier. The 0.5.0 APK is built inside the release run; the emulator was closed at 12:44 and boots headless for checks.</li>
-<li>Not pressed: the Android shell itself (WebView, JNI, MediaCodec). The phone tap ran as a Mac program over HTTP, with a stand-in for the Door (12:20).</li>
+<li>Mac: 0.4.4 is the last named build. Icon swapped and re-signed locally (11:22). Not checked on a fresh install.</li>
+<li>APK: 0.5.0 APK sha256 9e49ccb1…be3d built at 17:54 (TEHUTI). The emulator was closed at 13:01 and boots headless for checks.</li>
+<li>Not pressed: the Android shell itself (WebView, JNI, MediaCodec). The phone tap runs as a Mac program over HTTP with a stand-in for the Door (12:20).</li>
 <li>No real phone tested. Sound on iPhone and Safari not tested.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>Lead reports (16:16 to 16:22): a code-decided release run with Haiku screen builders and Opus joining, fixes and reviews. Four screen builders started 16:16. Running count not confirmed.</li>
-<li>Worker reports: shelf room porter (16:16 to 16:22); crossroads port from an earlier owner (16:17).</li>
-<li>The live agent page did not answer in the last sheet; the count is unknown.</li>
-<li>Paused: main repair (10:01, for disk). Super Juju round 2 and the money follow-up (until 0.5.0 ships).</li>
+<li>The live agent page did not answer, so the running count is unknown.</li>
+<li>Lead (18:06 to 18:13): click sweep and fault report. Stopped its two test servers.</li>
+<li>Worker (18:08 to 18:23): click sweep on web and tap, round 1. Stopped its sweeps and servers before reporting.</li>
+<li>Paused: main repair (10:01, for disk). Super Juju round 2 and money follow-up (until 0.5.0 ships).</li>
 </ul>
 <h2>Money spent on services</h2>
 <ul>
-<li>Ledger: $40.02 across 14,038 calls (was $38.45 across 13,851 at 14:21).</li>
+<li>Ledger (last sheet, 16:22): $40.02 across 14,038 calls. Not updated in FACTS here.</li>
 <li>DeepSeek $11.67. OpenRouter $13.01. Google $9.99. Inworld $4.20. WaveSpeed $0.29. Anthropic $0.73 (ledger). Unsettled $0.14.</li>
-<li>Lead reports Super Juju's real Claude test calls about $2.30 in total (16:12). The lead's first run cost about $1 to $2 outside the board count (16:16).</li>
-<li>Release run hard cap: $30 total; Haiku jobs $1.50 each, Opus $4 each (lead, 16:16). The lead says the true total may be $1 to $2 over $30 (Estimated).</li>
-<li>Claude limit: $200 a month and $4 a film is the lead's ruling. It needs countersign and is not deployed. Lead says the API credit shows $197.70 left (16:12).</li>
-<li>Per-film cost, estimated: about $0.50 to $1.50 per film (lead, 11:22). Super Juju thinking measured at $0.16 to $0.36 per film, thinking only. Full-film "does everything" cost estimated at about $2.50 with folding and $16 to $20 without; not measured.</li>
+<li>Lead reports Super Juju's real Claude test calls about $2.30 total (16:12). Lead reports the API credit shows $197.70 left (16:12).</li>
+<li>Release run hard cap: $30 total; Haiku jobs $1.50 each, Opus $4 each (lead, 16:16). Lead says the true total may be $1 to $2 over $30 (estimated).</li>
+<li>Claude limit proposal: $200 a month and $4 a film. Needs countersign. Not deployed.</li>
+<li>Per-film cost, estimated: about $0.50 to $1.50 (TEHUTI 11:22). Super Juju thinking measured at $0.16 to $0.36 per film. Full "does everything" film estimated at about $2.50 with fold and $16 to $20 without; not measured.</li>
+<li>Ambi asked where money matters most: voice (Inworld, $3.92 of $36.55 spent), thinking budget, thumbnails (13 cents to 5 cents each), pictures free (10:39, TEHUTI).</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>0.5.0 is not published. Phone lock needs a receipt with no fail and no block; none yet. Two fresh reviews owed. Both earlier reviews are stale.</li>
-<li>Disk: 9.6 GB free at 16:22 (lead). The release stops itself under 3 GB.</li>
-<li>Door: deploy not in 0.5.0. Per-person split waits for deploy. Door cap change needs countersign.</li>
+<li>0.5.0 not published. Two fresh reviews owed; the earlier reviews are stale. Phone lock needs a receipt with no fail and no block. Round 1 click sweep is partial; faults above are open.</li>
+<li>Disk: 4.7 GB free at 17:54 (TEHUTI). Release stops itself under 3 GB.</li>
+<li>Door: deploy not in 0.5.0. Door cap change needs countersign.</li>
 <li>Money leak inv-money-11 (retries under a no-answer count): open todo, Ambi has not ruled.</li>
+<li>Claude through OpenRouter: now refused by scripts (tested with no call).</li>
 <li>Main: does not compile in full; engine tests 178 of 195 pass, 17 fail from the 25 Nov merge.</li>
-<li>PRs 31 to 33: two clean reviews each; checks fail or are skipped. PR 29 cancelled under low disk. PR 30 checks red.</li>
-<li>Bug ledger: 967 bugs, 1041 invariants, 152 suspects, 45 plan batches. No invariant executed (checked_now null). 170 not covered. 19 to 22 Nov uncovered.</li>
+<li>PRs 31 to 33: checks fail or are skipped. PR 29 cancelled under low disk. PR 30 checks red.</li>
+<li>Bug ledger: no invariant executed (checked_now null). 170 not covered. 19 to 22 Nov uncovered.</li>
 <li>Brand: the two X bio files disagree; no human has picked. X banner not checked in X's header crop. Phone wallpaper not looked at.</li>
-<li>Keys: 12 secret-like strings were blanked from harvested messages (08:04). A key was pasted in chat (16:06); lead asked Ambi to delete it. Rotation is Ambi's.</li>
+<li>Keys: 12 secret-like strings blanked from harvested messages (08:04). A key was pasted in chat (16:06); lead asked Ambi to delete it. Rotation is Ambi's.</li>
 <li>Finish check: 1 of 23.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Add API credit or confirm the $197 balance is usable; lead says the release can start now on the Agent SDK. Say "done" if asked.</li>
+<li>Add API credit or confirm the $197 balance is usable. Say "done" if asked.</li>
 <li>Run <code>juju-lead key</code> once in the terminal so future runs work without the lead.</li>
 <li>Ruling on money leak inv-money-11.</li>
 <li>Countersign the Door cap change: $200 a month, $4 per film.</li>
@@ -101,8 +113,9 @@
 <li>Pick the X bio. Two files disagree.</li>
 <li>Deploy the Door. Rotate the secret-like strings, and delete the key pasted in chat (16:06).</li>
 <li>Name the first proof channel and the phone model. Plug in a real phone.</li>
-<li>Ship 0.5.0 now, or hold for the rebuilt screens (lead's run is the rebuild).</li>
-<li>Judge the three rewritten titles; the lead says one still reads awkward.</li>
+<li>Ship 0.5.0 now, or hold for the click-sweep faults and the rebuilt screens.</li>
+<li>Judge the rewritten titles; the lead says one still reads awkward.</li>
+<li>Decide the Cauldron "Nothing cooking" fault and the 501 and 404 route faults before publish.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
@@ -114,9 +127,9 @@
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
-<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 5</li>
-<li>Logged attempts: 527 kept, 75 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [10, 12, 14]</li>
+<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
+<li>Logged attempts: 529 kept, 75 reverted, 52 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [14, 11, 8]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

@@ -1,6 +1,47 @@
 # Juju day log, newest first
 
-Rebuilt 16:22 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 18:23 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 17:54 EAT — TEHUTI — Juju 0.5.0 integration: suites green, dry-run lock open
+- **Changed:** release/0.5.0 commit 262f5603 (New Vessel v5 port; phone head as v5 with Thinking moved to the person sheet; PORT-NEEDS settled). runs/fleet/targets.json + serve.mjs (one-command web/tap targets). Claude Code, Opus 5.5.
+- **Why-verdict:** web 48 pass/0 fail (+j10 2/2 with rooms-shim), tap 24/0 (+j10 1/1); release.sh --dry-run rc 0, lock OK both; APK sha256 9e49ccb1…be3d.
+- **Status-open:** lead rulings and missing data routes listed in mockups/r2/PORT-NEEDS.md top section; disk ~4.7 GB free.
+- **Related:** (scratch)
+
+---
+
+## 2026-11-29 17:23 EAT — TEHUTI — Juju 0.5.0 Gate on the v5 look (claude-code, Haiku 5.5)
+
+- **Changed:** mockups/r2/gate.html committed as c19b6419 on release/0.5.0 (only file). v5 shell and kit5 parts, medallion faces to pick, struck-corner carved card, keypad off the card, cat in its arch. Hooks kept (#pin #say #lab #keys #enter #door .people .row). Two CSS-only fixes after screen-checks: kit2 row stripe collapsed on gate, keypad well background dropped.
+- **Why/verdict:** no v5 gate.html exists in mockups/v5 (the kickoff path is wrong); design taken from flow/rooms/gate.json and the v5 shell. Journeys 1 and 10 pass at 390 and 1440 on web and at 390 on tap (serve 649520e2, commit 70a524c8). Full web suites: same failing set as HEAD (3,8,20,21,23,24; 25 blocked), so not caused by the Gate. screen-checks: HEAD 3 faults, now 1 (kit2 row stripe reported on body).
+- **Status open:** one residual side-tab fault (kit2 .row::before, no element); the journey failures in learn/Mojo/job seams are pre-existing; console check shows no page errors (stub-only console errors). Evidence: runs/wire/gate-0.5/RECEIPTS.txt. Decision row logged in runs/decision.tsv.
+- **Related:** flow/rooms/gate.json, mockups/v5/kit5.css, runs/wire/gate-0.5/, runs/journey/20261129T140633Z, 141503Z, 142208Z.
+
+---
+
+## 2026-11-29 16:54 EAT — TEHUTI — Juju 0.5.0 Crossroads ported to v5 (43c26826)
+- **Changed:** juju-release mockups/r2/crossroads.html: v5 bend tree (root + stem + branches in one column, leaves on the bough), real data; PORT-NEEDS: no real price on web/tap so no coin / What It Costs; j21 needs gen/core-src chain.rs.
+- **Why-verdict:** Measured: web journeys 1,2,4,5,6,9,14,15 pass 16/16 at 390+1440; tap 8/8 at 390 (serve sha 649520e2). Evidence juju/runs/wire/crossroads-0.5.
+- **Status-open:** screen-checks not run; cost card waits on a price route.
+- **Related:** juju, mockups/r2/PORT.json
+
+---
+
+## 2026-11-29 16:25 EAT — TEHUTI — Cleared rebuildable caches to 9.6 GB free, kept Loop, and wrote a juju-lead terminal command for Juju
+<!-- type: event -->
+**From:** TEHUTI
+
+Cleared rebuildable caches to 9.6 GB free, kept Loop, and wrote a juju-lead terminal command for Juju
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8412ec98)
+- Ambi asked to clean the disk, delete the leftover projects, keep Loop, and clear caches so it stops filling up.
+- Deleted rebuildable caches only: old Rust builds in Blacksite, SERVER and STUDY, Python caches, two old Wedjat backup packages, render-history and T3 updater caches. Disk now 9.6 GB free.
+- Kept on purpose: SERVER/toolchain (8.7 GB, used by Juju's phone app), live app builds, Sema and TubeLoop packages, all project data. Loop untouched.
+- Ambi asked how to run Juju from a plain terminal without T3 or the agent. Wrote a juju-lead command (key, ship, do) with a $30 default cap; the key goes in the Keychain, not a file.
+- Open: Ambi runs 'juju-lead key' once. Blacksite research and clips (39 GB), STUDY and the quarantine folder are left for his decision. The transcript does not show juju-lead being run.
+- Files changed: runs/api-lead/juju-lead
+- Status: in-progress — disk cleanup done and verified at 9.6 GB free; juju-lead written but not yet run, and the Keychain key step is Ambi's.
 
 ---
 

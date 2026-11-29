@@ -1,9 +1,11 @@
 # Attempts, kept and reverted
 
-As of 16:22 EAT, Sun 29 Nov 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 656 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 18:23 EAT, Sun 29 Nov 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 658 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 11-29 14:23 | gate-0.5 | Gate in v5's shell and kit5 parts keeps its journeys and hooks; shell v5 + kit5 faces, carved card, keypad off the card, row stripe collapsed on gate | 3 screen-check faults (HEAD) | 1 fault (kit2 stripe on body) | kept |
+| 11-29 14:06 | spell-strip | the shipped room reads the Mac-only scene routes, so it is dead on web and phone; the v5 player on the real tap film makes it reachable; rewrote mockups/r2/spell-strip.html: v5 player on /api/tap/films/<id>, states none/phone/runn | HEAD: screen-check 0 faults (its Approve is disabled in that state); 0 probe errors not measured for HEAD | new: screen-check 3 faults (2 kit primary contrast, 1 clipped back label); probe 0 room errors in 14 state runs at 390 and 1440 | kept |
 | 11-29 12:20 | props/scripts pr-gauntlet-docs | the review command lacks --run and Maker:; SKILL.md:23 and ADR 0020 item 2 | old form | pr_state.py form | kept |
 | 11-29 12:20 | props/scripts port-39f2715e | the raw() compile break is the only thing between the workspace and green; apply 39f2715e to the tree | build error | ~150 failed (pins drift) | reverted |
 | 11-29 12:20 | props/scripts juju-shell-test | the six rule-less packs are builder-only by design, the test is stale; name them exactly in the test | 1 failed | 2 passed | kept |
@@ -162,5 +164,3 @@ As of 16:22 EAT, Sun 29 Nov 2026. One row for each change a worker measured (one
 | 11-26 05:44 | canon-laws | one bracket list for every lane, checked in code; canon/brackets.json (8), canon/laws/brackets.py check+say, gap.gate calls it, type file points at it; timestory hand-off | two lists (type 5, stories 6); the word scan missed brackets stored without [ ] | 8 brackets; tm-africa-28 fails only on 'from the dug site' (old name); musa/sahara/africa-long fail on argued/dates about; st-us ok; patched timestory copy passes mapped, fails planted; 25 law tests green | kept |
 | 11-26 05:43 | roots | law6 states and Sahara rows get dated holds from Juju's own reader; capital rule, short date-line anchor, hijri and OCR years, place index, spell table | law6 holds missing; 24th dynasty unheld | 24th dynasty Sais -735..-721; Ife, Benin, Borno, Nkore, Bauchi held; Agades, Bono, Bonny, Nok open; check TRUE | kept |
 | 11-26 05:42 | velocity | 250 MB of sheets copied each frame between chip and processor are the rest of the cost; Store: ground and top/height stay in shared buffers; blit and fill on the chip | 11.995 CPU s | 9.305 CPU s; ground+lands 598 -> 31.6 CPU ms a frame (19x), 30/30 byte-identical | kept |
-| 11-26 05:42 | velocity | lands are a row walk per land; one chip thread a row keeps the walk and its order exact; gpu.rs lands kernel (scars + lands) | 21.33 CPU s / 30 frames | 11.995 CPU s, 30/30 byte-identical | kept |
-| 11-26 05:41 | night2 | two grounds give Night consistent first takes; night2/run.sh + draw.sh, five shelves, one at a time, 240p | round two on the globe: count 4.8-5.6 (spread 0.8, count only) | MARK 4.15-6.7 (spread 2.55); count 4.9-5.7 (spread 0.8); eye 3-8; seen 0/6 to 13/13; 0.34 US | kept |
