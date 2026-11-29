@@ -1,26 +1,40 @@
 {
- "as_of": "02:01 EAT, Sun 29 Nov 2026",
+ "as_of": "04:07 EAT, Sun 29 Nov 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 30,
+   "title": "Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes",
+   "state": "OPEN",
+   "checks": [
+    "",
+    "FAILURE"
+   ],
+   "opened": "2026-11-29T00:15:25Z",
+   "merged": null,
+   "added": 100,
+   "removed": 38
+  },
   {
    "number": 29,
    "title": "THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened",
    "state": "OPEN",
    "checks": [
+    "",
     "CANCELLED",
     "FAILURE",
     "SUCCESS"
    ],
    "opened": "2026-11-28T19:49:54Z",
    "merged": null,
-   "added": 97,
+   "added": 108,
    "removed": 21
   },
   {
    "number": 28,
    "title": "High Juju: two modes, the 20% plan gate, Check High Juju",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "FAILURE",
@@ -34,7 +48,7 @@
   {
    "number": 27,
    "title": "Rules agents read: WORKER.md, Ambi's eye, the film-harvest row",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "SUCCESS"
@@ -47,7 +61,7 @@
   {
    "number": 26,
    "title": "juju-sound: a film's sound, heard by Earshot",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "FAILURE",
@@ -62,7 +76,7 @@
   {
    "number": 25,
    "title": "juju-gather: a bare card to sourced facts, tables, pictures",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "SUCCESS"
@@ -75,7 +89,7 @@
   {
    "number": 24,
    "title": "juju-next: grounded cards, two sealed readers, one journal",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "SUCCESS"
@@ -88,7 +102,7 @@
   {
    "number": 23,
    "title": "Style kits and their checker, as they are",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "SUCCESS"
@@ -101,7 +115,7 @@
   {
    "number": 22,
    "title": "scripts/harvest and ADR 0021: take a film apart",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "SUCCESS"
@@ -114,7 +128,7 @@
   {
    "number": 21,
    "title": "juju-sigil: thumbnails from a film's own data, gates in code",
-   "state": "OPEN",
+   "state": "CLOSED",
    "checks": [
     "",
     "SUCCESS"
@@ -395,10 +409,10 @@
   }
  ],
  "ledger": {
-  "calls": 13543,
-  "usd_total": 36.55,
+  "calls": 13548,
+  "usd_total": 36.5517,
   "usd_by_service": {
-   "deepseek": 11.1319,
+   "deepseek": 11.1336,
    "openrouter": 12.368,
    "google": 8.7024,
    "inworld": 3.9231,
@@ -409,9 +423,9 @@
  },
  "service_calls": {
   "deepseek": {
-   "ok": 7282,
+   "ok": 7287,
    "refused_or_failed": 23,
-   "last_ok": "29 Nov 01:59 EAT"
+   "last_ok": "29 Nov 02:25 EAT"
   },
   "openrouter": {
    "ok": 5574,
@@ -444,7 +458,7 @@
    "last_ok": "25 Nov 11:24 EAT"
   }
  },
- "skills": 59,
+ "skills": 60,
  "rust": {
   "juju-absorb": {
    "files": 15,
@@ -455,12 +469,12 @@
    "lines": 3569
   },
   "juju-conduct": {
-   "files": 27,
-   "lines": 5620
+   "files": 30,
+   "lines": 6218
   },
   "juju-core": {
-   "files": 3,
-   "lines": 127
+   "files": 4,
+   "lines": 260
   },
   "juju-db": {
    "files": 16,
@@ -484,7 +498,7 @@
   },
   "juju-script": {
    "files": 11,
-   "lines": 2878
+   "lines": 2880
   },
   "juju-serve": {
    "files": 29,
@@ -496,7 +510,7 @@
   },
   "juju-skills": {
    "files": 1,
-   "lines": 62
+   "lines": 154
   },
   "juju-sound": {
    "files": 12,
@@ -507,7 +521,7 @@
    "lines": 3967
   }
  },
- "rust_lines": 37598,
+ "rust_lines": 38423,
  "rooms": 22,
  "decisions": 29,
  "apk_files": 1,
@@ -534,32 +548,32 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "13ff4192 28 Nov 15:50 0.4.4: the Mac's Altar shows every channel from the Door and merges into the Door's rows; why High Juju is closed comes from the fresh paths; a run-out date already past is not shown; card buttons fit one line",
-  "1f04d013 28 Nov 15:45 0.4.3: channel cards with one button per job (Ideas, films, Settings or Finish setup, delete), Settings from Crossroads with a warning once films are made; Gris-gris says what it is; Mojo Bag without the set-aside line, % bars, 7-day spend; the Mac sends its week and a fresh Claude reading every 30 min and deletes channels deleted elsewhere",
-  "446e356e 26 Nov 21:35 0.4.2: Export (720p, 1080p) in the Cauldron; Uploaded? paste the link, Juju follows it (Echo Decay 90/70/50 at the Door) and Part 2 shows in Crossroads; on the Mac too",
-  "b46058c5 26 Nov 21:22 0.4.1 Mac and rooms: the Mac signs in to the Door by itself, learns from a film through it, sends its Claude reading, reports its version; delete a channel (type DELETE) on every channel card and in New Vessel; Absorb opens a channel you already have and learns from its best film",
-  "3228742c 26 Nov 21:08 Learn from a film on phone and web: New Vessel waits for the watch and shows what was learned; film-harvest names the Door path",
-  "81314049 26 Nov 20:28 Length reaches the film: timemap.py stops follow --seconds (13 s each; the cap of 18 grows with them); confirm says a second film waits its turn; web says where its film went; New Vessel says what each row does",
-  "4925adbe 26 Nov 20:16 Rooms: a confirm sheet before a film starts (length, time, money, another film cooking, first-film download); Open the vessel waits for a tick box; Cauldron says about how long is left; Sound says what Juju does",
-  "f3ccecf3 26 Nov 19:19 New Vessel: a look with no film yet shows its own land and sea colours, not a black box",
-  "575ef820 26 Nov 19:13 New Vessel: the + jar opens Absorb with the link box focused",
-  "a29b2db6 26 Nov 19:04 Mojo Bag: the total says which services it adds up",
-  "0a9840a2 26 Nov 18:55 door-keys: carry a Claude API key for High Juju on the API",
-  "b22fa8c5 26 Nov 18:36 PHONE-CORE: port list from the films lead for juju-core"
+  "8d83f900 29 Nov 03:24 save 29 Nov 03:24: powers/relic 4, mockups/v5 3, powers/feels 3, flow/say_fixtures 1, powers/slate 1",
+  "44cea336 29 Nov 03:23 save 29 Nov 03:23: powers/gather 298, powers/bakeoff 101, juju-maps/qa 24, powers/relic 20, flow/say_fixtures 19",
+  "4b2127a0 29 Nov 02:42 save 29 Nov 02:41: powers/gather 294, powers/bakeoff 273, powers/relic 67, powers/slate 43, flow/script_fixtures 24",
+  "9efc6484 29 Nov 01:51 save 29 Nov 01:50: powers/relic 84, powers/cut 34, powers/hand 33, powers/folio 29, powers/gather 21",
+  "69d6d3b3 29 Nov 01:09 save 29 Nov 01:09: powers/relic 55, powers/slate 54, powers/gather 26, powers/board 18, powers/hand 17",
+  "7ce7b6b0 29 Nov 00:38 save 29 Nov 00:38: powers/board 249, powers/motion 8, powers/relic 6, systems/gold 6, mockups/v5 4",
+  "500f55e9 29 Nov 00:06 save 29 Nov 00:06: systems/gold 10, flow/amend.json 1, flow/life.json 1, flow/rooms 1, flow/tool.py 1",
+  "7008b053 28 Nov 23:34 save 28 Nov 23:34: systems/gold 9, mockups/v5 3, scripts/journey 3, flow/doop.json 1, flow/see-render.mjs 1",
+  "856ac2c6 28 Nov 23:03 save 28 Nov 23:03: mockups/v5 7, flow/HANDOFF.json 1, flow/amend.json 1, flow/doop.json 1, flow/tool.py 1",
+  "70e3b59a 28 Nov 22:31 save 28 Nov 22:31: mockups/v5 4, scripts/journey 3, flow/amend.json 1, flow/order.json 1, flow/tool.py 1",
+  "719e5dbb 28 Nov 21:48 save 28 Nov 21:48: scripts/journey 19, mockups/v5 9, flow/complaints.json 1, flow/tool.py 1",
+  "3d68b547 28 Nov 21:18 save 28 Nov 21:18: flow/rooms 12, mockups/v5 9, flow/app.json 1, flow/back.json 1, flow/complaints.json 1"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "444 kept, 65 reverted, 52 inconclusive",
+ "attempts": "466 kept, 69 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "9 open pull requests"
+   "detail": "2 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 185, uncommitted files outside runs/ 313"
+   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 100"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -604,7 +618,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 13ff419 with 313, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 100, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -619,7 +633,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "36.5500 spent and 0.0000 held of 10.00 US over 13543 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "36.5517 spent and 0.0000 held of 10.00 US over 13548 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -668,11 +682,11 @@
   }
  ],
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
- "live_agents": 15,
+ "live_agents": 16,
  "load": [
-  80,
-  91,
-  86
+  97,
+  95,
+  103
  ],
  "sheet_written": true
 }

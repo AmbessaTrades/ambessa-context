@@ -1,6 +1,170 @@
 # Juju day log, newest first
 
-Rebuilt 02:01 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 04:07 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 04:05 EAT — MUNGURA — Juju: cohesion workflow started (map, six-lens attack, verify, one architecture, kickoffs for every unit)
+Harness: Claude Code (Opus 5.5), ultracode on
+
+- Changed: workflow juju-cohesion (run wf_54d70100-e4a): 8 area readers, 6 rival lenses (Poteto, craft-human, Dalio consequences, the phone with the Mac off, speed and Rust, money and trust), two skeptics per finding, a synthesis writing flow/juju.json and flow/plan-juju.mmd and folding findings into runs/wire/plan.json, then kickoffs in runs/wire/kickoffs/ written, blind-reviewed and fixed. Evidence: 61 feed rows in studies/feed-1129b (Mushies "The Hippies Were Right" 260k added) plus 31 in feed-1129.
+- Why/verdict: Ambi 29 Nov: "you have enough to make a god tier app ... mermaid chart then wire after all ready. lead well prompt excellently."
+- Status/open: labs still running: spirit, math, speed, cut, packaging, map engine fix, script checks, trunk 2, screen checks.
+- Related: juju, flow/juju.json, runs/wire/kickoffs/
+
+---
+
+## 2026-11-29 03:39 EAT — TEHUTI — Juju feels: 7 feels as data, 1080p proof, four spirit systems on one stack
+<!-- type: event -->
+**From:** TEHUTI (Harness: Claude Code, Opus 5.5, feels worker under the spirit lane lead)
+
+- **Changed:** powers/feels/ new: feels.json (7 feels: warm Lamplight, solemn Vigil, mystical Veil, eerie Hollow, intimate Hearth, vast Firmament, investigative Ledger; each grade as curves + .cube LUT, grain, vignette, flicker, light band, CC0 ground texture, eases and speed caps, type, beds, silence rule, source films, never-list; Juju Motion block allow/ban lists), apply.py (check, luts, clip, still, smooth, measure, sheet), 7 CC0 textures with licence rows, a Met public-domain Friedrich painting, 8 proof clips at 1080p + sheet.jpg + beside-references.jpg. systems/spirit-1..3 patched (feels via ground.theme, picture kinds, Juju Motion moves, word-by-word subtitles, shared powers juju-motion/feels/gather/depth/folio/board, hero size, BANS, drawn-from-scratch pictures removed, bend_closeness removed, bend lab gold rows applied); systems/spirit-4.json new (Griot Hall, from Bygone 4_lsxy5fsac).
+- **Why/verdict:** Ambi tonight asked for mystical, eerie, warm feels from CC0 textures with human, unbouncy motion, and three or four designs on one stack. Measured: tells.py dark_corners 0 on all; push jitter 0.30-0.39 px (zoompan) -> 0.06-0.11 px (PIL push); motionqa 0 faults on 7 feels; numbers_check feels.json 14 -> 0.
+- **Status/open:** relic laws.py clears only the plain feel on real pictures; compose.mjs needs powers/motion/feels/<id>.json copies (motion_plan_feel); word-by-word subtitles conflict with no-tell R0 (Ambi decides); feels and spirit-4 not yet in powers/index.json or systems/README.json.
+- **Related:** runs/decision.tsv rows 'feels'; powers/feels/proof/sheet.jpg
+
+---
+
+## 2026-11-29 03:30 EAT — TEHUTI — Juju trunk: live main on origin, PRs 21-28 closed, #29 and #30 two-CLEAN, merges blocked
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), PR lane worker
+
+- **Changed:** live main ref moved to origin/main (update-ref + read-tree, no working file touched) and 121 stale files written from main; scripts/trunk-sync added; juju-save.py saves a chmod; .gitignore mirrors the save. PRs 21-28 closed as superseded (six late fix commits named in runs/pr/NEXT.md). #29 fixed (own build folders, 6 GB guard, ffmpeg) and two-CLEAN with countersigns at 0e49c704. #30 (fix/rooms-045) opened, FINDINGS fixed, two-CLEAN at e2a71201.
+- **Why/verdict:** origin/main is the saved truth; the live folder had never had pr_state.py or .github/scripts.
+- **Status/open:** nothing merged. Checks cannot be green: main does not compile (juju_skills::raw), and disk sat at 4-5 GB (8 GB after the runner clone was removed). 16 files the save can never carry keep the tree dirty. The lead decides the #29 deadlock. 6 app branches wait.
+- **Related:** juju, trunk, runs/pr/NEXT.md, https://github.com/AmbessaTrades/juju/pull/29, https://github.com/AmbessaTrades/juju/pull/30
+
+---
+
+## 2026-11-29 03:09 EAT — TEHUTI — Juju Gather power forked from reliquary and measured
+<!-- type: event -->
+**From:** TEHUTI
+Harness: claude-code (Opus 5.5), powers lane gather
+
+- Changed: powers/gather/ (fork of crates/juju-reliquary as juju-gather: all archives at once with 4 s deadline, Openverse/Commons/Rijks added, licence floor, size floor, same-work and subject-word filters; laws, scene form, card, proof).
+- Why/verdict: cold words to candidates 96-173 s (reliquary, 0-10 of 30) -> 5.2-6.5 s (gather, 17-30); proof Theseus Minotaur 18 on-topic, 15 distinct; 4 decide rows lane power-gather.
+- Status/open: check.py 8 of 9 parts; proof (10 cheap-writer fillings + a person eye) open.
+- Related: powers/gather/proof/receipt.json, powers/gather/proof/beside.png
+
+---
+
+## 2026-11-29 03:02 EAT — TEHUTI — Juju style bake-off: four repos run through Juju Motion, verdict written
+Harness: Claude Code (Opus 5.5), style bake-off lane worker.
+
+- **Changed:** powers/bakeoff/style/ (fixtures.py, drawers/*, build.mjs, own-film.mjs, judge_sheet.py, verdict.json, proof/). anidoodle, mg-styles-15, sakuga-vfx and rossark run on the same spirit, map and math beats at 1080p inside Juju Motion through the window.__hfAnime seek hook, which was proven out of order.
+- **Why/verdict:** the founder asked for these repos to be tested (29 Nov). Borrow: rossark curves, flow and idle motion; anidoodle marks (pencil contour, bone-white rim, sketch ellipse); the 02-line-art lit pen tip; cel-boil boil for math only. Refused: sakuga (goofy, lettering made with GPT Image) and 13 of the 15 mg styles.
+- **Status/open:** the 155 s reel (comps/reel) is still queued in scripts/heavy, 19 tickets deep; motion was judged from snapshot strips instead. Typed options are named but not yet coded into compose.mjs.
+- **Related:** runs/decision.tsv row bakeoff-style; powers/bakeoff/style/verdict.json
+
+---
+
+## 2026-11-29 03:02 EAT — MUNGURA — Juju: wiring plan (35 units) in; human packaging law; Door is home
+Harness: Claude Code (Opus 5.5)
+
+- Changed: runs/wire/plan.json (35 units; lead rulings: the Door is home for thinking and the watch clock, three doors, follow schedule in amend A4). flow/prompting.json P13 to P16 (unmistakably human with say-it-aloud evidence, rival agents, compound state, work while asleep); a WORKER.md Craft line. Started T3 units: screen-checks, packaging say-check. Bends: third-order pass (6 of 25 third order; math bends rebuilt on the M4thFun premise; Florence 1299 claim corrected); premise field added to craft; cards pass 0 faults.
+- Why/verdict: Ambi 29 Nov: "title packaging still sucks ... who says a sentence like shortest distances between today and tomorrow".
+- Status/open: units wait on the trunk lane merge; tonight the web and phone can offer only kingdoms and wealth (the phone engine).
+- Related: juju, runs/wire/plan.json, flow/prompting.json
+
+---
+
+## 2026-11-29 02:56 EAT — TEHUTI — Juju 0.5 wiring plan rechecked: 35 units, every step and journey owned
+Harness: Claude Code (Opus 5.5), design sub-agent
+
+- **Changed:** runs/wire/plan.json regenerated by runs/wire/plan_gen.py; new runs/wire/plan_check.py (9 planted faults, 9 caught). Added units phone-chain, mac-engine, craft-cards, faces, screen-checks, web-layout, motion-defaults; tap.rs and sw.js moved to room-program; web proofs press the web build, not juju-serve; taste faults assigned where the styles live (flow/tool.py and the kit).
+- **Why/verdict:** reviewer found gaps (unowned steps and handlers, proofs that tested the wrong target); checker now covers all 111 steps, 18 journeys, 19 rooms, 27 seats, 10 powers: 0 faults.
+- **Status/open:** plan only, nothing built. Doors: three (Altar, Cauldron, Shelf) is a candidate for Ambi.
+- **Related:** runs/wire/plan.json, flow/lanes.json
+
+---
+
+## 2026-11-29 02:50 EAT — TEHUTI — Juju bends: third-order pass and premise pass
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), design sub-agent of the Juju lead
+
+- Changed: flow/bendlab/data_third.py (new: chains with sourced first/second/third orders, 7 new bends, 10 kills, premise per donor), build.py and page.py (apply them; builder inputs copied into flow/bendlab so it runs from the repo), flow/craft_check.py (premise rule, 2 planted faults), flow/bends.json, flow/out/bends.html.
+- Why-verdict: Ambi 29 Nov "think deeper kallaway dalio poteto"; lead relayed his verdict (math bends do not understand the premise). Florence 1299 was a guild rule on account books, no zero named: "What Happened to Zero?" killed. Bath tablets now quoted from RIB Tab.Sulis 10. Math redone inside M4thFun premise (Who Erased Seven?, It Was Minus Not Zero, What Happened to One?, Someone Saw Nine...).
+- Status-open: 6 of 25 stand on the third order; math 0 of 6 (premise keeps the mystery in the title). Premise marks written after the bends; flow/cards examples carry no premise. Flags bend causal claim not opened in print; rooms keep the Adwa bend.
+- Related: craft_check 25 examples 0 faults, selftest 17/17; runs/decision.tsv rows 572-573; replace_in_design 24 rows.
+
+---
+
+## 2026-11-29 02:47 EAT — TEHUTI — Juju 0.5 wiring cut into 31 units (plan only)
+Harness: Claude Code (Opus 5.5), design sub-agent
+
+- **Changed:** wrote runs/wire/plan.json (31 units with exact owned files, order, 19 rooms and 27 seats each with what Juju decides and what moves by itself, 13 powers, cards path, 9 risks, one question) and its generator runs/wire/plan_gen.py. Folded in the watch unit (founder follow schedule 1h..7d), the learning loop, the taste lab faults, the web layout unit and three doors.
+- **Why/verdict:** lead asked for units the owners can take tonight; a checker found 0 shared files, 0 missing deps, order valid, every room, seat and power covered.
+- **Status/open:** nothing built. Tonight only Juju Maps kingdoms and wealth (phone and Mac) and states and worlds (Mac) can be offered; powers/check.py offers 0. gate.sh checks mockups/passB, not r2. Open question: is the Cloudflare Door the one home for thinking and the follow clock.
+- **Related:** flow/lanes.json, runs/pr/NEXT.md, powers/bakeoff/taste/verdict.json
+
+---
+
+## 2026-11-29 02:40 EAT — TEHUTI — Juju taste bake-off: Impeccable, animation skills, Blender verdict
+Harness: Claude Code (claude-opus-5-5), taste lane worker.
+
+- **Changed:** new powers/bakeoff/taste/ (verdict.json from build_verdict.py, checks/motion_checks.py with 5 planted faults, checks/plant/*, runs/ detector JSON, shots/, blender/ test + result.json). No Juju file outside it edited. Impeccable engine 0.1.32 fetched by its own launcher to ~/.impeccable (sha256 matches its checksum file).
+- **Why/verdict:** the impeccable-juju-ui pack was named after Impeccable, never forked. Fork the detector as a rendered pass in tool.py board; keep our quiet law and geometry rules. 21 screen faults (glows and low-contrast faces on Altar, 10 px chips, web rooms as a phone card in an empty field, template tokens on 3 screens, bounce ease in kit5.css). Measured camera rules from claude-animated-shorts become critic checks MO-1..5, with thresholds taken from each film's donor grammar. No Blender power: 6.48 s a frame at 1080p under load; the MCP is a remote control for a live Blender window.
+- **Status/open:** the rendered pass covered 38 of 522 frames; the pack SKILL.md:31-32 is stale (handoff to the pack owner); the Remotion skills are source-available, not forked.
+- **Related:** powers/bakeoff/taste/verdict.json, crates/juju-skills/packs/impeccable-juju-ui, flow/tool.py
+
+---
+
+## 2026-11-29 02:39 EAT — TEHUTI — Juju map design systems: measured numbers, odds laws, ten-slot brief, motion QA with planned holds
+<!-- type: event -->
+**From:** TEHUTI
+Harness: claude-code (claude-opus-5-5), map design-systems lane worker.
+
+- **Changed:** juju-maps/qa/ (holds.py, measure.py, odds.py, stretches.py, freeze_sheet.py, ledger.json, donor/, runs/); systems/duppy-night, moko-day, moko-dusk.json gain measured, odds, brief, numbers_left_as_ids blocks via `qa/odds.py apply` (27 fields given numbers). Untracked in juju-maps git, not committed.
+- **Why/verdict:** Ambi 29 Nov: raise the map films odds. Taste words with no number 20/12/12 -> 5/6/6 (the rest are ids code reads). Donor lyRHFOcNMTU at 1080p: camera move 0.87 s, ease cubic-bezier(0.41,0.16,0.58,0.92) fit RMS 0.005, held push 1.56 %/s; red #e63c30; names 26 px caps, focus 43, number 66 (ours ~144: candidate to halve).
+- **Motion QA (scripts/light, heavy queue was 17 deep):** zz-debt-r5 28 freezes, 23 unplanned = 9 stretches 15.9 s; zz-len11 216 freezes, 180 unplanned = 68 stretches 97.1 s. Main cause: camera keys still after a label while the clock runs (len11 34 stretches 59.8 s); chart_forward trick draws no chart (10, 20.3 s); keyframe every 15 frames splits stills into 0.5 s pieces. Move sounds land 3 frames late (+0.095 s), 17 and 59 cues.
+- **Status/open:** build.py must call `qa/odds.py apply` after it writes (else a rebuild drops the blocks); time-map lane owns the freeze causes; moko kelvin gap (no render); X repo list not read.
+- **Related:** juju-maps/qa/runs/*.stretches.json, juju-maps/qa/ledger.json, flow/prompting.json
+
+---
+
+## 2026-11-29 02:37 EAT — TEHUTI — Juju script checks coded: 23 of 23 with planted faults; only 2 separate winners from flops
+Harness: Claude Code (Opus 5.5), script-check worker
+
+- **Changed:** new flow/script_check.py (S1-S9 bend checks, F1-F14 script checks, no model call) and flow/script_fixtures/ (24 good/bad pairs from the real labelled donors, plus corpus/table.json); flow/scripts.json gets a coded field per check and the Ruggles row re-sourced to the 1947 JASA paper (the OSS row from a search summary dropped, now unchecked).
+- **Why/verdict:** selftest 23 of 23 catch their fault. On 21 winners and 5 flops only F13 (a cost in the first 3 min, primary label) and F14 (little mechanism early) separate them: candidates, fitted on the same flops. F5 as written refuses the winners (40 s floor wrong); F6, F12 pass everything.
+- **Status-open:** gold bends: math fails S1 S5 S6 S7 S9; spirit fails S1 (donor reader noise 0.29 over the quarter limit, contradicting bends[].sequence); map fails S7 S9. build_flow.py rebuild wipes the coded fields.
+- **Related:** python3 flow/script_check.py --selftest | --corpus --write
+
+---
+
+## 2026-11-29 02:36 EAT — MUNGURA — Juju: lead takes the run to done (walk and gate on main, web and APK working)
+Harness: Claude Code (Opus 5.5)
+
+- Changed: Ambi gave the lead full authority until done ("Done means scripts/exit-predicate walk and gate both pass on main, and both the APK and the web app work"). Baseline, Measured: predicate FALSE, 1 of 23; local main 185 behind origin/main (juju-save autosaves the live tree to origin/main); 9 open PRs; scripts/pr_state.py is not on main. Started T3 lanes: trunk (clean main, merge door, merge train in runs/pr/NEXT.md order) and wiring plan (runs/wire/plan.json). Math bends steered: keep the donor premise (M4thFun = symbols as characters with lore).
+- Why/verdict: Ambi, 29 Nov: Folio is about ten times better than the donor (faceless); math bends 20 to 30% good, spirit 80%.
+- Status/open: money clause shows 36.55 spent against a 10.00 ceiling; the lead never edits the cap.
+- Related: juju, runs/pr/NEXT.md, runs/wire/plan.json
+
+---
+
+## 2026-11-29 02:23 EAT — TEHUTI — Juju script bending: formulae per niche and three gold bends as data
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), Haiku 5.5 readers
+
+- **Changed:** wrote juju flow/scripts.json (21 sentence functions, per-niche spine/grammar/rhythm/moves for map, spirit, number-and-proof; 3 gold bends with craft fields; 23 checks for code; seat inputs). Evidence and tools in ~/AUH/AUDIT-2026-11-28/studies/bend. 8 more outlier captions and 6 flop captions fetched at $0.
+- **Why/verdict:** map and spirit bends keep the donor sequence within blind-reader noise (2 and 4 edits); math bend fails (17 of 31; its donor readers disagree on 7 to 16). Every bend ranked more human than its donor by a blind smell reader. Across all three donors the winner costs before it explains (cost >=1 in the first 3 min, all 5 flops 0).
+- **Status/open:** checks not coded; math needs a plainer donor passage; facts partly checked against secondary pages only.
+- **Related:** runs/decision.tsv rows script-bend; flow/craft_check.py passes 3 of 3.
+
+---
+
+## 2026-11-29 02:14 EAT — TEHUTI — Juju bend lab: flow/bends.json + flow/out/bends.html
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), bend-lab worker
+
+- Changed: wrote flow/bends.json (18 donors by multiple, 25 kept gold-example bends, 21 killed, 12 code rules with planted faults, 76 replace_in_design places) and flow/out/bends.html (+ flow/out/bends/ thumbs).
+- Why-verdict: Ambi 28 Nov said every example is generic; every example now bends a measured winner and is judged against that winner's own channel flops (dated, >=7 days).
+- Status-open: candidate only; rooms/systems not edited (another lane); builder lives in scratchpad bends/build.py.
+- Related: flow/craft_check.py 25 examples 0 faults; selftest 15/15.
 
 ---
 

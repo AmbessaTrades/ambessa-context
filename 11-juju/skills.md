@@ -1,6 +1,6 @@
 # The Juju skills
 
-As of 02:01 EAT, Sun 29 Nov 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 04:07 EAT, Sun 29 Nov 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
@@ -40,6 +40,7 @@ As of 02:01 EAT, Sun 29 Nov 2026. One folder per skill in the private repo (`cra
 | `nyansapo-ladder` | Nyansapo Ladder: think ten layers down before a word is written or a picture chosen; no first-layer line, no label that repeats the voice. Use when a script, a storyboard, a title or a beat is made, or when one feels obvious, machine-made, or like an explainer. |
 | `offering-o1-o6-typst-forge` | The Offering: choose, build and describe a companion product (codex, wall chart, sim, world bible, case vault, limited relic). Use when demand appears or a product needs checking. |
 | `opon-sight` | Opon Sight: read the frames of any film while it is being made, measure its motion against its words, find the faults with their seconds, fix, draw again. Use on every render of every film, and on every film that is studied. |
+| `pr-gauntlet` | PR Gauntlet: review a Juju pull request in two lenses, answer findings in one commit a round, close what cannot pass. Use when a Juju PR opens, gets a review, or comes back red. |
 | `reliquary-jev-archival-hunter` | Reliquary: find, licence-check and score real archive pictures and footage for a film's beats. Use when a beat needs a real still or clip, or a picture's rights are in doubt. |
 | `resting-shelf-15video-guard` | Rest used material and keep the film clock. Use before an outline, when a script seals, or when voice, sparse radio, silent or dry-run timing is built. |
 | `ripple-sight` | Ripple Sight: prove each consequence follows from the last, in scripts and in spending. Use when a drafted script's stakes feel vague, or a paid call or paid habit is planned. |

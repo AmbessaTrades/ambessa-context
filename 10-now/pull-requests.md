@@ -1,19 +1,20 @@
 # Pull requests on the private Juju repo
 
-As of 02:01 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 04:07 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 29 | open | cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +97 -21 |
-| 28 | open | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
-| 27 | open | ?, success | Rules agents read: WORKER.md, Ambi's eye, the film-harvest row | +21 -0 |
-| 26 | open | ?, failure, skipped, success | juju-sound: a film's sound, heard by Earshot | +1240 -0 |
-| 25 | open | ?, success | juju-gather: a bare card to sourced facts, tables, pictures | +2503 -0 |
-| 24 | open | ?, success | juju-next: grounded cards, two sealed readers, one journal | +8100 -854 |
-| 23 | open | ?, success | Style kits and their checker, as they are | +5284 -0 |
-| 22 | open | ?, success | scripts/harvest and ADR 0021: take a film apart | +2153 -0 |
-| 21 | open | ?, success | juju-sigil: thumbnails from a film's own data, gates in code | +1378 -0 |
+| 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
+| 29 | open | ?, cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +108 -21 |
+| 28 | closed | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
+| 27 | closed | ?, success | Rules agents read: WORKER.md, Ambi's eye, the film-harvest row | +21 -0 |
+| 26 | closed | ?, failure, skipped, success | juju-sound: a film's sound, heard by Earshot | +1240 -0 |
+| 25 | closed | ?, success | juju-gather: a bare card to sourced facts, tables, pictures | +2503 -0 |
+| 24 | closed | ?, success | juju-next: grounded cards, two sealed readers, one journal | +8100 -854 |
+| 23 | closed | ?, success | Style kits and their checker, as they are | +5284 -0 |
+| 22 | closed | ?, success | scripts/harvest and ADR 0021: take a film apart | +2153 -0 |
+| 21 | closed | ?, success | juju-sigil: thumbnails from a film's own data, gates in code | +1378 -0 |
 | 20 | merged | ?, skipped, success | Skill film-harvest: take a film apart, with its rows and pins | +5730 -0 |
 | 19 | merged | ?, skipped, success | Six looks: One Ink and Downlink in, with their fonts and tools | +1305 -560 |
 | 18 | merged | ?, skipped, success | Pack spirit-tongue 0.3.0: numbers, event times, needs, facts told | +104 -43 |
@@ -34,6 +35,26 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 30. Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes
+
+## What it changes
+
+Seven room fixes from 28 Nov (branch fix/rooms-045). They touch only `mockups/r2`, in 8 files (+96 / -37):
+- **Gate.** Keys typed in the setup code stay there. There is no "Again" while a first PIN is being sent. A Door with no setup code no longer says "Wrong code". `?next=` is kept.
+- **New Vessel.** A paid watch shows its price and asks first. A film already learned sends nothing. A failed watch of the best film says so on its own line.
+- **Crossroads.** A card turned down at "Make this film?" works again (Not now, x, veil, Escape). The phone has one Settings, so the room's name reads whole.
+- **Mojo Bag.** No more $NaN. A pot with no figure says the Door's plain reason. A long reason wraps under its pot.
+- Tell Juju shows only once the program answers the mend route.
+
+First of the eight app branches, in the merge order in runs/pr/NEXT.md (29 Nov). It merges cleanly onto main: `git merge-tree` reports no conflict.
+
+## How it was checked
+
+- `git merge-tree --write-tree origin/main fix/rooms-045`: clean, 8 files.
+- Not run here: the walk at 390 and 1440, and GitHub's checks. GitHub's own machines refuse this repo, and the Mac runner arrives with #29.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 29. THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened
 
@@ -66,6 +87,12 @@ This edits gate files (gate.yml, train.yml, pr-state.yml, gate-body.yml), so `ga
 - **No** `continue-on-error`, `|| true`, `exit 0`, `--skip`, `if: false` or `#[ignore]` was added. No count and no threshold moved. `.github/gate/*`, `gate_checks.py`, `train.py` and `action.yml` are untouched.
 - **Toolchain**: GitHub used `dtolnay/rust-toolchain@stable`. The Mac now uses rustup's `stable` too (rustc 1.100.1, installed 28 Nov with `--profile minimal`; the rustup default and Homebrew's rust are unchanged). The Mac steps select it with `RUSTUP_TOOLCHAIN=stable` and `~/.cargo/bin` first on PATH. Homebrew's 1.88 could not build `juju-shell` (tauri and muda need 1.90) or `juju-cli` (`file_lock`), so that was the Mac's fault, not a test's.
 
+## Added 29 Nov by the PR lane (1252e66f): the build folder and the disk
+
+- **Build folder.** `scripts/heavy` defaults `CARGO_TARGET_DIR` to the live folder's `target/`. The app and the films run the release binaries there, and the shipped job builds `--release -p juju-conduct`. So a pull request's build replaced the live binaries, with another toolchain (rustup's 1.100.1, not Homebrew's 1.88). Every Mac cargo step (gate tests, gate shipped, train run x2) now sets `CARGO_TARGET_DIR=~/AUH/actions-runner-juju/_target`. Linux is unchanged.
+- **Disk.** Every one of those steps first reads the free space on `/System/Volumes/Data`. Under 6 GB, the job fails red: it is never skipped, and nothing is loosened. It is a new way for a check to fail, never a way for one to pass. Measured 10 GB free on 29 Nov 02:55.
+- Still open, for the reviewers to weigh: `gate` also runs on every push to main, and the save pushes every 30 minutes. Its comment gives the reason as "so main holds a build cache", and the Mac keeps its build folder anyway. With `cancel-in-progress: true`, a 2-hour main run is cancelled by the next save, so it runs and never finishes. This PR keeps the trigger.
+
 ## How it was checked
 
 - `gh repo view` reports the repo as PRIVATE. `gh api repos/AmbessaTrades/juju/actions/runners` lists `auh-mac` as online with the four labels.
@@ -93,6 +120,7 @@ Head `98c75cf2` (the build-script touch): the gate cargo jobs hit the same `raw`
 - Every push to main (about every 30 min) starts gate and train on this Mac. That is steady cargo load at nice 19.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
 
 ## 28. High Juju: two modes, the 20% plan gate, Check High Juju
 
