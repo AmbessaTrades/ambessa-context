@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 08:16 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 10:18 EAT, Sun 29 Nov 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 33 | open | failure, skipped | unit: save-big-sources (follow-up to #32) | +740 -35 |
 | 32 | open | failure, skipped | unit: save-off-trunk (THRESHOLD CHANGE) | +291 -34 |
 | 31 | open | failure, skipped | unit: screen-checks | +51578 -49 |
 | 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
@@ -37,6 +38,42 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 33. unit: save-big-sources (follow-up to #32)
+
+THRESHOLD CHANGE: the 1 MB walk limit gets one exception, 17 listed paths with a 25 MB ceiling and the key scan at any size. Every other walked file keeps 1 MB and is named on the output.
+
+Follow-up to #32. **Stacks on #32** (`unit/save-off-trunk`, head 8145a4a2): the diff also shows #32's three commits until #32 merges. Merge this after #32. Not merged.
+
+**What changed**
+- `scripts/save-big-sources.txt`: the 17 sources. Evidence per file for all 230 over-1 MB walked files: `runs/wire/save-off-trunk/big-sources-evidence.tsv`.
+- `scripts/juju-save.py`: `BIG_OK` carries the same 17 paths (the proof checks the list file equals it). Listed paths that the walk does not reach are named.
+- Merge conflict writes `runs/save/CONFLICT` under the source folder; every run names it loudly; a successful save removes it.
+
+**Classification rule (applied in order)**
+1. Binary (Mach-O, ELF, archives, fonts, `.bin`) is generated.
+2. Gitignored is generated.
+3. Derived folders (dates, films `_data` and outputs, make `_out` and fixtures, qa, sound proofs, velocity, worlds, timemap, chrome vendor, bakeoff, v02 packed html, board html) are generated.
+4. Hand-edited evidence (dirty in the live folder, or 2+ commits with median change ≤200 lines) is source.
+5. Written by a repo script, or marked generated, is generated.
+6. Anything else in text (tracked or not) is source: lost work costs more than bytes.
+
+**Judgment calls for the reviewers**
+- `mockups/v5/art5-light.js`: its header says "generated, never edit by hand", but it has 4 commits and is dirty in the live folder. Kept as source.
+- `mockups/r2/light.js` and `juju-poly-assets/catalog.json`: named by the lead. Evidence is weaker: one commit each. `light.js` is written by `mockups/r2/build/pack.py` from `out/` (not saved), so the save is its only copy. `catalog.json` is read by `build_index.py`; no script writes it.
+- Book OCR pages (`juju-maps/roots/pages/*.txt`, `juju-maps/films/aral/pages/e2f87d19.txt`) are source: tracked text with no writer.
+- Count: 230 over-1 MB files at this head; the review said 231 (the live folder has moved). Measured.
+
+**Proof** (scratch origin, `JUJU_SAVE_*`, live folder only read; output `runs/wire/save-off-trunk/proof-big-sources-run.txt`)
+- Bar 7: listed 2 MB source saved (2000000 bytes on save/live).
+- Bar 8: unlisted 2 MB file skipped and named.
+- Bar 9: planted conflict writes the flag; next run names it; a clean run clears it.
+- Bar 10: list file equals BIG_OK; 17 of 17 reached by the live walk; 213 unlisted over 1 MB.
+- Earlier bars (2-6, 8a-8c) rerun from the repo and still TRUE.
+
+**Not green**: CI jobs have not started at this head (GitHub billing). The merge door needs green checks.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 32. unit: save-off-trunk (THRESHOLD CHANGE)
 

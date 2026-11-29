@@ -1,7 +1,7 @@
 {
  "name": "ambessa-context",
  "what": "The working context of one project, Juju, for an AI that cannot see Ambi's computer.",
- "rebuilt": "08:16 EAT, Sun 29 Nov 2026",
+ "rebuilt": "10:18 EAT, Sun 29 Nov 2026",
  "read_order": [
   "00-READ-FIRST.md",
   "01-context.txt",
@@ -20,7 +20,7 @@
   },
   {
    "path": "01-context.txt",
-   "bytes": 18797
+   "bytes": 15783
   },
   {
    "path": "02-the-software.md",
@@ -56,7 +56,7 @@
   },
   {
    "path": "08-journal/recent.md",
-   "bytes": 533409
+   "bytes": 544163
   },
   {
    "path": "09-assets/.DS_Store",
@@ -1096,11 +1096,11 @@
   },
   {
    "path": "09-assets/live/README.md",
-   "bytes": 2399
+   "bytes": 2381
   },
   {
    "path": "09-assets/live/altar.jpg",
-   "bytes": 57427
+   "bytes": 31759
   },
   {
    "path": "09-assets/live/arcana.jpg",
@@ -1116,23 +1116,23 @@
   },
   {
    "path": "09-assets/live/conjuring.jpg",
-   "bytes": 53784
+   "bytes": 35364
   },
   {
    "path": "09-assets/live/crossroads.jpg",
-   "bytes": 76794
+   "bytes": 36035
   },
   {
    "path": "09-assets/live/feed-sight.jpg",
-   "bytes": 63771
+   "bytes": 101015
   },
   {
    "path": "09-assets/live/mirror-bend.jpg",
-   "bytes": 73870
+   "bytes": 79703
   },
   {
    "path": "09-assets/live/new-vessel.jpg",
-   "bytes": 58069
+   "bytes": 58629
   },
   {
    "path": "09-assets/live/offering.jpg",
@@ -1168,7 +1168,7 @@
   },
   {
    "path": "10-now/attempts.md",
-   "bytes": 49810
+   "bytes": 51653
   },
   {
    "path": "10-now/films.md",
@@ -1176,23 +1176,23 @@
   },
   {
    "path": "10-now/history.md",
-   "bytes": 258383
+   "bytes": 267396
   },
   {
    "path": "10-now/now.html",
-   "bytes": 15624
+   "bytes": 12494
   },
   {
    "path": "10-now/now.md",
-   "bytes": 14258
+   "bytes": 11244
   },
   {
    "path": "10-now/pull-requests.md",
-   "bytes": 91028
+   "bytes": 93937
   },
   {
    "path": "10-now/status.json",
-   "bytes": 16823
+   "bytes": 17064
   },
   {
    "path": "11-juju/README.md",

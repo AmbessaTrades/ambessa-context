@@ -1,6 +1,110 @@
 # Juju day log, newest first
 
-Rebuilt 08:16 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:18 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 10:03 EAT — MUNGURA — Juju 0.5.0 release started on Ambi's order
+Harness: Claude Code (Opus 5.5)
+
+- Changed: Ambi: "we need to ship everything as is. update the app now. both web and phone. wire it in perfectly." Workflow juju-ship-0-5 (wf_5b3d9860-711): worktree release/0.5.0 from origin/main, merging fix/rooms-045, fix/programs-045 and fix/learn-job (no Door deploy, no engine branch); v5 look and three doors in mockups/r2; per-room screen faults fixed; release.sh --dry-run (web and APK, JUJU_CORE=juju-core-wt); fresh testers on web (390 and 1440) and APK (emulator juju_s21); two fresh reviews; publish only if both tests PASS and both reviews are CLEAN. Paused main-green-5 to free disk (7.9 GB free after clearing scratch and target/debug).
+- Status/open: the main branch repair resumes after the release.
+- Related: juju, scripts/release.sh
+
+---
+
+## 2026-11-29 09:30 EAT — TEHUTI — Juju math engine bake-off: Motion Canvas refused, Manim kept for exact plots
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju math engine bake-off: Motion Canvas refused, Manim kept for exact plots
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 1635f9ed)
+- Ambi's bake-off asked which engine should draw Juju's math films. Timed runs finished: Juju Slate on Juju Motion 2.35 s per film second, Motion Canvas 6.01, Manim 1.85 (runs under load 12-22).
+- Motion Canvas refused: it draws in Chrome like Juju Motion but runs 2.6x slower, and only renders by clicking Render in its own editor. Its maths-typesetting probe never loaded in 300 s.
+- Manim kept for the narrow job of exact plots and number morphs: fastest, lightest (0.72 GB peak), no browser. Its frames repeat exactly across two runs (924 of 924).
+- Verified by looking at three contact sheets and checking both runs of each engine; the disk filled mid-bake-off and failed runs were discarded. Licences checked at pinned commits (MIT).
+- Open: Slate's stamp covers the equation in its layout (planner fault, not the engine); Slate's two runs differ from frame 796 on, so determinism is not yet proven.
+- Files changed: powers/bakeoff/math/verdict.json; powers/bakeoff/math/judge.json; powers/bakeoff/math/manim_draw.py; powers/bakeoff/math/beside/three-way.png; ~/debate-agent/memory/shortterm/2026-11-29.md
+- Status: complete — verdict written; Juju Motion keeps the math films, Manim forked only for exact plots, Slate determinism and stamp fault still open.
+
+---
+
+## 2026-11-29 09:29 EAT — TEHUTI — Juju math engine bake-off: Motion Canvas refused, Manim forked only for exact plots
+Harness: Claude Code (Opus 5.5), bake-off worker.
+
+- **Changed:** new lane powers/bakeoff/math (form.json, scene.py, manim_draw.py, mc/ driver, measure.py, sheets.py, verdict.json). Same 3 beats, same Slate planner, 1080p30.
+- **Why/verdict:** warm, Measured: Slate on Juju Motion 2.35 s per film second, 1.72 GB, NOT deterministic from frame 796; Motion Canvas 3.17.2 6.0 s, 1.65 GB, deterministic, same pixels, editor-driven render; Manim 0.22.1 1.85 s, 0.72 GB, deterministic, glyph bodies blob + no blur. Choice: Juju Motion keeps the film; Manim as a narrow power for exact plots and morphs (transparent clips); Motion Canvas refused.
+- **Status/open:** Slate determinism after frame 796; stamp covers the card and the eyes (planner); Motion Canvas Latex probe never mounted.
+- **Related:** powers/bakeoff/math/verdict.json, beside/three-way.png
+
+---
+
+## 2026-11-29 09:26 EAT — TEHUTI — Juju conduct repair partly ported; Spirit film captions pass contrast; render running
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju conduct repair partly ported; Spirit film captions pass contrast; render running
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Spirit film v2: captions re-checked on measured 30 fps frames, not word midpoints. Every spoken word is at least 4.5:1 contrast (lowest 4.56:1), with per-line scrim shading.
+- Cut: only 1 of 7 paintings separated cleanly; the other 6 keep the depth layers. Full-HD render started with a side-by-side sheet. Not yet verified.
+- juju-conduct: 17 red tests in runtime_loop.rs traced to a 25 Nov merge that dropped reviewed repair, sound-mix and step-up code. Ruling: bring the reviewed code back piece by piece onto HEAD.
+- Money meter ported to HEAD from the reviewed version (diff empty); meter tests went 13 to 15 passing. Not pushed. Engine repair stalled on low disk; a new run waits for space, then a fresh countersign.
+- Deleted a 682 MB stage-y render to free disk; its sources were kept. Command-line tests pass (96 passed, 0 failed) on main's repair.
+- Files changed: runs/stage-y/film/stage-y.mp4
+- Status: in-progress — meter port done; engine repair and full-HD Spirit render still running.
+
+---
+
+## 2026-11-29 08:43 EAT — TEHUTI — Juju: autosave for big hand-made files, map colour and motion fixes, PRs #31-33 waiting on checks
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: autosave for big hand-made files, map colour and motion fixes, PRs #31-33 waiting on checks
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked to keep big hand-made sources saved. PR #32 (auto-save fix) and PR #33 (17 big hand-made files kept) each have two clean reviews. Neither is merged; both wait on checks.
+- Map regression hunt: 1,382 decisions harvested, 27 regression laws added. Cause: same-yellow countries were picked by name distance, and names on yellow were white at 1.46:1 contrast.
+- Map engine fix on a 1080p test: frozen seconds went from 19.5 to 0, and sound now lands 1 frame after its picture instead of 3. The app's Rust drawer is not fixed yet.
+- Colouring fix (juju-maps/timemap_colour.py) is committed and measured. Still open: only about 4 of 10 colours used, names 22-26 px against a 28 px minimum, stair-step terrain, no legend on the debt film.
+- Math film: the opening freeze is gone and frozen stretches fell from 27 to 16 on take 2. Still-stretch fix is ruled (one new thing to see every 3 s, checked before render) but not built.
+- Blocker: the Mac has 2-5 GB free and Juju needs about 10 GB to build and render. About 3 GB of old Juju frame dumps were cleared; nothing outside Juju was touched.
+- Files changed: juju-maps/timemap_colour.py; runs/wire/save-off-trunk/big-sources-evidence.tsv; runs/pr/33-review-proof.json
+- Status: in-progress — PRs #31, #32, #33 have two clean reviews each and wait on checks; map colour and Rust drawer fixes still open; disk space is blocking builds.
+
+---
+
+## 2026-11-29 08:28 EAT — MUNGURA — Juju: the Mac disk is the blocker; map colouring fixed (partly); pins countersigned
+Harness: Claude Code (Opus 5.5)
+
+- Changed: map colour fix in juju-maps 043b00b: an adjacency colouring with a near-water gap; laws M509, M920 and M344 (selftest 30 PASS). On a 1080p stretch Russia, China, US and Canada are now distinct. A fresh verifier says NOT VERIFIED overall: only about 4 colours are used, relief stair-steps remain, names are 22 to 26 px, there is no contrast law, and a value film has no legend. Rust drawer fix not started (disk). fix/main-compiles: builder-only rules, opon-sight R1 to R6, and pins (744 of 744) countersigned by a fresh reviewer; juju-cli arc fixtures moved. PRs 31, 32 and 33: CLEAN x2 each, waiting on green checks. Cleared about 3 GB of old frame dumps, caches and finished speed renders.
+- Why/verdict: the whole Mac has 2 to 5 GB free: AUH is 253 GB (Loop 92, AMBESSA 47, Blacksite 42), and Juju builds, renders and the check runner each need several GB. Nothing outside Juju was touched.
+- Status/open: main-green-3 runs the conduct and cli tests; the push needs about 10 GB free.
+- Related: juju, runs/pr/NEXT.md
+
+---
+
+## 2026-11-29 08:19 EAT — TEHUTI — Map film engine: fixed frozen shots, chart draw and sound timing in juju-maps, proven on zz-debt-r5
+<!-- type: event -->
+**From:** TEHUTI
+
+Map film engine: fixed frozen shots, chart draw and sound timing in juju-maps, proven on zz-debt-r5
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 0bf07027)
+- Ambi's rule: fix the engine so every future film is fixed, not one film. Worked in juju-maps on the measured QA faults (frozen shots, missing chart, late camera sounds).
+- zz-debt-r5 re-drawn at 1080 with the new engine: unplanned frozen seconds went from 19.5 to 0 (odds.py check, 0 faults). The chart_forward trick now draws its chart at 27.5 s on zz-len11.
+- Camera sounds now land 1 frame after their picture (was +0.095 s). A held view pushes in at one speed, and a dead-hold law in odds.py refuses a time.json that turns the push off. odds selftest 10 of 10.
+- zz-len11 checked only on its 20-70 s window (0 freezes there), not the full film. Its bands are grey because series colours are missing from the theme, left for canon. Encoder flicker check was still open.
+- Commits are local on branch ramani in juju-maps, not pushed. Still open: full zz-len11 re-render, regress.py on the final build, and the encoder keyframe result.
+- Files changed: juju-maps/timemap/src/page.rs; juju-maps/timemap/src/fit.rs; juju-maps/timemap/src/scene.rs; juju-maps/sound/tmsound.py; juju-maps/qa/odds.py; juju-maps/qa/holds.py; juju-maps/timemap/bin/timemap; juju-maps/systems/build.py
+- Status: in-progress — zz-debt-r5 fixes proven at 1080 and committed locally; full zz-len11 re-render, final regress run and push still open
+
+---
+
+## 2026-11-29 08:17 EAT — TEHUTI — Juju map engine QA fix: correction and final proof
+Harness: Claude Code (claude-opus-5-5), map QA fix worker.
+
+- **Changed:** Correction to the 06:0x entry: its engine (a4908962) moved word places and failed 3 of 20 shots, because the push rewrote the stored keys. It was pulled from timemap/bin within the hour. Now bin/timemap = 36253517 (look_version 2): the push is a per-key factor read only by cam(); held views that close in slower than the push are pushed too. Commits 74bbee3 and the regress commit, juju-maps branch ramani, not pushed.
+- **Why/verdict:** zz-debt-r5 at 1080 from its own time.json: unplanned frozen 19.5 s -> 0; 20 of 20 shots ok with both engines; regress.py 55 -> 49 faults, only M040 (frozen stretches) moved; zz-len11 20-70 s: 0 freezes, the chart draws. Sound cues +0.033 s (from the mixer's own placement; not measured from the audio).
+- **Status/open:** stack chart series colours g:USA etc. are missing from the theme groups, so they fall back to grey (canon's call). velocity/timemap-fast has the same chart bug. The disk had 1.4 GB free at 07:49. Russia, China and Japan share one yellow in both engines (M066), which was there before this change.
+- **Related:** juju-maps/qa/fix-1129/debt-r5-result2.json, regress-compare.txt; runs/decision.tsv lane map-qa-fix.
 
 ---
 
