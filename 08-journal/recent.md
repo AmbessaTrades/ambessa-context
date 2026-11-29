@@ -1,6 +1,63 @@
 # Juju day log, newest first
 
-Rebuilt 20:24 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:26 EAT, Sun 29 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-29 22:21 EAT — TEHUTI — Juju 0.5.0 release: final cap $80 set; run moved to final-budget overseer
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 release: final cap $80 set; run moved to final-budget overseer
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
+
+---
+
+## 2026-11-29 22:20 EAT — TEHUTI — Juju 0.5.0 release run: raised join and overseer budgets to $7 per job, estimate ~$80 total
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 release run: raised join and overseer budgets to $7 per job, estimate ~$80 total
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8412ec98)
+- Release run at $45 of $50 spent. Join step hit its $4 cap with 79 passed and 13 failed click tests, and saved its work.
+- All 7 testers finished. They found 34 problems left, about 28 serious and 3 money problems. One Opus is fixing them, one fix and one test at a time.
+- Edited runs/api-lead/orchestrate.py so the join step and overseer get $7 per job instead of $4, effective from the next step. No run has confirmed this yet.
+- Estimated about $25-35 more to publish. Asked Ambi to run 'juju-lead cap 80; juju-lead ship' to raise the cap and resume. Ambi has not yet confirmed.
+- Files changed: runs/api-lead/orchestrate.py
+- Status: in-progress — release still running; budget change applied but unconfirmed, 34 fixes and the publish step remain
+
+---
+
+## 2026-11-29 22:18 EAT — TEHUTI — Juju 0.5.0 resweep: 7 of 34 faults fixed with journeys
+- **Changed:** juju-release (release/0.5.0) commits 111c833d 375a0f3c bd715e8c fc9d3c04 cd85ef34 + journey renumber. Vessel no-channel crash; open tab aria-current; Crossroads Make shows the most (worst_usd) with one figure in the confirm, no 600 MB line; Make my idea · $x; no Settings on Crossroads; leaf pencil = title Edit with Go · $x; Shelf phone sheet on screen and above the veil.
+- **Why-verdict:** each fault reproduced red with a scripted journey (55→90, 34, 6, 56, 57, 58), then green on web and tap (receipts runs/journey/j55/). Claude Code, Opus 5.5.
+- **Status-open:** Pact unreachable from Crossroads (sw.js and tap.rs have no /api/pacts); Cards/Outliers/Refresh/Plan the week not built; Look sheet slider; rooms still on art.js not art5; r2-3..r2-7 rest. Journey 49 deletes without ?confirm=DELETE so it cannot empty tap.
+- **Related:** runs/fleet/click/r2-*.json (main checkout); NODE_OPTIONS=--preserve-symlinks is needed since juju-maps/node_modules became a symlink.
+
+---
+
+## 2026-11-29 21:05 EAT — TEHUTI — Juju 0.5.0 integration owner (2): suite not green yet
+**Changed:** 917e5824 on release/0.5.0: j38 signs ambi back in by API; New Vessel tab scrolls its panel clear of the deck (j44). runs/fleet/targets.json written.
+**Why-verdict:** web 79 pass, tap 38 pass; j39,j41,j49-54 (390) and j41,j49 (1440) still fail in full order but pass alone: session lost mid-suite. Steps 3-4 (dry-run, sheet) not done: budget out.
+**Status-open:** find which journey before 41 drops the session (j38 fix not enough); then dry-run, built-sheet-2.
+**Related:** /tmp/claude-501/int2.sh, /tmp/claude-501/i-web.log, runs/journey/int2-web-1746
+
+---
+
+## 2026-11-29 20:43 EAT — TEHUTI — Fixed the juju-lead watch board so it shows the live step and opens the board on plain 'juju-lead'
+<!-- type: event -->
+**From:** TEHUTI
+
+Fixed the juju-lead watch board so it shows the live step and opens the board on plain 'juju-lead'
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8412ec98)
+- Ambi said the board looked stuck at '20:14' and asked what to press to watch. Added a RUNNING NOW line to watch.sh showing the current step and minutes in.
+- Changed juju-lead with no arguments to open the live board instead of printing the help list. Help text updated to match.
+- Verified: zsh -n passes on both scripts, and a timed 4-second run printed the board. Not verified against a full run.
+- Open: the full click-test suite was still running at 20:40 (26 min in). Spend shows $36.54 of $50, counting the running job's full $4 limit until it finishes. Testers, phone check, reviewers and publish are still pending.
+- Files changed: runs/api-lead/watch.sh; runs/api-lead/juju-lead
+- Status: in-progress — board fixes done and syntax-checked; the api-lead build and click-test run is still going.
 
 ---
 
