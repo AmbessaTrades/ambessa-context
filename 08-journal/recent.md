@@ -1,6 +1,14 @@
 # Juju day log, newest first
 
-Rebuilt 06:29 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 06:38 EAT — TEHUTI — Juju 0.5.1 phone fixer: P2-P5 fixed, P1 open
+- Changed: juju-release 555075dc (P5 ideas), 5a29ede6 (P3 back), 24a0012e (P2 pics), b25e8f5e (j99 + NEXT.md); juju-core-wt 17cf8276 (P4 chapters).
+- Why-verdict: red->green web journeys 97/98 and unit tests (tap::pics, plan chapter_tests). Claude Code, Opus 5.5.
+- Status-open: P1 Kingdoms still blocking (polities port or chain.rs+makes.json+journeys 1/2/4/21); tap runs of 97/98/99 red on harness (serve.rs lossy Curl, planted ideas not reaching tap). Kotlin not compiled.
+- Related: runs/api-lead/r051/fix-phone.json, juju-release runs/pr/NEXT.md
 
 ---
 
