@@ -1,5 +1,5 @@
 {
- "as_of": "16:35 EAT, Mon 30 Nov 2026",
+ "as_of": "18:38 EAT, Mon 30 Nov 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -448,12 +448,12 @@
   }
  ],
  "ledger": {
-  "calls": 14040,
-  "usd_total": 40.0205,
+  "calls": 14051,
+  "usd_total": 40.2638,
   "usd_by_service": {
    "deepseek": 11.6661,
    "openrouter": 13.0067,
-   "google": 9.9935,
+   "google": 10.2368,
    "inworld": 4.1996,
    "unsettled": 0.1365,
    "lead-test": 0.0,
@@ -473,9 +473,9 @@
    "last_ok": "29 Nov 19:35 EAT"
   },
   "google": {
-   "ok": 144,
-   "refused_or_failed": 16,
-   "last_ok": "29 Nov 15:37 EAT"
+   "ok": 148,
+   "refused_or_failed": 23,
+   "last_ok": "30 Nov 18:37 EAT"
   },
   "inworld": {
    "ok": 499,
@@ -571,6 +571,7 @@
  "decisions": 29,
  "apk_files": 1,
  "design_libraries": [
+  ".DS_Store",
   "brand",
   "camera_motion.json",
   "fonts",
@@ -619,7 +620,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 604"
+   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 624"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -664,7 +665,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 604, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 624, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -679,7 +680,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "40.0205 spent and 0.0000 held of 10.00 US over 14040 rows (cap file 60.0, Ambi's ceiling 10.0)"
+   "detail": "40.2638 spent and 0.1050 held of 10.00 US over 14051 rows (cap file 60.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -731,8 +732,8 @@
  "live_agents": 0,
  "load": [
   3,
-  4,
-  5
+  9,
+  8
  ],
  "sheet_written": false
 }
