@@ -1,6 +1,14 @@
 # Juju day log, newest first
 
-Rebuilt 12:33 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 14:34 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 13:21 EAT — TEHUTI — Juju 0.5.1 overseer 3: P1 Kingdoms MAKE withdrawn at the engine, round 4 granted
+**Changed:** juju-core 9c58f493 (make() guard = wealth only, test red→green); juju-release 857e03a2 makes.json [wealth]; orchestrate051.py granted() extra round 4 (dry run green).
+**Why-verdict:** finish halted after 3 rounds because review 3.1 blocked on P1: the app sold a Kingdoms film the engine cannot finish (polities step unported). Hidden until ported; reversible by one guard edit.
+**Status-open:** round 4 repair moves kingdoms journeys to wealth, then integrate/recheck/reviews; GEOTORYX makes no films in 0.5.1.
+**Related:** runs/api-lead/r051/overseer-3.json (claude-code, Opus 5.5)
 
 ---
 
