@@ -1,6 +1,66 @@
 # Juju day log, newest first
 
-Rebuilt 08:31 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:33 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 10:32 EAT — TEHUTI — Juju api-lead run: raised cap to $125, paused run to rewire full-suite plan; blocked by weekly limit
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju api-lead run: raised cap to $125, paused run to rewire full-suite plan; blocked by weekly limit
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8412ec98)
+- Ambi asked for the full suite to be wired and tested: every button, thumbnail, voiceover and orchestrator flow in the mermaid charts, with nothing left unchecked.
+- Raised the api-lead run cap from its old value to $125 and stopped the running orchestrator and worker processes so the plan could be rebuilt.
+- Recheck 1 (r051) finished with a receipt: the candidate is not clear to ship because the Shelf film card will not open on the phone, so the Upload kit cannot be reached.
+- Wrote orchestrate052.py as the new run script and began checking the thinking-mode names and voice/thumbnail engines. Ambi says the high-Juju mode has a different name, which is not yet found.
+- Stopped at the weekly usage limit (resets Dec 5, 3pm Nairobi time). Full-suite wiring, the mode-name fix, and the re-run are not done.
+- Files changed: runs/api-lead/orchestrate052.py; runs/api-lead/cap.txt; runs/api-lead/status.log
+- Status: blocked — weekly Claude usage limit hit; full-suite wiring and re-run not finished, resumes after Dec 5 3pm (Nairobi)
+
+---
+
+## 2026-11-30 10:15 EAT — TEHUTI — Juju 0.5.1: Inworld and WaveSpeed never run in the app; reserve fix in the release runner
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.1: Inworld and WaveSpeed never run in the app; reserve fix in the release runner
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked why wave speed and in-world dollars never moved, and to add tests for them without going over $100.
+- Found that the web and phone apps never call Inworld voice or WaveSpeed thumbnail painting. Films use only a music bed and a frame thumbnail, so more app tests cannot move those numbers.
+- The Mac film engine used Inworld about 500 times and WaveSpeed 8 times on 29 Nov. The paid phone tests spent $0 of film money: one reused a film, and High Juju failed before voice.
+- Lowered the final-step money reserve in runs/api-lead/orchestrate051.py (backup .bak-1012) so the two final reviews are not skipped with about $12 left. The $100 cap is kept.
+- At 10:14 the release run was still going: web click-test done 09:57, phone click-test 10:11. Open: the final reviews, and the board still shows the 09:44 line.
+- Files changed: runs/api-lead/orchestrate051.py; runs/api-lead/orchestrate051.py.bak-1012; runs/api-lead/relay-1012.sh
+- Status: in-progress — reserve fix applied and release run still working; final reviews and board update not yet confirmed
+
+---
+
+## 2026-11-30 10:14 EAT — TEHUTI — Juju 0.5.1: Inworld and WaveSpeed are not in the app's film chain; review hold fixed
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code, Opus 5.5
+
+- Changed: runs/api-lead/orchestrate051.py REVIEW budget 3.0->2.5 and HOLD_PUBLISH 9.2->6.2 (backup .bak-1012); supervisor051 stopped, relay-1012.sh restarts it when the orchestrator exits (resumes at finish if the old hold skipped the reviews).
+- Why/verdict: Measured: the 0.5.1 paid phone tests spent $0 of Door money (paid-*.json). The phone/web chain (juju-core chain.rs + mix.rs) makes wordless map films: a music bed, no voice; the thumbnail is a film frame. Nothing outside a test calls Door /v1/voice. The Door has no WaveSpeed route (it only reads the balance). So Inworld/WaveSpeed cannot move from app tests. Only the Mac juju-maps engine uses them (ledger: 500 inworld rows, 8 wavespeed, 29 Nov). The old hold would have skipped both final reviews with about $12 left.
+- Status/open: wiring voice and painted thumbnails into the app = new build (0.5.2), does not fit in the $100 cap; Ambi decides.
+- Related: runs/api-lead/relay-1012.log, crates/juju-core/src/mix.rs (juju-core-wt), apps/door/src/space.js
+
+---
+
+## 2026-11-30 09:42 EAT — TEHUTI — Juju 0.5.1 overseer 1: four tap faults fixed, integrate resumes
+**Changed:** juju-release 75cada23 (tap.rs: ideas read from the Door list, j97/j98), 95b12247 (examples/serve.rs: Mac tap program kept JPEG bytes as lossy text, j99), d84300ba (guide.js: re-ring after a room redraws, j130).
+**Why-verdict:** integrate:1 halted on 8 tap fails (j97 j98 j99 j130 x2). Full suites at the fixes (runs/journey/ov051-1-tapfull, -webfull, -j21-*): 0 real fails; blocks j10 (own shim run) and j45@1440 by design. Measured.
+**Status-open:** integrate round 1 reruns at d84300ba (rebuild tap + APK, lock). Nothing published.
+**Related:** runs/api-lead/r051/overseer-1.json (Opus 5.5, Claude Code)
+
+---
+
+## 2026-11-30 09:08 EAT — TEHUTI — Juju 0.5.1 integration round 1: web green, tap 8 fails, not shipped
+**Changed:** 32c7023a VERSION/NOTES 0.5.1; a8c82576 Altar tag + guide card placement + notes.js; 164d210f journeys 4/99/128.
+**Why-verdict:** web 147/0/3 lock OK; tap 139/8/3 lock MISSING (j97 j98 j99 j130). Door 61/0.
+**Status-open:** round 2 from runs/journey/v051-1-tap/receipt.json; lead countersign on j99 web half and j4.
+**Related:** runs/api-lead/r051/integ-1.json (Claude Code, Opus 5.5)
 
 ---
 
