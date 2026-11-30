@@ -1,6 +1,38 @@
 # Juju day log, newest first
 
-Rebuilt 14:34 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:35 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 15:05 EAT — TEHUTI — Juju 0.5.1 overseer 4: integrate 4 unblocked
+**Changed:** juju-release a5913863, journey 4 keeps the Absorb channel apart so journey 7 no longer deletes it; orchestrate051.py integrate prompt reads the newest overseer receipt.
+**Why-verdict:** 21 web fails came from the journey harness, not the app; web now 153 pass, 2 load timeouts green on rerun (runs/journey/ov4-full-web, ov4-j126-133-web). Claude Code, Opus 5.5.
+**Status-open:** integrate 4 reruns (web rebuild, tap suite), then recheck 4 and reviews.
+**Related:** runs/api-lead/r051/overseer-4.json
+
+---
+
+## 2026-11-30 14:40 EAT — TEHUTI — Juju 0.5.1 run needs Ambi
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Juju code-mode supervisor (runs/api-lead/supervisor051.py), Agent SDK, Haiku 5.5 high + Opus 5.5 medium
+
+- Changed: The "integrate" step stopped (integration round 4 is not green on this head (or wrote no receipt)) and there is not enough money left to repair it.
+- Why/verdict: the 0.5.1 release runs by itself on the API credit; the board is runs/api-lead/watch.sh
+- Status/open: spent $104.37 of $15
+- Related: runs/api-lead/r051, runs/api-lead/needs-ambi.md
+
+---
+
+## 2026-11-30 14:35 EAT — TEHUTI — Juju 0.5.1 run needs Ambi
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Juju code-mode supervisor (runs/api-lead/supervisor051.py), Agent SDK, Haiku 5.5 high + Opus 5.5 medium
+
+- Changed: The "integrate" step stopped (integration round 4 is not green on this head (or wrote no receipt)) and there is not enough money left to repair it.
+- Why/verdict: the 0.5.1 release runs by itself on the API credit; the board is runs/api-lead/watch.sh
+- Status/open: spent $104.37 of $15
+- Related: runs/api-lead/r051, runs/api-lead/needs-ambi.md
 
 ---
 
