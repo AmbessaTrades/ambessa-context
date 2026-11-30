@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 00:41 EAT, Tue 01 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 687 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 02:42 EAT, Tue 01 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 688 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 11-30 22:15 | godmode-harness | Upgrade 357-Matrix v2.0, byte-identical Seat Cards, 4 canonical MMDs, 8 Mastery Skills, 26x C++ Quill batch, Prism dual-pole & pw godmode zero-shot compiler; Upgraded systems/cinema_identities_357.json, flow/cards/* -> seat_cards_ | 12 powers, gold-on-black LOT palette, 3.5 fps Ani photo_study, stale MMDs & manual prompt wiring | 15/15 powers 8/9, 18/18 non-gold identities v2.0, 91.7 fps batched photo_study (26x), 1.18ms zero-shot pw godmode route + 75% chunk-diff + pw godmode audit ok=true | kept |
 | 11-30 21:41 | packaging | Replacing flat gradient-masked LOT thumbnails with a universal 10-archetype outlier-bent visual-mechanism engine derived from 36 real 100-channel viral winners lifts LOT and cross-niche mobile feed CTR to 10M-titan parity; Built p | LOT R3 blind critic 4/6 CLICK:YES (LOT5 5.0/10, LOT1 6.8/10) | Outlier v3/v4 blind critic peak 9.4/10 (A5), 9.2/10 (B1), 9.0/10 (B4,B5), 8.8/10 (A3), 8.7/10 (A1) + v4 polish on A6/A2/A4; flagship 6 promoted; selftest PASS | kept |
 | 11-30 21:41 | powers-prism | Refuse PolyForm NC anything2explainer and build 100% clean-room Juju Prism for non-drawing Show-Don't-Tell structural stages; Added powers/prism/* and wired prism_stage into powers/synth.py & pw prism | 14 powers (PolyForm NC repo blocked for commercial use) | 15 powers (Juju Prism 100% clean-room licence=own, 8/9 parts, 94.2 fps @ 360p, 19.6 fps @ 1080p, 6/6 laws PASS) | kept |
 | 11-30 21:41 | powers-quill | Fork alexgreensh/anidoodle Apache-2.0 as Juju Quill for zero-shot artist-order drawing & 2D Structure Tensor museum photo carving; Added powers/quill/* and wired quill_draw into powers/synth.py & pw quill | 13 powers (no live artist-order drawing or structure-tensor scratchboard) | 14 powers (Juju Quill 8/9 parts, 74.1 fps @ 360p, 17.0 fps @ 1080p, 6/6 laws PASS) | kept |
@@ -160,4 +161,3 @@ As of 00:41 EAT, Tue 01 Dec 2026. One row for each change a worker measured (one
 | 11-26 09:02 | high-juju | gate reads the CLI's own weekly figure; claude.rs + mode.rs + chip; check script | no mode | check 10.2 s NOT AVAILABLE (15% left, no API door) | kept |
 | 11-26 08:22 | niches | evidence audit by eye + app shape; 8 misfit evidence demoted, 5000-view floor, plain briefs, flat niches[] + channels{} for chan.rs | 144 evidenced, 5/5 | 138 evidenced, 5/5 and 5/5 | kept |
 | 11-26 08:14 | niches | one page lets a blind reader place channels; vessels/niches.json + niches.md + scripts/niches-check.py | no niche map | 339 sub-niches, blind Haiku 5/5 | kept |
-| 11-26 08:12 | apk | thin client needs server origin; phase1 plan written, no build | no plan | runs/apk/PLAN.md | kept |
