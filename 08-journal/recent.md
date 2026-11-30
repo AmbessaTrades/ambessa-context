@@ -1,6 +1,52 @@
 # Juju day log, newest first
 
-Rebuilt 02:28 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 04:29 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 04:06 EAT — TEHUTI — Juju 0.5.0 published to web and phone; intense phone test started on released build
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 published to web and phone; intense phone test started on released build
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for the Juju 0.5.0 release to go out. Both reviews were already clean; the agent reran the web and phone click suites on the final build: 107 passed, 0 failed each, at $0 cost.
+- Publishing finished: web at ambessatrades.github.io/juju-web (shows 0.5.0). Phone APK downloaded and its SHA-256 matches the site. Spend was $60.46 of the $80 budget.
+- Ambi asked for an intense phone test with a test PIN. The agent installed the released APK, signed in with the PIN he gave, and started a five-tester run across the main screens plus a stress round.
+- Not yet proven: no test has made a film end to end. The 0.5.1 list holds the smaller look and wording fixes. First issue spotted: a missing-image placeholder on the Altar; testers are confirming it.
+- Open: the verified problem list is due in about 60-90 minutes. Testers only check price screens and back out without paying, and never delete, publish or create channels.
+- Status: in-progress — release is live; the intense phone test is running and its verified issue list is still pending
+
+---
+
+## 2026-11-30 03:21 EAT — TEHUTI — Juju 0.5.0 PUBLISHED (web + APK), $60.46 of $80
+**Changed:** phone check stopped at the real Gate PIN (live Door, by design; 0 crashes, v5 look); reviews CLEAN; lead reran suites at d3cd8dbb ($0): web 107/0, tap 107/0, lock open; publish job released.
+**Why-verdict:** live version.json = 0.5.0 commit d3cd8dbb engine d019fe24; downloaded APK sha256 74b426d8...787c matches.
+**Status-open:** 0.5.1 list in runs/pr/NEXT.md; no real 240p film made in the suites (review:1); phone smoke needs a test PIN path.
+**Related:** WEB https://ambessatrades.github.io/juju-web/ APK https://github.com/AmbessaTrades/juju-web/releases/download/v0.5.0/juju-0.5.0.apk
+
+---
+
+## 2026-11-30 03:20 EAT — TEHUTI — Juju 0.5.0 shipped to web and phone
+- Changed: pushed release/0.5.0 (d3cd8dbb) and core/juju-core (d019fe24); ran scripts/release.sh for real (lock open, web r2-web + tap r2-tap receipts).
+- Why-verdict: Measured live: version.json 0.5.0 commit d3cd8dbb; live r2/kit2.css sha256 = branch; APK download sha256 74b426d84ee166fd4bda22b641f0ecb4140e6221f7b3bdef939de3ac474e787c = version.json.
+- Status-open: lock line reads 25 journeys while the receipt lists 110 with 55 run; not checked further.
+- Related: https://ambessatrades.github.io/juju-web/ , juju-web release v0.5.0, log /tmp/juju-release-050.log
+
+---
+
+## 2026-11-30 02:56 EAT — TEHUTI — Juju 0.5.0: checked the unattended run, found the phone-gate issue, started rebuild and both click suites
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0: checked the unattended run, found the phone-gate issue, started rebuild and both click suites
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked what the run was doing and to proceed. The run status and spend were checked, and the orchestrator was confirmed running.
+- The phone app opens on the v5 Gate with no crash. The tester tapped a number before picking a person, and the phone suite's way past the Gate was being traced.
+- Commits after the last checked build only touch review notes. The release lock checks the built app, not the commit, so the lock was confirmed open before publish.
+- The click tests are tied to the exact commit, so the build was redone. A dry build and both suites (web and tap) were started in the background, about 25 minutes, $0.
+- Still open: the suite results are not in yet. The phone test program was unchanged and is reused. The agent said it will report when the run finishes.
+- Status: in-progress — rebuild and both click suites running in background; results pending
 
 ---
 
