@@ -1,12 +1,12 @@
 # The Juju skills
 
-As of 20:38 EAT, Mon 30 Nov 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 22:41 EAT, Mon 30 Nov 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
 | `ancestral-breath` | Deep outline thinking, lean acts, air after a heavy line. |
 | `asase-velocity` | Tap, machine-time and parallel budgets for Juju steps. |
-| `ask-juju` | Router: one Juju question in, the right Juju skill out. |
+| `ask-juju` | Router: one Juju question in, the right Juju skill or control-juju mastery guide out. |
 | `autonomous-portal-provisioner` | Prepare the accounts, databases and stores Ambi will click. |
 | `c7-painterly-and-quote-rig` | Painterly reveals and word-synced quote cards on screen. |
 | `c8-c9-atlas-and-nodetree-rig` | Four-colour atlases and panning family trees from data. |
