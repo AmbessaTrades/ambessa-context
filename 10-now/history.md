@@ -4,6 +4,102 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 08:31 EAT, Mon 30 Nov 2026
+
+## Changed since the last sheet
+Covers 06:29 to 08:31 EAT, Mon 30 Nov 2026.
+- The 0.5.1 phone fixer committed fixes P2 (pictures), P3 (back button), P4 (chapters) and P5 (ideas) (06:38 log). It reports red-then-green web journeys 97 and 98 and unit tests pass. P1, Kingdoms, is still open.
+- The how-to guide (tips per room, "Help" switch, What's new) is built and committed (worker, 08:10). Journeys 130 to 134 pass 12 of 12 on web and 6 of 6 on the phone at 390 wide. Copy checks find 0 faults. Journey 130 fails in the full run: the tip card covers channel faces. Not fixed.
+- Altar home screen: journey 128 is green on web at 390 and 1440, and on phone at 390 (home-screen worker, no time given). The release web pages still need rebuilding.
+- Version 0.5.1 and its What's new lines are committed (08:16, worker).
+- The plan chart is rewritten from the receipts and parses (08:15, worker). It corrects two numbers: the Door cap is $16 (not $5), and the Mac meter cap reads 40 (not 60).
+- A 0.5.1 APK and the web pages were built (08:19, worker). The release lock stays closed until the suites pass on this build. At 08:29 the web suite was still running. The check does not confirm it.
+
+## What worked and what failed
+**Worked** (by who measured):
+- Gris-gris paid film test passed at 05:55 for $0.10 (lead, 05:56). It is not on the disk run list.
+- Server tests: 61 pass, 0 fail (lead, 05:13).
+- Guide journeys: 12 of 12 web, 6 of 6 phone (worker, 08:10). A planted fault was caught.
+- Web suite at 08:10 (worker): 136 pass, 11 fail, 3 blocked.
+
+**Failed:**
+- Kingdoms films stop at the polities step (worker, 06:00). Fixer: P1 still open (06:38).
+- Journey 130: tip card over channel faces (worker, 08:10).
+- Journeys 21 and 22: a build folder is missing in this checkout. Journey 22 may also fail now on the new home line "1 ready" (worker, 08:29).
+- Journeys 4 and 128: reason not read. Journey 99: failed in an earlier run too.
+- Tap journeys 97, 98 and 99 red on the harness. The fixer says the test server drops a call and the planted ideas never reach the phone run (06:38).
+- Kotlin side not compiled (fixer, 06:38).
+- Journey 1 fails in red and green runs (worker, 06:23). This is a test problem, not an app fault.
+
+**Not tested:** no 0.5.1 build has passed its suites. No film has been finished and played on a phone. The learn-from-film path has not run. No real 240p film has been made.
+
+## App engine and films
+- Finish check: 1 of 23 clauses true. Not done.
+- Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. The newest is from 25 Nov. Nothing new has been listed since.
+- Main does not compile in full. Engine tests: 178 of 195 pass, 17 fail from the 25 Nov merge (last sheet; not re-run). Newest save on main: 8d83f900, 29 Nov 03:24.
+- Plan chart: five charts exist; none deleted. The Powers board and the chart's POW names differ. Not reconciled (worker).
+- Counts on disk: 15 crates, 38,423 lines of Rust, 60 skills, 22 rooms drawn, 29 decisions.
+
+## Web app and rooms
+- Web 0.5.0 is live. A 0.5.1 web build exists on the machine but is not published.
+- Fixed in code, not shipped: money pill refresh, broken Rival and face pictures, back button routing (P2, P3). No suite result yet.
+- Two money figures disagree: the Mojo Bag shows $22.60 while the pill shows $1.81 (later $12.81). The $22.60 is the AI services' own accounts, not Juju's money (worker). Fix committed; no suite result.
+- Thinking sheet shows both "Lean on" options ticked. No fix reported.
+- No offline sign. No fix reported.
+- Crossroads: Make shows $0.15 against a $0.03 button; Your-own Make has no price (lead, 21:17 on 29 Nov). No fix reported.
+- The Pact cannot be reached from either Make path (22:18 on 29 Nov). No fix reported.
+- Journeys 39, 41 and 49 to 54 fail in full order and pass alone (21:05 on 29 Nov). No fix reported.
+- Home screen: code mode matched it to the approved sheets. No ruling from Ambi appears in the messages.
+
+## Mac app and APK
+- APK 0.5.0 is published (03:21). Its checksum matched the site.
+- APK 0.5.1 is built but not shipped (08:19).
+- The free phone round ran on an emulator signed in to the live account. No phone test has run on 0.5.1.
+- Mac app: last named build 0.4.4. Not checked on a fresh install.
+- Not tested: a real phone model; sound on iPhone or Safari.
+
+## Agents running now
+- At 08:31 no agent transcript had been written in the last 10 minutes. Mac load is [5, 5, 5]. The live agent page did not answer, so running agents are unknown.
+- 0.5.1 code-mode run: last full log 06:00. Phone fixer: last log 06:38. Worker: last message 08:29.
+- Lead: last message 05:58 (charts). It handed over at 05:40.
+- MUNGURA: last message 19:01 on 29 Nov.
+
+## Money spent on services
+- Test ledger: 14,040 paid calls, $40.02 in all. DeepSeek $11.67, OpenRouter $13.01, Google $9.99, Inworld $4.20, Anthropic $0.73, WaveSpeed $0.29, unsettled $0.14.
+- Last successful paid calls: 29 Nov 15:34 to 19:35 EAT for most services; WavesSpeed on 25 Nov.
+- Release run 0.5.0: $60.46 of $80 (03:21).
+- 0.5.1 code-mode run: $60.56 of $100 at 05:56. No later figure reported. Estimate of $30 to $34 more (TEHUTI).
+- Phone test account: $12.79 left (worker, 06:00). Door cap raised to $16 for testing (lead, 05:13).
+- Proposed Door change, $200 a month and $4 a film: needs countersign. Not deployed.
+- Console balance: $197.70 at 16:12 on 29 Nov. Not re-checked.
+
+## Broken, blocked or open
+- **Kingdoms blocks 0.5.1.** Films stop at the polities step. MAKE is still shown for Kingdoms. Either port the step or hide the button: neither is done.
+- Learn-from-film: no paste field on the phone build (worker, 07:10). The approved sheet shows one. Fix R1 is committed, not in a build.
+- Money pill and $22.60 mismatch: see Web app.
+- Charge on a failed Kingdoms film is unclear. The worker reads no charge (06:00). The research worker recorded a $0.00 drop, but called it unclear.
+- Cauldron: failed High Juju film shows "Needs you" with the reason. Not re-checked.
+- Lock line reads 25 journeys; the receipt lists 110 with 55 run. Not checked.
+- Pull requests: 5 open, 19 merged, 9 closed. PRs 29 to 33 are open. Their checks show failure, cancelled or skipped. PR 30 is red.
+- Skills drifted from their fingerprints (PR-checking skill, Ghost Onions). Update waits for a second reviewer's sign-off.
+- The release is not merged into main. The merge request waits for two reviews.
+- A credential pasted in chat on 29 Nov 16:06 has no report of deletion or rotation.
+- Plan chart note in the front-door file was not saved (another save in progress). The hourly auto-save should pick it up; not verified.
+- Not proven: a real phone beyond the test device; a film finished on 0.5.0 or 0.5.1; a fresh Mac install.
+
+## Waiting on Ambi
+1. Name which money figure is real: the $22.60 Mojo Bag headline or the pill. The research worker calls this blocking.
+2. Rule on the Crossroads money faults and the Pact gap for 0.5.1.
+3. Kingdoms: port the polities step, or hide MAKE for Kingdoms.
+4. Delete the pasted credential and rotate it.
+5. Countersign the $200 a month Door cap change.
+6. Rule on money leak inv-money-11.
+7. Name the first proof channel. Decide whether to keep the test PIN path.
+8. Judge the rebuilt Altar, the guide tips, and the rewritten titles.
+9. Home screen: confirm the approved-sheet plan the code run is following.
+10. Spiral channels: "Spiral5D" and "spiral 5d" left as they are. Rename or keep.
+11. Pick the X bio.
+
 # Sheet of 06:29 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -99,6 +195,7 @@ Covers 04:29 to 06:29 EAT, Mon 30 Nov 2026.
 7. Name the first proof channel. Decide whether to keep the test PIN in use.
 8. Judge the rebuilt screens and rewritten titles.
 9. Pick the X bio.
+
 
 # Sheet of 04:29 EAT, Mon 30 Nov 2026
 
@@ -196,6 +293,7 @@ Covers 02:28 to 04:29 EAT, Mon 30 Nov 2026.
 6. Delete the pasted credential and rotate it.
 7. Name the first proof channel. Decide whether to keep the phone test PIN in use.
 8. Pick the X bio.
+
 
 
 # Sheet of 02:28 EAT, Mon 30 Nov 2026
@@ -299,6 +397,7 @@ Covers 00:27 to 02:28 EAT, Mon 30 Nov 2026.
 
 
 
+
 # Sheet of 00:27 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -395,6 +494,7 @@ Covers 22:26 to 00:27 EAT, Mon 30 Nov 2026.
 7. Delete the pasted credential and rotate it. Ambi's key was saved to the Mac keychain at 19:09; value not logged.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Pick the X bio.
+
 
 
 
@@ -517,6 +617,7 @@ Covers 20:24 EAT to 22:26 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 20:24 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -618,6 +719,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Delete the pasted credential and rotate it.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Pick the X bio.
+
 
 
 
@@ -739,6 +841,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 16:22 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -834,6 +937,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Ship 0.5.0 now, or hold for the rebuilt screens (lead's run is the rebuild).
 10. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 
 
@@ -939,6 +1043,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Judge the three rewritten titles; the lead says one still reads awkward.
 9. Subtitles: word by word, or keep R0. No ruling yet.
 10. Listen to the sound set. Not done.
+
 
 
 
@@ -1055,6 +1160,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 10:18 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -1158,6 +1264,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Confirm three doors and the Door's per-person split.
 8. Five Lato font findings: waived to you as font owner.
 9. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 
 
@@ -1299,6 +1406,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 06:12 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -1410,6 +1518,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 9. Three doors (Altar, Cauldron, Shelf): not decided.
 10. Five Lato font findings: waived to him as font owner.
 11. Judge the lead's three rewritten titles. The lead says one still reads awkward.
+
 
 
 
@@ -1546,6 +1655,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 02:01 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -1635,6 +1745,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. Rule on the spend cap: $35 or 10 US.
 6. Rule on Neon as the planner without a side-by-side test.
 7. Remove the extra Spiral channel: tap its bin, type DELETE, tap Delete.
+
 
 
 
@@ -1758,6 +1869,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 20:47 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -1850,6 +1962,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Lead asks: may Neon become the planner without the side-by-side test?
 8. Play the wax-seal file approve_seal_sketch.ogg and say yes or no.
 9. Plug in a real phone so the Android build can be pressed.
+
 
 
 
@@ -1979,6 +2092,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 16:44 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -2065,6 +2179,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Rule on the cap: $35, or the audit's 10 US.
 7. Rule on "forget Neon if expensive" against the learn route.
 8. Plug in a real phone. No real-device test is on record.
+
 
 
 
@@ -2173,6 +2288,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Say whether to build colours and films for the five High Juju looks now.
 8. Plug in a real Galaxy. Phone tests have run on an emulator only.
 9. Rule on night on two grounds: parked, no ruling.
+
 
 
 
@@ -2313,6 +2429,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 18:05 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -2409,6 +2526,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Approve or change the outlier and flop cut-offs.
 8. Night on two grounds: parked, no ruling yet.
 9. The no-tell-frames subtitle call. 18 canon faults wait on it.
+
 
 
 
@@ -2567,6 +2685,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 09:00 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -2675,6 +2794,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 11. Channel pick for the three map channels (Tehuti, 07:48).
 12. Whether the roots code goes into git without its data.
 13. Critique the Africa films, the US states film and the Night takes.
+
 
 
 
@@ -2810,6 +2930,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 02:43 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -2916,6 +3037,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Plug in the Galaxy.
 9. Tehuti's five questions (odds in counts, hatched own record, outside dating, banners, Night keeps the globe) are unanswered (Tehuti, 01:41).
 10. Critique the new time-map films (Asia, South America, North America, Europe, World) and the Night round-two films.
+
 
 
 
@@ -3074,6 +3196,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 22:39 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -3171,6 +3294,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Decide whether to lift the cap above 30 US. About $2.87 is left.
 7. Fix GitHub billing so seven pull requests can merge.
 8. Plug in the Galaxy.
+
 
 
 
@@ -3334,6 +3458,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 18:36 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -3438,6 +3563,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Decide whether films that go out use Neon for the script (lead, 17:27); the lead has since set Neon on for the final script only.
 7. Plug in the Galaxy.
 8. Decide the 0.2 questions: raise the cap from the app, length per channel, and where niches go.
+
 
 
 
@@ -3583,6 +3709,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 14:31 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -3675,6 +3802,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. Juju Maps: judge the kivu take and the dam film, pick the look, judge the pictures and voice of the Ottoman take. No verdict yet on terra.
 6. Answer whether a film always finishes (Mungura, 10:50; Tehuti, 10:51). No answer recorded.
 7. Plug in the Galaxy for the phone job.
+
 
 
 
@@ -3831,6 +3959,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 10:27 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -3915,6 +4044,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. **Sound:** rule on the 1.28 s hush, and say whether the three sound fixes wait for the watcher fix.
 6. **Plug in the Galaxy** for the phone job.
 7. **Personal check-in:** a worker asked Ambi a personal question at 09:28 and 09:31. No reply is recorded.
+
 
 
 
@@ -4042,6 +4172,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 - **Ear table:** holds one refused line; the script checker needs about five.
 - **Packaging:** his eye and ear decide. Bend facts still unopened.
 - **Phone:** plug in the Galaxy.
+
 
 
 
@@ -4208,6 +4339,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 08:16 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -4300,6 +4432,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 - **LINE-RULE items 7 to 20** (vault): awaiting countersign.
 - **Phone job:** plug in the Galaxy.
 - **Standing advice** (lead, 12:48 Tue): keep Inworld permissions read-only.
+
 
 
 
@@ -4472,6 +4605,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 13:45 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -4553,6 +4687,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 - ADR 0010 (20-minute plan) is a candidate. Acceptance not reported.
 - Replacement 90/70/50 wording is a candidate for Ambi (packaging worker, 13:46).
 - Standing advice (lead, 12:48): keep Inworld permissions on Read only.
+
 
 
 
@@ -4710,6 +4845,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 13:27 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -4771,6 +4907,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 ## Waiting on Ambi
 - No request to Ambi is stated in the messages or facts.
+
 
 
 
