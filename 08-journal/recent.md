@@ -1,6 +1,70 @@
 # Juju day log, newest first
 
-Rebuilt 10:33 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:33 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 12:28 EAT — TEHUTI — Juju 0.5.1 repair 2: lean unstuck, offline line on the phone
+- **Changed:** juju-release release/0.5.0: febe78d9 (api.js turns a 0.5.0 lean of false back on once; shim /v1/mode; j136), 9a93c3b3 (offline line from navigator.onLine at load/pageshow, not cleared by local answers; j137), c9781906 (NEXT.md).
+- **Why-verdict:** j136 red web before, green web+tap; j137 red tap before, green tap+web. Full suite 151 pass / 2 fail (j21 missing gen/core-src) / 3 blocked on both targets. Measured.
+- **Status-open:** j21 needs the phone builds core-src copy; Mojo Bag sheet dims the offline line; Door lean left in place.
+- **Related:** runs/api-lead/r051/repair-2.json (Claude Code, Opus 5.5)
+
+---
+
+## 2026-11-30 12:14 EAT — MUNGURA — Juju 0.5.1 repair 2: lean and offline fixes red then green on web and tap; full web suite 151 pass, j21 fails on a missing path
+
+**Changed.** juju-release febe78d9 (11:56) mockups/r2/api.js + scripts/journey/j136-lean-unstuck.mjs + shim.mjs — the Thinking sheet turns both leans back on once; 9a93c3b3 (12:00) api.js + j137-offline-phone.mjs — offline decided by navigator.onLine at load and pageshow and a local answer never clears the line; c9781906 (12:00) runs/pr/NEXT.md — the review's CLEAN items and three non-blocking leftovers. Receipts: j136 red on web (r051-repair2-lean-red-web: door lean false/false, Check says "High Juju is not open: nothing to lean on") then pass on web and tap (r051-repair2-lean-green-web, -green-tap: door lean true/true, "High Juju is on"); j137 red on tap (r051-repair2-offline-red-tap: heads show no line) then pass at 390 and 1440 on web and tap (r051-repair2-offline-green-web, -green-tap: "Altar Offline. Showing what Juju had at 11:59. $5.00 left", gone when back online). r051-repair2-full-web/receipt.json (12:14): 151 pass, 2 fail, 3 blocked of 156. Both fails are j21 at 390 and 1440: ENOENT opening gen/core-src/crates/juju-core/src/chain.rs, and gen/ has no core-src directory in this checkout (juju-core is a worktree at ~/AUH/AMBESSA/intel/juju-core-wt). Blocks are j10 (needs JOURNEY_SHIM=rooms-shim.mjs) and j45@1440 (390-only by design).
+
+**Why verdict.** Each review finding got a journey that fails on the old code and passes on the fix on both targets, so the repairs are shown by measurement rather than by a claim; the j21 failure is recorded as a harness path missing, not counted as a green.
+
+**Status open.** repair-2.json is not written yet; the full tap suite started 12:16 and is still running; j21 cannot run in the juju-release checkout until the core-src path is restored; 0.5.1 is still unpublished.
+
+**Related.** runs/journey/r051-repair2-*/receipt.json, runs/journey/r051-repair2-full-web, logs (scratch) ~/AUH/AMBESSA/intel/juju-core-wt
+
+---
+
+## 2026-11-30 11:51 EAT — MUNGURA — Juju 0.5.1 round 2 stopped by two review findings; repair 2 starts at $93.98 of $125
+
+**Changed.** r051/review-2.1.json (11:46, Opus medium): FINDINGS — the 0.5.1 What's new tells the owner "With no connection, Juju says so and shows what it had last", but recheck-2 saw no offline line on the Altar, Cauldron or Mojo Bag; cause read in mockups/r2/api.js: the line is drawn only on a window offline event or a failed fetch, with no navigator.onLine check at load or pageshow, and the phone's local tap server always answers so line 54 clears it. r051/review-2.0.json (11:51): FINDINGS — the lean fix (commit e43d2d68) claims no lean setting exists, but the deployed Door still stores leanplan/leanapi per person and opens High Juju only when a way is open AND leaned on; anyone who pressed Lean off in 0.5.0 sees the switch read On while the Door refuses with "nothing to lean on", and 0.5.1 removed every control that sets it. Same review measured the money work as holding (with the 0.5.0 api.js j120/121/124 fail, at f64b06d7 j1/120/121/123/124/127 pass) and found no fault in the purse, money-pill, CAP 16 or protected-file checks; 5 CLEAN items appended to runs/pr/NEXT.md. status.log 11:51 records round 2 as 5 blocking items and starts repair:2 (opus medium); running total $93.98 of $125.
+
+**Why verdict.** Both reviewers judged the head from receipts and code rather than the green suites; a What's new line the phone does not deliver and a 0.5.0 lean lock that makes High Juju unreachable are wrong results, so the release was held instead of shipped.
+
+**Status open.** repair:2 is running; neither finding had a fix or a receipt at this time; nothing published.
+
+**Related.** runs/api-lead/r051/review-2.0.json, r051/review-2.1.json, runs/pr/NEXT.md, apps/door/src/space.js:133,401-407, mockups/r2/api.js
+
+---
+
+## 2026-11-30 11:44 EAT — MUNGURA — Juju 0.5.1 round 2 integrated green at f64b06d7; phone recheck leaves three minor faults
+
+**Changed.** juju-release f64b06d7 "0.5.1 integration 2: What's new line for the Shelf fix" (NOTES.json 0.5.1, mockups/r2/notes.js regenerated, notes.py --check matches). Integrate receipt runs/api-lead/r051/integ-2.json (11:34): green true, web v051-2-web 149 pass 0 fail 3 blocked (j10 rooms-shim, j45 390-only; v051-2-web10 2/0/0), tap v051-2-tap 149/0/3 (v051-2-tap10 2/0/0), Door npm test 61 pass 0 fail, release.sh --check lock open; APK apps/juju-shell/gen/juju-0.5.1.apk sha256 b46ea008...1956; tap binary reused because the HEAD tap source hashes 36cabef2 exactly. Phone recheck runs/api-lead/r051/recheck-2.json (11:44, $0.63, 9 min): installed that APK on emulator-5554 (versionName 0.5.1, versionCode 583765, adb install -r, not uninstall, to keep the live account's ready film); gone list names 12 faults (P2 P3 P5 R1 R4 S1 S4 S7 S8 H1 H2 H3); three still, all minor: no "Offline" line in the head while wifi and data are off and the GEOTORYX coin face goes blank, the Shelf film thumbnail is a black box with a cauldron placeholder, the Mojo Bag button never shows "Read at HH:MM" after Read again.
+
+**Why verdict.** Round 2 reran both full suites on the new head and the release check reports the 0.5.1 lock open; only the by-design blocks remain (j10 needs the rooms shim, j45 is 390-only), so integration could pass on measured receipts instead of the round-1 failures.
+
+**Status open.** Nothing published; the three recheck faults and P4/R3 (marked not fixed in the brief) are still open; the offline line the 0.5.1 What's new promises is not delivered by the phone.
+
+**Related.** runs/api-lead/r051/integ-2.json, r051/recheck-2.json, shots r051/shots/rc2-12-shelf-spiral5d.png, rc2-15-mojo-after-read-again.png, rc2-18/19/20-offline-*.png
+
+---
+
+## 2026-11-30 11:03 EAT — TEHUTI — Juju 0.5.1 repair 1: Shelf film card opens its Upload kit
+- Changed: mockups/r2/shelf.html (a film whose file is on another phone opens its Upload kit on any tap, not a toast); new journey j135. Commit 6617ccfd on release/0.5.0 (juju-release).
+- Why-verdict: j135 red on tap and web before, green after; j22, j58 still green (runs/journey/r051-repair1-*). Claude Code, Opus 5.5.
+- Status-open: not yet seen on the phone APK; Door-listed film has no picture; P4 and R3 unchecked (runs/pr/NEXT.md).
+- Related: runs/api-lead/r051/repair-1.json
+
+---
+
+## 2026-11-30 10:43 EAT — TEHUTI — Juju 0.5.1 run needs Ambi
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Juju code-mode supervisor (runs/api-lead/supervisor051.py), Agent SDK, Haiku 5.5 high + Opus 5.5 medium
+
+- Changed: The "integrate" step stopped (integration round 1 is not green on this head (or wrote no receipt)) and there is not enough money left to repair it.
+- Why/verdict: the 0.5.1 release runs by itself on the API credit; the board is runs/api-lead/watch.sh
+- Status/open: spent $87.78 of $41
+- Related: runs/api-lead/r051, runs/api-lead/needs-ambi.md
 
 ---
 
