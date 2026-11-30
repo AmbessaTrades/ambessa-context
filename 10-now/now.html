@@ -1,109 +1,107 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 04:29 EAT, Mon 30 Nov 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 06:29 EAT, Mon 30 Nov 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>Covers 02:28 to 04:29 EAT, Mon 30 Nov 2026.</p>
+<p>Covers 04:29 to 06:29 EAT, Mon 30 Nov 2026.</p>
 <ul>
-<li>Release 0.5.0 is published. Web and APK are live, built from commit d3cd8dbb, engine d019fe24. Lead reports the live version.json shows 0.5.0 and the APK sha256 matches (74b426d8…787c). Worker and TEHUTI report this. Checked by TEHUTI (03:21).</li>
-<li>The 0.5.0 APK at 42ab3673 (sha 29ceaaab…) is superseded by the published build.</li>
-<li>Click suites rerun at d3cd8dbb, by TEHUTI (03:21): web 107 pass, 0 fail; tap 107 pass, 0 fail. Cost $0. Worker (03:17) reported the same on its build.</li>
-<li>Publish cost $60.46 of the $80 cap (TEHUTI, 03:21). Cap was set to $80 at 22:21 and 23:18 by TEHUTI, who says Ambi asked for it. The messages do not show Ambi's ask.</li>
-<li>Phone: the worker stopped at the Gate on the test phone at 00:38 (no PIN). At 04:06 TEHUTI reports Ambi gave PIN 1930 and an intense phone test started on the real account. Worker (04:06): five testers, plus a stress round. Ambi's PIN is a credential; this sheet does not record it.</li>
-<li>Phone test: account has $1.81 left (worker, 04:06). Testers only visit price screens and back out. First issue: a Altar picture (GEOTORYX) looks like a missing-image placeholder. Not yet confirmed.</li>
-<li>Journey 21 needs <code>JUJU_CORE</code> set (worker, 01:01). Its engine source folder is not in the checkout.</li>
-<li>Lock line says 25 journeys; the receipt lists 110, with 55 run. Not checked (TEHUTI, 03:20).</li>
-<li>Facts (04:29): 4 new agent transcripts in the last 10 minutes; Mac load [6, 5, 4]. Live agent page did not answer. Running agents are unknown.</li>
-<li>Lead's last message: 21:17 on 29 Nov. No lead message since.</li>
+<li>The free phone test on the 0.5.0 APK is done: 38 problems reported, 32 confirmed by a second tester, all minor (TEHUTI 05:26; lead 05:27).</li>
+<li>The live server now runs the 0.5.0 code. Its spend cap went from $5 to $16. Server tests: 61 pass, 0 fail (lead 05:13; TEHUTI 05:52).</li>
+<li>Correction: the "$1.81 left" figure in the last sheet is superseded. The lead reports the pill read $12.81 after a relaunch (05:27). The worker read $12.79 at 06:00 and 06:05.</li>
+<li>The Gris-gris paid film test passed at 05:55 for $0.10 (lead 05:56).</li>
+<li>The High Juju paid test failed. A Kingdoms idea (GEOTORYX) stopped at the polities step, which is not yet ported to juju-core. The worker reports no charge (06:00).</li>
+<li>The paid learn-from-film test did not run. The worker found no paste field on any reachable screen (06:06).</li>
+<li>Phone fixes committed by the worker, 06:14 to 06:23: title Cancel (087d0d58), learn link on the Your-own sheet and Rival card (9dbe8853), money headline line (d3305195), slider drag gate (e43d2d68), and one more (898e0833). The messages do not name the fault for 898e0833. The full suites were running at 06:23. No result yet.</li>
+<li>The 0.5.1 run in code mode started at 05:50. $60.56 of $100 was spent at 05:56 (TEHUTI). TEHUTI estimates $30 to $34 more. Nothing is shipped.</li>
+<li>No plan chart was deleted. Five charts exist; four are read by code. A line in the agent front-door file now says to open the main chart first. The lead reports this was not saved at 05:58. TEHUTI says the hourly auto-save should pick it up. Not verified.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked</b> (by who measured):</p>
 <ul>
-<li>Web suite at d3cd8dbb: 107 pass, 0 fail (TEHUTI, 03:21).</li>
-<li>Tap suite at d3cd8dbb: 107 pass, 0 fail (TEHUTI, 03:21).</li>
-<li>Live version.json and APK hash match the release (TEHUTI, 03:21). Measured.</li>
-<li>Journeys 59 to 63 red, then green (TEHUTI, 23:16).</li>
-<li>Worker, 02:54: the app opens on the phone with the v5 Gate and no crash.</li>
-<li>Journey 21 passes 2/2 web and 1/1 tap when <code>JUJU_CORE</code> is set (worker, 01:01).</li>
+<li>Free phone round on 0.5.0: testers went through every room. A second tester rechecked each problem (lead 05:25).</li>
+<li>Server tests: 61 pass, 0 fail (lead 05:13).</li>
+<li>Gris-gris film test: passed, $0.10 (lead 05:56).</li>
+<li>Web and tap suites at d3cd8dbb: 107 pass, 0 fail each (lead 03:17). Still the newest full result.</li>
+<li>Title, learn-link and slider journeys: the worker reports red, then green, at web and phone sizes.</li>
 </ul>
-<p><b>Failed or open:</b></p>
+<p><b>Failed:</b></p>
 <ul>
-<li>Phone check: no real film made end to end (not tested).</li>
-<li>Worker, 00:40: an idea with no picture of its own borrows an unlabelled Kanem/Borno map.</li>
-<li>Worker, 01:02: Publish Kit "Copied" marks are lost on reload. The phone answers 401 to a call made after the session ends, even for a write that went through.</li>
-<li>Lead, 21:17: Crossroads Make shows "never more than $0.15" against a $0.03 button. Your own's Make opens a confirm with no price. Lead's receipt; not reported fixed.</li>
-<li>Lead, 21:17: the Look sheet still has a length slider and a format row.</li>
-<li>Lead, 21:13: the Pact cannot be reached from either Make path (TEHUTI, 22:18: no pact route in sw.js or tap.rs).</li>
-<li>Rooms still load the old art file <code>art.js</code>, not <code>art5</code> (TEHUTI, 22:18; lead, 21:06).</li>
-<li>Appearance uses tiles where v5 shows rows (TEHUTI, 00:36).</li>
-<li>Journeys 39, 41, 49 to 54 fail in full order, pass alone (TEHUTI, 21:05). Journey 41 reported to pass after journey 34 (TEHUTI, 00:36).</li>
+<li>High Juju Kingdoms film stopped at the polities step (worker 06:00).</li>
+<li>Learn-from-film path not found (worker 06:06). Fix R1 is committed, not yet run.</li>
+<li>Money pill stale: it showed $1.81 for about an hour after the cap raise, until relaunch (lead 05:27). Worker's reading: the page asks for the figure only on load and on return. Fix S2 has no result yet.</li>
+<li>The $22.60 total in the Mojo Bag is the sum of the AI services' own accounts, not Juju's money (worker 06:09). Fix S1 is committed; no suite result.</li>
+<li>Slider: a vertical touch moved it from 60 to 94 at 390 wide (worker, red, 06:18).</li>
+<li>Journey 1 fails in both red and green runs. It only sets the PIN (worker 06:23). This is a test problem, not an app fault.</li>
 </ul>
+<p><b>Not tested:</b> no film has been made, finished and played on a phone. The learn path has not been run.</p>
 <h2>App engine and films</h2>
 <ul>
-<li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD (unchanged). No new <code>juju make</code> run since 25 Nov.</li>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
-<li>No real 240p film has been made or played on 0.5.0. The suites used a stand-in Door with made-up lessons (worker, 00:40).</li>
-<li>Main does not compile in full; engine tests 178 of 195 pass; 17 fail from the 25 Nov merge (not re-run).</li>
-<li>Main's newest save is 8d83f900 (29 Nov 03:24). Release branch head is d3cd8dbb.</li>
-<li>Size: 38,423 lines in 15 crates; 60 skills; 29 decisions.</li>
+<li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. No new run listed since 25 Nov.</li>
+<li>Kingdoms cannot finish. The worker reads the code as showing that only the wealth and series films can finish (06:09). The phone and web still offer MAKE for Kingdoms. Port the step or hide the button: neither is done.</li>
+<li>Main does not compile in full. Engine tests: 178 of 195 pass, 17 fail from the 25 Nov merge (last sheet; not re-run). Newest save on main: 8d83f900, 29 Nov 03:24.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>Web 0.5.0 is live at the public web address (TEHUTI, 03:21). Shows version 0.5.0 (measured).</li>
-<li>Passing in 0.5.0 (suites): Vessel crash fix; Crossroads Make price (worst case); Settings removed from Crossroads; leaf pencil edits the title; Shelf phone sheet on screen; Publish Kit; money left; Mojo jars; channel list privacy; sign-in.</li>
-<li>Open: Altar Settings opens New Vessel's reshape; "More ideas" changes the top leaf; Cards, Outliers, Refresh this branch and Plan the week are not built; a first-time Shelf with no channel bounces to the Altar; locked look cards are silent; four look cards have no still; Your own has no title or paste box.</li>
-<li>Conjuring with a run id gets 501. Conjuring and Spell Strip get 404 on a channel. The Pact is unreachable.</li>
-<li>Cauldron shows "Nothing cooking" while a failed film sits in the Door. Not reported fixed.</li>
-<li>Carved card art: 208 designs done; 6 of 40 cards have their emblem. No room uses it yet.</li>
+<li>Web 0.5.0 is live and shows 0.5.0 (TEHUTI 03:21).</li>
+<li>Open from the 0.5.0 round (lead 05:27; TEHUTI 05:26): the money pill stale; the mismatched $22.60 headline; broken Rival and face pictures; the Thinking sheet shows both Lean-on options ticked; the back button sometimes goes to the wrong room; no sign when offline.</li>
+<li>Thinking sheet switch works: High Juju on, then back to Gris-gris (worker 06:00).</li>
+<li>Crossroads: Make shows "$0.15" against a $0.03 button, and Your own's Make has no price (lead, 21:17 on 29 Nov). No fix reported.</li>
+<li>The Pact cannot be reached from either Make path (22:18 on 29 Nov). No fix reported.</li>
+<li>Journeys 39, 41 and 49 to 54 fail in full order and pass alone (21:05 on 29 Nov). No fix reported.</li>
+<li>Front screen: the lead first held it for Ambi as a design call (05:27). Then code mode was told to match it to the approved sheets (05:40). No ruling from Ambi appears in the messages.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
-<li>Mac: last named build 0.4.4. Not checked on a fresh install.</li>
-<li>APK 0.5.0: published, sha256 74b426d8…787c (TEHUTI, 03:21; downloaded and checked). Built from d3cd8dbb.</li>
-<li>Phone: opened on the v5 Gate, no crashes (worker, 02:54; 00:37). Phone test on the released app with Ambi's PIN started 04:06 (TEHUTI, worker). Result pending.</li>
-<li>No real phone model is named. Sound on iPhone and Safari not tested.</li>
+<li>APK 0.5.0 is published. Its checksum matched the site (TEHUTI 03:21). Built from d3cd8dbb.</li>
+<li>The 0.5.1 APK is not built. Code mode will build it after the checks.</li>
+<li>The free phone round ran on an emulator, signed in to the live account (TEHUTI 05:26).</li>
+<li>Mac app: last named build 0.4.4. Not checked on a fresh install.</li>
+<li>Not tested: a real phone model; sound on iPhone or Safari.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>The live agent page did not answer; running count unknown.</li>
-<li>Worker: last message 04:06. Phone test with five testers and a stress round, 60 to 90 minutes, running.</li>
-<li>TEHUTI: last log 04:06 (release published; phone test started).</li>
-<li>Lead: last message 21:17 on 29 Nov.</li>
+<li>At 06:29 no agent transcript was written in the last 10 minutes. Mac load [5, 5, 5]. The live agent page did not answer. Running agents are not confirmed.</li>
+<li>Code mode 0.5.1 run (started 05:50): last status 06:00. The High Juju test stopped; the learn test is pending. What it did after 06:00 is not shown.</li>
+<li>Phone fix worker: last message 06:23. Full suites running. No result.</li>
+<li>Lead: last message 05:58 (charts). It stopped its own run at 05:40 to hand over to code mode.</li>
+<li>TEHUTI: last log 06:00.</li>
 <li>MUNGURA: last message 19:01 on 29 Nov.</li>
-<li>Mac load at 04:29: [6, 5, 4]. Four agent transcripts written in the last 10 minutes.</li>
 </ul>
 <h2>Money spent on services</h2>
 <ul>
-<li>Test ledger (04:29): 14,040 paid calls, $40.02 in all. OpenRouter $13.01, DeepSeek $11.67, Google $9.99, Inworld $4.20, Anthropic $0.73, WaveSpeed $0.29, unsettled $0.14.</li>
-<li>Release run: $60.46 of $80 at publish (TEHUTI, 03:21).</li>
-<li>Phone test account: $1.81 left (worker, 04:06). Not measured here.</li>
-<li>Join and overseer budgets: $7 per job (TEHUTI, 22:20).</li>
-<li>Door cap change ($200 a month, $4 a film): proposed, needs countersign, not deployed.</li>
+<li>Test ledger: 14,040 paid calls, $40.02 in all. DeepSeek $11.67, OpenRouter $13.01, Google $9.99, Inworld $4.20, Anthropic $0.73, WaveSpeed $0.29, unsettled $0.14.</li>
+<li>Release run: $60.46 of $80 at publish (TEHUTI 03:21).</li>
+<li>Code mode 0.5.1: $60.56 of $100 spent at 05:56. The run stops before passing $100.</li>
+<li>Phone test account: $12.79 left (worker 06:00). Before the cap raise, the Door had $3.19 spent (lead 05:13).</li>
+<li>Proposed Door change, $200 a month and $4 a film: needs countersign. Not deployed (last sheet).</li>
 <li>Lead's Console balance: $197.70 at 16:12 on 29 Nov. Not re-checked.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>Phone test: Altar picture (GEOTORYX) may be a missing-image placeholder. Testers checking. Not confirmed.</li>
-<li>Lock line reads 25 journeys; receipt shows 110 with 55 run. Not checked.</li>
-<li>Journey 21 needs <code>JUJU_CORE</code> set; not an app fault (worker).</li>
-<li>Journeys 39, 41, 49 to 54 fail in full order.</li>
-<li>Lead's two money faults at Crossroads (21:17): Make price "$0.15" vs "$0.03", and Your own's confirm with no price. Not reported fixed.</li>
-<li>The Pact is unreachable from Crossroads.</li>
-<li>Cauldron "Nothing cooking" fault: open.</li>
-<li>Money leak inv-money-11: open.</li>
-<li>No real 240p film finished on 0.5.0.</li>
-<li>PRs: 5 open, 19 merged, 9 closed. PR 29 cancelled. PR 30 checks red. PRs 31 to 33 checks failing or skipped.</li>
-<li>Credential pasted in chat (16:06 on 29 Nov): no report that it was deleted or rotated. Rotation is Ambi's.</li>
-<li>Not proven: a phone on a real device beyond the test phone; a fresh Mac install; a Shelf film or copy-title step on the real build.</li>
+<li>Kingdoms films stop at the polities step. MAKE still shown for Kingdoms. Not fixed.</li>
+<li>Learn-from-film: no way to paste a link until R1 is in a build. Paid learn test not run.</li>
+<li>Money pill stale, and the $22.60 headline mismatch: fixes committed or in progress, no suite result.</li>
+<li>Broken Rival and face pictures: the worker reads the cause from code. The phone would keep its own copy. Not measured or fixed yet.</li>
+<li>Journey 1 fails in red and green runs. Journeys 39, 41, 49 to 54 fail in full order.</li>
+<li>Crossroads prices and the Pact: not reported fixed.</li>
+<li>Cauldron: the failed High Juju film shows "Needs you" with the reason. The last sheet's "Nothing cooking" fault has not been re-checked.</li>
+<li>Lock line reads 25 journeys; the receipt lists 110 with 55 run. Not checked.</li>
+<li>PRs: 5 open, 19 merged, 9 closed. PR 29 was cancelled. PR 30 checks red. PRs 31 to 33 checks failing or skipped.</li>
+<li>Skills drifted from their fingerprints (PR-checking skill and Ghost Onions). Update waits for a second reviewer's sign-off (lead 05:24).</li>
+<li>The shipped release is not merged into main. Merge request waits for two reviews (lead 05:24).</li>
+<li>Credential pasted in chat (16:06 on 29 Nov): no report that it was deleted or rotated.</li>
+<li>Not proven: a real phone beyond the test device; a film finished on 0.5.0; a fresh Mac install.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Read the verified phone-test problem list when it arrives (due about 05:30 to 06:00).</li>
+<li>Look-alike channels "Spiral5D" and "spiral 5d": rename or keep. Left as is; the lead and worker call them Ambi's real channels.</li>
+<li>Front screen: the design call (05:27), or the approved-sheet plan code mode is following (05:40). Confirm which.</li>
 <li>Rule on the Crossroads money faults and the Pact gap for 0.5.1.</li>
-<li>Countersign the Door cap change ($200 a month, $4 a film).</li>
-<li>Rule on money leak inv-money-11.</li>
-<li>Judge the rebuilt screens and rewritten titles.</li>
 <li>Delete the pasted credential and rotate it.</li>
-<li>Name the first proof channel. Decide whether to keep the phone test PIN in use.</li>
+<li>Countersign the $200 a month Door cap change.</li>
+<li>Rule on money leak inv-money-11.</li>
+<li>Name the first proof channel. Decide whether to keep the test PIN in use.</li>
+<li>Judge the rebuilt screens and rewritten titles.</li>
 <li>Pick the X bio.</li>
 </ul>
 <h2>Counted by code</h2>
@@ -116,9 +114,9 @@
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
-<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 4</li>
+<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 531 kept, 75 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [6, 5, 4]</li>
+<li>Mac load (1, 5, 15 min): [5, 5, 5]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

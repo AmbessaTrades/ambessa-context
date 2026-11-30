@@ -1,6 +1,57 @@
 # Juju day log, newest first
 
-Rebuilt 04:29 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 06:29 EAT, Mon 30 Nov 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-11-30 06:00 EAT — TEHUTI — Juju 0.5.1 code-mode release started; plan charts audited, none deleted
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.1 code-mode release started; plan charts audited, none deleted
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8412ec98)
+- Ambi asked for code mode to run the whole Juju 0.5.1 release. orchestrate051.py runs the paid phone tests, fixes, home screen, guide, chart, build, phone recheck, publish and release PRs.
+- supervisor051.py restarts from the last finished step and calls an Opus repair job up to 2 times per failed step. The Gris-gris phone test finished OK at 05:55 for $0.10.
+- The High Juju phone test is running. About $60.56 of the $100 is spent; the run is estimated at $30-34 more, leaving room for about one repair round.
+- Ambi asked to clean up duplicate plan .mmd files. Nothing was deleted: five distinct charts exist, four are read by code. Only a line in AGENTS.md was added (open plan-juju.mmd first).
+- The AGENTS.md commit was reported as not saved because another save was in progress; the hourly auto-save should pick it up, which is unverified.
+- Files changed: runs/api-lead/orchestrate051.py; runs/api-lead/supervisor051.py; AGENTS.md
+- Status: in-progress — 0.5.1 release running unattended; High Juju phone test still running and no ship yet.
+
+---
+
+## 2026-11-30 05:52 EAT — TEHUTI — Juju 0.5.0 live with $16 cap; free phone test done; 0.5.1 handed to code mode with $100 cap
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 0.5.0 live with $16 cap; free phone test done; 0.5.1 handed to code mode with $100 cap
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 8412ec98)
+- Ambi asked for extra spend for testing and the High Juju and Gris-gris film tests. Door spend cap raised from $5 to $16 and the 0.5.0 server code put live; server tests 61 pass, 0 fail.
+- Free phone test on the released 0.5.0 APK: 38 problems reported, 32 confirmed by a second tester, none blocking. Top faults: money pill not refreshing, mismatched money figures, broken images, Thinking sheet, back button and offline.
+- Ambi asked for the whole suite to run unattended. In-session run stopped and API cap raised to $100 ($60.46 spent then), so code mode takes over paid film tests, fixes, home screen, how-to guide and 0.5.1.
+- Code mode started the 0.5.1 work; paid Gris-gris film test started 05:50 and $62.46 of $100 is counted. The first real job's green report is still pending; no 0.5.1 release yet.
+- Files changed: ~/AUH/AMBESSA/intel/juju-release/apps/door/wrangler.toml; runs/api-lead/cap.txt
+- Status: in-progress — code mode is running the 0.5.1 work; first real job's green check still pending
+
+---
+
+## 2026-11-30 05:51 EAT — TEHUTI — Juju 0.5.1 release now runs by itself in code mode
+<!-- type: event -->
+**From:** TEHUTI
+Harness: Claude Code (Opus 5.5), subagent of the Juju lead
+
+- Changed: new runs/api-lead/orchestrate051.py (port of plan-051.js + home screen to the approved sheets, how-to-use guide, chart, numbers note) and supervisor051.py (resume from [0.5.1] stage notes, Opus overseer on any halt, max 2 per stage, then one plain line in needs-ambi.md); orchestrate.py made importable (PIN scrub, live_release(version), retry flag); juju-lead ship now runs 0.5.1 (ship050 keeps the old), new `juju-lead pin` / `answered`; watch.sh shows 0.5.1. PIN lives in the Keychain (juju-pin), never in a file.
+- Why/verdict: the lead session ran out of context; Ambi wants code mode to orchestrate, repair and talk to him by itself. Dry proof: full run end to end, forced integrate halt -> overseer -> resume -> ALL DONE; same stage 3x -> needs-ambi; overseer asks Ambi -> stop; underfunded -> stop; paid-gris receipt skipped on resume; PIN 0 hits in logs.
+- Status/open: real run launched 05:50 at stage paid (cap $100, spent $60.46). Board: zsh runs/api-lead/watch.sh
+- Related: runs/api-lead/r051 (receipts), scratchpad dry051 (dry proof)
+
+---
+
+## 2026-11-30 05:26 EAT — TEHUTI — Juju phone test on the released 0.5.0 APK: 32 real faults, 0 blocking; Door deployed to 0.5.0 code, cap $16
+**Changed:** live Door was 2 days behind (no 0.5.0 Door commits); deployed release/0.5.0 Door with CAP_USD 16 (commit 94e798bc, 61/61 unit tests). Free phone round: 5 testers + 38 fresh rechecks on emulator, signed in to live account: 32 real, all minor (money pill vs $22.60 headline, broken Rival/face images, Lean-on both checked, back button routing, offline gives no sign).
+**Why-verdict:** Measured on the device; also found: money pill stale until relaunch ($1.81 shown for an hour after cap raise; relaunch read $12.81).
+**Status-open:** workflow juju-051-phone-to-ship running: paid films (Gris-gris, High Juju, Learn, ~$11), triage, fixes with red/green journeys, 0.5.1 integrate, phone recheck, 2 reviews, publish, pins THRESHOLD CHANGE PR, release->main PR.
+**Related:** faults (scratch)
 
 ---
 
