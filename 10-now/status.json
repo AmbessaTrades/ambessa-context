@@ -1,5 +1,5 @@
 {
- "as_of": "18:38 EAT, Mon 30 Nov 2026",
+ "as_of": "20:38 EAT, Mon 30 Nov 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -448,24 +448,24 @@
   }
  ],
  "ledger": {
-  "calls": 14051,
-  "usd_total": 40.2638,
+  "calls": 14275,
+  "usd_total": 42.8805,
   "usd_by_service": {
-   "deepseek": 11.6661,
+   "deepseek": 11.7469,
    "openrouter": 13.0067,
-   "google": 10.2368,
-   "inworld": 4.1996,
-   "unsettled": 0.1365,
+   "google": 11.0299,
+   "inworld": 5.1864,
+   "unsettled": 0.2715,
    "lead-test": 0.0,
-   "wavespeed": 0.288,
+   "wavespeed": 0.909,
    "anthropic": 0.7301
   }
  },
  "service_calls": {
   "deepseek": {
-   "ok": 7665,
-   "refused_or_failed": 23,
-   "last_ok": "29 Nov 19:31 EAT"
+   "ok": 7732,
+   "refused_or_failed": 25,
+   "last_ok": "30 Nov 19:06 EAT"
   },
   "openrouter": {
    "ok": 5617,
@@ -473,18 +473,18 @@
    "last_ok": "29 Nov 19:35 EAT"
   },
   "google": {
-   "ok": 148,
+   "ok": 175,
    "refused_or_failed": 23,
-   "last_ok": "30 Nov 18:37 EAT"
+   "last_ok": "30 Nov 18:54 EAT"
   },
   "inworld": {
-   "ok": 499,
-   "refused_or_failed": 1,
-   "last_ok": "29 Nov 15:36 EAT"
+   "ok": 602,
+   "refused_or_failed": 2,
+   "last_ok": "30 Nov 19:09 EAT"
   },
   "unsettled": {
    "ok": 0,
-   "refused_or_failed": 9,
+   "refused_or_failed": 12,
    "last_ok": null
   },
   "lead-test": {
@@ -493,9 +493,9 @@
    "last_ok": null
   },
   "wavespeed": {
-   "ok": 6,
+   "ok": 27,
    "refused_or_failed": 2,
-   "last_ok": "25 Nov 11:24 EAT"
+   "last_ok": "30 Nov 19:46 EAT"
   },
   "anthropic": {
    "ok": 6,
@@ -518,8 +518,8 @@
    "lines": 6218
   },
   "juju-core": {
-   "files": 4,
-   "lines": 260
+   "files": 5,
+   "lines": 416
   },
   "juju-db": {
    "files": 16,
@@ -566,7 +566,7 @@
    "lines": 3967
   }
  },
- "rust_lines": 38423,
+ "rust_lines": 38579,
  "rooms": 22,
  "decisions": 29,
  "apk_files": 1,
@@ -610,7 +610,7 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "531 kept, 75 reverted, 52 inconclusive",
+ "attempts": "538 kept, 75 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -620,7 +620,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 624"
+   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 643"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -665,7 +665,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 624, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 643, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -680,7 +680,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "40.2638 spent and 0.1050 held of 10.00 US over 14051 rows (cap file 60.0, Ambi's ceiling 10.0)"
+   "detail": "42.8805 spent and 0.0000 held of 10.00 US over 14275 rows (cap file 60.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -731,9 +731,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  3,
-  9,
-  8
+  21,
+  18,
+  12
  ],
  "sheet_written": false
 }
