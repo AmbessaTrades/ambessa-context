@@ -1,6 +1,17 @@
 # Juju day log, newest first
 
-Rebuilt 10:32 EAT, Tue 01 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:32 EAT, Tue 01 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-01 09:48 EAT — MUNGURA — Juju 0.6 reset written to disk; ADR 0033 makes the studio desktop-only
+
+
+**Why verdict.** The reset doc records six parallel chats landing at 2/10 because an LLM critic passed math gates (`LUFS`, frozen-hold, FK) while a human closed the tab in ten seconds; the fix was written as verbatim critiques plus a keep-vs-kill inventory of real powers on disk instead of a new framework.
+
+**Status open.** `~/AUH/AMBESSA/intel/juju` is dirty with 1268 uncommitted paths and its last commit is 2026-11-29 03:24 — the whole 0.6 reset exists only as loose files. No film has yet been made end-to-end under the 0.6 contract.
+
+**Related.** `docs/reset-0.6/ARCHITECTURE-0.6.md`, `docs/reset-0.6/AMBI-RAW-CRITIQUES-01-DEC.md`, `docs/adr/0033-pure-desktop-studio-app.md`.
 
 ---
 

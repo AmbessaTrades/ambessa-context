@@ -1,6 +1,6 @@
 # Decisions (ADRs)
 
-As of 10:32 EAT, Tue 01 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
+As of 12:32 EAT, Tue 01 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
 A line marked candidate, inferred or "the lead's" is not Ambi's.
 
 | No. | Decision |
@@ -34,3 +34,4 @@ A line marked candidate, inferred or "the lead's" is not Ambi's.
 | 0029 | [# ADR 0029: the world book is built ahead, so films are fast and true](0029-world-book.md) |
 | 0030 | [# ADR 0030: she has her own engine; one engine runs everywhere](0030-her-own-engine.md) |
 | 0031 | [# ADR 0031: the skills reach the engine; High Juju runs the same way as Gris-gris](0031-skills-reach-the-engine.md) |
+| 0033 | [# ADR 0033: Pure Downloadable Desktop Studio App (`macOS` + `Windows Pro x64`; Android APK Permanently Killed)](0033-pure-desktop-studio-app.md) |
