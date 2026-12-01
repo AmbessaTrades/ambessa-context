@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 16:33 EAT, Tue 01 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 701 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 18:34 EAT, Tue 01 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 702 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 12-01 13:48 | juju-mystic | Round 7 Act II visual audit fixes kill un-feathered Risograph echo rectangle beneath Eckhart, poly3d_stone_gateway on Shabaka stone, and prepositional opener slips; echoMask uses feathered can + chiaroscuro gallery spotlight + gat | r07: PASS -14.6 LUFS (7 personas/relics), 3 micro-defects on 120-frame grid | launching Round 8 on REAL PAID LOT Act III (beat_06..08, 141.1s) | kept |
 | 12-01 13:30 | juju-mystic | Round 5 Act I visual audit fixes kill 6s empty particle_mist_dissolve voids, floating underwater poly3d buildings, and buried depth_sandwiched_type letters; particle_mist_dissolve hold+whisper_line + submerged_iceberg_strata zero  | r05: PASS -14.5 LUFS (3-act Juju Score), 4 visual defects on 120-frame grid | launching Round 6 (iceberg_submerged) with live Juju Score + all Rounds 1-5 fixes | kept |
 | 12-01 13:08 | juju-mystic | Round 1+2 churn fixes eliminate dangling fragments, 3D watchtower mismatches, flat donut transitions, cropped portrait cutoffs, and sawtooth ice walls; upgraded distill_counterpoint + poly3d blocklist + 2-line quote split + dark p | r01: 6 visual/copy defects, 0 personas, 80s QA grid | r02: 2 live personas, 0 freezes, 0.0% low-detail; r03 launched on real paid LOT beat_08 | kept |
 | 12-01 11:59 | mystic-v1-round2-all3 | Verify 3 distinct genres from ONE polymorphic Juju Mystic v1.0 engine with 174-sprite vault and organic bell-free Juju Ear; Render & visually+acoustically audit lot_v1_48s_r2, mumu_v1_30s_r2 (pruned drapery f00/f05 + safe feet mar | R1 had erased med=2 sprites, clipped drapery f00/f05, feet touching sub_phrase, and old wine-glass/singing-bowl bells | 3/3 PASS visual QA, motionqa ok=true, audio audit PASS (-14.6/-14.3/-14.4 LUFS, 0 bells, 58.11/102.18/102.28 dB dead-silence drops), zsh.00 spend | kept |
@@ -158,4 +159,3 @@ As of 16:33 EAT, Tue 01 Dec 2026. One row for each change a worker measured (one
 | 11-26 13:16 | engine | state fills bury the relief; full hillshade through fills keeps the mountains; RELIEF_IN_FILL 0.45 -> 0.90 on processor and chip | relief kept 0.68-0.97 (Korea 40/100/140 s) | 1.03-1.41; planted tests PASS | kept |
 | 11-26 13:12 | route-place | the Eye sorts Pulse thumbnails into dialects; door kind eye + routes role eye + pulse eye() | dialect null | 6 of 6 sorted (D4 3, D2 1, other 2), 0.000672 US; checked by eye on a sheet | kept |
 | 11-26 13:02 | route-place | a weekly niche Pulse from free fetches + one summary call; new pulse.py | none | war.guns.napoleon: 19 winners 16 flops 3 outliers, 0.000225 US, 74 s | kept |
-| 11-26 12:54 | phone | the APK makes a film with the Mac off; in-process /api + Door client + stand-in engine + MediaCodec | no standalone APK | 2 min 240p film made on emulator in 13.6 min, Shelf plays, Movies/Juju | kept |
