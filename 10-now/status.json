@@ -1,5 +1,5 @@
 {
- "as_of": "08:42 EAT, Wed 02 Dec 2026",
+ "as_of": "10:43 EAT, Wed 02 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -529,6 +529,10 @@
    "files": 23,
    "lines": 2837
   },
+  "juju-lens": {
+   "files": 5,
+   "lines": 3182
+  },
   "juju-next": {
    "files": 14,
    "lines": 5150
@@ -547,7 +551,7 @@
   },
   "juju-serve": {
    "files": 30,
-   "lines": 7249
+   "lines": 8635
   },
   "juju-sigil": {
    "files": 13,
@@ -566,7 +570,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 41512,
+ "rust_lines": 46080,
  "rooms": 24,
  "decisions": 30,
  "apk_files": 1,
@@ -611,7 +615,7 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "578 kept, 76 reverted, 52 inconclusive",
+ "attempts": "579 kept, 76 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -621,7 +625,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 853"
+   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 880"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -666,7 +670,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 853, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 880, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -733,8 +737,8 @@
  "live_agents": 0,
  "load": [
   3,
-  3,
-  3
+  4,
+  5
  ],
  "sheet_written": false
 }
