@@ -1,6 +1,6 @@
 # The Juju skills
 
-As of 18:46 EAT, Wed 02 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 20:46 EAT, Wed 02 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
@@ -26,7 +26,7 @@ As of 18:46 EAT, Wed 02 Dec 2026. One folder per skill in the private repo (`cra
 | `ghost-onions` | Versioned design layers per channel, changed one at a time. |
 | `graft-to-bloom-comment-miner` | Pick idea sources by upload count; mine comments for demand. |
 | `idea-before-picture` | Decide the thought a still must cause before what it shows. |
-| `impeccable-juju-ui` | Juju 0.7 Sanctuary screen craft: Hades II carved stone, kit2/kit5/Art5, Earshot clicks, Afro-Juju naming, zero dev strings, desktop only. |
+| `impeccable-juju-ui` | Juju 0.6.1 / 0.7 Live Sanctuary Front Door (mockups/v5/ ONLY — NEVER mockups/r2/): Hades II carved stone, medallions, tarot cards, glazed cauldron, 6 potion vials, TubeLab 4 keyless cards + Format Lock vs. Curated Rotation, Earshot clicks, zero dev strings. |
 | `juju-director` | Juju 0.7 pre-render storyboard & cut director: enforce Calls ShotScale & rhythm (1.4s bursts vs 8-13s holds), Ardhi quintic flights, zero ACT // HUDs, 240p churn -> 1080p master, log every cut. |
 | `juju-poteto-autopilot` | Run until done: exit predicate, one owner, live proof. |
 | `juju-roots` | Map history from the world book, a people's account first. |
