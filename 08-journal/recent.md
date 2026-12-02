@@ -1,6 +1,18 @@
 # Juju day log, newest first
 
-Rebuilt 10:43 EAT, Wed 02 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:43 EAT, Wed 02 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-02 11:09 EAT — MUNGURA — Juju 0.6 architecture and maps-critique docs locked; packaging bible revised
+
+**Changed.** `docs/JUJU-06-UNIFIED-ARCHITECTURE.md` written (19,337 B, 11:09) and `docs/JUJU-MAPS-CRITIQUE-CONSOLIDATION.md` written (12,327 B, 11:08), both under `~/AUH/AMBESSA/intel/juju`. The maps doc compiles MAP-01..MAP-12 with `docs/adr/0014,0022-0029`, `runs/decision.tsv` (710 lines) and `juju-maps/canon/regress/ledger.json` (M001–M1302, S001–S037) into one invariant set enforced by `scripts/chrono_atlas_render.py` plus `systems/juju-chrono-atlas.json`. `docs/LOT-LEGACY-PACKAGING-BIBLE.md` revised (86,309 B, 09:47). `powers/index.json` rebuilt at 09:27 listing 15 powers, each `proven: true`.
+
+**Why verdict.** The earlier Chrono-Atlas proof sheet had failed on five recurring faults, so the fixes were written down as measurable laws tied to one named renderer instead of staying as review comments.
+
+**Status open.** The docs assert 15/15 powers offered and $0.00 spend; that claim rests on the E2E gate at 12:04, not on a fresh read of each `powers/*/proof.json` in this pass.
+
+**Related.** `docs/adr/`, `flow/plan-powers.mmd`, `flow/plan-systems.mmd`, `runs/decision.tsv`.
 
 ---
 
