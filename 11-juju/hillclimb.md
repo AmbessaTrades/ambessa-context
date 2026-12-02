@@ -1,30 +1,29 @@
-<!-- copied from the Juju repo: docs/poteto/hillclimb.md, last changed 19:38 EAT, 24 Nov 2026. Private lines removed. Do not edit here. -->
-# Hillclimb: one change, one measurement, keep or revert
+<!-- copied from the Juju repo: docs/poteto/hillclimb.md, last changed 02:49 EAT, 03 Dec 2026. Private lines removed. Do not edit here. -->
+# Poteto++ Hillclimb: One Change, One Measurement, Never Goodhart the Floor
 
-For improving one number over many attempts: render seconds per film second, a blind judge's catch rate, a fault count,
-a script's defect count. A single bug with a repro is a bug fix, not a hillclimb.
-Source: pstack Hillclimb playbook, read 24 Nov 2026.
+For improving one measurable engineering or perceptual axis over iterative attempts (render seconds per film second, Blind Turing human-likeness win rate, REAV cut-delta alignment, motion smoothness). A single deterministic bug is a fix, not a hillclimb.
 
-1. **Ground it.** Name the real workload that shows the complaint (which film, which room, which Mac load). If no case
-   reproduces the complaint, fix the repro first. Done when one command shows the bad number.
-2. **Fix the metric and the stop rule.** One number, which direction is better, a target, and a floor on attempts so a
-   lucky first try cannot end the run. Example: "at most 1.0 s of work per film second, and at least 5 attempts".
-3. **Build the harness, prove it can tell good from bad, then freeze it.** Run it on a known easy case and a known hard
-   case. If it cannot separate them, change the harness. It prints its error count and a count of work done. Take the
-   median of three runs. From here the harness is read-only.
-4. **Record the baseline** and a gate run before any change: `scripts/decide <lane> baseline none <n> <n> kept <evidence>`.
-5. **Loop.** Before each attempt run `scripts/decide --tail <lane>` and read it.
-   - State one hypothesis that names a mechanism: "scene prep waits on one thread, so split it across four".
-     "Try caching" is not a hypothesis.
-   - Make that one change. Touch as few files as it needs.
-   - Measure with the frozen harness. Run `scripts/gate.sh` if code changed.
-   - Keep it only if the number moved past noise and the gate is open. Then one commit with only your files.
-   - Otherwise restore every file you touched and delete what you added. A change that "might help" is reverted.
-   - Log the row either way.
-6. **On a stall,** three reverts in a row: change category, combine two near misses, reread the source, or try the
-   radical version. Two fixes on one premise failed: write the premise down and test it directly.
-7. **Correctness beats the number.** Revert a win that breaks behaviour. Keep a simplification that holds the number.
-8. **Stop** when the stop rule is met, or when the ideas left cost more than they could gain. Say which.
+## Critical Anti-Goodhart Law (Poteto++)
 
-Report: metric and target, baseline to final with the percent, attempts kept and reverted, each kept change in one
-line, the best untried idea.
+> **NEVER hillclimb heuristic linter scores alone.**
+> `scripts/human_taste_critic.py` is strictly a **Layer 1 Technical Floor Linter** (binary pass/fail floor for asset repetition, NoFap leaks, UI dropdown clutter, flat slideshows, LUFS, strobes, banned fonts). Tuning an output or prompt solely to maximize regex/floor metrics without a **frozen Blind Turing Jury** (`runs/reav-forensics/packets/`) + **`contracts/*.schema.json`** validation is Goodharting and MUST be reverted.
+
+## Steps
+
+1. **Ground it.** Name the exact live workload reproducing the gap (e.g., 60s `240p` Mystic episode cut from `scripts/juju_director_pipeline.py`, live `1440x900` `/v5/spell-strip.html`, or `scripts/chrono_atlas_render.py --spec`). One command must reproduce the baseline before touching code.
+2. **Freeze contracts & benchmark BEFORE changing code.**
+   - Lock all 4 `contracts/*.schema.json` invariants (`max_asset_uses == 1`, `small_to_big_verified == true`, `cost_usd == 0`, zero UI dropdowns).
+   - Lock the **Blind Turing Panel** against `runs/reav-forensics/packets/manifest.json` (`@PursuitofWonder` + `@Wendigames` unmarked donor segments) and confirm the judge panel cleanly separates known-good donor cuts from known-broken cuts (`0380`-style flat slideshow or 16× repeated-asset loop).
+   - Lock the Layer 1 Floor Linter (`scripts/human_taste_critic.py`) read-only during the climb.
+3. **Fix the metric and stop rule.** Name one primary metric, direction, target, and minimum attempt floor (e.g., *"Reduce unmarked Blind Turing `called_machine` rate below `@PursuitofWonder` + 10% across 3×60s `240p` cuts at `$0.00`, minimum 5 iterations"*).
+4. **Record baseline.** Log baseline row: `scripts/decide <lane> baseline none <n> <n> kept <evidence>`.
+5. **Loop at `240p` first.** Before each attempt run `scripts/decide --tail <lane>`:
+   - Formulate one falsifiable mechanism hypothesis (e.g., *"Pre-lapping `6_ARCHIVAL_TEXT_DIAGRAM` cuts by median `-207ms` per `editorial_grammar.json` reduces perceived jumpiness vs `0ms` hard cuts"*).
+   - Change ONE thing cleanly in owned files only.
+   - Verify Layer 1 Floor (`human_taste_critic.py` + `motionqa.py`) STILL holds at `0` faults AND re-measure the frozen Blind Turing / perceptual benchmark on 60s `240p` `.mp4` + `8fps` strip (`read_file`).
+   - Keep ONLY if the primary metric improved past noise, Layer 1 holds `0` faults, and `contracts/*.schema.json` + protected gates remain green. Otherwise revert every touched file immediately.
+   - Log every kept and reverted attempt in `runs/decision.tsv`.
+6. **On a stall (3 reverts in a row):** Change mechanism layer (cut timing grammar vs asset curation vs Kora motion curve vs acoustic J-cut), inspect donor packets in `runs/reav-forensics/packets/` directly via `read_file`, or test the premise directly.
+7. **Promote only proven climbs.** Once `240p` wins Blind Turing + Multimodal Watch inspection, render `1080p` once and re-verify.
+
+Report: metric + target, baseline -> final delta, attempts kept/reverted, each kept hypothesis in one line, and best untried idea.

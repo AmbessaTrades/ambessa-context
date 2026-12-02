@@ -1,58 +1,29 @@
-<!-- copied from the Juju repo: docs/poteto/runtime-loop.md, last changed 14:15 EAT, 25 Nov 2026. Private lines removed. Do not edit here. -->
-# The loop inside Juju
+<!-- copied from the Juju repo: docs/poteto/runtime-loop.md, last changed 02:49 EAT, 03 Dec 2026. Private lines removed. Do not edit here. -->
+# Poteto++ Runtime Loop Inside Juju
 
-> **Map films (25 Nov 2026, ADR 0022 item 7):** in `juju-maps/` a check reports and the render goes on. What stops: the money cap; a sentence with no source (left out); a picture without rights (left out); Ambi's click to publish. The loop below is `crates/juju-conduct`, unchanged.
+Dec 2026 contract-driven runtime: every stage emits and validates against `contracts/*.schema.json` at **`$0.00` compute** (`cost_usd == 0`), enforcing `max_asset_uses == 1` (`powers/gather/laws.py`), `small_to_big_verified == true` (zero NoFap/narrow-niche residue), and empirical cut rhythm from `data/reav-taxonomy/editorial_grammar.json` (`contracts/reav_grammar.schema.json`).
 
-How Juju's own models make a film with nobody watching, on the Mac or the phone. This is the same discipline the
-builders follow, held by `crates/juju-conduct` in code. A rule here that is only prose is a defect: move it into the
-conductor with a test.
+## The Stage Spine (`contracts/*.schema.json`)
 
-## The players
+| Stage | Contract | Tool / Crate | Hard Fuse (Stops Run on Breach) |
+|---|---|---|---|
+| **1. Grammar & Harvest** | `contracts/reav_grammar.schema.json` | `data/reav-taxonomy/editorial_grammar.json` (`344` real beats, `-207ms` median pre-lap, `6` `shot_categories`) | Missing `shot_category` enum or `cut_delta_ms` bounds |
+| **2. Director & Gather** | `contracts/beat_plan.schema.json` | `scripts/juju_director_pipeline.py` + `./powers/gather/find` (`powers/gather/laws.py`) | **`max_asset_uses > 1`** (`FLOOR_ASSET_REPETITION`), non-Small-to-Big `topic_lane` or NoFap leak (`FLOOR_NOFAP_NARROW_NICHE_LEAK`), unverified licence |
+| **3. Invisible Powers & Kora** | `contracts/power_stage.schema.json` | `powers/p30_compose.py`, `crates/juju-lens`, `powers/motion/`, `powers/kora/` (`anime.js` v5), `powers/fast/` NEON | `cost_usd > 0`, manual `<select>` dropdowns in `Spell Strip`, unparseable `kora_code_path` |
+| **4. Audio Soul** | `contracts/power_stage.schema.json` (`juju-ear`) | `scripts/juju_ear_crucible.py`, `scripts/juju_score_mix.py`, `powers/score/` | Loudness outside `-14.5 +- 1.5 LUFS`, `TP > -1.0 dBTP`, `>3s` dead-zero dropout, bell/chime ring |
+| **5. Live Packaging** | `contracts/episode_pack.schema.json` | `scripts/generate_episode_pack.py` + live `packaging/winner_glyph_forge.py` `shader_fn` + `crates/juju-serve` | `squint_168x94_retention_pct < 85`, `traps_passed < 10`, `Sinistre`/`Basteleur`, NoFap leak, missing live `shader_fn` |
+| **6. Plain-English Spell Strip Loop** | `contracts/power_stage.schema.json` | `mockups/v5/spell-strip.html` + `POST /api/film/:id/note` -> `kora_code_path` diff | Any `<select>` camera dropdown or `"scrolls"` bar (`FLOOR_SPELL_STRIP_DROPDOWN_CLUTTER`) |
 
-| Name on screen | Job | Never does |
-|---|---|---|
-| Elder | plans the outline, writes with character | judge its own writing |
-| Griot | long drafting when Elder is over budget | judge its own writing |
-| Scribe | fills small closed forms, critiques other families' work | write a whole act |
-| Watcher | looks at frames and thumbnails | pass a frame it cannot describe |
-| Tongue | speaks, once, cached | speak a line that failed lint |
-| Pigment | paints the thumbnail only | draw a film frame |
-| Earshot | makes sound and listens to it | pass a sound it did not hear |
+## The Loop, Per Part
 
-## The loop, per part
+1. **Small closed step.** Every stage writes deterministic SHA-256-cached JSON matching its `contracts/*.schema.json` schema. Reruns skip identical hashed inputs at `$0.00`.
+2. **Layer 1 Technical Floor Linter FIRST.** Code validates schemas, `max_asset_uses == 1`, Small-to-Big purity, `motionqa.py`, `ebur128`, and `scripts/human_taste_critic.py` (`--audit-beat-plan`, `--audit-score`, `--audit-pack`, `--audit-audio`, `--audit-video`, `--audit-coherence`, `--audit-ui-live`). Passing Layer 1 is **necessary, never sufficient**.
+3. **Surgical repair, keep or revert.** Only failed beats/frames/stages are repaired (`max_fallbacks == 0` — never mask a missing scene with a repeated asset or filler text card!). After repair, re-measure with the same check; keep ONLY if faults drop without introducing new regressions, otherwise revert immediately.
+4. **Layer 2 Blind Turing Jury + Multimodal Watch Jury.** Before `1080p` promotion, unmarked `60s` `240p` clips run shuffled head-to-head against real `@PursuitofWonder` & `@Wendigames` donor clips in `runs/reav-forensics/packets/` (`ours_called_machine <= published_called_machine + 0.10`), paired with timestamp-exact visual/audio inspection (`read_file` on `.mp4` + `8fps` strip).
+5. **Hold cleanly on failure.** Any unrecoverable schema breach, repeated asset, missing open licence, or spend over `0` (`runs/meter/cap.json`) holds the stage loudly with the exact failing field and file path — zero silent degradation.
 
-1. **Small closed step.** A model fills one form with a fixed shape: a multiple choice, a short list, one paragraph.
-   Target: 95 percent legal at the first answer. A part too big to check is cut smaller before it is retried.
-2. **Measure in code first.** Shape, lint, claims against sources, counts, timing, overlap, loudness. Code decides
-   everything code can decide.
-3. **Then a judge of another family.** A critic never shares a vendor family with the writer. Every look carries one
-   planted defect. A critic that misses the plant is blind, and its silence holds the stage.
-4. **Surgical repair.** Only the sentences or scenes that failed are sent back, each with the one finding it failed on.
-   At most two rounds.
-5. **Keep or revert.** After a repair, measure again with the same checks. Fewer findings: keep it. The same or more:
-   discard the repair and keep the earlier output. A repair is never kept because it is newer.
-6. **Escalate or hold.** Still failing after two rounds: try once on the next model up for that role. Still failing:
-   the stage holds, says what failed and what a person can do. A held stage costs nothing more until someone acts.
+## What Never Happens
 
-## What never happens
-
-- A failed scene is never covered by the scene before it or a plain text card so the film can finish. A scene that
-  cannot be drawn fails the film, and the fallback count in `faults.json` stays 0.
-- A stage never passes on an empty, unparsed or blind critic reply.
-- A sound never ships unheard. The mix is measured at -14 LUFS and each cue is checked by the listening model.
-- A paid call never starts without a reservation, and a replay never pays twice for a reply already on disk.
-
-## What code holds today, and what it does not (24 Nov 2026, read from `crates/juju-conduct/src/run.rs`)
-
-| Law | State |
-|---|---|
-| closed forms, shape checks | held |
-| critic of another family, planted defect, blind critic holds | held |
-| repair only the failed sentences, two rounds, then hold | held |
-| keep or revert after a repair | **not held**: the newest repair replaces the output even when it finds more |
-| one step up a model before holding | **not held** |
-| a covered scene fails the film | held while a pack's `max_fallbacks` stays 0, the default in `crates/juju-stage/src/lib.rs`; a pack that raises it lets a covered scene through, so that number is a gate |
-| Earshot hears the mix before the film passes | **not built**: stage 7 has no sound check |
-
-Each "not held" row is one unit of work: a failing test with a mock provider first, then the smallest change that
-turns it green, in the lane that owns the file, with a reviewer who did not write it.
+- No single artwork or stock image repeats inside a film (`max_asset_uses <= 1`, enforced at gather + beat plan + floor linter).
+- No manual UI `<select>` dropdowns return to `Spell Strip` — notes edit live Kora `anime.js` v5 code.
+- No automated regex or floor score (`human_taste_critic.py`) authorizes `1080p` ship without Blind Turing Jury + Multimodal Watch proof.
