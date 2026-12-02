@@ -1,5 +1,5 @@
 {
- "as_of": "16:45 EAT, Wed 02 Dec 2026",
+ "as_of": "18:46 EAT, Wed 02 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -531,7 +531,7 @@
   },
   "juju-lens": {
    "files": 5,
-   "lines": 3726
+   "lines": 4105
   },
   "juju-next": {
    "files": 14,
@@ -551,7 +551,7 @@
   },
   "juju-serve": {
    "files": 31,
-   "lines": 16505
+   "lines": 17301
   },
   "juju-sigil": {
    "files": 13,
@@ -570,7 +570,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 54494,
+ "rust_lines": 55669,
  "rooms": 25,
  "decisions": 30,
  "apk_files": 1,
@@ -600,6 +600,7 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "f5f8cda8 02 Dec 17:09 Dec 02 Ship-Day Convergence: Juju 0.6 Computer Studio, V4.6 Less-is-More Packaging, Real 30-59m Audio-to-Film & 3 Adaptable Design Systems",
   "8d83f900 29 Nov 03:24 save 29 Nov 03:24: powers/relic 4, mockups/v5 3, powers/feels 3, flow/say_fixtures 1, powers/slate 1",
   "44cea336 29 Nov 03:23 save 29 Nov 03:23: powers/gather 298, powers/bakeoff 101, juju-maps/qa 24, powers/relic 20, flow/say_fixtures 19",
   "4b2127a0 29 Nov 02:42 save 29 Nov 02:41: powers/gather 294, powers/bakeoff 273, powers/relic 67, powers/slate 43, flow/script_fixtures 24",
@@ -610,12 +611,11 @@
   "7008b053 28 Nov 23:34 save 28 Nov 23:34: systems/gold 9, mockups/v5 3, scripts/journey 3, flow/doop.json 1, flow/see-render.mjs 1",
   "856ac2c6 28 Nov 23:03 save 28 Nov 23:03: mockups/v5 7, flow/HANDOFF.json 1, flow/amend.json 1, flow/doop.json 1, flow/tool.py 1",
   "70e3b59a 28 Nov 22:31 save 28 Nov 22:31: mockups/v5 4, scripts/journey 3, flow/amend.json 1, flow/order.json 1, flow/tool.py 1",
-  "719e5dbb 28 Nov 21:48 save 28 Nov 21:48: scripts/journey 19, mockups/v5 9, flow/complaints.json 1, flow/tool.py 1",
-  "3d68b547 28 Nov 21:18 save 28 Nov 21:18: flow/rooms 12, mockups/v5 9, flow/app.json 1, flow/back.json 1, flow/complaints.json 1"
+  "719e5dbb 28 Nov 21:48 save 28 Nov 21:48: scripts/journey 19, mockups/v5 9, flow/complaints.json 1, flow/tool.py 1"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "579 kept, 76 reverted, 52 inconclusive",
+ "attempts": "580 kept, 76 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -625,7 +625,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 900"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 1, behind 7, uncommitted files outside runs/ 900"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -670,7 +670,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 8d83f90 with 900, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now f5f8cda with 900, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -736,9 +736,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  54,
-  38,
-  36
+  3,
+  8,
+  18
  ],
  "sheet_written": false
 }
