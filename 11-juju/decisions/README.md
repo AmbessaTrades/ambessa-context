@@ -1,6 +1,6 @@
 # Decisions (ADRs)
 
-As of 15:01 EAT, Thu 03 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
+As of 17:02 EAT, Thu 03 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
 A line marked candidate, inferred or "the lead's" is not Ambi's.
 
 | No. | Decision |
@@ -39,3 +39,4 @@ A line marked candidate, inferred or "the lead's" is not Ambi's.
 | 0035 | [# ADR 0035: "Prove It" 5-Minute Visual Law, Small-to-Big Plain-Spoken Scripts, Full TubeLab Baking, and Shorthand Hotkeys](0035-prove-it-5min-small-to-big-scripts-and-hotkey-language.md) |
 | 0036 | [# ADR 0036: Clean Single-Tree Git Hygiene, Updated Juju Motion + Forma Original Systems, Live TubeLab/Algrow Radar, and Minimalist Cover Law](0036-clean-git-original-power-systems-live-tubelab-and-minimalist-thumbs.md) |
 | 0037 | [# ADR 0037: One-Mind Sanctuary App, 3-Layer Juju Ear (No Classical Crutch), Voice Slot Policy, and Continuous `<3-Min` `.mp4` Proof Cadence](0037-three-layer-juju-ear-voice-policy-and-live-mp4-proof-cadence.md) |
+| 0038 | [# ADR 0038: Juju 0.8 — Headless Blender 5.2.3 Eevee Next (Colab L4), Canonical `style_tokens.json`, and Non-LOT `g4_voice_pot.py`](0038-juju-08-blender-eevee-gpu-and-g4-voice-pot.md) |

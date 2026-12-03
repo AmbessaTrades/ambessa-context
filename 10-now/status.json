@@ -1,5 +1,5 @@
 {
- "as_of": "15:01 EAT, Thu 03 Dec 2026",
+ "as_of": "17:02 EAT, Thu 03 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -551,7 +551,7 @@
   },
   "juju-serve": {
    "files": 33,
-   "lines": 22874
+   "lines": 22940
   },
   "juju-sigil": {
    "files": 13,
@@ -570,9 +570,9 @@
    "lines": 5209
   }
  },
- "rust_lines": 61380,
+ "rust_lines": 61446,
  "rooms": 25,
- "decisions": 34,
+ "decisions": 35,
  "apk_files": 1,
  "design_libraries": [
   ".DS_Store",
@@ -626,7 +626,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 3, behind 7, uncommitted files outside runs/ 372"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 3, behind 7, uncommitted files outside runs/ 389"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -671,7 +671,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 79616f7 with 372, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 79616f7 with 389, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",

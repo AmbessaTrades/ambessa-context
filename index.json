@@ -1,7 +1,7 @@
 {
  "name": "ambessa-context",
  "what": "The working context of one project, Juju, for an AI that cannot see Ambi's computer.",
- "rebuilt": "15:01 EAT, Thu 03 Dec 2026",
+ "rebuilt": "17:02 EAT, Thu 03 Dec 2026",
  "read_order": [
   "00-READ-FIRST.md",
   "01-context.txt",
@@ -1375,8 +1375,12 @@
    "bytes": 3891
   },
   {
+   "path": "11-juju/decisions/0038-juju-08-blender-eevee-gpu-and-g4-voice-pot.md",
+   "bytes": 4733
+  },
+  {
    "path": "11-juju/decisions/README.md",
-   "bytes": 4074
+   "bytes": 4271
   },
   {
    "path": "11-juju/earshot-on-the-phone.md",
