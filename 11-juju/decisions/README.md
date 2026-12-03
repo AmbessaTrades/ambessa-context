@@ -1,6 +1,6 @@
 # Decisions (ADRs)
 
-As of 10:52 EAT, Thu 03 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
+As of 12:52 EAT, Thu 03 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
 A line marked candidate, inferred or "the lead's" is not Ambi's.
 
 | No. | Decision |
@@ -35,3 +35,7 @@ A line marked candidate, inferred or "the lead's" is not Ambi's.
 | 0030 | [# ADR 0030: she has her own engine; one engine runs everywhere](0030-her-own-engine.md) |
 | 0031 | [# ADR 0031: the skills reach the engine; High Juju runs the same way as Gris-gris](0031-skills-reach-the-engine.md) |
 | 0033 | [# ADR 0033: Pure Downloadable Desktop Studio App (`macOS` + `Windows Pro x64`; Android APK Permanently Killed)](0033-pure-desktop-studio-app.md) |
+| 0034 | [# ADR 0034: 16 Mastered Powers, 30-Day Freeze, VidRush V2 Scoping in V5 Sanctuary, and One `/juju` Hotkey Door](0034-16-mastered-powers-vidrush-scoping-and-juju-door.md) |
+| 0035 | [# ADR 0035: "Prove It" 5-Minute Visual Law, Small-to-Big Plain-Spoken Scripts, Full TubeLab Baking, and Shorthand Hotkeys](0035-prove-it-5min-small-to-big-scripts-and-hotkey-language.md) |
+| 0036 | [# ADR 0036: Clean Single-Tree Git Hygiene, Updated Juju Motion + Forma Original Systems, Live TubeLab/Algrow Radar, and Minimalist Cover Law](0036-clean-git-original-power-systems-live-tubelab-and-minimalist-thumbs.md) |
+| 0037 | [# ADR 0037: One-Mind Sanctuary App, 3-Layer Juju Ear (No Classical Crutch), Voice Slot Policy, and Continuous `<3-Min` `.mp4` Proof Cadence](0037-three-layer-juju-ear-voice-policy-and-live-mp4-proof-cadence.md) |

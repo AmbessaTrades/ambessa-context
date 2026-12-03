@@ -1,7 +1,7 @@
 {
  "name": "ambessa-context",
  "what": "The working context of one project, Juju, for an AI that cannot see Ambi's computer.",
- "rebuilt": "10:52 EAT, Thu 03 Dec 2026",
+ "rebuilt": "12:52 EAT, Thu 03 Dec 2026",
  "read_order": [
   "00-READ-FIRST.md",
   "01-context.txt",
@@ -1192,7 +1192,7 @@
   },
   {
    "path": "10-now/status.json",
-   "bytes": 17364
+   "bytes": 13912
   },
   {
    "path": "11-juju/README.md",
@@ -1359,8 +1359,24 @@
    "bytes": 3853
   },
   {
+   "path": "11-juju/decisions/0034-16-mastered-powers-vidrush-scoping-and-juju-door.md",
+   "bytes": 3697
+  },
+  {
+   "path": "11-juju/decisions/0035-prove-it-5min-small-to-big-scripts-and-hotkey-language.md",
+   "bytes": 2805
+  },
+  {
+   "path": "11-juju/decisions/0036-clean-git-original-power-systems-live-tubelab-and-minimalist-thumbs.md",
+   "bytes": 3801
+  },
+  {
+   "path": "11-juju/decisions/0037-three-layer-juju-ear-voice-policy-and-live-mp4-proof-cadence.md",
+   "bytes": 3891
+  },
+  {
    "path": "11-juju/decisions/README.md",
-   "bytes": 3239
+   "bytes": 4074
   },
   {
    "path": "11-juju/earshot-on-the-phone.md",

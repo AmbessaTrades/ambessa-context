@@ -1,5 +1,5 @@
 {
- "as_of": "10:52 EAT, Thu 03 Dec 2026",
+ "as_of": "12:52 EAT, Thu 03 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -531,7 +531,7 @@
   },
   "juju-lens": {
    "files": 5,
-   "lines": 4195
+   "lines": 4243
   },
   "juju-next": {
    "files": 14,
@@ -551,7 +551,7 @@
   },
   "juju-serve": {
    "files": 33,
-   "lines": 21917
+   "lines": 22882
   },
   "juju-sigil": {
    "files": 13,
@@ -570,9 +570,9 @@
    "lines": 5209
   }
  },
- "rust_lines": 60375,
+ "rust_lines": 61388,
  "rooms": 25,
- "decisions": 30,
+ "decisions": 34,
  "apk_files": 1,
  "design_libraries": [
   ".DS_Store",
@@ -601,6 +601,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "79616f7c 03 Dec 12:31 Turning Point Phase 1: Juju Forma (#16), Motion 0.10.10, stark thumb forge, /juju + prove-it skills, legacy MD archive",
+  "963247b1 03 Dec 12:00 Turning Point clean checkpoint (03 Dec 2026): ADR 0034-0037, GLOSSARY, Turning Point plan, contracts, V5 clean Spell Strip, and binary .gitignore",
   "f5f8cda8 02 Dec 17:09 Dec 02 Ship-Day Convergence: Juju 0.6 Computer Studio, V4.6 Less-is-More Packaging, Real 30-59m Audio-to-Film & 3 Adaptable Design Systems",
   "8d83f900 29 Nov 03:24 save 29 Nov 03:24: powers/relic 4, mockups/v5 3, powers/feels 3, flow/say_fixtures 1, powers/slate 1",
   "44cea336 29 Nov 03:23 save 29 Nov 03:23: powers/gather 298, powers/bakeoff 101, juju-maps/qa 24, powers/relic 20, flow/say_fixtures 19",
@@ -610,136 +612,18 @@
   "7ce7b6b0 29 Nov 00:38 save 29 Nov 00:38: powers/board 249, powers/motion 8, powers/relic 6, systems/gold 6, mockups/v5 4",
   "500f55e9 29 Nov 00:06 save 29 Nov 00:06: systems/gold 10, flow/amend.json 1, flow/life.json 1, flow/rooms 1, flow/tool.py 1",
   "7008b053 28 Nov 23:34 save 28 Nov 23:34: systems/gold 9, mockups/v5 3, scripts/journey 3, flow/doop.json 1, flow/see-render.mjs 1",
-  "856ac2c6 28 Nov 23:03 save 28 Nov 23:03: mockups/v5 7, flow/HANDOFF.json 1, flow/amend.json 1, flow/doop.json 1, flow/tool.py 1",
-  "70e3b59a 28 Nov 22:31 save 28 Nov 22:31: mockups/v5 4, scripts/journey 3, flow/amend.json 1, flow/order.json 1, flow/tool.py 1",
-  "719e5dbb 28 Nov 21:48 save 28 Nov 21:48: scripts/journey 19, mockups/v5 9, flow/complaints.json 1, flow/tool.py 1"
+  "856ac2c6 28 Nov 23:03 save 28 Nov 23:03: mockups/v5 7, flow/HANDOFF.json 1, flow/amend.json 1, flow/doop.json 1, flow/tool.py 1"
  ],
- "finish_check": "1 of 23 clauses true, so not done",
+ "finish_check": "not read",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
  "attempts": "580 kept, 76 reverted, 52 inconclusive",
- "clauses": [
-  {
-   "clause": "trunk.no_open_prs",
-   "ok": false,
-   "detail": "5 open pull requests"
-  },
-  {
-   "clause": "trunk.main_is_origin_and_clean",
-   "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 1, behind 7, uncommitted files outside runs/ 955"
-  },
-  {
-   "clause": "trunk.gate_open_at_head",
-   "ok": false,
-   "detail": "no receipt; make it: scripts/exit-predicate gate"
-  },
-  {
-   "clause": "app.server_answers",
-   "ok": true,
-   "detail": "/api/health (local page) gave {\"ok\":true} 200"
-  },
-  {
-   "clause": "app.core_rooms_walked_live_both_sizes",
-   "ok": false,
-   "detail": "0 of 22 room and size pairs pressed; no walk yet; make it: scripts/exit-predicate walk"
-  },
-  {
-   "clause": "app.zero_dead_controls",
-   "ok": false,
-   "detail": "not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.zero_layout_faults",
-   "ok": false,
-   "detail": "not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.zero_page_errors",
-   "ok": false,
-   "detail": "not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.soon_marks_at_most_two",
-   "ok": false,
-   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.zero_sample_tags",
-   "ok": false,
-   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.receipt_is_of_this_head",
-   "ok": false,
-   "detail": "walk made at None with None uncommitted files, now f5f8cda with 955, no-paid None"
-  },
-  {
-   "clause": "film.exists_10_to_20_min_with_picture_and_sound",
-   "ok": false,
-   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
-  },
-  {
-   "clause": "film.loudness_minus_14_lufs",
-   "ok": false,
-   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
-  },
-  {
-   "clause": "money.ledger_within_cap",
-   "ok": false,
-   "detail": "43.4805 spent and 0.0000 held of 10.00 US over 14324 rows (cap file 60.0, Ambi's ceiling 10.0)"
-  },
-  {
-   "clause": "film.voice_is_inworld_real_calls",
-   "ok": false,
-   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the voice"
-  },
-  {
-   "clause": "film.wavespeed_thumbnail_real",
-   "ok": false,
-   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the thumbnail"
-  },
-  {
-   "clause": "film.render_at_most_1_0_s_per_film_s",
-   "ok": false,
-   "detail": "could not be read: ValueError: render.json is missing or empty"
-  },
-  {
-   "clause": "film.earshot_heard_it_real_sound",
-   "ok": false,
-   "detail": "could not be read: ValueError: earshot.json is missing or empty"
-  },
-  {
-   "clause": "film.timing_laws_measured",
-   "ok": false,
-   "detail": "could not be read: ValueError: timing.json is missing or empty"
-  },
-  {
-   "clause": "film.zero_visual_faults_by_code",
-   "ok": false,
-   "detail": "could not be read: ValueError: faults.json is missing or empty"
-  },
-  {
-   "clause": "film.blind_sheet_passes",
-   "ok": false,
-   "detail": "could not be read: ValueError: blind.json is missing or empty"
-  },
-  {
-   "clause": "film.lead_pass",
-   "ok": false,
-   "detail": "could not be read: ValueError: LEAD-PASS.json is missing or empty"
-  },
-  {
-   "clause": "film.root_countersign",
-   "ok": false,
-   "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
-  }
- ],
+ "clauses": [],
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  1,
-  2,
-  3
+  175,
+  121,
+  68
  ],
  "sheet_written": false
 }
