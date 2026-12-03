@@ -1,19 +1,19 @@
 # The Juju skills
 
-As of 02:49 EAT, Thu 03 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 04:51 EAT, Thu 03 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
 | `ancestral-breath` | Deep outline thinking, lean acts, air after a heavy line. |
 | `asase-velocity` | Tap, machine-time and parallel budgets for Juju steps. |
-| `ask-juju` | Router: one Juju question in, the right Juju skill or control-juju mastery guide out. |
+| `ask-juju` | Router: one Juju question in, the exact Tall Trees contract and 14 core skill out. |
 | `autonomous-portal-provisioner` | Prepare the accounts, databases and stores Ambi will click. |
 | `c7-painterly-and-quote-rig` | Painterly reveals and word-synced quote cards on screen. |
 | `c8-c9-atlas-and-nodetree-rig` | Four-colour atlases and panning family trees from data. |
-| `calm-room-and-mind-touch` | Juju 0.7 calm authority: T10 stranger instant meaning, T9 anti-needy restraint, 12 varied title structures, 65-75% breathing wordless cinema, and quiet Sanctuary rooms. |
+| `calm-room-and-mind-touch` | Juju 0.7+ calm authority: T10 stranger instant meaning, T9 anti-needy restraint, Small-to-Big universal topics, 65-75% breathing wordless cinema, and quiet V5 desktop Sanctuary rooms. |
 | `clean-calabash-42tic-healer` | Juju 0.7 copy & UI unslop healer: lint 125 pinned AI-tic rows, UNSLOP bans, Sanctuary zero dev-plumbing strings, T9/T10 human clarity, and P13 say-it-aloud ($0.00 local). |
 | `crossroads-chain-outliner` | Outline a film as a causal chain, not a flat list. |
-| `crown-weight` | Packaging V4.6 (9.5/10 craft): 10/10 traps T1-T10, 0.3s stranger instant meaning, 12 varied title structures, zero side lines/dots, optical pair kerning & letterpress ink warmth. |
+| `crown-weight` | Packaging V4.6 (9.5/10 craft): 10/10 traps T1-T10, Small-to-Big universal topics only, live winner_glyph_forge.py + juju-gather, zero Sinistre/Basteleur, 0.3s stranger clarity. |
 | `diegetic-bridge-weaver` | Place one in-story product mention in the film's own voice. |
 | `diviner-12-equation-mint` | Mint and score titles from 12 equations under killer gates. |
 | `doop-dual-viewport-loop` | Twin web-and-phone mockup loop on the local Doop canvas. |
@@ -26,7 +26,7 @@ As of 02:49 EAT, Thu 03 Dec 2026. One folder per skill in the private repo (`cra
 | `ghost-onions` | Versioned design layers per channel, changed one at a time. |
 | `graft-to-bloom-comment-miner` | Pick idea sources by upload count; mine comments for demand. |
 | `idea-before-picture` | Decide the thought a still must cause before what it shows. |
-| `impeccable-juju-ui` | Juju 0.7 Live Sanctuary Front Door (mockups/v5/ ONLY — Show-Don't-Tell <=30w/card, 357-channel dynamic OAuth 0 Tehuti leaks, The Kora juju-tune, carved stone/medallions/tarot/cauldron/6 potion vials, TubeLab 4 keyless cards, Earshot clicks, 23/23 critic). |
+| `impeccable-juju-ui` | Juju 0.7+ Live Sanctuary Front Door (mockups/v5/ ONLY — Show-Don't-Tell <=30w/card, 357-channel dynamic OAuth 0 Tehuti leaks, zero Spell Strip dropdowns, The Kora juju-tune, Earshot clicks, 26/26 Floor Linter). |
 | `juju-director` | Juju 0.7 pre-render storyboard & cut director: enforce Calls ShotScale & rhythm (1.4s bursts vs 8-13s holds), Ardhi quintic flights, zero ACT // HUDs, 240p churn -> 1080p master, log every cut. |
 | `juju-poteto-autopilot` | Run until done: exit predicate, one owner, live proof. |
 | `juju-roots` | Map history from the world book, a people's account first. |
@@ -35,7 +35,7 @@ As of 02:49 EAT, Thu 03 Dec 2026. One folder per skill in the private repo (`cra
 | `memoir-swarm-handoff` | Receipts around Juju agent waves: start, close, hand over. |
 | `mirror-bend-thumbsy-transmuter` | Measure a winning thumbnail; redraw it as three variants. |
 | `moko-and-duppy` | Juju 0.7 Ardhi Maps & closed map looks: data-driven --spec 10m Natural Earth relief + quintic spline camera flights alongside closed-menu Duppy Night / Moko Day / Moko Dusk acts, 240p churn -> 1080p master. |
-| `no-tell-frames` | Remove machine-made AI tells and enforce 0.7 human imperfection craft across film frames and storyboards. |
+| `no-tell-frames` | Remove machine-made AI tells and enforce Tall Trees human imperfection craft across film frames and beat plans. |
 | `nuance-forge` | Find lines a cheap model misreads, prove it, repair them. |
 | `nyansapo-ladder` | Think ten layers down before a word or picture is chosen. |
 | `offering-o1-o6-typst-forge` | Choose, build and describe a companion product. |
@@ -55,7 +55,7 @@ As of 02:49 EAT, Thu 03 Dec 2026. One folder per skill in the private repo (`cra
 | `spirit-tongue` | Route each piece of copy to one voice. |
 | `thought-board` | One row per thought: words, idea, what is seen and why. |
 | `time-map-storyboard` | Choose a time map's stops, camera moves and key moments. |
-| `title-thumb-twin` | Juju 0.7 Packaging V4.6 twin contract (9.5/10 craft): bind title + thumbnail under T1-T10, 0.3s stranger instant meaning, 12 varied title structures, zero side lines/dots, optical pair kerning & letterpress ink warmth. |
+| `title-thumb-twin` | Juju 0.7+ Packaging V4.6 twin contract (9.5/10 craft): bind title + thumbnail under T1-T10, live winner_glyph_forge.py + juju-gather, Small-to-Big ONLY, zero Sinistre/Basteleur. |
 | `v0-cohort-desync-solver` | Deal the S, O, R, T, P rotation under H1 to H6. |
 | `value-alchemy` | Judge an offer on outcome, certainty, delay and effort. |
 | `veve-gait` | Juju 0.7 cut & camera grammar: Calls emotional cut rhythm (1.4s bursts vs 8-13s holds, 200-350ms J/L-cuts, macro_400 vs vast_void_wide) and Ardhi Maps 10m relief + quintic spline flights. |
