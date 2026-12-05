@@ -1,5 +1,5 @@
 {
- "as_of": "18:59 EAT, Sat 05 Dec 2026",
+ "as_of": "21:01 EAT, Sat 05 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -601,6 +601,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "2fed09c6 05 Dec 20:18 feat(seals): ship JUJU SEALS 0.8.1 — Red/Orange/Yellow unified lexicon, B&W recolor power, 203 air-gapped vault masters, Law A-C ideation, ys_27 mirror fix, and 66/66 tests",
+  "d2cb5cb2 05 Dec 20:05 ratchet 10: JUJU POTION unified hub, Director Lexicon, Ambi 4 calls, parallel render_potion.py & fresh-chat handoff",
   "1d14df3c 05 Dec 18:55 ratchet(9): build JUJU POTION (SFE-KING) — 111-symlink PS1 3D vault + 8 camera feels, 34 round-robin Ear cues, Breathe... pause rituals, art-first Lock Prims, CLI & 60s live proof",
   "2ea3f370 05 Dec 18:14 ratchet(8): lock KING (Atticus King J0wWNytEXS4) 95% Main REAV canon, Script Forge G11, 4 instruments, voice-clock binder & 60s 50/50 prototype",
   "9823b387 05 Dec 15:19 Juju 0.8.1 Ratchet #7: Chili Red (#FF1E20) primary theme, red-tinted obsidian backgrounds & Juju Maps red lock (white Switzer text, golden_lot_flow intact)",
@@ -610,8 +612,7 @@
   "f59d5b9f 05 Dec 13:58 Juju 0.8.1 Ratchet #5: Restore white text + muted black cards, exact folio_quote, one-line sentence-case & anti-placeholder Lock Prims + word-locked 60s Weighing of the Heart proof",
   "97ba36d7 05 Dec 13:37 Juju 0.8.1 Ratchet #4: Switzer 95/5 font lock, Authoritative 6-Color+Black palette, stripped 5-block compiler, 12 synced $juju skills & 405 60s flow proof",
   "e15a4eb9 05 Dec 12:02 feat(packaging): v3.0.0 instant-recognition metaphor sourcing, natural edge healing, anti-528Hz/album-cover/cartoon gates, and 10x3 empirical proof",
-  "39d11c26 05 Dec 11:10 Juju 0.8.1 Purge Ratchet #3: Root-cause slop locks, pixel/AST taste gate (0 REAV FP), voice-first Ear limiter & planted fault suite",
-  "cf6f8fc7 05 Dec 10:45 feat(packaging): upgrade $juju-packaging v2, anti-wallpaper ban, gravity_lift & time_compress diagrams"
+  "39d11c26 05 Dec 11:10 Juju 0.8.1 Purge Ratchet #3: Root-cause slop locks, pixel/AST taste gate (0 REAV FP), voice-first Ear limiter & planted fault suite"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -625,7 +626,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 17, behind 7, uncommitted files outside runs/ 394"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 19, behind 7, uncommitted files outside runs/ 397"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -670,7 +671,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 1d14df3 with 394, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 2fed09c with 397, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -736,9 +737,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  26,
-  24,
-  19
+  4,
+  4,
+  4
  ],
  "sheet_written": true
 }

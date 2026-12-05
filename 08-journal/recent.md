@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 18:59 EAT, Sat 05 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 21:01 EAT, Sat 05 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-05 19:27 EAT — TEHUTI — King move catalogue, four gates and term check built for the Juju director lexicon
+<!-- type: event -->
+**From:** TEHUTI
+
+King move catalogue, four gates and term check built for the Juju director lexicon
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 1918eaa0)
+- Counted 71 distinct King moves from the film sheets: 20 have no word in our stack, 43 appear only in long study prose, 8 already exist in the prototype.
+- Gates judged 92 and 130 entries (DO_NOW, SMALL_CHANGE, NOT_YET, WRITER_ONLY). The real-term gate judged 76 terms: 40 real, 16 renamed, 12 misused, 8 coined.
+- Wrote a master-list builder (87 terms, 38 new) and a frame-fill tool that reproduces the prototype's numbers: 1.3% fill, 2.0 big changes per 10 s.
+- Logged conflicts with standing laws (asset reuse, LOT audio bans, hold caps, voice-clock window) as Ambi's calls. Nothing in the laws was changed.
+- Still open: the frame-check gate, which opens King's film at each cited second, is still running. The master list and final files in runs/director-lexicon/ wait on it.
+- Files changed: runs/harvest/director-lexicon/out/move_catalogue.json; runs/harvest/director-lexicon/out/gate/exec_A.json; runs/harvest/director-lexicon/out/gate/exec_B.json; runs/harvest/director-lexicon/out/gate/real.json; (scratch) (scratch) (scratch)
+- Status: in-progress — frame-check gate still running; master list and final files not yet written
 
 ---
 
