@@ -1,122 +1,99 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 08:31 EAT, Mon 30 Nov 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 16:57 EAT, Sat 05 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>Covers 06:29 to 08:31 EAT, Mon 30 Nov 2026.</p>
+<p>Covers 30 Nov 08:31 EAT to 05 Dec 16:57 EAT. The messages give times only, not dates.</p>
 <ul>
-<li>The 0.5.1 phone fixer committed fixes P2 (pictures), P3 (back button), P4 (chapters) and P5 (ideas) (06:38 log). It reports red-then-green web journeys 97 and 98 and unit tests pass. P1, Kingdoms, is still open.</li>
-<li>The how-to guide (tips per room, "Help" switch, What's new) is built and committed (worker, 08:10). Journeys 130 to 134 pass 12 of 12 on web and 6 of 6 on the phone at 390 wide. Copy checks find 0 faults. Journey 130 fails in the full run: the tip card covers channel faces. Not fixed.</li>
-<li>Altar home screen: journey 128 is green on web at 390 and 1440, and on phone at 390 (home-screen worker, no time given). The release web pages still need rebuilding.</li>
-<li>Version 0.5.1 and its What's new lines are committed (08:16, worker).</li>
-<li>The plan chart is rewritten from the receipts and parses (08:15, worker). It corrects two numbers: the Door cap is $16 (not $5), and the Mac meter cap reads 40 (not 60).</li>
-<li>A 0.5.1 APK and the web pages were built (08:19, worker). The release lock stays closed until the suites pass on this build. At 08:29 the web suite was still running. The check does not confirm it.</li>
+<li><b>Kingdoms films are paused in 0.5.1.</b> The lead and a worker report that the phone's film engine cannot draw a Kingdoms map yet, because the borders step was never ported. The engine now takes only wealth films (juju-core 9c58f493). The app's list of films it can make was rebuilt to match (857e03a2). The Kingdoms channel GEOTORYX cannot make a film in 0.5.1. Restoring Kingdoms is one edit, after the step is ported. No ruling from Ambi was asked for.</li>
+<li><b>Run cap raised.</b> The lead reports it raised the run's cap from $100 to $125 and paused the run to re-plan (10:25).</li>
+<li><b>Voice and thumbnails.</b> The lead reports (10:11) that the app never calls the voice service (Inworld) or the painted-thumbnail service (WaveSpeed). It proposes a version 0.5.2 that adds both, at about $20 to $25 more. It asked for a yes or no. No answer appears.</li>
+<li><b>Round 4 repair.</b> Journey 4 had labelled the main test channel as the wealth channel. Journey 7 then deleted it. Fixed in a5913863 (worker, 15:04).</li>
+<li><b>Test results.</b> Web: 153 pass, 2 fail, 3 blocked (worker, 15:02). Phone: 155 pass, 0 fail (worker, 15:48, before the latest fix).</li>
+<li><b>Latest fix.</b> A journey fix was committed at 10851995 (16:24). Full suites started at that head. No results are in the messages.</li>
+<li><b>Integration round 4</b> hit its 80-minute limit at 16:34 with no receipt. The worker ran the missing suites itself.</li>
+<li><b>Ledger.</b> 351 more paid calls and $3.58 more spent than at the last sheet. See Money.</li>
+<li><b>Main.</b> Eleven commits from 05 Dec 07:43 to 15:19, titled "Juju 0.8.1 Ratchet" and "REDSEAL". The newest is 9823b387. Their titles claim locks and proofs. Not checked here.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked</b> (by who measured):</p>
 <ul>
-<li>Gris-gris paid film test passed at 05:55 for $0.10 (lead, 05:56). It is not on the disk run list.</li>
-<li>Server tests: 61 pass, 0 fail (lead, 05:13).</li>
-<li>Guide journeys: 12 of 12 web, 6 of 6 phone (worker, 08:10). A planted fault was caught.</li>
-<li>Web suite at 08:10 (worker): 136 pass, 11 fail, 3 blocked.</li>
+<li>Door server tests: 61 pass, 0 fail (worker, 15:14).</li>
+<li>Phone suite: 155 pass, 0 fail (worker, 15:48).</li>
+<li>Web suite: 153 pass, 2 fail, 3 blocked (worker, 15:02). The two failing journeys passed when rerun.</li>
 </ul>
 <p><b>Failed:</b></p>
 <ul>
-<li>Kingdoms films stop at the polities step (worker, 06:00). Fixer: P1 still open (06:38).</li>
-<li>Journey 130: tip card over channel faces (worker, 08:10).</li>
-<li>Journeys 21 and 22: a build folder is missing in this checkout. Journey 22 may also fail now on the new home line "1 ready" (worker, 08:29).</li>
-<li>Journeys 4 and 128: reason not read. Journey 99: failed in an earlier run too.</li>
-<li>Tap journeys 97, 98 and 99 red on the harness. The fixer says the test server drops a call and the planted ideas never reach the phone run (06:38).</li>
-<li>Kotlin side not compiled (fixer, 06:38).</li>
-<li>Journey 1 fails in red and green runs (worker, 06:23). This is a test problem, not an app fault.</li>
+<li><b>Web full runs are not stable.</b> Each full run failed different journeys: 60 and 62 (15:48); 21 and 138 (16:03, caused by a setting the worker left out on a rerun); journey 6 (16:19). The worker suspects the web page reloads itself under load. Not proven.</li>
+<li><b>Kingdoms</b> could not finish a film on the phone. The pause is the current answer.</li>
+<li><b>Integration round 4</b> ended with no receipt (16:34).</li>
 </ul>
-<p><b>Not tested:</b> no 0.5.1 build has passed its suites. No film has been finished and played on a phone. The learn-from-film path has not run. No real 240p film has been made.</p>
+<p><b>Not tested:</b> no 0.5.1 build has passed both suites at one head. Nothing has run on a real phone. No 0.5.1 film has been finished on a phone. The app has no voice or thumbnail path.</p>
 <h2>App engine and films</h2>
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
-<li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. The newest is from 25 Nov. Nothing new has been listed since.</li>
-<li>Main does not compile in full. Engine tests: 178 of 195 pass, 17 fail from the 25 Nov merge (last sheet; not re-run). Newest save on main: 8d83f900, 29 Nov 03:24.</li>
-<li>Plan chart: five charts exist; none deleted. The Powers board and the chart's POW names differ. Not reconciled (worker).</li>
-<li>Counts on disk: 15 crates, 38,423 lines of Rust, 60 skills, 22 rooms drawn, 29 decisions.</li>
+<li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. The newest run is from 25 Nov 11:25. No new run is listed.</li>
+<li>Counts on disk: 61,446 lines of Rust in 16 crates (was 38,423 in 15). 25 rooms drawn (was 22). 35 decisions (was 29). 60 skills.</li>
+<li>In 0.5.1 the engine makes wealth films only.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>Web 0.5.0 is live. A 0.5.1 web build exists on the machine but is not published.</li>
-<li>Fixed in code, not shipped: money pill refresh, broken Rival and face pictures, back button routing (P2, P3). No suite result yet.</li>
-<li>Two money figures disagree: the Mojo Bag shows $22.60 while the pill shows $1.81 (later $12.81). The $22.60 is the AI services' own accounts, not Juju's money (worker). Fix committed; no suite result.</li>
-<li>Thinking sheet shows both "Lean on" options ticked. No fix reported.</li>
-<li>No offline sign. No fix reported.</li>
-<li>Crossroads: Make shows $0.15 against a $0.03 button; Your-own Make has no price (lead, 21:17 on 29 Nov). No fix reported.</li>
-<li>The Pact cannot be reached from either Make path (22:18 on 29 Nov). No fix reported.</li>
-<li>Journeys 39, 41 and 49 to 54 fail in full order and pass alone (21:05 on 29 Nov). No fix reported.</li>
-<li>Home screen: code mode matched it to the approved sheets. No ruling from Ambi appears in the messages.</li>
+<li>The published web build still offers Kingdoms. It must be rebuilt before release (worker, 14:35).</li>
+<li>A 0.5.1 web build and APK were made at 15:16. Neither is released.</li>
+<li>A Kingdoms channel's Crossroads room now shows one line, "Kingdoms films are paused for now", and a Pick a look button. The worker reads the 390 screen as correct. A copy check refuses "paused for now" as a phrase people would not search for. The worker kept it.</li>
+<li>Journey 138 is new. It checks that Make is not offered for Kingdoms. It was red before the change and is green on web at 390 and 1440.</li>
+<li>Journey 50 now holds $0.05. A wealth film's lowest price is $0.10.</li>
+<li>The test stand-in seeds wealth ideas, because the build seeds none. This is test setup, not product.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
-<li>APK 0.5.0 is published (03:21). Its checksum matched the site.</li>
-<li>APK 0.5.1 is built but not shipped (08:19).</li>
-<li>The free phone round ran on an emulator signed in to the live account. No phone test has run on 0.5.1.</li>
-<li>Mac app: last named build 0.4.4. Not checked on a fresh install.</li>
-<li>Not tested: a real phone model; sound on iPhone or Safari.</li>
+<li>APK 0.5.1 was built at 15:16. It is not shipped.</li>
+<li>The release lock stays closed until both suites pass on one build. It is closed now.</li>
+<li>No Mac app build is named in the messages.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>At 08:31 no agent transcript had been written in the last 10 minutes. Mac load is [5, 5, 5]. The live agent page did not answer, so running agents are unknown.</li>
-<li>0.5.1 code-mode run: last full log 06:00. Phone fixer: last log 06:38. Worker: last message 08:29.</li>
-<li>Lead: last message 05:58 (charts). It handed over at 05:40.</li>
-<li>MUNGURA: last message 19:01 on 29 Nov.</li>
+<li>At 16:57 no agent transcript had been written in the last 10 minutes. The live agent page did not answer, so running agents are unknown. Mac load (1, 5, 15 min): 3, 4, 5.</li>
+<li>Worker: last message 16:36. It reported suites running at 10851995 and waiting. No later message. No results shown.</li>
+<li>Lead: last message 10:25. The run is paused to re-plan.</li>
+<li>Integration round 4: stopped at 16:34.</li>
 </ul>
 <h2>Money spent on services</h2>
 <ul>
-<li>Test ledger: 14,040 paid calls, $40.02 in all. DeepSeek $11.67, OpenRouter $13.01, Google $9.99, Inworld $4.20, Anthropic $0.73, WaveSpeed $0.29, unsettled $0.14.</li>
-<li>Last successful paid calls: 29 Nov 15:34 to 19:35 EAT for most services; WavesSpeed on 25 Nov.</li>
-<li>Release run 0.5.0: $60.46 of $80 (03:21).</li>
-<li>0.5.1 code-mode run: $60.56 of $100 at 05:56. No later figure reported. Estimate of $30 to $34 more (TEHUTI).</li>
-<li>Phone test account: $12.79 left (worker, 06:00). Door cap raised to $16 for testing (lead, 05:13).</li>
-<li>Proposed Door change, $200 a month and $4 a film: needs countersign. Not deployed.</li>
-<li>Console balance: $197.70 at 16:12 on 29 Nov. Not re-checked.</li>
+<li>Test ledger: 14,391 paid calls, $43.60 in all. At the last sheet it was 14,040 calls and $40.02.</li>
+<li>By service: DeepSeek $11.75 (7,732 ok); OpenRouter $13.01 (5,617 ok); Google $11.03 (175 ok); Inworld $5.91 (718 ok); WaveSpeed $0.91 (27 ok); Anthropic $0.73 (6 ok); unsettled $0.27.</li>
+<li>Last successful calls: DeepSeek 30 Nov 19:06; Google 30 Nov 18:54; WaveSpeed 30 Nov 19:46; Inworld 3 Dec 22:29; OpenRouter 29 Nov 19:35; Anthropic 29 Nov 15:34.</li>
+<li>The lead said at 10:11 that the voice and thumbnail balances had not moved. The ledger shows 219 more Inworld calls and 21 more WaveSpeed calls since the last sheet. The newest Inworld call is 3 Dec.</li>
+<li>Run cap: $125 (lead, 10:25), up from $100.</li>
+<li>Worker estimate, not re-read: about $24 left. A further round needs about $12, plus $6.20 held back for publishing.</li>
+<li>Paid phone tests spent no film money (lead, 10:11). One reused an old film. One failed on Kingdoms before any voice or picture step.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li><b>Kingdoms blocks 0.5.1.</b> Films stop at the polities step. MAKE is still shown for Kingdoms. Either port the step or hide the button: neither is done.</li>
-<li>Learn-from-film: no paste field on the phone build (worker, 07:10). The approved sheet shows one. Fix R1 is committed, not in a build.</li>
-<li>Money pill and $22.60 mismatch: see Web app.</li>
-<li>Charge on a failed Kingdoms film is unclear. The worker reads no charge (06:00). The research worker recorded a $0.00 drop, but called it unclear.</li>
-<li>Cauldron: failed High Juju film shows "Needs you" with the reason. Not re-checked.</li>
-<li>Lock line reads 25 journeys; the receipt lists 110 with 55 run. Not checked.</li>
-<li>Pull requests: 5 open, 19 merged, 9 closed. PRs 29 to 33 are open. Their checks show failure, cancelled or skipped. PR 30 is red.</li>
-<li>Skills drifted from their fingerprints (PR-checking skill, Ghost Onions). Update waits for a second reviewer's sign-off.</li>
-<li>The release is not merged into main. The merge request waits for two reviews.</li>
-<li>A credential pasted in chat on 29 Nov 16:06 has no report of deletion or rotation.</li>
-<li>Plan chart note in the front-door file was not saved (another save in progress). The hourly auto-save should pick it up; not verified.</li>
-<li>Not proven: a real phone beyond the test device; a film finished on 0.5.0 or 0.5.1; a fresh Mac install.</li>
+<li><b>Kingdoms:</b> the borders step is not ported. Paused in 0.5.1.</li>
+<li><b>Web suite:</b> not green at one head. Fixes for the flaky journeys are committed at 10851995 but have no results yet.</li>
+<li><b>Release lock:</b> closed until both suites pass on one build.</li>
+<li><b>Published web build:</b> still offers Kingdoms. Needs a rebuild.</li>
+<li><b>Pull requests:</b> 5 open (29 to 33), 19 merged, 9 closed. Their checks show failing, cancelled or skipped. PR 30 is red. The release is not reported merged into main.</li>
+<li><b>Harness:</b> the worker says it changed the harness so an integrator cannot end while a run is still going (16:36). Not checked.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Name which money figure is real: the $22.60 Mojo Bag headline or the pill. The research worker calls this blocking.</li>
-<li>Rule on the Crossroads money faults and the Pact gap for 0.5.1.</li>
-<li>Kingdoms: port the polities step, or hide MAKE for Kingdoms.</li>
-<li>Delete the pasted credential and rotate it.</li>
-<li>Countersign the $200 a month Door cap change.</li>
-<li>Rule on money leak inv-money-11.</li>
-<li>Name the first proof channel. Decide whether to keep the test PIN path.</li>
-<li>Judge the rebuilt Altar, the guide tips, and the rewritten titles.</li>
-<li>Home screen: confirm the approved-sheet plan the code run is following.</li>
-<li>Spiral channels: "Spiral5D" and "spiral 5d" left as they are. Rename or keep.</li>
-<li>Pick the X bio.</li>
+<li>Yes or no: start version 0.5.2, which adds voice and painted thumbnails to the app, at about $20 to $25 more. The lead asked at 10:11. No answer appears.</li>
 </ul>
+<p>No other decision from Ambi appears in the messages. The Kingdoms pause and the cap change were made by the team, with no ruling from him shown.</p>
 <h2>Counted by code</h2>
 <ul>
 <li>Pull requests: 5 open, 19 merged, 9 closed</li>
-<li>Paid calls in the test ledger: 14040, $40.0205 in all {deepseek: 11.6661, openrouter: 13.0067, google: 9.9935, inworld: 4.1996, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288, anthropic: 0.7301}</li>
-<li>Paid services answering: deepseek 7665 ok, 23 refused or failed, last ok 29 Nov 19:31 EAT; openrouter 5617 ok, 49 refused or failed, last ok 29 Nov 19:35 EAT; google 144 ok, 16 refused or failed, last ok 29 Nov 15:37 EAT; inworld 499 ok, 1 refused or failed, last ok 29 Nov 15:36 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT; anthropic 6 ok, 0 refused or failed, last ok 29 Nov 15:34 EAT</li>
-<li>Rust: 38,423 lines in 15 crates. Skills: 60. Rooms drawn: 22. Decisions: 29. APK files built: 1</li>
-<li>Design-system libraries on disk: brand, camera_motion.json, fonts, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
+<li>Paid calls in the test ledger: 14391, $43.6037 in all {deepseek: 11.7469, openrouter: 13.0067, google: 11.0299, inworld: 5.9096, unsettled: 0.2715, lead-test: 0.0, wavespeed: 0.909, anthropic: 0.7301}</li>
+<li>Paid services answering: deepseek 7732 ok, 25 refused or failed, last ok 30 Nov 19:06 EAT; openrouter 5617 ok, 49 refused or failed, last ok 29 Nov 19:35 EAT; google 175 ok, 23 refused or failed, last ok 30 Nov 18:54 EAT; inworld 718 ok, 2 refused or failed, last ok 03 Dec 22:29 EAT; unsettled 0 ok, 12 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 27 ok, 2 refused or failed, last ok 30 Nov 19:46 EAT; anthropic 6 ok, 0 refused or failed, last ok 29 Nov 15:34 EAT</li>
+<li>Rust: 61,446 lines in 16 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1</li>
+<li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
-<li>Logged attempts: 531 kept, 75 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [5, 5, 5]</li>
+<li>Logged attempts: 580 kept, 76 reverted, 52 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [3, 4, 5]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

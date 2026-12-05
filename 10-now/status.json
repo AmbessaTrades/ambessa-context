@@ -1,5 +1,5 @@
 {
- "as_of": "14:56 EAT, Sat 05 Dec 2026",
+ "as_of": "16:57 EAT, Sat 05 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -601,6 +601,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "9823b387 05 Dec 15:19 Juju 0.8.1 Ratchet #7: Chili Red (#FF1E20) primary theme, red-tinted obsidian backgrounds & Juju Maps red lock (white Switzer text, golden_lot_flow intact)",
+  "723529d6 05 Dec 15:09 feat(redseal): lock JUJU REDSEAL v1.0.0 — unbreakable Red/White/Black LOT ideation, ESL titling, 74-master offline vault, per-glyph guard, doctor watchdog, and 47 chaos tests",
   "e99a0b02 05 Dec 14:28 Juju 0.8.1 Ratchet #6: Ironclad Golden LOT Flow Lock (SHA-256 locked Weighing of the Heart 60s kit, primitives/golden_lot_flow.py & regression test)",
   "7106ef10 05 Dec 14:11 feat(packaging): golden v3.5 Red/White/Black LOT lock — Anton/Switzer 2-font primitive, v3-scout query formulas, 5/5 dark-stock flop locks, NickBYT X-first radar, and 30/30 WHOA proof",
   "f59d5b9f 05 Dec 13:58 Juju 0.8.1 Ratchet #5: Restore white text + muted black cards, exact folio_quote, one-line sentence-case & anti-placeholder Lock Prims + word-locked 60s Weighing of the Heart proof",
@@ -609,9 +611,7 @@
   "39d11c26 05 Dec 11:10 Juju 0.8.1 Purge Ratchet #3: Root-cause slop locks, pixel/AST taste gate (0 REAV FP), voice-first Ear limiter & planted fault suite",
   "cf6f8fc7 05 Dec 10:45 feat(packaging): upgrade $juju-packaging v2, anti-wallpaper ban, gravity_lift & time_compress diagrams",
   "19980e38 05 Dec 07:46 Juju 0.8.1 Ratchet #2: Wire Juju Light to live 30m LOT VID-TN #0405X+ MP4 + 24-tile proof & ambi-tehuti CLI alias",
-  "952195f7 05 Dec 07:43 Juju 0.8.1 Ratchet #1: Pure-Rust timemap, Colab Forma+Jolteon GPU factory, 30m LOT VID-TN #0405X+ pipeline, /juju full send CLI & Juju Light 4-ch UI",
-  "79616f7c 03 Dec 12:31 Turning Point Phase 1: Juju Forma (#16), Motion 0.10.10, stark thumb forge, /juju + prove-it skills, legacy MD archive",
-  "963247b1 03 Dec 12:00 Turning Point clean checkpoint (03 Dec 2026): ADR 0034-0037, GLOSSARY, Turning Point plan, contracts, V5 clean Spell Strip, and binary .gitignore"
+  "952195f7 05 Dec 07:43 Juju 0.8.1 Ratchet #1: Pure-Rust timemap, Colab Forma+Jolteon GPU factory, 30m LOT VID-TN #0405X+ pipeline, /juju full send CLI & Juju Light 4-ch UI"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -625,7 +625,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 13, behind 7, uncommitted files outside runs/ 393"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 15, behind 7, uncommitted files outside runs/ 383"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -670,7 +670,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e99a0b0 with 393, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9823b38 with 383, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -736,9 +736,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  5,
-  8,
-  13
+  3,
+  4,
+  5
  ],
- "sheet_written": false
+ "sheet_written": true
 }
