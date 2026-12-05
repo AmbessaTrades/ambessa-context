@@ -1,5 +1,5 @@
 {
- "as_of": "08:54 EAT, Sat 05 Dec 2026",
+ "as_of": "10:55 EAT, Sat 05 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -601,6 +601,7 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "cf6f8fc7 05 Dec 10:45 feat(packaging): upgrade $juju-packaging v2, anti-wallpaper ban, gravity_lift & time_compress diagrams",
   "19980e38 05 Dec 07:46 Juju 0.8.1 Ratchet #2: Wire Juju Light to live 30m LOT VID-TN #0405X+ MP4 + 24-tile proof & ambi-tehuti CLI alias",
   "952195f7 05 Dec 07:43 Juju 0.8.1 Ratchet #1: Pure-Rust timemap, Colab Forma+Jolteon GPU factory, 30m LOT VID-TN #0405X+ pipeline, /juju full send CLI & Juju Light 4-ch UI",
   "79616f7c 03 Dec 12:31 Turning Point Phase 1: Juju Forma (#16), Motion 0.10.10, stark thumb forge, /juju + prove-it skills, legacy MD archive",
@@ -610,8 +611,7 @@
   "44cea336 29 Nov 03:23 save 29 Nov 03:23: powers/gather 298, powers/bakeoff 101, juju-maps/qa 24, powers/relic 20, flow/say_fixtures 19",
   "4b2127a0 29 Nov 02:42 save 29 Nov 02:41: powers/gather 294, powers/bakeoff 273, powers/relic 67, powers/slate 43, flow/script_fixtures 24",
   "9efc6484 29 Nov 01:51 save 29 Nov 01:50: powers/relic 84, powers/cut 34, powers/hand 33, powers/folio 29, powers/gather 21",
-  "69d6d3b3 29 Nov 01:09 save 29 Nov 01:09: powers/relic 55, powers/slate 54, powers/gather 26, powers/board 18, powers/hand 17",
-  "7ce7b6b0 29 Nov 00:38 save 29 Nov 00:38: powers/board 249, powers/motion 8, powers/relic 6, systems/gold 6, mockups/v5 4"
+  "69d6d3b3 29 Nov 01:09 save 29 Nov 01:09: powers/relic 55, powers/slate 54, powers/gather 26, powers/board 18, powers/hand 17"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -625,7 +625,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 6, behind 7, uncommitted files outside runs/ 528"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 7, behind 7, uncommitted files outside runs/ 530"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -670,7 +670,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 4fe7053 with 528, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now cf6f8fc with 530, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -736,9 +736,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  16,
-  11,
-  8
+  2,
+  4,
+  4
  ],
  "sheet_written": false
 }
