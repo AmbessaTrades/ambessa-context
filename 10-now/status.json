@@ -1,5 +1,5 @@
 {
- "as_of": "04:53 EAT, Sat 05 Dec 2026",
+ "as_of": "06:53 EAT, Sat 05 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -626,7 +626,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 3, behind 7, uncommitted files outside runs/ 465"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 3, behind 7, uncommitted files outside runs/ 492"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -671,7 +671,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 79616f7 with 465, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 79616f7 with 492, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -737,9 +737,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  3,
-  4,
-  4
+  26,
+  17,
+  16
  ],
  "sheet_written": false
 }

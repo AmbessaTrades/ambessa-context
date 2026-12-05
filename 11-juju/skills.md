@@ -1,6 +1,6 @@
 # The Juju skills
 
-As of 04:53 EAT, Sat 05 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 06:53 EAT, Sat 05 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
