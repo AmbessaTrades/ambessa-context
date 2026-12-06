@@ -55,18 +55,18 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 16:00 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 18:02 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- Now 16:00 EAT, Sun 6 Dec 2026. The last sheet was written at 13:11.
-- The paid-call ledger has changed. It now reads 13,728 calls and $38.4989 in all. The old reading of 35 calls and $0.9080 is superseded. The "?" service (−$1.50) is gone. Neither ledger explains the change.
-- Inworld answers again: 598 ok, last ok 06 Dec 14:49 EAT. The last sheet read 22 ok, last ok 11:55.
-- Attempts: 581 kept (was 580). 76 reverted and 52 inconclusive are unchanged.
-- Mac load (1, 5, 15 min): 4, 4, 7 (was 5, 5, 5).
-- The live agent page still did not answer.
-- The last agent message on record is TEHUTI's report at 12:37.
-- No new film run since ottoman12f (25 Nov 11:25). Pull requests, rooms, skills, decisions and code size are unchanged.
+- Now 18:02 EAT, Sun 6 Dec 2026. The last sheet was written at 16:00.
+- Mac load (1, 5, 15 min): 4, 14, 28 (was 4, 4, 7). The 5 and 15 minute figures rose.
+- Paid-call ledger, pack figures, PRs, rooms, skills, decisions and code size are unchanged from the last sheet.
+- Film runs, commits and attempts are unchanged. No new film run since ottoman12f (25 Nov 11:25).
+- Agent transcripts written in the last 10 minutes: 0.
+- The live agent page still did not answer. Running agents are unknown.
+- No new agent message is recorded after the last sheet. The last messages are MUNGURA's 10:22 and 12:15 reports and TEHUTI's 12:37 report.
+- Corrected: the last sheet said Inworld answers again, 598 ok. That is still the current count.
 
 ## What worked and what failed
 
@@ -90,7 +90,7 @@ As of 16:00 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 
 **Corrected:** wave 1 mean. The header said 73.6. The lead's table adds to 77.6 (09:00).
 
-**Regression report (TEHUTI, 12:37, in progress):** scores rise, then fall. This has appeared five times since late November. A Red Seal critic score rose 50, 64, 70 while the RN1 v3 render measured 93.5% frozen. A Potion loop's frozen share fell 58.1% to 42.8%, but M02, M03 and M08 stayed at 79 to 84%. The agent's inferred cause: each round rebuilds the whole artifact, the gate is one fresh judged score, and no measured baseline is pinned. The day log says the root cause was not confirmed. The decision log's last row is 2 Dec 14:07, so 3 to 6 Dec has no keep-or-revert rows.
+**Regression (TEHUTI, 12:37, in progress):** scores rise, then fall. This has appeared five times since late November. A Red Seal critic score rose 50, 64, 70 while the RN1 v3 render measured 93.5% frozen. A Potion loop's frozen share fell 58.1% to 42.8%, but M02, M03 and M08 stayed at 79 to 84%. TEHUTI's inferred cause: each round rebuilds the whole artifact, the gate is one fresh judged score, and no measured baseline is pinned. TEHUTI's report did not confirm a root cause. The decision log's last row is 2 Dec 14:07, so 3 to 6 Dec has no keep-or-revert rows.
 
 **Not tested:** no frames rendered from B1 to B3 or M_B1 to M_B3 to video. No `motionqa` run on the new bench files. No voice in any Potion clip. The 1080p speed target has not run. Nothing has run on a real phone.
 
@@ -131,7 +131,7 @@ As of 16:00 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 
 ## Money spent on services
 
-Paid calls, from the new ledger (ok / failed; last ok; spend):
+Paid calls, from the test ledger (ok / failed; last ok; spend):
 - DeepSeek: 7,287 / 23; 29 Nov 02:25 EAT; $11.1336
 - OpenRouter: 5,574 / 49; 28 Nov 18:45 EAT; $12.368
 - Google: 120 / 16; 28 Nov 22:22 EAT; $8.7024
@@ -139,13 +139,13 @@ Paid calls, from the new ledger (ok / failed; last ok; spend):
 - WaveSpeed: 6 / 2; 25 Nov 11:24 EAT; $0.288
 - Unsettled: 0 / 9; no ok call; $0.1365
 - Lead-test: 0 / 3; no ok call; $0.00
-- Total: $38.4989
+- Total: $38.4989 over 13,728 calls.
 
-The new per-service figures replace the older ones. The last sheet's Anthropic line ($0.73) is not in this ledger. Its status is unknown. The 29 Neon medium sub-agent runs have no stated cost and are not in the ledger. No current balance or spending cap is in the facts.
+The ledger is unchanged from the last sheet. No current balance or spending cap is in the facts. The 29 Neon medium sub-agent runs have no stated cost and are not in the ledger.
 
 ## Broken, blocked or open
 
-- **Ledger:** now 13,728 calls. The 35-call and 14,404-call readings are both superseded. Cause unknown.
+- **Ledger:** 13,728 calls. Cause of the earlier 35-call and 14,404-call readings is unknown.
 - **Juju Bench:** six files designed (collector, sources, ledger, rules, CLI, page). Not started. No go-ahead recorded.
 - **Missing figures:** the build receipt and the Pinterest timing file are not on disk. Loop 1 and 2 speeds (34.9 and 162.8 fps) are not in the benchmark ledger. Drop them (lead, 10:22).
 - **Comparisons:** 62.0 and 83.6 use different judging methods. "37x faster" compares 794 s with 21 s, different jobs. Salience 84.3 vs 83.2 cannot separate good from bad (lead, 10:22).
@@ -154,9 +154,9 @@ The new per-service figures replace the older ones. The last sheet's Anthropic l
 - **Sound effects:** the R-N1 v2 receipt shows 26 cues placed. The code caps at 4 (agent check). The cap was not applied on that path.
 - **Text share:** the code enforces 22% (agent check). The R-N1 v2 receipt has no text-share field. Not measured.
 - **Lexicon source:** its reference video title differs from the harvested video's title. The citation needs fixing.
-- **Second pass:** a second reviewer's artifact is not on disk. A second-pass diff cannot be done.
+- **Second pass:** no second King harvest found on disk. A second-pass diff cannot be done.
 - **Unreconciled numbers:** Ambi's 82 to 50 and 75 to 50 figures appear in no receipt (lead, 12:09).
-- **Belief log:** Juju code does not read the belief file of a separate script lane (agent check, 12:37).
+- **Belief log:** Juju code does not read the LOT belief file (agent check, 12:36). The belief file's location is not confirmed in TEHUTI's report.
 - **Wave 4 slice 02:** coverage gap, see above.
 - **Regression:** root cause not confirmed. No pinned baseline. No decision rows for 3 to 6 Dec.
 - **Web suite:** not green on one head. Kingdoms still offered on the published build.
@@ -182,5 +182,5 @@ The new per-service figures replace the older ones. The last sheet's Anthropic l
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [4, 4, 7]
+- Mac load (1, 5, 15 min): [4, 14, 28]
 - The live agent page did not answer, so running agents are unknown
