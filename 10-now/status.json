@@ -1,5 +1,5 @@
 {
- "as_of": "07:08 EAT, Sun 06 Dec 2026",
+ "as_of": "09:09 EAT, Sun 06 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -448,13 +448,13 @@
   }
  ],
  "ledger": {
-  "calls": 14391,
-  "usd_total": 43.6037,
+  "calls": 14404,
+  "usd_total": 43.675,
   "usd_by_service": {
    "deepseek": 11.7469,
    "openrouter": 13.0067,
    "google": 11.0299,
-   "inworld": 5.9096,
+   "inworld": 5.9809,
    "unsettled": 0.2715,
    "lead-test": 0.0,
    "wavespeed": 0.909,
@@ -478,9 +478,9 @@
    "last_ok": "30 Nov 18:54 EAT"
   },
   "inworld": {
-   "ok": 718,
+   "ok": 731,
    "refused_or_failed": 2,
-   "last_ok": "03 Dec 22:29 EAT"
+   "last_ok": "06 Dec 07:57 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -626,7 +626,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 20, behind 7, uncommitted files outside runs/ 416"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 20, behind 7, uncommitted files outside runs/ 418"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -671,7 +671,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e75e1b4 with 416, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now e75e1b4 with 418, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -686,7 +686,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "43.6037 spent and 0.0000 held of 10.00 US over 14391 rows (cap file 60.0, Ambi's ceiling 10.0)"
+   "detail": "43.6750 spent and 0.0000 held of 10.00 US over 14404 rows (cap file 60.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -737,9 +737,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  2
+  3,
+  4,
+  6
  ],
  "sheet_written": true
 }
