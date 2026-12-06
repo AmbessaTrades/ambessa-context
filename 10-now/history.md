@@ -4,6 +4,122 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 22:04 EAT, Sun 06 Dec 2026
+
+## Changed since the last sheet
+
+- Now 22:04 EAT, Sun 6 Dec 2026. The last sheet was written at 20:03.
+- Paid calls: 13,784 (was 13,728). Spend: $39.3427 (was $38.4989). The rise is all Inworld: 654 ok, last ok 6 Dec 21:49 EAT.
+- Mac load (1, 5, 15 min): 4, 4, 5. At 20:03 it was 5, 6, 8.
+- At 20:54 the lead stopped all eight Neon agents and the 15-minute watcher. MUNGURA confirmed at 21:42 that the watcher's cron was deleted.
+- Six read-only Neon audits reported into the speed audit folder. Audit 3 (director and images) and audit 5 (frames against words) are in.
+- At 20:26 the lead made a 90-second, 480p test of chapter 1 of the new film "Why The Kindest People Turn Cold" (R-N3). The lead reports it passed its own checks and "looks clean" (21:32). Nobody else has checked it.
+- At 20:30 the lead sent its fix plan to the jj-potion thread, after Ambi said "send it". The thread has not confirmed it.
+- The lead built a picture-map checker and a frame puller, and tested both. Neither is in use.
+- At 21:47 the lead proposed: freeze everything, ship the 90-second test as a 10-minute chapter at 720p, then Ambi approves or edits. No decision is recorded.
+- Commits, pull requests, film runs, rooms, skills, decisions and code size are unchanged.
+- The live agent page did not answer. Agent transcripts written in the last 10 minutes: 0.
+
+## What worked and what failed
+
+**Worked (measured):**
+- R-N1 v2 receipt: blind score 87.8, frozen 4.97%, frame fill 25.1%. The lead says these match the receipt. Not re-run.
+- The six King canon text files match the reference harvest byte for byte (MUNGURA, 12:15).
+- Picture-map checker: failed a deliberately bad map and passed a good one. Two cases only (lead, 20:48). Not run on the 67 pictures.
+- Frame puller: 31 frames with their lines in 1.5 s on a 90-second test (lead, 20:48).
+
+**Worked (by eye, lead's judgement, no second reader):**
+- Wave 3 and wave 4 slices scored 52 to 72.
+
+**Failed or weak:**
+- Last film, Forget90: 6 real images in 396 shots (counted). 61 of 141 reel-1 shots were filler from the one-off build script, which cut long shots in two and filled the rest from 8 stock drawings. Filler shots scored 0 of 12 for matching the spoken line; uncut shots scored 14 of 18 (lead, counted).
+- Audit 5, judged by eye: 23 of 60 picture-to-word matches. 16 of 30 frames were unrelated. Lead agrees on two frames.
+- Audit 3: the director never reads the script, and the script names no picture (TEHUTI, 20:32).
+- R-N3 test: 92 shots, 71 use a picture, only 21 different pictures. The top three appear 12 times each. 12 of 22 pictures got the same default box for "important part". One is described as "a gourd-shaped vessel"; it is a seated figure seen from behind.
+- Ambi said the extra agent spend was useless and that the jj-potion thread already does this work (MUNGURA, 21:42).
+- Regression (TEHUTI, 12:37): scores rise, then fall. Root cause not confirmed.
+- Ambi, 08:03: the one-minute-three-second depiction "is very weak". Ambi, 08:44: "too much shit on the screen at once", and the sound effects "a mess".
+- Ambi's figures "82 to 50" and "75 to 50" appear in no receipt (lead, 12:09).
+
+**Not tested:** frames from bench pieces B1 to B3 and M_B1 to M_B3; motion check on new bench files; voice in any Potion clip; the 1080p speed target; anything on a real phone; the 19:27 map spec; the 20:30 picture-naming fix in any render.
+
+## App engine and films
+
+- Finish check: 1 of 23 clauses true. Not done.
+- Film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. None since 25 Nov. Newest DONE: strip-japan (25 Nov 08:34, 60 s, 0.008751 US). The R-N3 test is a Potion render and is not in these counts.
+- `juju make` render: 4.4 seconds per film second, 5.4 fps, one chunk at a time. 720p needs 12 fps (last sheet, from disk).
+- Measured by lead: a 32.5-minute film at 720p rendered its three reels in 555, 488 and 429 s (about 24.5 min). The whole job took about 50 min, including four re-reads of the finished film (6 min 23 s).
+- Any stage edit re-renders the whole film. The cache key hashes the whole stage file (lead, from code). Practice renders at 360p: 1 of 141 shots reused at 720p (Measured).
+- 1080p uses the slow x264 setting. The lead estimates 2 to 3 times slower, about 45 to 60 min on this Mac (Estimated).
+- Speed fixes, lead's ranking (Estimated, none applied): one check pass (about 5 min per 30-minute film); 1080p to the fast setting (15 to 20 min); rented many-core boxes (3 to 5 min for a 30-minute 1080p film). The lead said on 20:30 to keep two Chrome windows, not four.
+- Pictures: 65 harvested on disk, 22 used in the R-N3 test, 43 unused. The thread had 20 paintings and 2 maps ready. The R-N3 script has 212 shots; 185 ask for a picture; none names which one.
+- Potion render speed unconfirmed. The lead's 10:22 report says some speeds are missing from the benchmark ledger.
+- Counts: 61,446 lines of Rust in 16 crates; 60 skills; 25 rooms; 35 decisions; 1 APK built.
+
+## Web app and rooms
+
+- 25 rooms are drawn.
+- Last web suite: 5 Dec 15:02, 153 pass, 2 fail, 3 blocked. Not re-run. Not confirmed green on one head.
+- The published web build still offers Kingdoms (5 Dec 14:35). Not updated.
+
+## Mac app and APK
+
+- 1 APK built. No record of a shipped build. The release lock stays closed until both suites pass on one build.
+- Last phone suite: 5 Dec 15:48, 155 pass, 0 fail. Nothing on a real phone.
+- No Mac app build is named in the messages.
+- Latest commit on main: e75e1b46 (5 Dec 23:06). Its message claims 71 of 71 tests. Not checked here.
+- Pull requests: 5 open (29 to 33), 19 merged, 9 closed. PRs 30 to 33 show a failing check; PR 29 is mixed. PR 31 adds 51,578 lines.
+
+## Agents running now
+
+- Live agent page: no answer. Other running agents are unknown.
+- Lead: stopped all eight Neon agents at 20:54. Their reports are in the speed audit folder. Half-written picture maps from them are unread. Last report 21:47.
+- MUNGURA: in progress, last log 21:42. Judges a render only when Ambi pastes its file path.
+- TEHUTI: in progress, last log 20:54. Watcher stopped.
+- jj-potion thread: the lead reports it is working on Ambi's list (leaf zoom, lighter bar font, caption timing, four dark loops, lower breath sounds). Status unknown.
+- Worker: map spec delivered 19:27. No later status.
+- Another thread's Run #11: last state 09:09. Current state unknown.
+
+## Money spent on services
+
+- DeepSeek: 7,287 ok, 23 refused or failed; last ok 29 Nov 02:25 EAT; $11.1336.
+- OpenRouter: 5,574 ok, 49 refused or failed; last ok 28 Nov 18:45 EAT; $12.368.
+- Google: 120 ok, 16 refused or failed; last ok 28 Nov 22:22 EAT; $8.7024.
+- Inworld: 654 ok, 41 refused or failed; last ok 6 Dec 21:49 EAT; $6.7142.
+- WaveSpeed: 6 ok, 2 refused or failed; last ok 25 Nov 11:24 EAT; $0.288.
+- Unsettled: 0 ok, 9 refused or failed; no ok call; $0.1365.
+- Lead-test: 0 ok, 3 refused or failed; no ok call; $0.00.
+
+Total: $39.3427 over 13,784 calls. No balance or spending cap is in the facts. Neon runs (20:19 to 20:54) are not in the ledger and no cost was given.
+
+## Broken, blocked or open
+
+- Picture-to-word match: 23 of 60 on the last film. The fix was sent at 20:30. Not confirmed by the thread. No render since has been checked against the words.
+- Regression: root cause not confirmed. No pinned baseline. No decision rows for 3 to 6 Dec.
+- Ken Burns: Wave 5 and Run 10 prompts ask for a 1.00 to 1.09 push on still plates. The King canon forbids this on stills (lead, 12:13; MUNGURA, 12:15).
+- Sound effects: the R-N1 v2 receipt shows 26 cues placed. The code caps at 4.
+- Text share: the code enforces 22%. The R-N1 v2 receipt has no text-share field. Not measured.
+- King lexicon: source video title differs from the harvested video's title. No second harvest on disk.
+- Belief file: code does not read it (lead, 12:36). The 6 Dec request to turn on LOT mystic language is not found in user turns (TEHUTI).
+- Map spec: not rendered.
+- Juju Bench: six files designed. Not started.
+- Ledger: 35-call and 14,404-call readings, cause unknown.
+- Wave 4 slice 02: covers 00:44 to 01:28, not the 45 to 90 s brief. Lead suspects the slice generator.
+- Y's B3 crop: loses the Ori crown.
+- Test suites: web and phone results are from 5 Dec and not re-run.
+
+## Waiting on Ambi
+
+1. Ambi's wellbeing: after he said the work made him feel suicidal, the lead asked on 21:32 whether he is safe. He has not answered (lead, MUNGURA 21:42). Ask him how he is before any work talk.
+2. Watch the 90-second R-N3 480p test once and name the worst thing in it.
+3. Decide the lead's proposal: freeze, ship the test as a 10-minute 720p chapter, then approve or edit. Not recorded.
+4. Agent spend: he called it useless (21:42). No rule has been set since.
+5. Go-ahead for the map spec: one 10-second 360p render, then a motion check. None recorded.
+6. Go-ahead for the Juju Bench build (spec 10:22). None recorded.
+7. Choose among TEHUTI's three fixes: pin a measured baseline, restore the decision rows, wire the beliefs.
+8. Run #11's 08:44 instruction to "execute, dont wait for my confirmation": no reply recorded.
+9. Confirm or reject four locked calls; decide five lexicon calls; rule on small text over a big word; rights on the Nighthawks (1942) images.
+
 # Sheet of 20:03 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -109,6 +225,7 @@ Total: $38.4989 over 13,728 calls. No current balance or spending cap is in the 
 6. Go-ahead for the map spec: one 10-second 360p render, then a motion check. None recorded.
 7. Choose among TEHUTI's three fixes: pin a measured baseline, restore the missing decision rows, and wire the beliefs.
 8. Run #11's 08:44 instruction to "execute, dont wait for my confirmation": no reply or status recorded since.
+
 
 # Sheet of 18:02 EAT, Sun 06 Dec 2026
 
@@ -224,6 +341,7 @@ The ledger is unchanged from the last sheet. No current balance or spending cap 
 4. Rights decision on the *Nighthawks* images in both bench B3 pieces.
 5. Standing instruction from Run #11 (08:44): keep sound effects minimal, cut on-screen load by 90%, and "execute, dont wait for my confirmation." No reply recorded since.
 6. Bench build: spec delivered 10:22. Waiting on a go-ahead.
+
 
 
 # Sheet of 16:00 EAT, Sun 06 Dec 2026
@@ -343,6 +461,7 @@ The new per-service figures replace the older ones. The last sheet's Anthropic l
 
 
 
+
 # Sheet of 13:11 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -457,6 +576,7 @@ The new per-service figures replace the older ones. The last sheet's Anthropic l
 
 
 
+
 # Sheet of 11:10 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -558,6 +678,7 @@ As of 11:10 EAT, Sun 06 Dec 2026. Covers 09:09 to 11:10 EAT.
 3. Rule on small text stacked over a big word (King's canon bans it; the lab brief allows it).
 4. Should Neon medium be the default for every sub-agent fleet? Asked 19:40 Dec 5; no answer.
 5. Rights decision on the *Nighthawks* images used in both bench B3 pieces.
+
 
 
 
@@ -666,6 +787,7 @@ As of 09:09 EAT, Sun 06 Dec 2026. Covers 07:08 to 09:09 EAT.
 
 
 
+
 # Sheet of 07:08 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -764,6 +886,7 @@ As of 07:08 EAT, Sun 06 Dec 2026. Covers 05:07 to 07:08 EAT.
 2. Decide the five lexicon calls the lead ranks highest: long quiet holds up to 16.5 s, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. Eleven lexicon calls in all break a standing law.
 3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40 on 5 Dec. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
+
 
 
 
@@ -880,6 +1003,7 @@ As of 05:07 EAT, Sun 06 Dec 2026. Covers 03:06 to 05:07 EAT.
 
 
 
+
 # Sheet of 03:06 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -981,6 +1105,7 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
 5. Confirm or reject the four locked calls the red-seal treatment attributes to him. No message from him records them.
+
 
 
 
@@ -1105,6 +1230,7 @@ Covers 05 Dec 23:02 to 06 Dec 01:03 EAT.
 
 
 
+
 # Sheet of 23:02 EAT, Sat 05 Dec 2026
 
 ## Changed since the last sheet
@@ -1208,6 +1334,7 @@ Covers 05 Dec 21:01 to 23:02 EAT.
 2. Eleven calls in the director lexicon where the reference breaks a standing law. The lead asks for a decision on the five that matter most: long quiet holds, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. The lead reports a power freeze on these runs to 2 January.
 3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
+
 
 
 
@@ -1330,6 +1457,7 @@ Covers 05 Dec 18:59 to 21:01 EAT.
 
 
 
+
 # Sheet of 18:59 EAT, Sat 05 Dec 2026
 
 ## Changed since the last sheet
@@ -1420,6 +1548,7 @@ Covers 05 Dec 16:57 to 18:59 EAT.
 
 1. Yes or no: start version 0.5.2, which adds voice and painted thumbnails to the app, at about $20 to $25 more. The lead asked at 10:11. No answer appears.
 2. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
+
 
 
 
@@ -1530,6 +1659,7 @@ No other decision from Ambi appears in the messages. The Kingdoms pause and the 
 
 
 
+
 # Sheet of 08:31 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -1625,6 +1755,7 @@ Covers 06:29 to 08:31 EAT, Mon 30 Nov 2026.
 9. Home screen: confirm the approved-sheet plan the code run is following.
 10. Spiral channels: "Spiral5D" and "spiral 5d" left as they are. Rename or keep.
 11. Pick the X bio.
+
 
 
 
@@ -1751,6 +1882,7 @@ Covers 04:29 to 06:29 EAT, Mon 30 Nov 2026.
 
 
 
+
 # Sheet of 04:29 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -1847,6 +1979,7 @@ Covers 02:28 to 04:29 EAT, Mon 30 Nov 2026.
 6. Delete the pasted credential and rotate it.
 7. Name the first proof channel. Decide whether to keep the phone test PIN in use.
 8. Pick the X bio.
+
 
 
 
@@ -1980,6 +2113,7 @@ Covers 00:27 to 02:28 EAT, Mon 30 Nov 2026.
 
 
 
+
 # Sheet of 00:27 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -2076,6 +2210,7 @@ Covers 22:26 to 00:27 EAT, Mon 30 Nov 2026.
 7. Delete the pasted credential and rotate it. Ambi's key was saved to the Mac keychain at 19:09; value not logged.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Pick the X bio.
+
 
 
 
@@ -2228,6 +2363,7 @@ Covers 20:24 EAT to 22:26 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 20:24 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -2329,6 +2465,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Delete the pasted credential and rotate it.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Pick the X bio.
+
 
 
 
@@ -2480,6 +2617,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 16:22 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -2575,6 +2713,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Ship 0.5.0 now, or hold for the rebuilt screens (lead's run is the rebuild).
 10. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 
 
@@ -2695,6 +2834,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Judge the three rewritten titles; the lead says one still reads awkward.
 9. Subtitles: word by word, or keep R0. No ruling yet.
 10. Listen to the sound set. Not done.
+
 
 
 
@@ -2841,6 +2981,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 10:18 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -2944,6 +3085,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Confirm three doors and the Door's per-person split.
 8. Five Lato font findings: waived to you as font owner.
 9. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 
 
@@ -3115,6 +3257,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 06:12 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -3226,6 +3369,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 9. Three doors (Altar, Cauldron, Shelf): not decided.
 10. Five Lato font findings: waived to him as font owner.
 11. Judge the lead's three rewritten titles. The lead says one still reads awkward.
+
 
 
 
@@ -3392,6 +3536,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 02:01 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -3481,6 +3626,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. Rule on the spend cap: $35 or 10 US.
 6. Rule on Neon as the planner without a side-by-side test.
 7. Remove the extra Spiral channel: tap its bin, type DELETE, tap Delete.
+
 
 
 
@@ -3634,6 +3780,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 20:47 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -3726,6 +3873,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Lead asks: may Neon become the planner without the side-by-side test?
 8. Play the wax-seal file approve_seal_sketch.ogg and say yes or no.
 9. Plug in a real phone so the Android build can be pressed.
+
 
 
 
@@ -3885,6 +4033,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 16:44 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -3971,6 +4120,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Rule on the cap: $35, or the audit's 10 US.
 7. Rule on "forget Neon if expensive" against the learn route.
 8. Plug in a real phone. No real-device test is on record.
+
 
 
 
@@ -4094,6 +4244,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Say whether to build colours and films for the five High Juju looks now.
 8. Plug in a real Galaxy. Phone tests have run on an emulator only.
 9. Rule on night on two grounds: parked, no ruling.
+
 
 
 
@@ -4264,6 +4415,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 18:05 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -4360,6 +4512,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Approve or change the outlier and flop cut-offs.
 8. Night on two grounds: parked, no ruling yet.
 9. The no-tell-frames subtitle call. 18 canon faults wait on it.
+
 
 
 
@@ -4548,6 +4701,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 09:00 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -4656,6 +4810,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 11. Channel pick for the three map channels (Tehuti, 07:48).
 12. Whether the roots code goes into git without its data.
 13. Critique the Africa films, the US states film and the Night takes.
+
 
 
 
@@ -4821,6 +4976,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 02:43 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -4927,6 +5083,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Plug in the Galaxy.
 9. Tehuti's five questions (odds in counts, hatched own record, outside dating, banners, Night keeps the globe) are unanswered (Tehuti, 01:41).
 10. Critique the new time-map films (Asia, South America, North America, Europe, World) and the Night round-two films.
+
 
 
 
@@ -5115,6 +5272,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 22:39 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -5212,6 +5370,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Decide whether to lift the cap above 30 US. About $2.87 is left.
 7. Fix GitHub billing so seven pull requests can merge.
 8. Plug in the Galaxy.
+
 
 
 
@@ -5405,6 +5564,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 18:36 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -5509,6 +5669,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Decide whether films that go out use Neon for the script (lead, 17:27); the lead has since set Neon on for the final script only.
 7. Plug in the Galaxy.
 8. Decide the 0.2 questions: raise the cap from the app, length per channel, and where niches go.
+
 
 
 
@@ -5684,6 +5845,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 14:31 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -5776,6 +5938,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. Juju Maps: judge the kivu take and the dam film, pick the look, judge the pictures and voice of the Ottoman take. No verdict yet on terra.
 6. Answer whether a film always finishes (Mungura, 10:50; Tehuti, 10:51). No answer recorded.
 7. Plug in the Galaxy for the phone job.
+
 
 
 
@@ -5962,6 +6125,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 10:27 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -6046,6 +6210,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. **Sound:** rule on the 1.28 s hush, and say whether the three sound fixes wait for the watcher fix.
 6. **Plug in the Galaxy** for the phone job.
 7. **Personal check-in:** a worker asked Ambi a personal question at 09:28 and 09:31. No reply is recorded.
+
 
 
 
@@ -6188,6 +6353,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 - **Ear table:** holds one refused line; the script checker needs about five.
 - **Packaging:** his eye and ear decide. Bend facts still unopened.
 - **Phone:** plug in the Galaxy.
+
 
 
 
@@ -6384,6 +6550,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 08:16 EAT, Wed 25 Nov 2026
 
 ## Changed since the last sheet
@@ -6476,6 +6643,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 - **LINE-RULE items 7 to 20** (vault): awaiting countersign.
 - **Phone job:** plug in the Galaxy.
 - **Standing advice** (lead, 12:48 Tue): keep Inworld permissions read-only.
+
 
 
 
@@ -6678,6 +6846,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 13:45 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -6759,6 +6928,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 - ADR 0010 (20-minute plan) is a candidate. Acceptance not reported.
 - Replacement 90/70/50 wording is a candidate for Ambi (packaging worker, 13:46).
 - Standing advice (lead, 12:48): keep Inworld permissions on Read only.
+
 
 
 
@@ -6946,6 +7116,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 13:27 EAT, Tue 24 Nov 2026
 
 ## Changed since the last sheet
@@ -7007,6 +7178,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 ## Waiting on Ambi
 - No request to Ambi is stated in the messages or facts.
+
 
 
 

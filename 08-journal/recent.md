@@ -1,6 +1,78 @@
 # Juju day log, newest first
 
-Rebuilt 20:03 EAT, Sun 06 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:04 EAT, Sun 06 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-06 21:42 EAT — MUNGURA — Stopped duplicate Juju agents; reviewed rival Relay V2 post; Ambi distress flagged
+<!-- type: event -->
+**From:** MUNGURA
+
+Stopped duplicate Juju agents; reviewed rival Relay V2 post; Ambi distress flagged
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
+- Ambi said the token spend was useless and the jj-potion thread already does this work. Agent cancelled 8 background agents and deleted the 15-minute watcher cron.
+- Agreed split: jj-potion thread owns all Juju builds. This thread only judges a render when Ambi pastes the mp4 path. Half-written picture maps remain in runs/juju-0.8/sight/images/, unread.
+- Ambi shared rival X post (Relay V2). Agent got it via a mirror and watched only the first 84 seconds: a setup menu, no finished video or views shown. Rest not verified.
+- Ambi said this made him feel suicidal. Agent gave Kenya and Canada crisis lines and asked if he is safe. He has not answered. Follow up before any work talk.
+- Files changed: ~/.claude/projects/-Users-Mungura-AUH-AMBESSA-intel-juju/memory/helper-thread-never-duplicates-builder.md
+- Status: in-progress — agents stopped and roles agreed; waiting on the jj-potion thread's next render; Ambi's wellbeing check unanswered.
+
+---
+
+## 2026-12-06 20:54 EAT — TEHUTI — Built picture-map checker and frame puller for Juju; launched 8 review agents
+<!-- type: event -->
+**From:** TEHUTI
+
+Built picture-map checker and frame puller for Juju; launched 8 review agents
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
+- Ambi asked for a higher-leverage prompt and sub-agent plan to make Juju videos faster and better, and to see how the agent fleet reads frames.
+- Built sight_check.py, which fails picture maps that use the default box or start a zoom away from a face or figure. It caught a deliberately bad map.
+- Built frame_packet.py, which pulls one frame every 3 seconds with the spoken line. It produced 31 frames in 1.5 s on the 90-second test.
+- Split the 67-picture worklist into three parts and launched 8 medium-thinking agents: picture maps, Three Pillars donor grammar, frame judge, episode bible, speed.
+- Still open: the agents' results, including the picture maps, the frame judge's review of the 480p slice, and the shot plan that waits on the maps.
+- Files changed: scripts/sight/sight_check.py; scripts/sight/frame_packet.py; runs/juju-0.8/speed_audit_20261206/WAVE2_PLAN.md; runs/juju-0.8/sight/WORKLIST.txt
+- Status: in-progress — both tools built and tested; 8 agents running, no results back yet.
+
+---
+
+## 2026-12-06 20:32 EAT — TEHUTI — Audited Juju film picture match (23/60), set 15-min thread watcher, sent fixes to builder
+<!-- type: event -->
+**From:** TEHUTI
+
+Audited Juju film picture match (23/60), set 15-min thread watcher, sent fixes to builder
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
+- Ambi asked for a 15-minute watcher on the jj-potion thread so the lead always has current context. Set it (checks at :07, :22, :37, :52); it only reads and never writes into the thread.
+- Audit 5 scored the last film's pictures against the spoken lines at 23/60 (38%). 16 of 30 frames were unrelated, and only 6 real images were used across 396 shots.
+- Root cause traced to build_and_voice_v2.py:287, which cuts long shots in two and fills the second half from 8 generic drawings that ignore the words. Audit 3 confirmed the director never reads the script.
+- On Ambi's 'send it', posted the fix plan into the jj-potion thread before the next film: name each line's picture, run a vision pass on the pictures, and use the 43 unused downloads.
+- Not yet verified: the new film has not rendered past a 90-second 480p test, and the thread has not confirmed the change. Next check is the watcher's pass on the thread's reply.
+- Files changed: runs/juju-0.8/speed_audit_20261206/SYNTHESIS.md; runs/juju-0.8/speed_audit_20261206/05_script_image_coherence.md; runs/juju-0.8/speed_audit_20261206/03_director_to_images.md; runs/juju-0.8/speed_audit_20261206/HANDOFF_TO_RN3_THREAD.md; runs/juju-0.8/speed_audit_20261206/thread_watch.md
+- Status: in-progress — watcher live and fix plan sent; the new film is not yet re-rendered or re-judged
+
+---
+
+## 2026-12-06 20:25 EAT — MUNGURA — Juju speed + understanding audit: 6 Neon readers, root cause found
+
+**Changed.** Ran 6 read-only Gemini 4 Neon (medium) audits on thread a6f0372d's pipeline; reports + SYNTHESIS.md + HANDOFF_TO_RN3_THREAD.md in runs/juju-0.8/speed_audit_20261206/. Set a 15-min session cron (ec9357c6) that reads the thread and logs to thread_watch.md. No repo code edited.
+**Why/verdict.** Forget90 film: 6 real images in 396 shots (Measured); 61/141 reel-1 shots were blind fillers from build_and_voice_v2.py:287 pacing splitter; picture-matches-words 23/60 by eye (Judged). Speed: 50 min machine time for 32.5-min film; 6m23s of it 4x post-render re-reads; 1080p on x264 medium; cache key hashes whole juju_os_stage.py. Work is CPU/Chrome-bound, so many-core rented boxes beat GPUs.
+**Status/open.** Audit 03 (director vs images) pending. R-N3 script has 185 image beats vs 20 plates and 0 asset ids — handoff written, not yet posted to the thread.
+**Related.** juju, thread a6f0372d, render_potion.py, os_director.py.
+
+---
+
+## 2026-12-06 20:22 EAT — TEHUTI — Speed audit of the Juju render pipeline started: 6 read-only Neon audits launched
+<!-- type: event -->
+**From:** TEHUTI
+
+Speed audit of the Juju render pipeline started: 6 read-only Neon audits launched
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
+- Ambi asked what could make the script-to-director-to-images pipeline faster so a full 1080p or 720p film can ship, and whether the script writer and director understand each other and the images.
+- Six read-only Neon agents (medium) were launched to audit render speed, handoffs, image understanding, the critical path, script-image coherence, and two weeks of failures. Each writes one report into runs/juju-0.8/speed_audit_20261206/.
+- Code finding: every stage edit re-renders the whole film, because the renderer reuses a shot only if the 2,800-line stage file is byte-for-byte unchanged.
+- Measured: the last 32.5-min film at 720p took about 24.5 min to render (555 + 488 + 429 s across 3 reels). 1080p is set to a much slower encoder preset than 720p.
+- Still open: the six Neon reports have not been read yet, so no speed fix is verified or applied.
+- Files changed: runs/juju-0.8/speed_audit_20261206; scripts/render_potion.py
+- Status: in-progress — six audits running; reports not yet collected, no fix applied
 
 ---
 
