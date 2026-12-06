@@ -1,6 +1,35 @@
 # Juju day log, newest first
 
-Rebuilt 11:10 EAT, Sun 06 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:11 EAT, Sun 06 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-06 12:37 EAT — TEHUTI — Read-only forensic pass on the Juju weeks-long score regression and the LOT belief log lookup
+<!-- type: event -->
+**From:** TEHUTI
+
+Read-only forensic pass on the Juju weeks-long score regression and the LOT belief log lookup
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 02057d69)
+- Ambi asked for a read-only look at the glitch (scores hit 75-85%, then fall back to 30-50% for weeks) and for where the LOT mystic/belief log lives. No repo files were edited.
+- Checked git log since Nov 15, runs/juju-0.8/lessons.jsonl, the decision.tsv tail, and T3 user turns Nov 20-Dec 6. The exact 75-85% to 30-50% wording was not found in user turns.
+- Five instances reported: Nov 24-26 rebuilds, Dec 3 thumbnail drop from 8.5 to 4/10 (commits 79616f7c, 963247b1), Red Seal critic scores 50 to 70 with 93.5% frozen, and Dec 6 Potion frozen share 58.1% to 42.8%.
+- The shared structural root cause was not stated in the visible output. Part 2 found candidate belief files (LOT BELIEFS, 03-LOT-BELIEFS.txt) but the transcript ends before a confirmed location.
+- Status: in-progress — Part 1 report delivered without a confirmed single root cause; Part 2 belief-log location not confirmed in transcript
+
+---
+
+## 2026-12-06 12:15 EAT — MUNGURA — Read-only audit of T3 Runs #8-11 and Juju prose vs King REAV canon
+<!-- type: event -->
+**From:** MUNGURA
+
+Read-only audit of T3 Runs #8-11 and Juju prose vs King REAV canon
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session df24ea54)
+- Ambi asked for a read-only absorption of thread 14b778d3 Runs #8-#11, plus a Poteto prose audit and King vs REAV diff. No files were to be edited.
+- Done: pulled user/assistant text and the nine @w5-* prompts from statev2.sqlite (read-only), and compared them with the Run #10 @rn1-* prompts.
+- Done: inventoried 72 .md files (841,508 bytes) under the four folders, excluding _archive_legacy. Only one King REAV harvest folder exists on disk, so no second Fable pass was found.
+- Flagged: the King video title in video.info.json does not match the lexicon source line. Wave 5 and Run #10 plate prompts specify a 1.00 to 1.09 Ken Burns push that the King canon forbids.
+- Open: at the time of reading, Run #11 was still live with two @v3 subagents running and no assistant reply recorded.
+- Status: complete — read-only absorption report delivered; Run #11 was still live when read.
 
 ---
 
