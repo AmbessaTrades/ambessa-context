@@ -1,107 +1,112 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 09:09 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 11:10 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 09:09 EAT, Sun 06 Dec 2026. Covers 07:08 to 09:09 EAT.</p>
+<p>As of 11:10 EAT, Sun 06 Dec 2026. Covers 09:09 to 11:10 EAT.</p>
 <ul>
-<li>Mac load (1, 5, 15 min) rose from 2, 2, 2 to 3, 4, 6.</li>
-<li>Test ledger: 14,404 paid calls, $43.675 in all (was 14,391, $43.60). All 13 new calls are Inworld. Its last OK call is now 06 Dec 07:57.</li>
-<li>The lead posted five reports from 08:21 to 09:00 on the Potion short-film track: two Loop 1 audits, a Loop 1 vs Loop 2 verdict, and Wave 1 and Wave 2 audits. Nothing is committed.</li>
-<li>Unchanged in facts: 5 pull requests open, 19 merged, 9 closed. Newest commit on main is e75e1b46 (05 Dec 23:06). Finish check 1 of 23. Film runs 4 DONE, 4 FAILED, 24 HOLD. Attempts 580 kept, 76 reverted, 52 inconclusive.</li>
-<li>The live agent page does not answer. Running agents are unknown. No agent transcript was written in the last 10 minutes.</li>
+<li>Pull requests: 5 open, 19 merged, 9 closed. Unchanged.</li>
+<li>Test ledger: now 4 paid calls, −$1.50 in all, shown under "?" with no service name. This does not fit the last sheet's 14,404 calls and $43.675. The ledger is not trusted until explained.</li>
+<li>Services answering: "?" 0 ok, 4 refused or failed. No other service listed.</li>
+<li>Mac load (1, 5, 15 min): 6, 4, 5 (was 3, 4, 6).</li>
+<li>Attempts, films, commits, libraries and rust counts: unchanged from the last sheet.</li>
+<li>The live agent page did not answer. Running agents are unknown.</li>
+<li>The lead posted about 25 reports from 09:12 to 10:22 on the Potion track: wave 3 and 4 slice scores, B1–B3 and M_B1–M_B3 bench files, a blind judge verdict (Board Y won, 73.3 vs 70.7, by eye), and a Juju Bench design spec.</li>
+<li>Juju Bench spec (lead, 10:22): six files planned in <code>bench/</code>. Not started. The day log says no files were changed.</li>
 </ul>
 <h2>What worked and what failed</h2>
-<p><b>Worked</b> (by who measured):</p>
+<p><b>Worked (measured):</b></p>
 <ul>
-<li>Loop 2 clips: all 10 at the full 640×360 frame (lead, measured).</li>
-<li>Loop 2 frozen share 42.8%, down from 58.1% in Loop 1 (lead, measured).</li>
-<li>Map tools cut M04 from 66% to 14% frozen (lead, measured).</li>
-<li>Wave 2 frozen share 38.9%, down from 59.1% in Wave 1 (lead, measured, 09:00).</li>
-<li>Wave 2 loudness −14.2 LUFS, on target. Peak level not checked (lead, measured).</li>
-<li>Scores are the lead's judgement by eye, not checked by a second reader: Loop 1 58.9, Loop 2 68.2, Wave 2 83.6. Wave 2 keeps M03 (87), M06 (88), M08 (86), M09 (87).</li>
+<li>Wave 2 frozen share 38.9% (lead, measured, 09:00). Still true from the last sheet.</li>
+<li>Wave 2 loudness −14.2 LUFS (lead, measured). Peak not checked.</li>
+<li>Chunk-report data exists for 69 chunks (lead, 10:22, read from disk).</li>
+</ul>
+<p><b>Worked (by eye, lead's judgement, not checked by a second reader):</b></p>
+<ul>
+<li>Wave 3 slice 03: 66. Slice 05: 66. Slice 02: 62. Slice 04: 58. Slice 01: 58.</li>
+<li>Wave 4 slice 01: 52. Slice 02: 62. Slice 03: 62. Slice 04: 62. Slice 05: 72.</li>
+<li>Blind judge A (B1–B3): X 69.7, Y 72.7, Y wins. Low confidence.</li>
+<li>Blind judge B (M_B1–M_B3): Y 73.3, X 70.7, Y wins, narrow, rests on M_B2.</li>
+</ul>
+<p><b>Failed or weak (lead, by eye):</b></p>
+<ul>
+<li>Slice reads show repeated holds and small labels across waves 3 and 4.</li>
+<li>Wave 4 slice 02 contact sheet covered 00:44–01:28, not the 45–90 s brief range. Lead suspects the slice generator.</li>
+<li>Wave 3 slice 03 timestamps read 89–133 s, not the brief's 90–135 s (lead, measured from labels).</li>
+<li>Wave 3 slice 02 (sheet ends at 01:28 vs the 90 s header): lead asks for a frame-grid check.</li>
+<li>Both bench B3 pieces use Hopper's *Nighthawks* (1942), which is in copyright. The lead says WORKER.md requires open-licence images. A rights check is needed (lead, 09:23).</li>
+<li>Y B3 crops the Ori head too tight; crown lost (lead).</li>
 </ul>
 <p><b>Corrected:</b></p>
 <ul>
-<li>Wave 1 mean was first reported as 73.6 (08:52). The lead's 09:00 message says its own table adds to 77.6 and the header is wrong.</li>
-<li>Wave 1 loudness was −19.5 LUFS (08:52). Wave 2 is −14.2 LUFS.</li>
+<li>Wave 1 mean: first 73.6, then the lead says its table adds to 77.6. Header is wrong (09:00, from last sheet).</li>
 </ul>
-<p><b>Failed or weak:</b></p>
-<ul>
-<li>Loop 1: M09 and M10 came out 640×288, cropped, not squashed. Cause not found (lead, 08:26).</li>
-<li>Loop 2: M02, M03 and M08 are 79–84% frozen. M02 went from 17% to 80% after a silent 1.2 s opening (lead, measured).</li>
-<li>Wave 2 frozen (measured): M10 52%, M09 51%, M08 49%. The board's "frz" labels disagree with measurement (M01 shows 0%; measured 14.4%).</li>
-<li>M05 scored 81 in Wave 2, one point below Wave 1, because the Wave 1 fix was not applied (lead).</li>
-<li>Shapes that read as app screens: M01's dot table, M03's grey slab, M04's red diamond and zigzag (lead, by eye).</li>
-<li>Labels too small for a phone: M05, M06, M07, M10 (lead, by eye).</li>
-<li>Facts: M05's "150 ms sooner" against a cited gap near 100 ms; M05's "140 ms" has no source; M08's quote has changed wording every round and was never checked word for word; M04 says the monks left from Alexandria (lead).</li>
-<li>The lead says the 10.92 s and 7.6% figures from its brief do not match its measurements (longest freeze 3.38 s). Unverified.</li>
-</ul>
-<p><b>Not tested:</b> no voice in any Potion clip or reel, and no listening check. The 1080p speed target has not run. The freeze check is not yet in the renderer. The 71 of 71 claim in commit e75e1b46 has no test output. No 0.5.1 build has passed both suites at one head. Nothing has run on a real phone.</p>
+<p><b>Not tested:</b> no frames rendered from B1–B3 or M_B1–M_B3 to video. No <code>motionqa.py</code> run on the new bench files. No voice in any Potion clip. The 1080p speed target has not run. Nothing has run on a real phone.</p>
 <h2>App engine and films</h2>
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
-<li>Newest DONE run: strip-japan (25 Nov 08:34, 60 s, 0.008751 US). Newest FAILED: proof12c (25 Nov 09:47, stopped at Render and mix). Newest HOLD: ottoman12f (25 Nov 11:25, stopped at Pictures and form).</li>
+<li>Film runs: 4 DONE, 4 FAILED, 24 HOLD. Newest DONE: strip-japan (25 Nov 08:34). Newest FAILED: proof12c (25 Nov 09:47). Newest HOLD: ottoman12f (25 Nov 11:25). No new run in the facts since.</li>
 <li>Counts: 61,446 lines of Rust in 16 crates; 60 skills; 25 rooms; 35 decisions; 1 APK built.</li>
-<li>Speed (measured): Loop 2 renders at 114.2 fps, about 6.3 minutes for a 30-minute film. The render size is not stated. Best run 156.0 fps, a Loop 1 re-render with the new renderer. The 163 fps figure from the brief appears in no file. The target of 120 fps at full 1080p has never been tested.</li>
-<li>Batched capture, sharding and six workers were proposed at 08:22 and partly measured in the speed run above. The lead's ten primitive additions are listed but not reported built.</li>
-<li>Loop 2 reel: a 48 kHz stereo soundtrack with 43 cues and no voice.</li>
-<li>Red-seal run redseal_01: a 60 s treatment with 12 beats. Track A script and Track B cues are not written. Nothing is rendered. Its hook round 1 scored ITERATE 5.5 of 10 (20:41 Dec 5, stills only). The median frame fill is 19.5% (measured).</li>
-<li>Director lexicon: 88 terms. The lead reports each passed four gates (19:40 Dec 5). Not checked here.</li>
+<li>Attempts: 580 kept, 76 reverted, 52 inconclusive.</li>
+<li>Potion speed (measured, last sheet): Loop 2 at 114.2 fps; best 156.0 fps. Full 1080p target of 120 fps never tested.</li>
+<li>Potion Juju Bench spec (10:22): the lead's ranker reads 69 chunk reports. Render ran one chunk at a time. Chunk time sums to 4.4 s per film second, against a 720p need of 12 fps (lead's figure, from disk).</li>
+<li>Red-seal run redseal_01: hook round 1 ITERATE 5.5 of 10 (last sheet). No new result.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>The published web build still offers Kingdoms. A rebuild is needed before release (worker, 14:35 Dec 5).</li>
-<li>A 0.5.1 web build was made at 15:16 Dec 5. It is not released.</li>
-<li>The Kingdoms Crossroads room shows one line, "Kingdoms films are paused for now", and a Pick a look button. A copy check refused the phrase as one people would not search for. The worker kept it.</li>
-<li>Journey 138 (Make is not offered for Kingdoms) is green at 390 and 1440 widths.</li>
-<li>Journey 50 holds $0.05. A wealth film's lowest price is $0.10.</li>
-<li>Last web suite result: 153 pass, 2 fail, 3 blocked (15:02 Dec 5). Full runs are unstable and fail different journeys each time. The worker suspects page reloads under load; not proven. Flaky-journey fixes are at commit 10851995, with no result since.</li>
+<li>The published web build still offers Kingdoms (last sheet, 14:35 Dec 5). Not updated.</li>
+<li>0.5.1 web build made at 15:16 Dec 5. Not released.</li>
+<li>Last web suite result: 153 pass, 2 fail, 3 blocked (15:02 Dec 5). Not rerun in these messages.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
-<li>APK 0.5.1 was built at 15:16 Dec 5. It is not shipped. The release lock stays closed until both suites pass on one build.</li>
-<li>No Mac app build is named in the messages.</li>
-<li>Phone suite: 155 pass, 0 fail (worker, 15:48 Dec 5, before its latest fix). Nothing has run on a real phone. No 0.5.1 film has been finished on a phone.</li>
-<li>Version labels differ. Commits say 0.8.1; the APK and web builds say 0.5.1. In 0.5.1 the engine makes wealth films only. The Kingdoms borders step is not ported.</li>
-<li>Default-app change (lead, 22:34 Dec 5): a Mac setting, not a Juju change. VLC is now the default for many video types. Not tested by opening a file.</li>
+<li>APK 0.5.1 built 15:16 Dec 5. Not shipped. Release lock stays closed until both suites pass on one build.</li>
+<li>No Mac app build named in the messages.</li>
+<li>Phone suite: 155 pass, 0 fail (15:48 Dec 5). Nothing on a real phone.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>Lead: active 08:21 to 09:00 on the Potion track. Its 19:40 Dec 5 master list reports all 29 sub-agents finished, all on Neon medium.</li>
-<li>Worker: last Juju result is the red-seal critique (20:41 Dec 5). No result since.</li>
-<li>Live agent page does not answer. Running agents are not confirmed.</li>
+<li>Lead: last report 10:22 Dec 6 (Juju Bench design spec). Active on the Potion and bench work.</li>
+<li>Worker MUNGURA: auto-log at 10:22 Dec 6, design spec delivered, build not started.</li>
+<li>Live agent page did not answer. Other running agents are unknown.</li>
 </ul>
 <h2>Money spent on services</h2>
 <ul>
-<li>Test ledger: 14,404 paid calls, $43.675 in all.</li>
-<li>DeepSeek $11.75 (7,732 ok; last 30 Nov 19:06). OpenRouter $13.01 (5,617 ok; last 29 Nov 19:35). Google $11.03 (175 ok; last 30 Nov 18:54). Inworld $5.98 (731 ok; last 06 Dec 07:57). WaveSpeed $0.91 (27 ok; last 30 Nov 19:46). Anthropic $0.73 (6 ok; last 29 Nov 15:34). Unsettled $0.27.</li>
+<li>Test ledger shows 4 paid calls, −$1.50 (the "?" line). Does not match last sheet's $43.675 across 14,404 calls. Not explained in the facts.</li>
+<li>Last sheet's per-service figures (DeepSeek $11.75; OpenRouter $13.01; Google $11.03; Inworld $5.98; WaveSpeed $0.91; Anthropic $0.73; unsettled $0.27) are not restated here. They stand until a fresh ledger reads them again.</li>
 <li>The 29 Neon medium sub-agent runs have no stated cost and are not in the ledger.</li>
 <li>No current balance or spending cap is in the facts.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li><b>Kingdoms:</b> the borders step is not ported. Paused in 0.5.1.</li>
-<li><b>Web suite:</b> not green at one head.</li>
-<li><b>Published web build:</b> still offers Kingdoms.</li>
-<li><b>Pull requests:</b> 5 open (29 to 33). PRs 30 to 33 show a failing check; PR 29 is mixed. Checks on the newest commits are not in the facts.</li>
-<li><b>Red-seal hook:</b> round 1 ITERATE. Cards clipped and too small to read a face; B11 repeats B9; B8 repeats B2; a 240p re-render is not done.</li>
-<li><b>Loop 2 moments:</b> M02, M03 and M08 are frozen. The lead says M03 must be rebuilt around a drawn object.</li>
-<li><b>Lexicon law conflicts (lead):</b> hold cap 16 s against the reference's 16.5 s; seal colour cap 4% against flat colour halves; asset reuse ban against recalled diagrams.</li>
-<li><b>Harness:</b> a change so an integrator cannot end while a run is going (16:36 Dec 5). Not checked.</li>
-<li><b>Power:</b> the lead reports a power freeze on these runs to 2 January (19:40 Dec 5).</li>
+<li><b>Ledger:</b> −$1.50 and "?" entry conflicts with the last sheet. Cause unknown.</li>
+<li><b>Juju Bench:</b> six files in <code>bench/</code> designed; not started.</li>
+<li><b>Potion Loop 1/2 speed:</b> 34.9 and 162.8 fps are not in the benchmark ledger. Drop them (lead, 10:22).</li>
+<li><b>62.0 vs 83.6:</b> different judging methods; do not compare on one axis (lead, 10:22).</li>
+<li><b>Neon vs Opus:</b> no winner. Gaps 3.0 and 2.6 points sit inside a 66–80 spread. Opus Medium froze less (5.5% vs 10.8%) and scored lower.</li>
+<li><b>"37x faster" claim:</b> compares 794 s (titles and thumbnails) with 21 s (offline forge only). Not like for like.</li>
+<li><b>Salience:</b> 84.3 on a batch with 6 slop fails and 83.2 on a clean batch. Cannot tell good from bad (lead, 10:22).</li>
+<li><b>Nighthawks rights:</b> both B3 pieces need a rights check.</li>
+<li><b>Build receipt and Pinterest timing:</b> <code>build_receipt.json</code> and the Pinterest timing file are not on disk.</li>
+<li><b>Pull requests:</b> 5 open (29 to 33). PRs 30 to 33 show a failing check; PR 29 is mixed.</li>
+<li><b>Kingdoms:</b> borders step not ported; paused in 0.5.1.</li>
+<li><b>Web suite:</b> not green on one head.</li>
+<li><b>Red-seal hook:</b> ITERATE (last sheet). Still open.</li>
+<li><b>Harness:</b> integrator cannot end while a run is going (16:36 Dec 5). Not checked.</li>
+<li><b>Power:</b> a power freeze on these runs to 2 January (19:40 Dec 5, lead).</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
 <li>Confirm or reject the four locked calls the red-seal treatment attributes to him. No message from him records them.</li>
-<li>Decide five lexicon calls the lead ranks highest: holds up to 16.5 s, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. Eleven lexicon calls in all break a standing law.</li>
-<li>Rule on small text stacked over a big word. King's canon bans it; the lab brief and the donor allow it. The lead left the guard as a warning and built A/B test 2 for this ruling.</li>
+<li>Decide five lexicon calls: holds up to 16.5 s, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings.</li>
+<li>Rule on small text stacked over a big word (King's canon bans it; the lab brief allows it).</li>
 <li>Should Neon medium be the default for every sub-agent fleet? Asked 19:40 Dec 5; no answer.</li>
+<li>Rights decision on the *Nighthawks* images used in both bench B3 pieces.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
 <li>Pull requests: 5 open, 19 merged, 9 closed</li>
-<li>Paid calls in the test ledger: 14404, $43.6750 in all {deepseek: 11.7469, openrouter: 13.0067, google: 11.0299, inworld: 5.9809, unsettled: 0.2715, lead-test: 0.0, wavespeed: 0.909, anthropic: 0.7301}</li>
-<li>Paid services answering: deepseek 7732 ok, 25 refused or failed, last ok 30 Nov 19:06 EAT; openrouter 5617 ok, 49 refused or failed, last ok 29 Nov 19:35 EAT; google 175 ok, 23 refused or failed, last ok 30 Nov 18:54 EAT; inworld 731 ok, 2 refused or failed, last ok 06 Dec 07:57 EAT; unsettled 0 ok, 12 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 27 ok, 2 refused or failed, last ok 30 Nov 19:46 EAT; anthropic 6 ok, 0 refused or failed, last ok 29 Nov 15:34 EAT</li>
+<li>Paid calls in the test ledger: 4, $-1.5000 in all {?: -1.5}</li>
+<li>Paid services answering: ? 0 ok, 4 refused or failed, last ok None</li>
 <li>Rust: 61,446 lines in 16 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
 <li>Finish check: 1 of 23 clauses true, so not done</li>
@@ -109,7 +114,7 @@
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 580 kept, 76 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [3, 4, 6]</li>
+<li>Mac load (1, 5, 15 min): [6, 4, 5]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

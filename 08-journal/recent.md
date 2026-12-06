@@ -1,6 +1,20 @@
 # Juju day log, newest first
 
-Rebuilt 09:09 EAT, Sun 06 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 11:10 EAT, Sun 06 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-06 10:22 EAT — MUNGURA — Juju Bench design spec: checked brief figures against disk, flagged four unsupported claims
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju Bench design spec: checked brief figures against disk, flagged four unsupported claims
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 4511a269)
+- Ambi asked for a Slopalytics-style Juju Bench design spec (<900 words) with no repo edits. The spec was written from real files on disk.
+- Four brief figures are not on disk: build_receipt.json, a Pinterest timing file, loop fps in the ledger, and the 62.0 vs 83.6 comparison (different judging methods).
+- Neon vs Opus has no winner yet: gaps of 3.0 and 2.6 points sit inside a 66 to 80 per-card spread. The '37x faster' claim compares different jobs (794 s vs 21 s).
+- Proposed six-file build in bench/ (collector, sources, ledger, rules, bench CLI, index.html). Not started; no files were changed in this part.
+- Status: in-progress — design spec delivered; Juju Bench build in bench/ not started
 
 ---
 
