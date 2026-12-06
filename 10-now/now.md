@@ -1,15 +1,16 @@
 # Juju now
 
-As of 03:06 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 05:07 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-Covers 06 Dec 01:03 to 03:06 EAT.
+As of 05:07 EAT, Sun 06 Dec 2026. Covers 03:06 to 05:07 EAT.
 
-- Mac load (1, 5, 15 min) fell from 27, 23, 19 to 5, 4, 4.
+- Mac load (1, 5, 15 min) fell from 5, 4, 4 to 1, 1, 2. No message names a cause.
 - Nothing else in the facts moved. Pull requests: 5 open, 19 merged, 9 closed. Ledger: 14,391 paid calls, $43.60. Finish check: 1 of 23 clauses true. Film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Attempts logged: 580 kept, 76 reverted, 52 inconclusive.
 - Newest commit on main is still e75e1b46 (05 Dec 23:06).
-- No new message from the lead or the worker. No new log entry.
+- No new message and no new log entry.
+- Correction: the 22:34 VLC message is headed "lead" in the messages. The last sheet named the worker. The message header is used here.
 - The live agent page did not answer. No agent transcript was written in the last 10 minutes.
 
 ## What worked and what failed
@@ -22,7 +23,7 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 - Frame measure reproduces the prototype's numbers: 1.3% fill, 66% near-empty, 2.0 big changes per 10 s (lead, 19:25). Not checked by anyone else.
 - Director lexicon: 88 terms. The lead reports each passed four gates (19:40). Not checked here.
 
-**Failed or weak** (lead's 60-second test, 19:40; this replaces the earlier 23% reference figure):
+**Failed or weak** (lead's 60-second test, 19:40):
 - Picture share, median: reference 33%, prototype 1.3%.
 - Time with almost nothing on screen: reference 21%, prototype 63%.
 - Big on-screen changes per 10 s: reference 3.8, prototype 2.0.
@@ -39,7 +40,9 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- Among the newest runs, strip-japan is DONE (25 Nov 08:34, 60 s, 0.008751 US). The newest FAILED run is proof12c (25 Nov 09:47, stopped at Render and mix). The newest HOLD is ottoman12f (25 Nov 11:25, stopped at Pictures and form).
+- Newest DONE run: strip-japan (25 Nov 08:34, 60 s, 0.008751 US).
+- Newest FAILED run: proof12c (25 Nov 09:47, stopped at Render and mix).
+- Newest HOLD run: ottoman12f (25 Nov 11:25, stopped at Pictures and form).
 - Counts on disk: 61,446 lines of Rust in 16 crates, 60 skills, 25 rooms, 35 decisions, 1 APK built.
 - Version labels differ. Commit messages say 0.8.1; the APK and web builds say 0.5.1. In 0.5.1 the engine makes wealth films only. The borders step for Kingdoms is not ported.
 - Red-seal run redseal_01: a 60-second treatment with 12 beats. Its handoff lists the Track A script and Track B cues as not written. The strict validator has not run. Five flags are open before the first render. Nothing is rendered.
@@ -60,17 +63,15 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 ## Mac app and APK
 
 - APK 0.5.1 was built at 15:16. It is not shipped.
-- The release lock stays closed until both suites pass on one build. It is closed.
+- The release lock stays closed until both suites pass on one build.
 - No Mac app build is named in the messages.
 - Nothing has run on a real phone. No 0.5.1 film has been finished on a phone.
-- The VLC default change (worker, 22:34) is a Mac setting, not a Juju change. The worker read the settings back; it did not open a file.
-- Mac load is now 5 over one minute. No message names a cause for the earlier rise to 27.
+- The default-app change (lead, 22:34) is a Mac setting, not a Juju change. VLC is now the default for MP4, M4V, MOV, AVI, MKV, WebM, MPG, MPEG and TS. The lead read the settings back and did not double-click a file. A file may still open in another app until it is changed per file type.
 
 ## Agents running now
 
-- Lead: last message 19:40. Master list written. All 29 sub-agents are reported finished, all on Neon medium.
-- Worker: last message 22:34 (the VLC change). Its last Juju result is the red-seal critique (20:41). Its suites were last reported at commit 10851995, with no result since.
-- Tehuti: last log 19:27, superseded by the lead's 19:40 message.
+- Lead: last message 22:34 (the VLC change). The earlier 19:40 master list stands. All 29 sub-agents are reported finished, all on Neon medium.
+- Worker: last Juju result is the red-seal critique (20:41). Its suites were last reported at commit 10851995, with no result since.
 - The live agent page did not answer. Running agents are not confirmed.
 
 ## Money spent on services
@@ -79,7 +80,7 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 - By service: DeepSeek $11.75 (7,732 ok); OpenRouter $13.01 (5,617 ok); Google $11.03 (175 ok); Inworld $5.91 (718 ok); WaveSpeed $0.91 (27 ok); Anthropic $0.73 (6 ok); unsettled $0.27.
 - Last successful calls: DeepSeek 30 Nov 19:06; Google 30 Nov 18:54; WaveSpeed 30 Nov 19:46; Inworld 03 Dec 22:29; OpenRouter 29 Nov 19:35; Anthropic 29 Nov 15:34.
 - The 29 Neon medium sub-agent runs: no cost is stated in the messages, and none is in the ledger.
-- Run cap: $125 (lead, 10:25). Worker estimate, not re-read: about $24 left. The material does not reconcile the two. A further round needs about $12, plus $6.20 held back for publishing.
+- Run cap: $125 (lead, 5 Dec 10:25). Worker estimate, not re-read: about $24 left. The material does not reconcile the two. A further round needs about $12, plus $6.20 held back for publishing.
 
 ## Broken, blocked or open
 
@@ -90,17 +91,16 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 - **Pull requests:** 5 open (29 to 33). PRs 30 to 33 show a failing check. PR 29 is mixed. The checks on the newest commits are not in the facts.
 - **Commit e75e1b46:** the "71 of 71" claim is untested in the material. Version labels (0.8.1 in commits, 0.5.1 in builds) do not match.
 - **Red-seal hook:** round 1 ITERATE. The next step, a 240p re-render, is not done.
-- **Lexicon law conflicts** (lead's findings, for Ambi): hold cap 16 s against the reference's 16.5 s; seal colour cap 4% and five locked backgrounds against flat colour halves; asset reuse ban against the reference's recalled diagrams.
+- **Lexicon law conflicts** (lead's findings): hold cap 16 s against the reference's 16.5 s; seal colour cap 4% and five locked backgrounds against flat colour halves; asset reuse ban against the reference's recalled diagrams.
 - **Prototype:** measured sparser than the reference on pictures, motion and words.
 - **Harness:** the worker reports a change so an integrator cannot end while a run is still going (16:36). Not checked.
 
 ## Waiting on Ambi
 
-1. Yes or no: start version 0.5.2, which adds voice and painted thumbnails, at about $20 to $25 more. The lead asked at 10:11. No answer appears.
-2. Eleven lexicon calls where the reference breaks a standing law. The lead asks for a decision on the five that matter most: long quiet holds (up to 16.5 s), flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. The lead reports a power freeze on these runs to 2 January.
-3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40. No answer appears.
+1. Confirm or reject the four locked calls the red-seal treatment attributes to him. No message from him records them.
+2. Eleven lexicon calls where the reference breaks a standing law. The lead asks for a decision on the five that matter most: long quiet holds (up to 16.5 s), flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. The lead reports a power freeze on these runs to 2 January (lead, 19:40, 5 Dec).
+3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40 on 5 Dec. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
-5. Confirm or reject the four locked calls the red-seal treatment attributes to him. No message from him records them.
 
 ## Counted by code
 
@@ -114,5 +114,5 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 580 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [5, 4, 4]
+- Mac load (1, 5, 15 min): [1, 1, 2]
 - The live agent page did not answer, so running agents are unknown
