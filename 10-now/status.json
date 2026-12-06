@@ -1,5 +1,5 @@
 {
- "as_of": "13:11 EAT, Sun 06 Dec 2026",
+ "as_of": "16:00 EAT, Sun 06 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -448,29 +448,53 @@
   }
  ],
  "ledger": {
-  "calls": 35,
-  "usd_total": 0.908,
+  "calls": 13728,
+  "usd_total": 38.4989,
   "usd_by_service": {
-   "?": -1.5,
-   "unsettled": 2.2518,
-   "inworld": 0.1561
+   "deepseek": 11.1336,
+   "openrouter": 12.368,
+   "google": 8.7024,
+   "inworld": 5.8704,
+   "unsettled": 0.1365,
+   "lead-test": 0.0,
+   "wavespeed": 0.288
   }
  },
  "service_calls": {
-  "?": {
-   "ok": 0,
-   "refused_or_failed": 4,
-   "last_ok": null
+  "deepseek": {
+   "ok": 7287,
+   "refused_or_failed": 23,
+   "last_ok": "29 Nov 02:25 EAT"
+  },
+  "openrouter": {
+   "ok": 5574,
+   "refused_or_failed": 49,
+   "last_ok": "28 Nov 18:45 EAT"
+  },
+  "google": {
+   "ok": 120,
+   "refused_or_failed": 16,
+   "last_ok": "28 Nov 22:22 EAT"
+  },
+  "inworld": {
+   "ok": 598,
+   "refused_or_failed": 41,
+   "last_ok": "06 Dec 14:49 EAT"
   },
   "unsettled": {
    "ok": 0,
    "refused_or_failed": 9,
    "last_ok": null
   },
-  "inworld": {
-   "ok": 22,
-   "refused_or_failed": 0,
-   "last_ok": "06 Dec 11:55 EAT"
+  "lead-test": {
+   "ok": 0,
+   "refused_or_failed": 3,
+   "last_ok": null
+  },
+  "wavespeed": {
+   "ok": 6,
+   "refused_or_failed": 2,
+   "last_ok": "25 Nov 11:24 EAT"
   }
  },
  "skills": 60,
@@ -586,7 +610,7 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "580 kept, 76 reverted, 52 inconclusive",
+ "attempts": "581 kept, 76 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -596,7 +620,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 20, behind 7, uncommitted files outside runs/ 448"
+   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 20, behind 7, uncommitted files outside runs/ 530"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -641,7 +665,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e75e1b4 with 448, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now e75e1b4 with 530, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -656,7 +680,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "3.2080 spent and 0.0000 held of 1.00 US over 35 rows (cap file 1.0, Ambi's ceiling 10.0)"
+   "detail": "38.4989 spent and 0.0000 held of 10.00 US over 13728 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -707,9 +731,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  5,
-  5,
-  5
+  4,
+  4,
+  7
  ],
  "sheet_written": true
 }

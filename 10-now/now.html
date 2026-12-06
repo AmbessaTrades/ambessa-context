@@ -1,15 +1,16 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 13:11 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 16:00 EAT, Sun 06 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
 <ul>
-<li>The test ledger now reads 35 paid calls, $0.9080 in all. The last sheet read 4 calls and −$1.50. The ledger shows three services: "?" (4 calls, −$1.50), unsettled (9 calls, $2.2518) and inworld (22 calls, $0.1561). The last sheet's $43.675 across 14,404 calls is not in it. Cause not explained.</li>
-<li>Services answering: "?" 0 ok, 4 refused or failed. Unsettled 0 ok, 9 refused or failed. Inworld 22 ok, last ok 06 Dec 11:55 EAT.</li>
-<li>Mac load (1, 5, 15 min): 5, 5, 5 (was 6, 4, 5).</li>
-<li>Two read-only reports on other threads were posted at 12:15 and 12:37. Both are summarised below. Nothing in them was built or run here.</li>
-<li>No new film run since ottoman12f (25 Nov 11:25).</li>
-<li>Pull requests, attempts, rust, skills, rooms and decisions: unchanged.</li>
+<li>Now 16:00 EAT, Sun 6 Dec 2026. The last sheet was written at 13:11.</li>
+<li>The paid-call ledger has changed. It now reads 13,728 calls and $38.4989 in all. The old reading of 35 calls and $0.9080 is superseded. The "?" service (−$1.50) is gone. Neither ledger explains the change.</li>
+<li>Inworld answers again: 598 ok, last ok 06 Dec 14:49 EAT. The last sheet read 22 ok, last ok 11:55.</li>
+<li>Attempts: 581 kept (was 580). 76 reverted and 52 inconclusive are unchanged.</li>
+<li>Mac load (1, 5, 15 min): 4, 4, 7 (was 5, 5, 5).</li>
 <li>The live agent page still did not answer.</li>
+<li>The last agent message on record is TEHUTI's report at 12:37.</li>
+<li>No new film run since ottoman12f (25 Nov 11:25). Pull requests, rooms, skills, decisions and code size are unchanged.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked (measured):</b></p>
@@ -17,24 +18,24 @@
 <li>Wave 2 frozen share 38.9%. Loudness −14.2 LUFS (lead; peak not checked).</li>
 <li>Chunk-report data exists for 69 chunks (lead, read from disk).</li>
 <li>The six text files of the reference canon match the reference harvest byte for byte (agent check, 12:15).</li>
-<li>R-N1 v2 receipt: blind score 87.8, frozen 4.97%, fill 25.1% (agent, 12:09; numbers match its receipt; not re-run here).</li>
+<li>R-N1 v2 receipt: blind score 87.8, frozen 4.97%, fill 25.1%. Numbers match the receipt. Not re-run.</li>
 </ul>
-<p><b>Worked (by eye, lead's judgement, not checked by a second reader):</b></p>
+<p><b>Worked (by eye, lead's judgement, no second reader):</b></p>
 <ul>
 <li>Wave 3 slices 01 to 05: 58, 66, 62, 66, 66.</li>
 <li>Wave 4 slices 01 to 05: 52, 62, 62, 62, 72.</li>
-<li>Blind judge: Board Y won 73.3 vs 70.7. Narrow; rests mostly on M_B2. Judge A: Y 72.7, X 69.7, low confidence.</li>
+<li>Blind judge: Board Y 73.3, X 70.7. Narrow; rests mostly on M_B2. Judge A: Y 72.7, X 69.7, low confidence.</li>
 </ul>
 <p><b>Failed or weak (lead, by eye):</b></p>
 <ul>
-<li>Repeated holds and small labels in waves 3 and 4. Three freezes in wave 4 slice 05 are suspects, not measured.</li>
-<li>Wave 4 slice 02 covered 00:44 to 01:28, not the 45 to 90 s brief. Lead suspects the slice generator.</li>
-<li>Wave 3 slice 03 timestamps read 89 to 133 s, not 90 to 135 s (measured from labels).</li>
+<li>Repeated holds and small labels in waves 3 and 4. Three freezes in wave 4 slice 05 are suspects, not measurements.</li>
+<li>Wave 4 slice 02 covered 00:44 to 01:28, not the 45 to 90 s brief. The lead suspects the slice generator.</li>
+<li>Wave 3 slice 03 timestamps read 89 to 133 s, not 90 to 135 s.</li>
 <li>Y's B3 crop loses the Ori crown.</li>
-<li>Both B3 pieces use *Nighthawks* (1942), still in copyright. Rights check needed (lead, 09:23).</li>
+<li>Both B3 pieces use *Nighthawks* (1942), still in copyright. Rights check needed.</li>
 </ul>
-<p><b>Corrected:</b> wave 1 mean. The header said 73.6; the lead's table adds to 77.6 (09:00).</p>
-<p><b>Regression report (agent, 12:37, "in progress"):</b> the glitch of scores rising then falling appears five times since late November. A Red Seal script critic score rose 50, 64, 70 while the RN1 v3 render (12:16 Dec 6) measured 93.5% frozen. Potion Loop 1 to Loop 2 frozen share fell 58.1% to 42.8%, but M02, M03 and M08 stayed at 79 to 84%. The agent's inferred cause: every round rebuilds the whole artifact, the gate is one fresh judged score, and no measured baseline is pinned. The day log says the root cause was not confirmed. The decision log's last row is 2 Dec 14:07, so Dec 3 to 6 has no keep-or-revert rows.</p>
+<p><b>Corrected:</b> wave 1 mean. The header said 73.6. The lead's table adds to 77.6 (09:00).</p>
+<p><b>Regression report (TEHUTI, 12:37, in progress):</b> scores rise, then fall. This has appeared five times since late November. A Red Seal critic score rose 50, 64, 70 while the RN1 v3 render measured 93.5% frozen. A Potion loop's frozen share fell 58.1% to 42.8%, but M02, M03 and M08 stayed at 79 to 84%. The agent's inferred cause: each round rebuilds the whole artifact, the gate is one fresh judged score, and no measured baseline is pinned. The day log says the root cause was not confirmed. The decision log's last row is 2 Dec 14:07, so 3 to 6 Dec has no keep-or-revert rows.</p>
 <p><b>Not tested:</b> no frames rendered from B1 to B3 or M_B1 to M_B3 to video. No <code>motionqa</code> run on the new bench files. No voice in any Potion clip. The 1080p speed target has not run. Nothing has run on a real phone.</p>
 <h2>App engine and films</h2>
 <ul>
@@ -44,51 +45,54 @@
 <li>Newest FAILED: proof12c (25 Nov 09:47, stopped at render and mix).</li>
 <li>Newest HOLD: ottoman12f (25 Nov 11:25, stopped at pictures and form).</li>
 <li>Potion speed: Loop 2 at 114.2 fps; best 156.0 fps. The 1080p target of 120 fps is untested.</li>
-<li>Lead's ranker reads 69 chunk reports. Render ran one chunk at a time: 4.4 s per film second, 5.4 fps. The 720p need is 12 fps (lead, from disk).</li>
+<li>Render ran one chunk at a time: 4.4 s per film second, 5.4 fps. The 720p need is 12 fps (lead, from disk).</li>
 <li>Counts: 61,446 lines of Rust in 16 crates; 60 skills; 25 rooms; 35 decisions; 1 APK built.</li>
-<li>Attempts: 580 kept, 76 reverted, 52 inconclusive.</li>
 <li>Red-seal hook, round 1: ITERATE 5.5 of 10. No newer result.</li>
 <li>Pull requests: 5 open (29 to 33), 19 merged, 9 closed. PRs 30 to 33 show a failing check. PR 29 is mixed. PR 31 adds 51,578 lines.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
 <li>The published web build still offers Kingdoms (14:35 Dec 5). Not updated.</li>
-<li>Kingdoms borders step is not ported; paused in 0.5.1.</li>
-<li>0.5.1 web build made 15:16 Dec 5. Not released.</li>
-<li>Last web suite: 153 pass, 2 fail, 3 blocked (15:02 Dec 5). Not re-run. Not green on one head.</li>
+<li>The Kingdoms borders step is not ported. Paused in 0.5.1.</li>
+<li>The 0.5.1 web build was made at 15:16 Dec 5. Not released.</li>
+<li>Last web suite (15:02 Dec 5): 153 pass, 2 fail, 3 blocked. Not re-run. Not green on one head.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
-<li>APK 0.5.1 built 15:16 Dec 5. Not shipped. Release lock stays closed until both suites pass on one build.</li>
-<li>Phone suite: 155 pass, 0 fail (15:48 Dec 5). Nothing on a real phone.</li>
-<li>No Mac app build named in the messages.</li>
+<li>APK 0.5.1 built 15:16 Dec 5. Not shipped. The release lock stays closed until both suites pass on one build.</li>
+<li>Phone suite (15:48 Dec 5): 155 pass, 0 fail. Nothing on a real phone.</li>
+<li>No Mac app build is named in the messages.</li>
+<li>Latest commit on main: e75e1b46 (05 Dec 23:06). Its message claims 71 of 71 tests. That is the commit's claim, not checked here.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
 <li>Lead: last report 12:36 (read-only reads on another thread). Last Juju report 10:22 (Juju Bench design spec).</li>
-<li>MUNGURA: audit delivered at 12:15, status complete. Design spec delivered at 10:22; build not started.</li>
-<li>TEHUTI: regression report delivered at 12:37, status in progress. Belief-log location not confirmed.</li>
-<li>Another thread's Run #11: live at 09:09 with two sub-agents running. No assistant reply recorded at the 12:09 read. Current state unknown.</li>
+<li>MUNGURA: audit delivered 12:15, status complete. Design spec delivered 10:22; build not started.</li>
+<li>TEHUTI: regression report delivered 12:37, status in progress. Belief-log location not confirmed.</li>
+<li>Another thread's Run #11: live at 09:09 with two sub-agents running. No assistant reply recorded. Current state unknown.</li>
 <li>Live agent page did not answer. Other running agents unknown.</li>
 </ul>
 <h2>Money spent on services</h2>
+<p>Paid calls, from the new ledger (ok / failed; last ok; spend):</p>
 <ul>
-<li>The fresh ledger shows 35 calls, $0.9080 in all.</li>
-<li>"?": 4 calls, −$1.50. A negative spend, unexplained.</li>
-<li>Unsettled: 9 calls, $2.2518 recorded on refused or failed calls. Cause not explained.</li>
-<li>Inworld: 22 calls, $0.1561, all ok.</li>
-<li>The last sheet's per-service figures (DeepSeek $11.75, OpenRouter $13.01, Google $11.03, WaveSpeed $0.91, Anthropic $0.73, Inworld $5.98) are not in this ledger. Their status is unconfirmed. The two ledgers disagree.</li>
-<li>The 29 Neon medium sub-agent runs have no stated cost and are not in the ledger.</li>
-<li>No current balance or spending cap is in the facts.</li>
+<li>DeepSeek: 7,287 / 23; 29 Nov 02:25 EAT; $11.1336</li>
+<li>OpenRouter: 5,574 / 49; 28 Nov 18:45 EAT; $12.368</li>
+<li>Google: 120 / 16; 28 Nov 22:22 EAT; $8.7024</li>
+<li>Inworld: 598 / 41; 06 Dec 14:49 EAT; $5.8704</li>
+<li>WaveSpeed: 6 / 2; 25 Nov 11:24 EAT; $0.288</li>
+<li>Unsettled: 0 / 9; no ok call; $0.1365</li>
+<li>Lead-test: 0 / 3; no ok call; $0.00</li>
+<li>Total: $38.4989</li>
 </ul>
+<p>The new per-service figures replace the older ones. The last sheet's Anthropic line ($0.73) is not in this ledger. Its status is unknown. The 29 Neon medium sub-agent runs have no stated cost and are not in the ledger. No current balance or spending cap is in the facts.</p>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li><b>Ledger:</b> conflicts with the last sheet; cause unknown.</li>
-<li><b>Juju Bench:</b> six files designed (collector, sources, ledger, rules, CLI, a page). Not started. No go-ahead message recorded.</li>
-<li><b>Missing figures:</b> the build receipt and the Pinterest timing file are not on disk. Loop 1 and 2 speeds (34.9 and 162.8 fps) are not in the benchmark ledger; drop them (lead, 10:22).</li>
+<li><b>Ledger:</b> now 13,728 calls. The 35-call and 14,404-call readings are both superseded. Cause unknown.</li>
+<li><b>Juju Bench:</b> six files designed (collector, sources, ledger, rules, CLI, page). Not started. No go-ahead recorded.</li>
+<li><b>Missing figures:</b> the build receipt and the Pinterest timing file are not on disk. Loop 1 and 2 speeds (34.9 and 162.8 fps) are not in the benchmark ledger. Drop them (lead, 10:22).</li>
 <li><b>Comparisons:</b> 62.0 and 83.6 use different judging methods. "37x faster" compares 794 s with 21 s, different jobs. Salience 84.3 vs 83.2 cannot separate good from bad (lead, 10:22).</li>
 <li><b>Neon vs Opus:</b> no winner. Gaps of 3.0 and 2.6 sit inside a 66 to 80 spread.</li>
-<li><b>Ken Burns:</b> the Wave 5 and Run 10 prompts specify a 1.00 to 1.09 push on still plates. The reference canon forbids that on stills (lead's reading, 12:13).</li>
+<li><b>Ken Burns:</b> Wave 5 and Run 10 prompts specify a 1.00 to 1.09 push on still plates. The reference canon forbids that on stills (lead's reading, 12:13).</li>
 <li><b>Sound effects:</b> the R-N1 v2 receipt shows 26 cues placed. The code caps at 4 (agent check). The cap was not applied on that path.</li>
 <li><b>Text share:</b> the code enforces 22% (agent check). The R-N1 v2 receipt has no text-share field. Not measured.</li>
 <li><b>Lexicon source:</b> its reference video title differs from the harvested video's title. The citation needs fixing.</li>
@@ -96,15 +100,14 @@
 <li><b>Unreconciled numbers:</b> Ambi's 82 to 50 and 75 to 50 figures appear in no receipt (lead, 12:09).</li>
 <li><b>Belief log:</b> Juju code does not read the belief file of a separate script lane (agent check, 12:37).</li>
 <li><b>Wave 4 slice 02:</b> coverage gap, see above.</li>
-<li><b>Web suite:</b> not green on one head. <b>Kingdoms:</b> still offered on the published build.</li>
-<li><b>Power:</b> a power freeze on these runs to 2 January (lead, 19:40 Dec 5).</li>
+<li><b>Regression:</b> root cause not confirmed. No pinned baseline. No decision rows for 3 to 6 Dec.</li>
+<li><b>Web suite:</b> not green on one head. Kingdoms still offered on the published build.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
 <li>Confirm or reject the four locked calls the red-seal treatment attributes to him. No message from him records them.</li>
 <li>Decide five lexicon calls: holds up to 16.5 s, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings.</li>
 <li>Rule on small text stacked over a big word. The canon bans it; the lab brief allows it.</li>
-<li>Should Neon medium be the default for every sub-agent fleet? Asked 19:40 Dec 5; no answer.</li>
 <li>Rights decision on the *Nighthawks* images in both bench B3 pieces.</li>
 <li>Standing instruction from Run #11 (08:44): keep sound effects minimal, cut on-screen load by 90%, and "execute, dont wait for my confirmation." No reply recorded since.</li>
 <li>Bench build: spec delivered 10:22. Waiting on a go-ahead.</li>
@@ -112,16 +115,16 @@
 <h2>Counted by code</h2>
 <ul>
 <li>Pull requests: 5 open, 19 merged, 9 closed</li>
-<li>Paid calls in the test ledger: 35, $0.9080 in all {?: -1.5, unsettled: 2.2518, inworld: 0.1561}</li>
-<li>Paid services answering: ? 0 ok, 4 refused or failed, last ok None; unsettled 0 ok, 9 refused or failed, last ok None; inworld 22 ok, 0 refused or failed, last ok 06 Dec 11:55 EAT</li>
+<li>Paid calls in the test ledger: 13728, $38.4989 in all {deepseek: 11.1336, openrouter: 12.368, google: 8.7024, inworld: 5.8704, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
+<li>Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 120 ok, 16 refused or failed, last ok 28 Nov 22:22 EAT; inworld 598 ok, 41 refused or failed, last ok 06 Dec 14:49 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 61,446 lines in 16 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
-<li>Logged attempts: 580 kept, 76 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [5, 5, 5]</li>
+<li>Logged attempts: 581 kept, 76 reverted, 52 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [4, 4, 7]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
