@@ -1,6 +1,70 @@
 # Juju day log, newest first
 
-Rebuilt 20:28 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:29 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 21:46 EAT — TEHUTI — Juju J-Stack seat prompt contracts mined into a read-only findings card (h05)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju J-Stack seat prompt contracts mined into a read-only findings card (h05)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session de930723)
+- Scout h05 was asked to mine the J-Stack seat prompts (direct, beat_author, critique, repair, map_plate, custom_html) and inst_ cards. Read-only, no product code edited.
+- Card written, 56 lines (cap 75): kit.py seat compile, exact contract quotes, visual-metaphor mechanics, anti-patterns. Each claim tagged Observed or Inferred.
+- Prefix sizes came from calling kit() directly. custom_html sits at 4,444 of its 4,800-char cap.
+- Conflict found: direct.md bans white/cream and says pure #000000, but sfe-king.json defines cream and bone-white worlds needing 45-55% light. A cheap director would refuse them.
+- Also found: label floors of 22, 24 and 28px across seats; direct.md says v0.9.7 while AGENTS.md says 0.8 (inferred stale). Not read in depth: script.md, ear_golden_music.md, formats JSON, PRINCIPLES.md.
+- Files changed: runs/juju-lite/taste_research_fleet/h05_jstack_seats_cards.md
+- Status: complete — read-only card written; background-colour and label-size conflicts still open for a fix in kit.py.
+
+---
+
+## 2026-12-07 21:46 EAT — TEHUTI — Diagnosed why juju-lite recipe compiler gave random plates and a red circle (read-only findings card)
+<!-- type: event -->
+**From:** TEHUTI
+
+Diagnosed why juju-lite recipe compiler gave random plates and a red circle (read-only findings card)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session e647d4eb)
+- Ambi asked why the compiler produced random museum plates and a red circle on one Vajra bell scene. Read-only research, no product code edited.
+- Observed: the plate picker scores filename-token overlap against scene text. Zero-score plates are not rejected, ties fall to path order, and one plate is held across the scene (recipe_compiler.py:1295-1316, 1596-1602).
+- Observed: the red circle is the blur_spotlight focal ring, coloured by the accent fallback #FF1E20 (scenes.rs:1124-1153, manifest.rs:23).
+- Inferred, not confirmed: the single Vajra bell is one held plate with a centre spotlight. 'vajra' and 'bell' do not appear in these files, so one plate_ledger query is still needed.
+- Card lists the upgrades: opt-in spotlight flag, no red fallback for overlays, fail-closed tag-matched plates, per-beat plate picks, and a validator fault when plate_match_score is 0.
+- Files changed: runs/juju-lite/taste_research_fleet/h15_current_recipe_failure_autopsy.md
+- Status: complete — findings card written (75 lines max); Vajra bell cause still inferred, pending one plate_ledger query.
+
+---
+
+## 2026-12-07 21:46 EAT — MUNGURA — Juju taste scout h13: Kreelux is the only live source; Riley, Bradley, Cavill mostly dead ends
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju taste scout h13: Kreelux is the only live source; Riley, Bradley, Cavill mostly dead ends
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session d19ca38e)
+- Ambi asked (via T3 scout h13) to search docs, runs, .agents and AUH for Riley Brown, Bradley, Cavill/Conveal/Kavil, Kreelux and YouTube/X links from the last 3 weeks, and list the exact nuggets.
+- Kreelux is the only recent live source: runs/juju-lite/KREELUX_HARVEST.md (12-07) gives a 30-60s pilot gate, a hook under 12 words, question-chain re-hooks near 2:00, a 16-frame donor study at 4%-97%, and a stills gate.
+- Riley Brown material is mostly archived 3D work. Live pieces: the '90% Stays the Same' retimer (scripts/potion_flow/chapter_contract.py:310) and the G06 180-degree wrap bug note (docs/JUJU-100-BOT-HARNESS.md:100).
+- Bradley and Cavill/Conveal/Kavil returned zero hits in Juju scope. No Ambi-dropped YouTube/X links from the last 3 weeks were found; the only Ambi-era link is an archived VidRush brief of unknown date.
+- Read-only research: no product code edited. Findings card written at 75 lines or fewer. Per the card, Blender stays paused until 2027-01-02.
+- Files changed: runs/juju-lite/taste_research_fleet/h13_riley_bradley_cavill_links.md
+- Status: complete — findings card written to h13_riley_bradley_cavill_links.md; no product code changed.
+
+---
+
+## 2026-12-07 21:46 EAT — MUNGURA — Juju Powers routing map card written; S-tier reference mapping still missing
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju Powers routing map card written; S-tier reference mapping still missing
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session ce3b4a9e)
+- Scout h11 was asked to map how each Juju Power routes per channel Design System, so a cheap model can direct a 5,500-word video matching Atticus King / Three Pillars / Science Guy.
+- Read-only pass over powers/index.json, ADR 0034, cinema_identities_357.json, juju-chrono-atlas.json and juju-kinetic-lab.json. No product code edited. Card written to the runs/juju-lite/taste_research_fleet path.
+- Gap: Atticus King, Three Pillars and Science Guy appear in none of the five files. Routing for those references is not encoded in the sources.
+- Conflict: AGENTS.md bans Boska and Ronzino and locks Switzer, but identity JSON uses Boska, Ronzino, Barlow and Anton. Ambi must decide which font rule wins before a cheap model picks fonts.
+- Card records 5 families and 18 identities, 12 of them zero-voice kinetic (agent's count; two counts were corrected after a recheck). Open: write the S-tier reference mapping; do not guess it.
+- Files changed: runs/juju-lite/taste_research_fleet/h11_powers_routing_map.md
+- Status: complete — findings card written; S-tier reference mapping for Atticus King, Three Pillars and Science Guy is still open and the font rule conflict needs Ambi's decision.
 
 ---
 

@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 20:28 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 22:29 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 44 | merged | failure, skipped, success | feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale | +11403 -1420 |
 | 43 | merged | cancelled, failure, skipped, success | feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift | +11789 -1400 |
 | 42 | merged | failure, skipped, success | feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming | +5099 -554 |
 | 41 | merged | failure, skipped, success | feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law | +3401 -426 |
@@ -48,6 +49,21 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 44. feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale
+
+## Summary
+Ships verified **Juju Lite v1.0.2** (35 files, 0 protected files touched):
+
+- **VidRush Recipe Contract & Compiler (`contracts/juju.recipe.v1.schema.json`, `recipe_compiler.py`, `gazetteer.json`, `beat_contract.py`, `pipeline.py`, `rust_bridge.py`):** Formalized `juju.recipe.v1` JSON schema, deterministic recipe compiler with world gazetteer, hardened beat contract, and Rust bridge upgrades.
+- **G4 Voice Vault, Track Builder & Picker (`powers/voice/{g4_voice_pot.py,g4_voice_track.py,juju_g4_voice_vault.json}`, `web/js/voice_picker.js`):** Expanded G4 voice pot/vault, full track builder, and interactive voice picker UI with auditioning.
+- **4x Render Scale Queue & Backend (`render_queue.py`, `db.py`, `server.py`, `tools_engine.py`, `proactive.py`):** Concurrent render queue, updated database schema, API routes, tool dispatch, and proactive studio triggers.
+- **Web Cockpit & PWA (`web/sw.js`, `web/styles/app.css`, `web/js/{api,state,modals,app,guide}.js`, `web/js/views/{chat,settings,videos,approvals,ideas,computer,numbers}.js`):** v1.0.2 cockpit views, voice controls, video timeline/render UX, and cache bump.
+- **Packaging & Verification (`__init__.py`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`, `test_v102_real_video_and_voice.py`, `test_isolation_v101.py`, `test_mental_models_qa.py`):** Bumped app manifests to `1.0.2` and added real video/voice end-to-end verification tests.
+
+## Gate Checks
+- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (11,403 added lines, no key shapes, gate open).
+- Zero protected files modified; `runs/*` (`v102_verify_shots/`, `voices/g4_samples/`) untouched and gitignored.
 
 ## 43. feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift
 
