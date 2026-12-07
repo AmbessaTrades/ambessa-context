@@ -1,8 +1,22 @@
 {
- "as_of": "00:30 EAT, Tue 08 Dec 2026",
+ "as_of": "02:30 EAT, Tue 08 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 46,
+   "title": "Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T21:39:36Z",
+   "merged": "2026-12-07T21:39:50Z",
+   "added": 6929,
+   "removed": 899
+  },
   {
    "number": 45,
    "title": "Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV",
@@ -772,6 +786,10 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "bd5ca11f 08 Dec 02:12 Merge branch 'feat/juju-lite-v105-skills-rules-qc-rea' into main (Juju Lite v1.0.5)",
+  "02be2ccc 08 Dec 02:12 feat(juju-lite): v1.0.5 scoped 9-dept skills, lexicon, Parakeet QC, REA fork, map-collage & UI overhaul",
+  "4d9c9f76 08 Dec 00:39 Merge pull request #46 from AmbessaTrades/feat/juju-lite-v104-hyperframes-blank-canvas-live-voice",
+  "90327175 08 Dec 00:39 feat(juju-lite): v1.0.4 HyperFrames 0.10.21 hybrid motion engine, 3-rule Blank Canvas, zero-assumption REAV & live Google voice test",
   "0cc37493 07 Dec 23:33 Merge pull request #45 from AmbessaTrades/feat/juju-lite-v103-taste-director-steady-voice-reav",
   "e73b0ca5 07 Dec 23:32 feat(juju-lite): v1.0.3 taste director, semantic plates, steady chapter voice, dual meters & YouTube-to-REAV",
   "f59001d9 07 Dec 21:19 Merge pull request #44 from AmbessaTrades/feat/juju-lite-v102-vidrush-recipe-g4-voice-4x-scale",
@@ -779,11 +797,7 @@
   "83da3e9e 07 Dec 19:51 Merge pull request #43 from AmbessaTrades/feat/juju-lite-v101-isolation-seals-proactive-win-sift",
   "82ceda6e 07 Dec 19:50 feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift",
   "04488ef0 07 Dec 18:35 Merge pull request #42 from AmbessaTrades/feat/juju-lite-v100-security-guide-plain-names",
-  "b22a3661 07 Dec 18:34 feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming",
-  "c03560f0 07 Dec 16:42 Merge pull request #41 from AmbessaTrades/feat/juju-lite-wave6-graphite-linear-grokbot",
-  "ecb5eef0 07 Dec 16:42 feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law",
-  "c46ad312 07 Dec 15:10 Merge pull request #40 from AmbessaTrades/feat/juju-lite-wave5-rust-v04-scene-cache-phone-proxy",
-  "a3d3b548 07 Dec 15:10 feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing"
+  "b22a3661 07 Dec 18:34 feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -797,7 +811,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 25"
+   "detail": "branch main, ahead 2, behind 0, uncommitted files outside runs/ 2"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -842,7 +856,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 0cc3749 with 25, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now bd5ca11 with 2, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -908,9 +922,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
+  2,
   3,
-  4,
-  4
+  3
  ],
  "sheet_written": true
 }

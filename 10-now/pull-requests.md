@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 00:30 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 02:30 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 46 | merged | failure, skipped, success | Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof | +6929 -899 |
 | 45 | merged | failure, skipped, success | Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV | +10577 -464 |
 | 44 | merged | failure, skipped, success | feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale | +11403 -1420 |
 | 43 | merged | cancelled, failure, skipped, success | feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift | +11789 -1400 |
@@ -50,6 +51,28 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 46. Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof
+
+## Summary
+Ships **Juju Lite v1.0.4** with the HyperFrames `0.10.21` + Rust hybrid motion engine, 3-rule Blank Canvas default look, zero-assumption YouTube-to-REAV deconstructor/bridge with fail-closed lock gate, and live Google G4 voice E2E test harness.
+
+### Key Changes (25 files)
+- **Motion Power (`powers/motion/`)**: Upgraded vendored HyperFrames bridge to `0.10.21` (`power.json`, `PROVENANCE.json`, `bin/motion`, `patches/apply.mjs`, `vendor.sh`, notices; vendor binaries remain gitignored).
+- **Hybrid Motion & Pipeline (`apps/juju-lite/motion_bridge.py`, `pipeline.py`, `server.py`, `db.py`)**: Added HyperFrames + Rust hold hybrid rendering bridge, `/api/motion/status` probe, and lane telemetry.
+- **3-Rule Blank Canvas & Zero-Assumption REAV (`apps/juju-lite/reav_bridge.py`, `reav_deconstructor.py`, `design_system_gallery.py`, `seed.py`)**: Defaults new channels to Blank Canvas (3-rule floor), hides legacy presets behind opt-in disclosure (`legacy_count: 6`), reports Measured/Unknown fields transparently, and gates `Lock as Channel Look` on rendered pilot parity.
+- **Web UI & App Manifests (`apps/juju-lite/web/*`, `apps/juju-lite/__init__.py`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`)**: Bumped app version to `1.0.4`, wired Blank Canvas + REAV parity UI in Settings, HyperFrames/Rust Hold badges in Videos, and live Motion status pill.
+- **Live Voice E2E Harness (`apps/juju-lite/test_v104_live_g4_voice_2m.py`)**: End-to-end live Google G4 voice + hybrid 1080p render proof test.
+
+## Verification
+- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (`6929 added lines, no key shapes`, `gate: open`)
+- `python3 powers/motion/laws_test.py`: **7/7 PASS**
+- `python3 powers/voice/test_g4_voice_pot.py`: **4/4 OK**
+- `python3 jstack/test_jstack.py`: **27/27 OK**
+- `python3 -m pytest apps/juju-lite/test_voice_lint.py apps/juju-lite/test_isolation_v101.py apps/juju-lite/test_security_juju_lite.py`: **39/39 PASS**
+- `python3 apps/juju-lite/test_mental_models_qa.py`: **PASS** (`ok: true`, median tab switch `39.23ms`, `0` console/page/HTTP errors, `0px` overflow across 9 screens)
+- `./scripts/juju-lite doctor --port 4800 --json`: **PASS** (`ok: true`, `app_version: "1.0.4"`, `doc_drift: 0 issues`)
+- Live Chrome proof (`1440x900` + `390x844`): `0` console/page/HTTP errors, `0px` overflow.
 
 ## 45. Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV
 
