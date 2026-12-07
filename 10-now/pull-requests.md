@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 16:27 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 18:27 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 41 | merged | failure, skipped, success | feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law | +3401 -426 |
 | 40 | merged | failure, skipped, success | feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing | +7914 -779 |
 | 39 | merged | cancelled, failure, skipped, success | feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders | +12114 -397 |
 | 38 | merged | failure, skipped, success | feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings | +11230 -1138 |
@@ -45,6 +46,21 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 41. feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law
+
+## Summary
+Ships verified Wave 6 of Juju Lite (`apps/juju-lite/`):
+
+- **Graphite Contiguous Stack Bar & Unified Next-Action (`getNextAction` / `runNextAction`)**: Shared next-action resolution and execution across Board, List, Steps, Chat, and Approvals, with explicit upload/budget confirm safety lock.
+- **Linear 9-Key Speed**: Videos & Approvals keyboard triage shortcuts, `Shift+K` catch-up fix, and `Esc` exit from Video Detail.
+- **Grokbot Grade 8–9 Companion Voice Law**: Deterministic 5-check `voice_lint`, `/bro` & `/unslop` slash commands, and 1-tap `Plain words` rewrite.
+- **One Visible Mind & Honest Counts**: `Carrying into the next reply` context strip, honest counts, in-place `→ Rule` promotion, and fake-green data subtractions.
+- **Tests**: `apps/juju-lite/test_voice_lint.py` and updated `apps/juju-lite/test_mental_models_qa.py`.
+
+## Gate & Verification
+- `python3 .github/scripts/gate_checks.py diff --base main` -> `ok: true` (`3401 added lines, no key shapes`, `{"gate": "open"}`)
+- Zero protected files touched; zero `runs/*` artifacts staged.
 
 ## 40. feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing
 

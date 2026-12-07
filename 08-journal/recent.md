@@ -1,6 +1,73 @@
 # Juju day log, newest first
 
-Rebuilt 16:27 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 18:27 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 17:57 EAT — MUNGURA — Juju Lite v1.0.0 pre-ship audit: name simplification map and security blueprint
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju Lite v1.0.0 pre-ship audit: name simplification map and security blueprint
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 7e72108e)
+- Ambi asked for a read-only final audit of apps/juju-lite before v1.0.0, with a plain-name map, an exact version-string map, and security findings. No product file was to be edited.
+- Blueprint written to runs/juju-lite/V100_FABLE52_NAMES_AND_SECURITY.md (120 lines): about 40 label renames with file:line, such as Vessel to Channel, REAV to Video template, Ward to Rule.
+- Reported on the live server: default passwords still active for both users, the server listens on the whole Wi-Fi, and /media/ serves the database, server log and spend ledger.
+- Verification: git status clean, so no product edits. Nothing was run against the proposed renames; the claim that tests stay green comes from reading them, not from a test run.
+- Still open: apply the renames and security fixes, change the default passwords, lock down /media/, then run the test suite before tagging v1.0.0.
+- Files changed: runs/juju-lite/V100_FABLE52_NAMES_AND_SECURITY.md
+- Status: complete — blueprint written and product code untouched; fixes and test run still to do before v1.0.0.
+
+---
+
+## 2026-12-07 17:46 EAT — MUNGURA — Juju Lite v1.0.0 guide and tips UX spec written, read-only, no product code changed
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju Lite v1.0.0 guide and tips UX spec written, read-only, no product code changed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 021b828e)
+- Ambi asked for a read-only UX and technical spec for an interactive first-login guide and tips system in Juju Lite v1.0.0. No product file was edited.
+- Spec: the tour runs once per user per device, stored as localStorage juju_guide_v1_<userId>_<desktop|mobile>. Tips on/off is saved per user (guide_ambi, guide_mumu) through the existing settings route, default on.
+- Device class comes from the Android bridge or a touch-only screen, not window width. The welcome tour is six stops with Mac and phone wording, planned for web/js/guide.js (not created yet).
+- Still open: nothing is built or run. The existing E2E tests were checked for interference but not executed.
+- Files changed: runs/juju-lite/V100_OPUS55_GUIDE_UX.md
+- Status: complete — spec written and self-reviewed; no product code built or tested yet
+
+---
+
+## 2026-12-07 17:45 EAT — TEHUTI — Juju Lite beginner copy pack written; no product files edited
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite beginner copy pack written; no product files edited
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a4c99667)
+- Ambi asked for a plain-English beginner copy pack for Juju Lite v1.0.0: a 6-card tour, team cards, tips and sign-in text, read-only on the app.
+- Agent wrote V100_OPUS55_BEGINNER_COPY.md from the real roster, views and modals. No product file was edited.
+- Found the 6-card tour, a Guide & Tips switch and a sign-in lockout are not built. Nothing in auth.py or server.py limits wrong-password tries.
+- Key storage: keys go to the Mac Keychain, with a scrambled (not encrypted) file fallback at llm_bridge.py:387-417. That copy line is marked BLOCKED.
+- Open: sidebar names differ from the brief (2 seats, 9 departments; Ideas button is 'Make video'). Copy still needs wiring into the app.
+- Files changed: runs/juju-lite/V100_OPUS55_BEGINNER_COPY.md
+- Status: complete - copy pack written and read-only inspection done; wiring into the app and the BLOCKED key-storage line are still open
+
+---
+
+## 2026-12-07 17:44 EAT — TEHUTI — Juju Lite beginner copy pack written (tour, team cards, tips, sign-in)
+
+- Harness: Claude Code (claude-opus-5-5), read-only on product files.
+- Changed: wrote runs/juju-lite/V100_OPUS55_BEGINNER_COPY.md (85 lines, 45 JSON cards: 6 tour, 12 team, 21 tips, 6 sign-in).
+- Why-verdict: copy matched to real sidebar (2 seats + 9 departments) and real labels; brief names that do not exist are mapped or marked NEW.
+- Status-open: NEW to build = tour, Guide & Tips toggle, sign-in lockout. Key-fallback file is XOR-obfuscated, so "keys stay encrypted" is blocked; honest Keychain line given.
+- Related: apps/juju-lite (agents_roster.py, views/*.js, auth.py, llm_bridge.py:387).
+
+---
+
+## 2026-12-07 17:43 EAT — MUNGURA — Juju Lite v1.0.0 guide and tips spec written (read-only)
+
+- Harness: Claude Code (claude-opus-5-5), child of T3 thread c8f809b5.
+- Changed: wrote runs/juju-lite/V100_OPUS55_GUIDE_UX.md (100 lines). No product file edited.
+- Why/verdict: workspace_settings is shared by both users, so tips_enabled lives under a per-user key guide_<username> through the existing PATCH route. Tour memory goes in localStorage juju_guide_v1_<user.id>_<desktop|mobile>. The tour never auto-fires under Playwright (navigator.webdriver), and ?tour=1 forces it.
+- Status/open: build not started; new test_guide_tour.py is the proof (5 checks); sw.js cache must bump to v3.
+- Related: apps/juju-lite/web/js/app.js, state.js, views/settings.js, sw.js
 
 ---
 

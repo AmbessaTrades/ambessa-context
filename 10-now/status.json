@@ -1,8 +1,22 @@
 {
- "as_of": "16:27 EAT, Mon 07 Dec 2026",
+ "as_of": "18:27 EAT, Mon 07 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 41,
+   "title": "feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T13:42:46Z",
+   "merged": "2026-12-07T13:42:59Z",
+   "added": 3401,
+   "removed": 426
+  },
   {
    "number": 40,
    "title": "feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing",
@@ -701,6 +715,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "c03560f0 07 Dec 16:42 Merge pull request #41 from AmbessaTrades/feat/juju-lite-wave6-graphite-linear-grokbot",
+  "ecb5eef0 07 Dec 16:42 feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law",
   "c46ad312 07 Dec 15:10 Merge pull request #40 from AmbessaTrades/feat/juju-lite-wave5-rust-v04-scene-cache-phone-proxy",
   "a3d3b548 07 Dec 15:10 feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing",
   "7239de79 07 Dec 13:49 Merge pull request #39 from AmbessaTrades/feat/juju-lite-wave4-vidrush-reav-mac-apk",
@@ -710,8 +726,7 @@
   "e93ca500 07 Dec 11:32 Merge pull request #37 from AmbessaTrades/feat/juju-lite-seals081-slash-models-30m",
   "a36d7a17 07 Dec 11:30 feat(juju-lite): JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m multi-chapter LOT engine",
   "5f7a7651 07 Dec 10:00 Merge pull request #36 from AmbessaTrades/feat/juju-lite-zero-glitch-1080p-rust",
-  "6f9b8976 07 Dec 09:59 feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline",
-  "c05ceae8 07 Dec 04:34 Merge pull request #35 from AmbessaTrades/feat/juju-lite-cats-login-lot1080p"
+  "6f9b8976 07 Dec 09:59 feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -725,7 +740,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 12"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 28"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -770,7 +785,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now c46ad31 with 12, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now c03560f with 28, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -836,9 +851,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  1,
-  2,
-  2
+  3,
+  3,
+  3
  ],
  "sheet_written": true
 }
