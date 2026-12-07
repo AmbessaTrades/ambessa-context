@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 04:09 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 06:10 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 35 | merged | failure, skipped, success |  | +5745 -344 |
 | 34 | merged | failure, skipped, success | feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main | +718392 -80313 |
 | 33 | open | ?, failure, skipped | unit: save-big-sources (follow-up to #32) | +740 -35 |
 | 32 | open | ?, failure, skipped | unit: save-off-trunk (THRESHOLD CHANGE) | +291 -34 |
@@ -39,6 +40,23 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 35. 
+
+## What it adds
+- **Color-Coded Juju Witch-Cat Icons (`apps/juju-lite/web/js/icons.js`, `web/styles/app.css`)**: removes Relay ghost icons completely and replaces them with Ambi's Juju Witch-Cat SVG filled per-bot with each agent's distinct accent color.
+- **Image-Enabled Chat & 9-Agent LOT Neon Medium Warmup (`apps/juju-lite/llm_bridge.py`, `server.py`, `seed.py`, `agents_roster.py`, `tools_engine.py`, `web/js/views/chat.js`, `API_CONTRACT.md`)**: wires native Gemini 4 Neon Medium OAuth routing for all 9 core Library of Tehuti agents, inline image attachments/cards in DMs and team roundtables, and persisted memory/lesson capture.
+- **Rust 1080p Fast-Renderer (`crates/juju-potion-fast/`, `apps/juju-lite/LOT_1080P_BENCHMARK.md`)**: adds standalone pure-Rust fast 1080p Potion frame/video renderer crate (`Cargo.toml`, `Cargo.lock`, `src/main.rs`) and benchmark documentation.
+- **Verification Suite (`apps/juju-lite/test_lot_warmup_and_ui.py`)**: automated end-to-end UI, login, icon, image-chat, and 9-agent LOT warmup test script.
+
+## How it was checked
+- `python3 -m py_compile` passed on all 7 modified/added Python modules (`0` errors).
+- `python3 .github/scripts/gate_checks.py diff --base main` passed (`ok: true`, `5,745` added lines, `0` secret key shapes).
+- Verified `0` protected files modified and `crates/juju-potion-fast/target/` excluded via `.gitignore`.
+- Phase 2 QA verified: live `:4800` Playwright UI checks (`0` console/page/HTTP >=400 errors), 9/9 LOT agents pinned to `gemini-4-neon-medium` (`agent_memory: 22`, `agent_lessons: 23`), 4-frame 1080p visual proof, `./scripts/juju-lite doctor --port 4800 --json` (`ok: true`, `doc_drift: 0`, `sqlite_integrity: ok`), `./scripts/juju-lite verify --quick --json` (`ok: true`, `verdict: "clean"`), and `python3 -s apps/juju-lite/test_mental_models_qa.py` (`ok: true`, median tab switch `37.28ms`).
+
+## Not verified
+- GitHub Actions Linux `cargo test` CI run (standalone crate `crates/juju-potion-fast` verified locally on macOS arm64).
 
 ## 34. feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main
 
