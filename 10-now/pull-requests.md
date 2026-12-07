@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 22:29 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 00:30 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 45 | merged | failure, skipped, success | Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV | +10577 -464 |
 | 44 | merged | failure, skipped, success | feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale | +11403 -1420 |
 | 43 | merged | cancelled, failure, skipped, success | feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift | +11789 -1400 |
 | 42 | merged | failure, skipped, success | feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming | +5099 -554 |
@@ -49,6 +50,33 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 45. Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV
+
+## Summary — Juju Lite v1.0.3
+
+Ships the 4 verified units of Juju Lite v1.0.3 (strictly clean source/contract/test files, zero protected files, zero build artifacts):
+
+1. **Unit 1 — Rust Clean-Hold Gate & Semantic Plate Ledger (`crates/juju-potion-fast`, `db.py`, `plate_enricher.py`):**
+   - Eliminated unsolicited `#FF1E20` default circles on overlays (`resolved_overlay_rgb`), hardened `op_blur_spotlight` with the 4-part Isolated-Subject & Clean-Hold Gate (zero overlays on `isolated_single` or `high_reverence` plates), and added `clean_hold`/`none` static-hold support (`cargo test` 17/17 PASS).
+   - Migrated `plate_ledger` to `PRAGMA user_version = 103` with `FTS5` semantic search (`plate_fts`) and `$0.00` local Pillow/HSV/iconography enrichment across all 131 pre-1929 PD/CC0 plates, failing closed (`[]`) on unmatched queries with zero `seal_vault` leaks.
+2. **Unit 2 — S-Tier Visual Taste Director & Compiler (`contracts/juju.director.v1.schema.json`, `jstack/`, `director_engine.py`, `recipe_compiler.py`, `beat_contract.py`, `pipeline.py`):**
+   - Aligned `jstack/seats/direct.md`, `jstack/taste.json`, and `jstack/taste.py` (`T-008`, `T-013`, `T-017`) under the `4,800`-char cached prefix cap.
+   - Added strict `juju.director.v1` schema (`a_..h_` anti-cliché fields), multi-instrument visual routing (`juju_map_unified`, `timeline_bar`, `comparison_split`, `archival_plate_mount`, `typo_trinity`), literal-noun & overlay caps, and `V01..V14` beat meaning gates.
+3. **Unit 3 — Steady Chapter Voice, Dual Balances, YouTube-to-REAV & UI (`powers/voice/`, `reav_deconstructor.py`, `reav_bridge.py`, `server.py`, `web/`):**
+   - Persistent chapter-level WebSocket voice synthesis (`ws_sessions_opened == 1` per chapter) with clean mid-chapter 402 billing resume + Inworld fallback and live dual Google Voice & Inworld balance pills (`/api/voice/balances`).
+   - Added YouTube-to-REAV deconstructor & channel binding (`/api/reav/from-youtube`), scene re-director endpoint (`/api/videos/{video_id}/direct`), Director Taste Strip + metaphor badges in Videos -> Scenes, plain-English VO Artist bio, and 833x faster `/api/ketchup` cold latency (`16.4ms`).
+4. **Unit 4 — End-to-End 60s Single-Voice 1080p Proof (`test_v103_director_proof.py`):**
+   - Verified real 1920×1080 61.9s single-speaker (`JV-G4-15`) MP4 render (`av_drift_s: 0.0383`), `21.43%` literal noun ratio (`<= 35%`), `0.0%` overlays on `isolated_single` plates (0 bright red pixels), and 6-up keyframe contact sheet.
+
+## Verification (All 7 Gates 100% PASS)
+- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true`, `gate: open` (0 secrets, 0 protected files)
+- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml`: `17/17 PASS`
+- `python3 apps/juju-lite/test_v103_director_proof.py`: `ok: true`
+- `python3 apps/juju-lite/test_v102_real_video_and_voice.py` (Part A + Part B): `100% PASS`
+- `python3 apps/juju-lite/test_mental_models_qa.py`: `ok: true` (`overall_median_ms: 37.82ms`, 9/9 screens `0px` overflow)
+- Live `:4800` Chrome visual proofs (1440×900): 0 console/page/HTTP errors, 0 `DRAWING_PARAMS_MISMATCH`, 0 `ADR 0038`, dual voice pills & Director Taste Strip verified
+- `runs/meter/g4_pot.json` SHA-256 unchanged (`e1feebd0e5f298acc95b7ecad22db714ffea1a0adec06084df543f57f110d3b0`)
 
 ## 44. feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale
 

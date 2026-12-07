@@ -1,43 +1,41 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 22:29 EAT, Mon 07 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 00:30 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
 <ul>
-<li>Time of this sheet: 22:29 EAT, Mon 07 Dec 2026 (facts). Last sheet 20:28 EAT, 7 Dec.</li>
-<li>Main head is f59001d9 (21:19, merge of PR 44, v1.0.2). Before it: aa69a4cd (feat, v1.0.2, 21:19), 83da3e9e (merge of PR 43, v1.0.1, 19:51), 82ceda6e (feat, v1.0.1, 19:50).</li>
-<li>PR 44 merged 18:19 UTC (facts). Checks: FAILURE, SKIPPED, SUCCESS. The facts do not say which check failed.</li>
-<li>Merged pull requests: 30 (was 29). Open: 5 (PRs 29 to 33). Closed: 9. Unchanged.</li>
-<li>Rust: 69,413 lines in 17 crates (was 68,780).</li>
+<li>Time of this sheet: 00:30 EAT, Tue 08 Dec 2026 (facts). Last sheet 22:29 EAT, Mon 07 Dec.</li>
+<li>Main head is now 0cc37493 (merge of PR 45, v1.0.3, 23:33 EAT). Before it: e73b0ca5 (feat, v1.0.3, 23:32), f59001d9 (merge of PR 44, v1.0.2, 21:19).</li>
+<li>PR 45 merged 20:33 UTC (facts). Checks: FAILURE, SKIPPED, SUCCESS. The facts do not say which check failed.</li>
+<li>Merged pull requests: 31 (was 30). Open: 5 (PRs 29 to 33). Closed: 9. Unchanged.</li>
+<li>Rust: 69,413 lines in 17 crates. Unchanged.</li>
 <li>Finish check: 1 of 23 clauses true (unchanged). Not done.</li>
-<li>Mac load (1, 5, 15 min): 2, 3, 4 (was 5, 5, 5).</li>
+<li>Mac load (1, 5, 15 min): 3, 4, 4 (was 2, 3, 4).</li>
 <li>Agent transcripts written in the last 10 minutes: 0 (facts). The live agent page did not answer, so running agents are unknown.</li>
 <li>Paid ledger, skills (60), rooms (25), decisions (35), APK files (1) unchanged. Ledger: $36.5517 over 13,548 calls. No new paid calls.</li>
+<li>v1.0.3 (PR 45, merged): the lead's commit message lists a taste director, semantic plates, steady chapter voice, dual meters and YouTube-to-REAV. Nothing in the facts or messages shows a test or a render of it.</li>
 <li>Lead's 17:40 to 17:57 security findings: the lead lists them as fix-before-v1.0.0. Commit b22a3661 (18:34) is titled "v1.0.0 security hardening". The facts do not show that it closes them. Not verified.</li>
-<li>Worker 18:36 UX sift (8 bugs): six causes confirmed in code by the worker; two inferred. Not reproduced live. The worker's 20:11 note corrected the D5 modal claim.</li>
-<li>TEHUTI blueprint (18:49): per-channel threads, one ownership check per route, <code>seal_reservations</code> table. Written, not built. The Mermaid chart was not rendered.</li>
-<li>MUNGURA Google Voice red-team (20:09, corrected 20:12): the Google Voice channel setting exists and nothing uses it. Voice pot balance $82.64 per the agent's read of a file (not a facts-level figure). Spec only.</li>
-<li>TEHUTI v1.0.2 video audit (20:12): session interrupted by Ambi during final edits. Final state not confirmed.</li>
-<li>Worker card series (21:44 to 21:45, read-only, no product code touched): five research cards on taste sources, JSON recipes, seat prompts, plate picking, and links. Summaries under "What worked".</li>
+<li>Plate picker and red circle (TEHUTI, 21:46): one Vajra bell scene drew random plates and a red ring. Causes read in code. The single-plate cause is still inferred, pending one query. The v1.0.3 commit lists "semantic plates" as a fix; not tested.</li>
 <li>Ambi's words of 6 Dec still stand: the one-minute depiction "is very weak" (08:03); "too much shit on the screen at once" and sound effects "a mess" (08:44); agent spend "useless" (21:42).</li>
+<li>Worker card series (21:44 to 21:45, read-only, no product code touched): five research cards on taste sources, JSON recipes, seat prompts, plate picking and links. Summaries under "What worked".</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked (judged by the one who ran it; no second reader)</b></p>
 <ul>
-<li>v1.0.0, v1.0.1 and v1.0.2 merged to main (PRs 42, 43, 44). Checks not all green; see Broken.</li>
+<li>v1.0.0, v1.0.1, v1.0.2 and v1.0.3 merged to main (PRs 42, 43, 44, 45). Checks not all green; see Broken.</li>
 <li>Beginner copy pack (TEHUTI, 17:45): 45 cards written and word-checked. Wiring not reported.</li>
 <li>Guide UX spec (MUNGURA, 17:46): written. Not built or run.</li>
 <li>Name and security blueprint (MUNGURA, 17:57): about 40 renames, 8 security steps. Read from tests only; nothing run.</li>
-<li>UX sift (MUNGURA 18:36, TEHUTI 18:36): six of eight causes read in code. Not reproduced live.</li>
+<li>UX sift (MUNGURA and TEHUTI, 18:36): six of eight causes read in code. Not reproduced live.</li>
 <li>Architecture blueprint (TEHUTI, 18:49): read-only.</li>
 <li>Google Voice red-team (MUNGURA, 20:09, corrected 20:12): spec only.</li>
 <li>Taste research cards (worker, 21:44 to 21:45, read-only):</li>
 <li>Video JSON recipe: a validator should enforce schema, template blocklist and visual_mix summing to 100. Inferred from docs, not from a captured response.</li>
 <li>J-Stack seat prompts: prefix sizes measured by calling <code>kit()</code>. A background-colour conflict found (direct.md bans cream; sfe-king.json needs it).</li>
 <li>Science grammar and King gates: numbers recorded; Sciencephile, Veritasium and Lemmino not mined.</li>
-<li>Plate picking: zero-score plates not rejected; ties fall to path order. Vajra bell cause still inferred.</li>
+<li>Plate picking: zero-score plates not rejected; ties fall to path order.</li>
 <li>Powers routing map: 5 families, 18 identities. S-tier references (Atticus King, Three Pillars, Science Guy) appear in none of the sources.</li>
 <li>Links search: Kreelux is the only recent live source. Riley Brown, Bradley and Cavill mostly dead ends.</li>
-<li>Mac load fell from 5 to 2 over the period (facts).</li>
+<li>Mac load fell from 4 to 3 in the last minute reading (facts: 3, 4, 4 now).</li>
 </ul>
 <p><b>Failed or weak</b></p>
 <ul>
@@ -51,9 +49,7 @@
 <li>Chat: <code>/bro</code> double post (cause read in code, 18:36). Not reproduced.</li>
 <li>Chat: literal <code><b>…</b></code> shows raw when bold text holds italics (state.js:1260, reproduced in node, 20:09).</li>
 <li>Videos list: Approve button cut off (cause read, 18:36). Not reproduced live.</li>
-<li>Agent chats share one thread across channels (cause read, 18:49). Not fixed.</li>
-<li>Voice: the Google Voice channel setting is never used (read, 20:09).</li>
-<li>Plate picker and red circle (TEHUTI, 21:46): one Vajra bell scene drew random plates and a red ring. Causes read in code; the single-plate cause is inferred, pending one query.</li>
+<li>Agent chats share one thread across channels (cause read, 18:49). Not fixed in the facts.</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
@@ -70,11 +66,12 @@
 <li>Research document: 13 candidate changes, none decided.</li>
 <li>Wave 5 (PR 40) adds a parametric 8-archetype engine. Not tested or rendered in any message.</li>
 <li>v1.0.2 adds a VidRush recipe compiler (PR 44). Not tested or rendered in any message.</li>
+<li>v1.0.3 (PR 45) adds a taste director, semantic plates and a steady chapter voice. Not tested or rendered in any message.</li>
 <li>Videos pipeline for 4 a day at 1080p: blueprint only (TEHUTI, 20:12); session interrupted before final check.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>Juju Lite runs in a browser. Last QA at 1440 px and 390/430 px (6 to 7 Dec). Not re-run after v1.0.1 or v1.0.2.</li>
+<li>Juju Lite runs in a browser. Last QA at 1440 px and 390/430 px (6 to 7 Dec). Not re-run after v1.0.1, v1.0.2 or v1.0.3.</li>
 <li>25 rooms drawn (facts).</li>
 <li>Web suite: no run recorded since 5 Dec.</li>
 <li>Approvals banner shows machinery counters at rest. TEHUTI says this breaks Ambi's rule of no scores on the surface.</li>
@@ -82,14 +79,14 @@
 <li>Roundtable button icon-only at 390 px.</li>
 <li>Guide spec (MUNGURA, 17:46): six-stop tour, ten tips, Guide &amp; Tips switch. Not built. Requires <code>sw.js</code> cache bump to v3.</li>
 <li>Sign-in lockout: not built. Nothing limits wrong-password tries (lead, 17:40; TEHUTI, 17:44). Not confirmed as fixed by b22a3661.</li>
-<li>Blueprint (TEHUTI, 18:49): <code>scope.py</code>, schema change, thread resolver, seed fix, <code>test_isolation_v101.py</code>. Not built.</li>
+<li>Blueprint (TEHUTI, 18:49): scope checks, schema change, thread resolver, seed fix, isolation test. Not built.</li>
 <li>Ideas: titles claimed by a channel stay in the Available list (read, 20:09).</li>
 <li>Calendar anchors to the oldest video (read, 20:09).</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
 <li>Facts: 1 APK file built. No record of a shipped build. No Mac app build named.</li>
-<li>PR 39 (merged 13:49) claims native Mac and APK builders. Not verified.</li>
+<li>PR 39 (merged 10:49 UTC) claims native Mac and APK builders. Not verified.</li>
 <li>Release lock stays closed until both suites pass on one build. No record that they pass.</li>
 <li>Phone suite: not tested since 5 Dec. Nothing on a real phone.</li>
 <li>Open PRs 29 to 33: all show a failing check; PR 29 mixed. PR 31 adds 51,578 lines.</li>
@@ -97,7 +94,7 @@
 <h2>Agents running now</h2>
 <ul>
 <li>The live agent page did not answer. Running agents unknown. Facts show 0 transcripts written in the last 10 minutes.</li>
-<li>Last logs: MUNGURA 21:46 (routing map and Riley/Bradley/Cavill cards); TEHUTI 21:46 (plate autopsy and J-Stack card); worker 21:45 (five taste cards).</li>
+<li>Last logs: MUNGURA 21:46 (routing map and Riley, Bradley and Cavill cards); TEHUTI 21:46 (plate autopsy and J-Stack card); worker 21:45 (five taste cards).</li>
 <li>TEHUTI v1.0.2 video audit: interrupted 20:12, final state unconfirmed.</li>
 </ul>
 <h2>Money spent on services</h2>
@@ -114,7 +111,7 @@
 <h2>Broken, blocked or open</h2>
 <ul>
 <li>Security: the lead's 17:40 to 17:57 findings (browser drives studio; <code>/media/</code> serves private files; default passwords; no login lockout; 154 old sessions). Fix commit b22a3661 exists; closure not verified.</li>
-<li>Checks on merged PRs 37 to 44: each shows a FAILURE check. Which check: unknown.</li>
+<li>Checks on merged PRs 37 to 45: each shows a FAILURE check. Which check: unknown.</li>
 <li>Open PRs 29 to 33: failing checks.</li>
 <li>Videos: 1080p render, voice mode and mic upload 404. Not re-tested.</li>
 <li>RedSeal: seals route 404; chat fails on thumbnails and titles.</li>
@@ -131,8 +128,7 @@
 <li>Sound effects: 26 cues placed; code caps at 4.</li>
 <li>Map spec: not rendered.</li>
 <li>Juju Bench: six files designed. Not started.</li>
-<li>Blueprint items not built: guide tour, Guide &amp; Tips switch, sign-in lockout, per-channel threads, <code>seal_reservations</code>, <code>getNextAction</code> helper, Google Voice wiring.</li>
-<li>Mermaid chart in the architecture blueprint not rendered.</li>
+<li>Blueprint items not built: guide tour, Guide &amp; Tips switch, sign-in lockout, per-channel threads, seal reservations, Google Voice wiring.</li>
 <li>Key storage: keys go to the Mac Keychain; the fallback file is scrambled, not encrypted. Copy line marked BLOCKED.</li>
 <li>Font conflict: AGENTS.md bans Boska and Ronzino and locks Switzer; identity files use them. Ambi must decide.</li>
 <li>Background conflict: direct.md bans cream; sfe-king.json needs it. Open.</li>
@@ -145,7 +141,7 @@
 <li>Which server runs the app: Python juju-lite or Rust juju-serve. Asked 02:49 on 6 Dec. No answer.</li>
 <li>Approve or deny the security fixes before v1.0.0 tag. The fix commit landed at 18:34; no review recorded.</li>
 <li>Four decisions in the architecture blueprint: taken-title name shown to the other person; away-from-home link; Supervisor chat per channel or per person. Defaults exist; no answer recorded.</li>
-<li>Choose label names: Channel, Rule and Skill or the current "Vessels / Wards" and "channels / Rules". Not decided.</li>
+<li>Choose label names: Channel, Rule and Skill, or the current "Vessels / Wards" and "channels / Rules". Not decided.</li>
 <li>Decide whether the 6-card tour, Guide &amp; Tips switch and sign-in lockout go into v1.0.0. None recorded.</li>
 <li>Watch the 90-second R-N3 480p test once and name the worst thing in it.</li>
 <li>Decide the lead's proposal (21:47, 6 Dec): freeze, ship the test as a 10-minute 720p chapter, then approve or edit. None recorded.</li>
@@ -155,11 +151,11 @@
 <li>Decide the Google Voice expiry fallback (vault inworld or pot silent captions). None recorded.</li>
 <li>Font rule: which wins, AGENTS.md (Switzer only) or the identity files. Needed before a cheap model picks fonts.</li>
 <li>Background rule: pure black (direct.md) or the cream worlds (sfe-king.json).</li>
-<li>Confirm the v1.0.1 and v1.0.2 merges (PRs 43, 44) with failing checks on PRs 37 to 44, if he wants them.</li>
+<li>Confirm the v1.0.1, v1.0.2 and v1.0.3 merges (PRs 43, 44, 45), with failing checks on PRs 37 to 45, if he wants them.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
-<li>Pull requests: 5 open, 30 merged, 9 closed</li>
+<li>Pull requests: 5 open, 31 merged, 9 closed</li>
 <li>Paid calls in the test ledger: 13548, $36.5517 in all {deepseek: 11.1336, openrouter: 12.368, google: 8.7024, inworld: 3.9231, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 120 ok, 16 refused or failed, last ok 28 Nov 22:22 EAT; inworld 458 ok, 1 refused or failed, last ok 26 Nov 10:54 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 69,413 lines in 17 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1</li>
@@ -169,7 +165,7 @@
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 581 kept, 76 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [2, 3, 4]</li>
+<li>Mac load (1, 5, 15 min): [3, 4, 4]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

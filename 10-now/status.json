@@ -1,8 +1,22 @@
 {
- "as_of": "22:29 EAT, Mon 07 Dec 2026",
+ "as_of": "00:30 EAT, Tue 08 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 45,
+   "title": "Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T20:32:52Z",
+   "merged": "2026-12-07T20:33:07Z",
+   "added": 10577,
+   "removed": 464
+  },
   {
    "number": 44,
    "title": "feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale",
@@ -758,6 +772,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "0cc37493 07 Dec 23:33 Merge pull request #45 from AmbessaTrades/feat/juju-lite-v103-taste-director-steady-voice-reav",
+  "e73b0ca5 07 Dec 23:32 feat(juju-lite): v1.0.3 taste director, semantic plates, steady chapter voice, dual meters & YouTube-to-REAV",
   "f59001d9 07 Dec 21:19 Merge pull request #44 from AmbessaTrades/feat/juju-lite-v102-vidrush-recipe-g4-voice-4x-scale",
   "aa69a4cd 07 Dec 21:19 feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale",
   "83da3e9e 07 Dec 19:51 Merge pull request #43 from AmbessaTrades/feat/juju-lite-v101-isolation-seals-proactive-win-sift",
@@ -767,9 +783,7 @@
   "c03560f0 07 Dec 16:42 Merge pull request #41 from AmbessaTrades/feat/juju-lite-wave6-graphite-linear-grokbot",
   "ecb5eef0 07 Dec 16:42 feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law",
   "c46ad312 07 Dec 15:10 Merge pull request #40 from AmbessaTrades/feat/juju-lite-wave5-rust-v04-scene-cache-phone-proxy",
-  "a3d3b548 07 Dec 15:10 feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing",
-  "7239de79 07 Dec 13:49 Merge pull request #39 from AmbessaTrades/feat/juju-lite-wave4-vidrush-reav-mac-apk",
-  "aff303e3 07 Dec 13:48 feat(juju-lite): Wave 4 VidRush 8-Look Gallery, REAV continuity, PWA/phone renderer & native Mac/APK builders"
+  "a3d3b548 07 Dec 15:10 feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -783,7 +797,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 31"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 25"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -828,7 +842,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now f59001d with 31, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 0cc3749 with 25, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -894,8 +908,8 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
   3,
+  4,
   4
  ],
  "sheet_written": true
