@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 08:11 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 10:12 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 36 | merged | failure, skipped, success | feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline | +12581 -2422 |
 | 35 | merged | failure, skipped, success |  | +5745 -344 |
 | 34 | merged | failure, skipped, success | feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main | +718392 -80313 |
 | 33 | open | ?, failure, skipped | unit: save-big-sources (follow-up to #32) | +740 -35 |
@@ -40,6 +41,18 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 36. feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline
+
+## Summary
+- Zero-glitch chat, login, and responsive UX across Juju Lite views (`apps/juju-lite/web/`)
+- Show-Dont-Tell UI polish, Approvals/Ideas/Numbers/Videos/Settings/Computer view upgrades
+- Full Seals catalog bridge (`apps/juju-lite/seals_bridge.py`), live Zero-Bugs scanner & enforcers (`apps/juju-lite/enforcers.py`, `server.py`, `tools_engine.py`, `llm_bridge.py`)
+- Rust 1080p pipeline & bridge (`apps/juju-lite/rust_bridge.py`, `pipeline.py`, modularized `crates/juju-potion-fast/src/{main,canvas,drift,manifest,render,scenes,bench_legacy}.rs`)
+
+## Verification
+- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (12,581 added lines, 0 key shapes, gate open)
+- Zero protected files touched; zero secrets, `runs/`, `__pycache__/`, or `target/` staged
 
 ## 35. 
 

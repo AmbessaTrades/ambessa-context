@@ -1,8 +1,22 @@
 {
- "as_of": "08:11 EAT, Mon 07 Dec 2026",
+ "as_of": "10:12 EAT, Mon 07 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 36,
+   "title": "feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T07:00:11Z",
+   "merged": "2026-12-07T07:00:32Z",
+   "added": 12581,
+   "removed": 2422
+  },
   {
    "number": 35,
    "title": "",
@@ -563,8 +577,8 @@
    "lines": 5150
   },
   "juju-potion-fast": {
-   "files": 1,
-   "lines": 886
+   "files": 7,
+   "lines": 3652
   },
   "juju-pots": {
    "files": 5,
@@ -599,7 +613,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 62332,
+ "rust_lines": 65098,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -630,6 +644,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "5f7a7651 07 Dec 10:00 Merge pull request #36 from AmbessaTrades/feat/juju-lite-zero-glitch-1080p-rust",
+  "6f9b8976 07 Dec 09:59 feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline",
   "c05ceae8 07 Dec 04:34 Merge pull request #35 from AmbessaTrades/feat/juju-lite-cats-login-lot1080p",
   "60a0375c 07 Dec 03:24 Merge pull request #34 from AmbessaTrades/pr/juju-lite-main",
   "592d4ff5 07 Dec 03:22 Merge remote-tracking branch 'origin/main' into pr/juju-lite-main",
@@ -638,9 +654,7 @@
   "587306dc 07 Dec 02:18 feat(juju-lite): checkpoint Juju Lite 0.0.1 working baseline",
   "e75e1b46 05 Dec 23:06 feat(seals): consolidate JUJU SEALS 0.8.1 — zero-blotch radiant grounds, full-canvas unified-ink posters, crisp ink cutouts (Y-T4C2), opt-in recolor guard, 24-cluster lexicon bank, and 71/71 tests",
   "2fed09c6 05 Dec 20:18 feat(seals): ship JUJU SEALS 0.8.1 — Red/Orange/Yellow unified lexicon, B&W recolor power, 203 air-gapped vault masters, Law A-C ideation, ys_27 mirror fix, and 66/66 tests",
-  "d2cb5cb2 05 Dec 20:05 ratchet 10: JUJU POTION unified hub, Director Lexicon, Ambi 4 calls, parallel render_potion.py & fresh-chat handoff",
-  "1d14df3c 05 Dec 18:55 ratchet(9): build JUJU POTION (SFE-KING) — 111-symlink PS1 3D vault + 8 camera feels, 34 round-robin Ear cues, Breathe... pause rituals, art-first Lock Prims, CLI & 60s live proof",
-  "2ea3f370 05 Dec 18:14 ratchet(8): lock KING (Atticus King J0wWNytEXS4) 95% Main REAV canon, Script Forge G11, 4 instruments, voice-clock binder & 60s 50/50 prototype"
+  "d2cb5cb2 05 Dec 20:05 ratchet 10: JUJU POTION unified hub, Director Lexicon, Ambi 4 calls, parallel render_potion.py & fresh-chat handoff"
  ],
  "finish_check": "2 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -699,7 +713,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now c05ceae with 0, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 5f7a765 with 0, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -765,9 +779,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  1,
-  1,
-  2
+  2,
+  2,
+  4
  ],
  "sheet_written": true
 }

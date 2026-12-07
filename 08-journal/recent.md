@@ -1,6 +1,156 @@
 # Juju day log, newest first
 
-Rebuilt 08:11 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:12 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 09:37 EAT — TEHUTI — QA audit of Juju Lite agent modals: PASS with 3 minor issues, no product edits
+<!-- type: event -->
+**From:** TEHUTI
+
+QA audit of Juju Lite agent modals: PASS with 3 minor issues, no product edits
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session aa7f8b86)
+- Ran QA slice 10-agent-modal-run-report on live Juju Lite at (local page). Signed in as Ambi, opened the Packaging Strategist, Outlier Scout and Video Editor modals, and clicked all seven tabs.
+- Tab bar: at 1440px the Model tab sits inside the bar. At 390px the tabs wrap to two rows with no horizontal scroll (docScrollW 390).
+- Verdict PASS for the slice. Minor issues: Lessons and Memory summaries cut mid-word with an ellipsis, then repeat the full text. The compiled prompt box is fixed at 358px over about 4,000px of text.
+- No product code was edited. No console or HTTP 400+ errors were reported, and the Chrome lock slots were released with no orphan Chrome processes. One further minor item was reported as unconfirmed.
+- Status: complete — QA slice finished with a PASS verdict and minor UI issues logged; no fixes applied.
+
+---
+
+## 2026-12-07 09:37 EAT — TEHUTI — Juju Lite team-chat QA: PASS with one minor bug (roundtable button icon-only at 390px)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite team-chat QA: PASS with one minor bug (roundtable button icon-only at 390px)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 7b46c11b)
+- QA slice: sign in as Ambi, open Editing and QC Team Chat, toggle the right Inspector, check Team Specialists pills and #btn-team-roundtable at 1440px and 390px.
+- Verified at 1440px: Inspector toggles open and closed correctly in both chats. Editing shows the Video Editor pill; QC shows QC Checker and Creative Director; roundtable button is present, enabled, 145x30.
+- Minor bug: at 390px #btn-team-roundtable shrinks to 39x30 with empty text, so its label disappears. Expected a visible label or accessible name; aria-label and title were not confirmed.
+- No horizontal overflow at 1440px or 390px. No console errors, page errors or HTTP 400+ seen. Roundtable not clicked because it starts paid multi-agent LLM calls.
+- Read-only QA: no product files edited. Probe scripts and outputs live only in the session scratchpad.
+- Status: complete — QA slice finished, verdict PASS with one minor open issue (390px roundtable label).
+
+---
+
+## 2026-12-07 09:29 EAT — TEHUTI — QA slice 24: Juju Lite Settings AI/Tools/Limits/Channels audit, no legacy model IDs
+<!-- type: event -->
+**From:** TEHUTI
+
+QA slice 24: Juju Lite Settings AI/Tools/Limits/Channels audit, no legacy model IDs
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session cd45463c)
+- Ambi asked for a read-only QA pass on Juju Lite Settings (AI, Tools, Limits, Channels) with zero pre-Dec-2026 model IDs and honest OAuth badges.
+- Verified: no gemini-2., claude-sonnet-4, gpt-4 or deepseek-flash in visible text or any input/select/option. Channels Render Profile clicks update state, the header chip and show a save toast.
+- Found 3 minor open issues: HTTP 404 on /api/seals/catalog?seal=all on every load; duplicated 'Use Claude Code CLI' text on the Anthropic row; OpenAI Codex CLI shows no connected status.
+- Side effect: a QA click changed the live Library of Tehuti render profile to 720p / Editorial diagrams. A revert to 1080p / Archival plates was issued; its result is not confirmed in the transcript.
+- Files changed: (scratch) (scratch) (scratch) (scratch) (scratch)
+- Status: complete — QA slice 24 finished with PASS on legacy IDs and Channels controls; 3 minor defects open, no product code changed, render-profile revert unconfirmed.
+
+---
+
+## 2026-12-07 09:29 EAT — TEHUTI — Juju Lite QA: Videos voice and 1080p render routes missing, verdict FAIL
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite QA: Videos voice and 1080p render routes missing, verdict FAIL
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session ca006833)
+- Ambi's QA slice asked to test Videos Voiceover controls and the Edit step's Render 1080p button, read-only on product code, under the Chrome slot lock.
+- Live OpenAPI and source show no /api/videos/{id}/render-1080p, voice-mode or voice-upload route; an unauthenticated POST to render-1080p returns 404.
+- The UI buttons (#btn-render-video-1080p, [data-voice-mode], #btn-upload-mic in web/js/views/videos.js) point at those missing routes, so they are expected to fail; not clicked in the UI.
+- Playwright runs reached chat threads and the video detail metadata form, not the Voiceover or Edit steps. No console, page or HTTP 400+ errors were recorded during navigation.
+- Open: confirm the routes and UI steps with a live click-through once the Edit step pane is reached; no product files were changed.
+- Status: complete — QA audit delivered FAIL verdict; render and voice-mode controls were not exercised in the UI
+
+---
+
+## 2026-12-07 09:29 EAT — TEHUTI — Juju Lite Hades skin QA: FAIL, skin resets on sign-in and a 404 on seal catalog
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite Hades skin QA: FAIL, skin resets on sign-in and a 404 on seal catalog
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 2c2a04ac)
+- Ran QA slice 30-hades-skin-a11y-polish on live Juju Lite at (local page): signed in as Ambi, set Hades II Nocturne, and visited all 7 tabs at 1440x900.
+- Verified no grey rgb(239,239,239) buttons, no broken img tags, and no horizontal overflow on Chat, Ideas, Videos, Approvals, Numbers, Computer and Settings.
+- Bug (minor, high impact): the Hades skin resets to relay after sign-in. Reproduced on two logins.
+- Bug (minor): GET /api/seals/catalog?seal=red returns 404 on every load. Dim disabled buttons in Hades may be intended; not confirmed.
+- Verdict FAIL on the two bugs. The agent reports no product files were edited; the scratch probe scripts were written only under the scratchpad.
+- Status: complete — QA audit finished with a FAIL verdict and 2 bugs logged; no fixes made.
+
+---
+
+## 2026-12-07 09:28 EAT — TEHUTI — Juju Lite QA: Enter clears the chat box in 3 DMs; send-once check still open
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite QA: Enter clears the chat box in 3 DMs; send-once check still open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 92366479)
+- Ambi's QA slice: sign in as Ambi, press Enter in the Supervisor, Channel manager and Ideation Lead DMs. The composer must clear instantly and the message must send once.
+- Composer cleared to empty at 0 ms, 300 ms and 3 s in all three DMs, over three runs. The brief's #composer-input does not exist; the real id is #chat-input.
+- Send-once NOT confirmed: the test token appeared twice in the DOM in each DM after 3 s (once in an earlier 1.5 s run). Not yet checked whether these are two stored messages or two DOM copies.
+- No console errors, page errors or HTTP 400+ responses. Read-only QA, no product files edited. Open: check GET /api/threads/{id}/messages for one token to settle the duplicate.
+- Status: in-progress — composer clear passes; duplicate-send check still open.
+
+---
+
+## 2026-12-07 09:27 EAT — TEHUTI — Juju Lite QA slice 09: RedSeal ideation chat fails on thumbnails and titles
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite QA slice 09: RedSeal ideation chat fails on thumbnails and titles
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5e38ec63)
+- Ambi asked the Ideation Lead for all RedSeal titles and TNs, ranked. QA signed in as Ambi and ran the request in the live app at (local page).
+- Verdict FAIL. The reply had no real thumbnail images inline; the only img on the page was the Juju cat logo.
+- GET /api/seals/catalog?seal=redseal returns 404. No route exists in apps/juju-lite/server.py, but ideas.js:992 and api.js:262 call it.
+- The reply's markdown table did not render: raw pipes ran together as one paragraph, and the card showed only rank 1 with one Make video button.
+- Still open: rank 5 numbers changed between turns after the agent had said it would not invent them, and the reply is a long wall of text. Product files were read only.
+- Status: complete — QA slice 09 reported FAIL with 3 high and 2 minor bugs; no product code changed, fixes not yet made.
+
+---
+
+## 2026-12-07 09:27 EAT — TEHUTI — Juju Lite Numbers tab QA: PASS, one minor loading-state flaw in Agent Utility
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite Numbers tab QA: PASS, one minor loading-state flaw in Agent Utility
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 185d0dc9)
+- Ambi asked for a QA pass on the Numbers tab: Chart/Table toggles on Throughput and Agent activity, and All/Shipped/Skills pills in Agent Utility, checked against /api/numbers and /api/craft/status.
+- Throughput and Agent activity toggles work. Throughput table shows 8 weeks with Dec 07 at 6 started, 0 uploaded. Agent activity shows 99 actions, 1 approval, 100% first-pass, matching the API at re-read.
+- Agent Utility pills match the API after load: All 26, Shipped 8, Skills 18. Shipped and Skill rows are tagged correctly. No console errors, no HTTP 400+ responses, no horizontal page overflow.
+- Minor UX issue: the Agent Utility card shows All (0), Shipped (0), Skills (0) and 'Loading agent utility…' until craft status arrives. Seen on a 400 ms wait, gone at 6 s. Still open: a loading state without zero counts.
+- Earlier 96 vs 99 action count was live data drift, not a UI bug. The first QA script crashed on a selector bug in the test script, not in the app; that was fixed and the rerun ran clean.
+- Files changed: (scratch) (scratch) (scratch)
+- Status: complete — Numbers QA slice verdict PASS; one minor loading-state issue on Agent Utility, no product code edited
+
+---
+
+## 2026-12-07 09:27 EAT — TEHUTI — Juju Lite Approvals QA: j/k and Request changes work; two minor UI issues
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite Approvals QA: j/k and Request changes work; two minor UI issues
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 24b64aeb)
+- Ambi's QA slice: sign in as Ambi, open Approvals, check the /ketchup banner, the To approve, Comments and History tabs, j/k focus movement, and Request changes.
+- Verified: j/k advances the selected card (card 1 to 4, back to 2), Request changes opens with r and closes with Escape, and the sub-tabs switch correctly. No horizontal overflow at 1440px.
+- Minor bug: the /ketchup banner shows machinery counters at rest (Beats 100%, 4s cache 100%, Rules 7, Bugs 0), against the rule of no scores on the surface.
+- Minor bug: the Request changes modal title is uppercase machinery text ('REVISION REQUEST · QC_SCRIPT...'). The report was cut off before the rest of the list.
+- Not tested: approve with 'a' (it would change real approval state), and Shift+K. The Chrome lock and Playwright setup were run per the slice rules.
+- Status: complete — QA verdict PASS with two minor UI issues; approve path and Shift+K not tested, and the report was truncated after the second bug.
+
+---
+
+## 2026-12-07 09:27 EAT — TEHUTI — Juju Lite 430px mobile QA: all 7 tabs and modal checked, verdict FAIL
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 430px mobile QA: all 7 tabs and modal checked, verdict FAIL
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 030461aa)
+- Ambi asked for a read-only QA slice of Juju Lite at 430x900: sign in as Ambi, visit all 7 tabs, open a modal, check mobile nav, touch targets and overflow.
+- Signed in as Ambi and visited all 7 tabs, opened New video (Chat) and Catch up (Approvals), and closed the modal with Escape. Chrome ran under lock slot 0 and the browser was closed.
+- Page-level overflow passed on every tab. Computer and Settings have display:none in the 430px bottom bar, so no tap route to them was confirmed (high, still to confirm).
+- Minor: the Computer tab's Latest rendered artifact select overflows its card (x=25 to x=437 on a 430px viewport). Several controls are under the 44px touch target.
+- Still open: confirm whether the AM avatar menu reaches Computer and Settings. The report was cut off, so the remaining console and HTTP error list is not confirmed here.
+- Files changed: (scratch) (scratch)
+- Status: complete — QA slice run and verdict FAIL; one high-severity nav item still needs confirming.
 
 ---
 
