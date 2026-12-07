@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 14:26 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 16:27 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 40 | merged | failure, skipped, success | feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing | +7914 -779 |
 | 39 | merged | cancelled, failure, skipped, success | feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders | +12114 -397 |
 | 38 | merged | failure, skipped, success | feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings | +11230 -1138 |
 | 37 | merged | failure, skipped, success | feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine | +13105 -2171 |
@@ -44,6 +45,20 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 40. feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing
+
+## Summary
+Ships the verified Wave-5 Juju Lite stack:
+
+- **Rust `juju-potion-fast v0.4.0`**: parametric 8-archetype JSON scene engine, held-scene buffer cache, and `--only-scene` `<1s` / `23× RT` surgical scene patching.
+- **Canonical `juju.recipe.v1` & Phone Canvas Parity**: `GET/PATCH /recipe` endpoints, Inline Scene-Part Inspector, and 8-archetype Phone Canvas rendering parity.
+- **LAN Phone Pairing & Streaming**: default `0.0.0.0:4800` LAN bind with non-loopback auth guard, 1-scan Camera Pairing (`/pair/{code}`), and `HEAD`/`206` Range video streaming.
+- **Android APK `v0.8.2`**: `jujulite://pair` deep-link handoff, persistent session cookies, and live connection status pill.
+
+## Verification
+- `python3 .github/scripts/gate_checks.py diff --base main` -> `{"check": "secrets", "ok": true}`, `{"gate": "open"}` (zero protected-file violations, zero secrets).
+- 24 source files changed across `crates/juju-potion-fast/`, `apps/juju-lite/`, `apps/juju-lite-android/`, and `scripts/juju-lite`.
 
 ## 39. feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders
 

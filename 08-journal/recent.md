@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 14:26 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:27 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 15:55 EAT — MUNGURA — Juju Lite pre-launch blueprint: Poteto, Linear and JStack ideas mapped to exact code targets
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju Lite pre-launch blueprint: Poteto, Linear and JStack ideas mapped to exact code targets
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 068108eb)
+- Ambi asked for a read-only pre-launch synthesis of Poteto, Linear and JStack ideas for Juju Lite, written to one file with no product files changed.
+- Read the research doc, API contract, videos.js, approvals.js, chat.js, channel_prompts.py, state_machine.py and pipeline.py to trace next-action and invalidation logic.
+- Most of the ask already exists (Cmd+K, j/k/a/r on Approvals, optimistic approve, always-gated upload). Next-action logic is duplicated across six buttons; proposed one getNextAction helper in approvals.js.
+- Blueprint written at 129 lines with a few corrections applied. Checked by reading code and line counts only; the app and tests were not run.
+- Still open: a changed title leaves old thumbnail and script marked green (state_machine.py:424), a backend fix deferred until after launch.
+- Files changed: runs/juju-lite/FABLE_52_PRELAUNCH_JUICE.md
+- Status: complete — blueprint file written and corrected; code read only, nothing run or tested.
 
 ---
 
