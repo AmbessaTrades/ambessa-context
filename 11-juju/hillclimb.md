@@ -1,4 +1,4 @@
-<!-- copied from the Juju repo: docs/poteto/hillclimb.md, last changed 02:49 EAT, 03 Dec 2026. Private lines removed. Do not edit here. -->
+<!-- copied from the Juju repo: docs/poteto/hillclimb.md, last changed 03:24 EAT, 07 Dec 2026. Private lines removed. Do not edit here. -->
 # Poteto++ Hillclimb: One Change, One Measurement, Never Goodhart the Floor
 
 For improving one measurable engineering or perceptual axis over iterative attempts (render seconds per film second, Blind Turing human-likeness win rate, REAV cut-delta alignment, motion smoothness). A single deterministic bug is a fix, not a hillclimb.

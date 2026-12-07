@@ -1,4 +1,4 @@
-<!-- copied from the Juju repo: docs/poteto/live-proof.md, last changed 02:49 EAT, 03 Dec 2026. Private lines removed. Do not edit here. -->
+<!-- copied from the Juju repo: docs/poteto/live-proof.md, last changed 03:24 EAT, 07 Dec 2026. Private lines removed. Do not edit here. -->
 # Poteto++ Live Proof: What Counts as Finished
 
 A build is finished ONLY when the real system runs at `$0.00`, clears **all 4 Poteto++ proof layers** (60s `240p` strip -> Layer 1 Technical Floor Linter -> Layer 2 Blind Turing + Multimodal Watch Jury -> Layer 3 Cold-Start Canary), and leaves verifiable receipts on disk.

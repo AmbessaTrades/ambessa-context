@@ -1,13 +1,28 @@
 {
- "as_of": "02:07 EAT, Mon 07 Dec 2026",
+ "as_of": "04:09 EAT, Mon 07 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 34,
+   "title": "feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T00:24:08Z",
+   "merged": "2026-12-07T00:24:27Z",
+   "added": 718392,
+   "removed": 80313
+  },
   {
    "number": 33,
    "title": "unit: save-big-sources (follow-up to #32)",
    "state": "OPEN",
    "checks": [
+    "",
     "FAILURE",
     "SKIPPED"
    ],
@@ -21,6 +36,7 @@
    "title": "unit: save-off-trunk (THRESHOLD CHANGE)",
    "state": "OPEN",
    "checks": [
+    "",
     "FAILURE",
     "SKIPPED"
    ],
@@ -34,6 +50,7 @@
    "title": "unit: screen-checks",
    "state": "OPEN",
    "checks": [
+    "",
     "FAILURE",
     "SKIPPED"
    ],
@@ -448,13 +465,13 @@
   }
  ],
  "ledger": {
-  "calls": 13784,
-  "usd_total": 39.3427,
+  "calls": 13548,
+  "usd_total": 36.5517,
   "usd_by_service": {
    "deepseek": 11.1336,
    "openrouter": 12.368,
    "google": 8.7024,
-   "inworld": 6.7142,
+   "inworld": 3.9231,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -477,9 +494,9 @@
    "last_ok": "28 Nov 22:22 EAT"
   },
   "inworld": {
-   "ok": 654,
-   "refused_or_failed": 41,
-   "last_ok": "06 Dec 21:49 EAT"
+   "ok": 458,
+   "refused_or_failed": 1,
+   "last_ok": "26 Nov 10:54 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -531,6 +548,10 @@
    "files": 14,
    "lines": 5150
   },
+  "juju-potion-fast": {
+   "files": 1,
+   "lines": 886
+  },
   "juju-pots": {
    "files": 5,
    "lines": 421
@@ -564,7 +585,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 61446,
+ "rust_lines": 62332,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -595,18 +616,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "60a0375c 07 Dec 03:24 Merge pull request #34 from AmbessaTrades/pr/juju-lite-main",
+  "592d4ff5 07 Dec 03:22 Merge remote-tracking branch 'origin/main' into pr/juju-lite-main",
+  "05859113 07 Dec 03:21 chore(repo): prune dead clutter, gitignore generated runs/caches, align working engines",
+  "e4d04306 07 Dec 03:08 feat(juju-lite): wire Poteto, Linear & JStack statechart, beat gate, film log, enforcers & local-first UX",
+  "587306dc 07 Dec 02:18 feat(juju-lite): checkpoint Juju Lite 0.0.1 working baseline",
   "e75e1b46 05 Dec 23:06 feat(seals): consolidate JUJU SEALS 0.8.1 — zero-blotch radiant grounds, full-canvas unified-ink posters, crisp ink cutouts (Y-T4C2), opt-in recolor guard, 24-cluster lexicon bank, and 71/71 tests",
   "2fed09c6 05 Dec 20:18 feat(seals): ship JUJU SEALS 0.8.1 — Red/Orange/Yellow unified lexicon, B&W recolor power, 203 air-gapped vault masters, Law A-C ideation, ys_27 mirror fix, and 66/66 tests",
   "d2cb5cb2 05 Dec 20:05 ratchet 10: JUJU POTION unified hub, Director Lexicon, Ambi 4 calls, parallel render_potion.py & fresh-chat handoff",
   "1d14df3c 05 Dec 18:55 ratchet(9): build JUJU POTION (SFE-KING) — 111-symlink PS1 3D vault + 8 camera feels, 34 round-robin Ear cues, Breathe... pause rituals, art-first Lock Prims, CLI & 60s live proof",
   "2ea3f370 05 Dec 18:14 ratchet(8): lock KING (Atticus King J0wWNytEXS4) 95% Main REAV canon, Script Forge G11, 4 instruments, voice-clock binder & 60s 50/50 prototype",
   "9823b387 05 Dec 15:19 Juju 0.8.1 Ratchet #7: Chili Red (#FF1E20) primary theme, red-tinted obsidian backgrounds & Juju Maps red lock (white Switzer text, golden_lot_flow intact)",
-  "723529d6 05 Dec 15:09 feat(redseal): lock JUJU REDSEAL v1.0.0 — unbreakable Red/White/Black LOT ideation, ESL titling, 74-master offline vault, per-glyph guard, doctor watchdog, and 47 chaos tests",
-  "e99a0b02 05 Dec 14:28 Juju 0.8.1 Ratchet #6: Ironclad Golden LOT Flow Lock (SHA-256 locked Weighing of the Heart 60s kit, primitives/golden_lot_flow.py & regression test)",
-  "7106ef10 05 Dec 14:11 feat(packaging): golden v3.5 Red/White/Black LOT lock — Anton/Switzer 2-font primitive, v3-scout query formulas, 5/5 dark-stock flop locks, NickBYT X-first radar, and 30/30 WHOA proof",
-  "f59d5b9f 05 Dec 13:58 Juju 0.8.1 Ratchet #5: Restore white text + muted black cards, exact folio_quote, one-line sentence-case & anti-placeholder Lock Prims + word-locked 60s Weighing of the Heart proof",
-  "97ba36d7 05 Dec 13:37 Juju 0.8.1 Ratchet #4: Switzer 95/5 font lock, Authoritative 6-Color+Black palette, stripped 5-block compiler, 12 synced $juju skills & 405 60s flow proof",
-  "e15a4eb9 05 Dec 12:02 feat(packaging): v3.0.0 instant-recognition metaphor sourcing, natural edge healing, anti-528Hz/album-cover/cartoon gates, and 10x3 empirical proof"
+  "723529d6 05 Dec 15:09 feat(redseal): lock JUJU REDSEAL v1.0.0 — unbreakable Red/White/Black LOT ideation, ESL titling, 74-master offline vault, per-glyph guard, doctor watchdog, and 47 chaos tests"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -620,7 +641,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch ship/dec02-juju-07-sanctuary, ahead 20, behind 7, uncommitted files outside runs/ 554"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 17"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -665,7 +686,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e75e1b4 with 554, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 60a0375 with 17, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -680,7 +701,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "39.3427 spent and 0.0000 held of 10.00 US over 13784 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "36.5517 spent and 0.0000 held of 10.00 US over 13548 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -731,9 +752,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  4,
-  4,
-  5
+  2,
+  2,
+  4
  ],
  "sheet_written": true
 }

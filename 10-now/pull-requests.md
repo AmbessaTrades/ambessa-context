@@ -1,13 +1,14 @@
 # Pull requests on the private Juju repo
 
-As of 02:07 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 04:09 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 33 | open | failure, skipped | unit: save-big-sources (follow-up to #32) | +740 -35 |
-| 32 | open | failure, skipped | unit: save-off-trunk (THRESHOLD CHANGE) | +291 -34 |
-| 31 | open | failure, skipped | unit: screen-checks | +51578 -49 |
+| 34 | merged | failure, skipped, success | feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main | +718392 -80313 |
+| 33 | open | ?, failure, skipped | unit: save-big-sources (follow-up to #32) | +740 -35 |
+| 32 | open | ?, failure, skipped | unit: save-off-trunk (THRESHOLD CHANGE) | +291 -34 |
+| 31 | open | ?, failure, skipped | unit: screen-checks | +51578 -49 |
 | 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
 | 29 | open | ?, cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +108 -21 |
 | 28 | closed | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
@@ -38,6 +39,26 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 34. feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main
+
+## What it adds
+- Ships the complete **Juju Lite 0.0.1** desktop web studio (`apps/juju-lite/`, `scripts/juju-lite`, `.agents/skills/verify-juju-lite/`) wired to Poteto, Linear, and JStack 2.0 statecharts, beat gates, immutable film logs, code enforcers, and local-first SQLite UX (preserving commits `587306dc` and `e4d04306`).
+- Ships **JUJU SEALS 0.8.1** (`packaging/redseal*`, `packaging/seals/`, `packaging/tubelab_juju/`), **JUJU POTION (SFE-KING)** (`systems/lot_jade_core/`, `scripts/juju-potion`, `scripts/render_potion.py`, `scripts/motionqa.py`, `scripts/qa_onepass.py`), **J-Stack 2.0** (`jstack/`), **Juju Ear v2** (`powers/ear/juju_ear_v2.py`, `golden_chapter_music.json`), **Voice Engine / G4 Pot** (`powers/voice/`), **Kora** (`powers/kora/`), **Bench** (`bench/`), and locked studio typography (`Switzer-Black.otf`).
+- Cleans up repository clutter and hardens `.gitignore` so generated caches (`**/__pycache__/`, `*.pyc`, `*.pyo`, `.DS_Store`), SQLite state (`*.db*`), generated run artifacts (`/runs/*` while preserving protected `runs/meter/{cap.json,ledger.jsonl}`), local media drops (`Juju Files/`, `TNs Juju-seal/`, `ps1 styled 3d imgs gifs models/`), paused 3D binaries (`*.blend*`, `*.glb`, `*.obj`, `powers/jolteon/`, `powers/forma/cast/ps1_jade_cast/`), and compiled local binaries (`juju-maps/timemap/bin/`) stay intact on disk without dirtying `git status`.
+- Removes 4 accidentally tracked `.pyc` cache binaries and 3 dead `drawing_powers` symlinks, archives 7 legacy docs into `docs/_archive_legacy/`, and reconciles cleanly with `origin/main`.
+
+## How it was checked
+- Verified `0` modified protected files (`WORKER.md`, `scripts/gate.sh`, `scripts/exit-predicate`, `scripts/test_contract.py`, `scripts/pr_state.py`, `scripts/purse.py`, `scripts/meter.py`, `runs/meter/cap.json`, `runs/meter/ledger.jsonl`, `crates/juju-conduct/src/pins.txt`, `crates/juju-skills/packs/*/skill.json`, `.github/*`).
+- Verified `python3 .github/scripts/gate_checks.py diff --base origin/main` passed (`ok: true`, `718,391` added lines, `0` secret key shapes).
+- Verified `0` blobs over 10 MB in `origin/main..HEAD` (max blob size `2.58 MB`).
+- Verified `0` Python syntax errors across all tracked and newly added `.py` files.
+- Verified `python3 -s -m jstack status` returns J-Stack 2.0 ready (`17/17` taste rules enforced, `sfx_frozen: true`, `4` golden beats).
+- Verified `./scripts/juju-lite doctor --port 4800 --json` returns `ok: true` (server health, SQLite WAL integrity, craft numbers + planted-fault self-tests).
+- Verified all 203+ Seal vault masters in `assets/{red,orange,yellow}seal_vault/` remain intact on disk.
+
+## Not verified
+- Full GitHub Actions `cargo test` Linux runner matrix on CI (local verification covered JStack 2.0, Juju Lite doctor/planted-fault suite, Python compilation, secret scan, blob-size audit, and clean tree checks).
 
 ## 33. unit: save-big-sources (follow-up to #32)
 

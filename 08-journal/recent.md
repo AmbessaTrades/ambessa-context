@@ -1,6 +1,21 @@
 # Juju day log, newest first
 
-Rebuilt 02:07 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 04:09 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 02:08 EAT — TEHUTI — Mental-models research doc on Poteto (pstack), Linear and JStack for Juju pipeline
+<!-- type: event -->
+**From:** TEHUTI
+
+Mental-models research doc on Poteto (pstack), Linear and JStack for Juju pipeline
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session c20529ef)
+- Ambi asked for a full .md on Linear, PSTAC/pstack and Poteto's public words, built for Juju's video harness, not a generic summary.
+- Done: docs/research/MENTAL-MODELS-POTETO-LINEAR-JSTACK.md, 783 lines, 9 parts, covering Poteto/Grok Bot, Linear's method, JStack today, and 13 candidate pipeline changes each with a keep-or-kill measurement.
+- Verified: quote check ran against saved sources, 236 of 241 quotes matched; 15 contradictions between Juju's own files were flagged, not fixed.
+- Open: 5 quotes unmatched; source dates unknown; cursor-team-kit and some Cursor built-ins referenced but not read; no code or renders changed.
+- Files changed: docs/research/MENTAL-MODELS-POTETO-LINEAR-JSTACK.md; runs/research/mental-models-20261207/quotecheck.py; ~/debate-agent/memory/vault/project-maps.json
+- Status: complete — research document written and quote-checked; nothing committed or rendered.
 
 ---
 

@@ -1,4 +1,4 @@
-<!-- copied from the Juju repo: docs/poteto/runtime-loop.md, last changed 02:49 EAT, 03 Dec 2026. Private lines removed. Do not edit here. -->
+<!-- copied from the Juju repo: docs/poteto/runtime-loop.md, last changed 03:24 EAT, 07 Dec 2026. Private lines removed. Do not edit here. -->
 # Poteto++ Runtime Loop Inside Juju
 
 Dec 2026 contract-driven runtime: every stage emits and validates against `contracts/*.schema.json` at **`$0.00` compute** (`cost_usd == 0`), enforcing `max_asset_uses == 1` (`powers/gather/laws.py`), `small_to_big_verified == true` (zero NoFap/narrow-niche residue), and empirical cut rhythm from `data/reav-taxonomy/editorial_grammar.json` (`contracts/reav_grammar.schema.json`).
