@@ -1,8 +1,51 @@
 {
- "as_of": "10:12 EAT, Mon 07 Dec 2026",
+ "as_of": "14:26 EAT, Mon 07 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 39,
+   "title": "feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders",
+   "state": "MERGED",
+   "checks": [
+    "CANCELLED",
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T10:49:05Z",
+   "merged": "2026-12-07T10:49:28Z",
+   "added": 12114,
+   "removed": 397
+  },
+  {
+   "number": 38,
+   "title": "feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T09:45:50Z",
+   "merged": "2026-12-07T09:46:07Z",
+   "added": 11230,
+   "removed": 1138
+  },
+  {
+   "number": 37,
+   "title": "feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T08:31:26Z",
+   "merged": "2026-12-07T08:32:16Z",
+   "added": 13105,
+   "removed": 2171
+  },
   {
    "number": 36,
    "title": "feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline",
@@ -577,8 +620,8 @@
    "lines": 5150
   },
   "juju-potion-fast": {
-   "files": 7,
-   "lines": 3652
+   "files": 8,
+   "lines": 4599
   },
   "juju-pots": {
    "files": 5,
@@ -613,7 +656,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 65098,
+ "rust_lines": 66045,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -644,17 +687,17 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "7239de79 07 Dec 13:49 Merge pull request #39 from AmbessaTrades/feat/juju-lite-wave4-vidrush-reav-mac-apk",
+  "aff303e3 07 Dec 13:48 feat(juju-lite): Wave 4 VidRush 8-Look Gallery, REAV continuity, PWA/phone renderer & native Mac/APK builders",
+  "323a2b88 07 Dec 12:46 Merge pull request #38 from AmbessaTrades/feat/juju-lite-wave3-reav-voice-cockpit",
+  "6a1d7e68 07 Dec 12:45 feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings",
+  "e93ca500 07 Dec 11:32 Merge pull request #37 from AmbessaTrades/feat/juju-lite-seals081-slash-models-30m",
+  "a36d7a17 07 Dec 11:30 feat(juju-lite): JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m multi-chapter LOT engine",
   "5f7a7651 07 Dec 10:00 Merge pull request #36 from AmbessaTrades/feat/juju-lite-zero-glitch-1080p-rust",
   "6f9b8976 07 Dec 09:59 feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline",
   "c05ceae8 07 Dec 04:34 Merge pull request #35 from AmbessaTrades/feat/juju-lite-cats-login-lot1080p",
   "60a0375c 07 Dec 03:24 Merge pull request #34 from AmbessaTrades/pr/juju-lite-main",
-  "592d4ff5 07 Dec 03:22 Merge remote-tracking branch 'origin/main' into pr/juju-lite-main",
-  "05859113 07 Dec 03:21 chore(repo): prune dead clutter, gitignore generated runs/caches, align working engines",
-  "e4d04306 07 Dec 03:08 feat(juju-lite): wire Poteto, Linear & JStack statechart, beat gate, film log, enforcers & local-first UX",
-  "587306dc 07 Dec 02:18 feat(juju-lite): checkpoint Juju Lite 0.0.1 working baseline",
-  "e75e1b46 05 Dec 23:06 feat(seals): consolidate JUJU SEALS 0.8.1 — zero-blotch radiant grounds, full-canvas unified-ink posters, crisp ink cutouts (Y-T4C2), opt-in recolor guard, 24-cluster lexicon bank, and 71/71 tests",
-  "2fed09c6 05 Dec 20:18 feat(seals): ship JUJU SEALS 0.8.1 — Red/Orange/Yellow unified lexicon, B&W recolor power, 203 air-gapped vault masters, Law A-C ideation, ys_27 mirror fix, and 66/66 tests",
-  "d2cb5cb2 05 Dec 20:05 ratchet 10: JUJU POTION unified hub, Director Lexicon, Ambi 4 calls, parallel render_potion.py & fresh-chat handoff"
+  "592d4ff5 07 Dec 03:22 Merge remote-tracking branch 'origin/main' into pr/juju-lite-main"
  ],
  "finish_check": "2 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -713,7 +756,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 5f7a765 with 0, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 7239de7 with 0, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -779,8 +822,8 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
-  2,
+  3,
+  4,
   4
  ],
  "sheet_written": true

@@ -1,6 +1,18 @@
 # Juju day log, newest first
 
-Rebuilt 10:12 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 14:26 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 12:41 EAT — MUNGURA — Juju Lite Wave 3 built: local Hex dictation, REAV tagging and Fable UX; verify 32/33
+
+**Changed.** Three wave-3 specs landed in `runs/juju-lite/`: `KREELUX_HARVEST.md` (11:45), `HEX_REAV_SPEC.md` (11:46), `FABLE_UX_GAMIFICATION_SPEC.md` (11:47). Between 11:52 and 12:10 the app changed 20 tracked files plus two new ones, `apps/juju-lite/reav_bridge.py` and `apps/juju-lite/voice_dictation.py`; edits covered `server.py`, `llm_bridge.py`, `channel_prompts.py`, `tools_engine.py` and the Chat, Videos, Ideas, Approvals, Computer and Settings views. `./scripts/juju-lite verify` ran at 12:35 and wrote `wave3_verify_shots/wave3_verify_results.json`: 33 checks, 32 pass, 0 console/page/HTTP errors, 0 broken images, 0 overflow at 1440 and 430; local dictation returned "Pull what is in the red seal and put it out." via `hex_scrawl` in 1,403 ms.
+
+**Why verdict.** The wave implements the three specs against the live app rather than as prose; the verifier drives the running UI so the STT endpoint, REAV menu gating, Videos cockpit and Settings labels are proven in the destination.
+
+**Status open.** One check fails: New Video → Brew from Seal shows zero seal rows and "No matching titles in Red Seal 0.8.1" while the API roundtrip passes. The app changes are uncommitted (HEAD `e93ca500`).
+
+**Related.** `apps/juju-lite/`; `wave3_verify_shots/` (6 screenshots and the results JSON).
 
 ---
 

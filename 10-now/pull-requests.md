@@ -1,10 +1,13 @@
 # Pull requests on the private Juju repo
 
-As of 10:12 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 14:26 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 39 | merged | cancelled, failure, skipped, success | feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders | +12114 -397 |
+| 38 | merged | failure, skipped, success | feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings | +11230 -1138 |
+| 37 | merged | failure, skipped, success | feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine | +13105 -2171 |
 | 36 | merged | failure, skipped, success | feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline | +12581 -2422 |
 | 35 | merged | failure, skipped, success |  | +5745 -344 |
 | 34 | merged | failure, skipped, success | feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main | +718392 -80313 |
@@ -41,6 +44,56 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 39. feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders
+
+## Summary
+
+Ships the verified Wave-4 Juju Lite release:
+
+- **VidRush-Inspired 8-Look Design System Gallery**: `apps/juju-lite/design_system_gallery.py` + live theme switcher & tokens across desktop and mobile views.
+- **Disk-Measured Donor REAV Scene Continuity & Anti-Slideshow Beat Compiler**: `reav_bridge.py`, `beat_contract.py`, and `pipeline.py` enforce true disk-measured donor REAV metrics and continuous motion without slideshow resets.
+- **Explicit Prim Unlock/Revert Protocol & 4-Layer Agent Mind Boundary**: `agents_roster.py`, `channel_prompts.py`, `tools_engine.py`, `llm_bridge.py`, and Approvals/Settings controls.
+- **New Slash Commands**: `/look`, `/unlock-prim`, and `/fix-beat` in `slash_commands.py`.
+- **Standalone On-Device Phone Canvas Renderer & Installable PWA**: `web/js/phone_renderer.js`, `web/manifest.webmanifest`, `web/sw.js`, brand icons (`180`/`192`/`512`), 7-tab mobile bottom nav, and Pure-JS ISO QR Pairing (`web/js/qr.js`).
+- **Native Builders**:
+  - arm64 macOS `.app`/`.dmg` builder (`apps/juju-lite-mac/{Main.swift,Info.plist,build_mac.sh}`)
+  - Offline Android SDK 34 `.apk` builder (`apps/juju-lite-android/{AndroidManifest.xml,res/**,src/**,build_apk.sh}`)
+
+## Verification
+- `python3 .github/scripts/gate_checks.py diff --base main` -> `{"check": "secrets", "ok": true, "detail": "12114 added lines, no key shapes"}` / `{"gate": "open"}`
+- Zero protected files, zero `runs/` binaries or keystores, zero `__pycache__` or `.DS_Store` staged.
+
+## 38. feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings
+
+## Summary
+Ships verified Wave 3 product updates under `apps/juju-lite/` (20 modified + 2 new files):
+- **REAV Bridge (`reav_bridge.py`)**: selective 14-seat `#reav` / `/reav` tagging & self-learning mental models.
+- **Kreelux workflow gems**: folded into agent lessons, skills, and beat provenance.
+- **Voice Dictation (`voice_dictation.py`)**: `$0.00` local Hex/Parakeet voice dictation mic.
+- **Deep-Mind / Simple-Voice Law**: natural `/brew` Seal pulling and upgraded channel prompts.
+- **Videos Cockpit & Studio Gamification**: anti-slop overhaul + real-truth Studio Gamification.
+- **Autopilot, Vault & Search**: 3-Step Autopilot Ritual Wizard, Studio Vault Computer tab, unified `⌘K` Search.
+- **Settings (12 Tabs)**: all 12 Settings tabs with 3 Locked Seals + `Request New Seal Approval`.
+
+## Gate & Verification
+- `python3 .github/scripts/gate_checks.py diff --base main` -> `ok: true` (`11230 added lines, no key shapes`, `{"gate": "open"}`)
+- Zero protected files touched; zero `runs/*`, `__pycache__`, or secret/env files staged.
+
+## 37. feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine
+
+## Summary
+Ships the verified Wave-2 changes for `juju-lite` and `juju-potion-fast`:
+
+- **JUJU SEALS 0.8.1 (Rust v0.3.0):** Fast Rust indexer & Pinterest harvester (`crates/juju-potion-fast/src/seals.rs`, `main.rs`, `seals_bridge.py`, `rust_bridge.py`).
+- **36 Department Slash Commands:** Full `/` and `$` slash command router and UI palette (`slash_commands.py`, `tools_engine.py`, `server.py`, `chat.js`).
+- **Model × Reasoning Picker & Quick Connect:** Expanded model × reasoning selector plus OpenRouter / DeepSeek Quick Connect (`llm_bridge.py`, `settings.js`, `state.js`).
+- **Hermes / Grokbot Operator UX:** Operator voice, clickable action pills, and highlight-to-act selection bar (`channel_prompts.py`, `agents_roster.py`, `chat.js`, `app.css`, `tokens.css`).
+- **30-Min Multi-Chapter LOT Script Engine & Relay UX:** Collapsible multi-chapter LOT script engine (`longform_script_engine.py`, `pipeline.py`), clutter purge, Relay board drag-and-drop, and `/proceed` handoffs (`approvals.js`, `ideas.js`, `videos.js`, `modals.js`, `seed.py`, `API_CONTRACT.md`).
+
+## Gate & Verification
+- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (13,105 added lines, 0 protected-file violations, 0 secret patterns).
+- 27 files changed strictly inside `apps/juju-lite/` and `crates/juju-potion-fast/`.
 
 ## 36. feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline
 
