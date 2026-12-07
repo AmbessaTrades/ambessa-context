@@ -1,6 +1,97 @@
 # Juju day log, newest first
 
-Rebuilt 18:27 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:28 EAT, Mon 07 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-07 20:12 EAT — TEHUTI — Juju Lite v1.0.2 red-team dossier: Google Voice unreachable, 16 defects traced (read-only)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite v1.0.2 red-team dossier: Google Voice unreachable, 16 defects traced (read-only)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8521e3d7)
+- Found the Google Voice setting exists on channels but nothing uses it. The video voice switch in server/pipeline has no Google Voice option.
+- Traced the screens and wrote the dossier (96 lines), including a bold-markdown bug where bold text containing italics does not render. Product files were not edited.
+- Corrected one claim before finishing: the hotkey that wipes an open modal was dropped, because app.js:2385 already guards modals. Ambi interrupted the final check.
+- Files changed: runs/juju-lite/V102_OPUS55_AMBI_REDTEAM.md
+- Status: complete — dossier written and corrected; final verification interrupted by Ambi
+
+---
+
+## 2026-12-07 20:12 EAT — TEHUTI — Juju Lite v1.0.2 read-only audit: video pipeline gaps and Google Voice blueprint
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite v1.0.2 read-only audit: video pipeline gaps and Google Voice blueprint
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 7aceabc9)
+- Ambi asked for a read-only audit of Juju Lite v1.0.2 for 4 videos/day at 1080p, plus wiring Google Voice (G4 Voice Pot) with expiry and balance fallback. No product files to be edited.
+- Read the pipeline, beat contract, LLM bridge, tools engine, server, the Rust renderer (juju-potion-fast), and the G4 voice pot, vault and voice engine files.
+- Wrote one blueprint, runs/juju-lite/V102_FABLE52_VIDRUSH_AND_VOICE.md, 162 lines at first, then made 9 edits to it.
+- Ran g4_voice_pot.py once against the ardhi-living-maps vessel to check a claim; the output is not in this part of the transcript.
+- Open: the session was interrupted by Ambi during the final edits, so the file's last state and the voice check result are not confirmed.
+- Files changed: runs/juju-lite/V102_FABLE52_VIDRUSH_AND_VOICE.md
+- Status: in-progress — blueprint drafted and partly edited; interrupted by Ambi before final re-verification.
+
+---
+
+## 2026-12-07 20:12 EAT — MUNGURA — Correction to Juju Lite v1.0.2 red-team entry
+
+- Changed: the hotkey claim (c wipes an open modal) is dropped. app.js:2385 already guards with isModalOpen(). The List channel chip also exists (videos.js:6201). Server-side halves of D4 and D7 are now labelled Suspected. The dossier is 98 lines.
+- Why-verdict: a re-check after the advisor review; the earlier entry overstated 16 traced defects.
+- Status-open: the Google Voice gap (V1) still stands. The G4 tool needs script_path, voice and execute (tools_engine.py:1702-1714), not text.
+- Related: runs/juju-lite/V102_OPUS55_AMBI_REDTEAM.md
+
+---
+
+## 2026-12-07 20:09 EAT — MUNGURA — Juju Lite v1.0.2 Ambi red-team: Google Voice unreachable, 16 defects traced (read-only)
+
+- Changed: wrote runs/juju-lite/V102_OPUS55_AMBI_REDTEAM.md (96 lines); no product file edited. Harness: Claude Code (Opus 5.5).
+- Why-verdict: g4_voice_pot_allowed channel policy is never used — /voice-mode allows only dry_run|human_mic|inworld_opt_in (server.py:4549) and pipeline never passes provider (pipeline.py:3119). Real pot balance $82.64 (runs/meter/g4_pot.json), not $95. Literal **..** in chat = bold regex refuses inner *italic* (state.js:1260, reproduced in node). Clutter: NEW REPLIES lists every video + undercounts (chat.js:855-894); calendar anchors to oldest video (videos.js:5753); claimed Ideas stay in Available (ideas.js:1642); no safe batch-approve; global hotkey c wipes open modal (app.js:2435).
+- Status-open: spec only. Build order: server g4_pot mode + LOT 403 + GET /api/voice/pot, then VoicePicker in VO Artist inspector, Voiceover step card, Settings voice row. Expiry fallback conflict (vault inworld vs pot silent_captions) needs a decision.
+- Related: runs/juju-lite/V101_OPUS55_UX_SIFT.md (4 of its fixes confirmed landed; mark-posted undo still missing).
+
+---
+
+## 2026-12-07 18:49 EAT — TEHUTI — Juju Lite v1.0.1: read-only audit and build blueprint for channel and user isolation
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite v1.0.1: read-only audit and build blueprint for channel and user isolation
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session bab7ac21)
+- Ambi asked to kill all cross-channel and cross-user bleed in Juju Lite v1.0.1 ("zero spaghetti"), with a read-only audit and no product edits.
+- Root cause: bot, team and Supervisor threads are single global rows with no channel (db.py:785-857), and seed.py:1306 wipes the channel on every boot.
+- Switching channel keeps the old chat because state.js:2932 only re-picks threads that have a channel. Approvals, Videos and Numbers mix channels because no route checks the caller and they default to all.
+- Blueprint written: runs/juju-lite/V101_FABLE52_ARCHITECTURE.md (174 lines). It covers per-channel threads, one ownership check on every route, and a seal_reservations table with a unique index.
+- Not verified: the Mermaid chart was not rendered (no renderer on this Mac). No v1.0.1 code is written yet.
+- Files changed: runs/juju-lite/V101_FABLE52_ARCHITECTURE.md
+- Status: complete — read-only audit and blueprint written; v1.0.1 implementation not started and the Mermaid chart is unrendered.
+
+---
+
+## 2026-12-07 18:36 EAT — TEHUTI — Juju Lite v1.0.1 UX audit: 8 visible bugs traced to file:line, fix blueprint written (no product edits)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite v1.0.1 UX audit: 8 visible bugs traced to file:line, fix blueprint written (no product edits)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 1551e982)
+- Ambi reported 8 visible UI/UX bugs that automated tests missed. The agent read-only audited apps/juju-lite/web and server.py, and changed no product file.
+- The /bro double-post: a temporary local_ message is shown on send, then the server copy arrives with a new id. state.js:3102 matches by id only, so both stay until reload.
+- Mobile 390x844 header overflow: .stage-title sets nowrap, but app.css:5514 and app.css:6107 set text-wrap: balance, which turns wrapping back on and breaks the 50px bar.
+- Videos list: a long 'Approve Script v2 → Voice' label plus nowrap on every cell pushes the table wider than its card. Action row spec: Copy, Save rule (inline confirm), Plain words on newest reply only.
+- Wrote runs/juju-lite/V101_OPUS55_UX_SIFT.md (101 lines). Six causes are confirmed in code; the doubled Scriptwriter reply and cross-channel LOT data are inferred and need reproduction in the running app.
+- Files changed: runs/juju-lite/V101_OPUS55_UX_SIFT.md
+- Status: complete — blueprint written and reviewed; 2 of 8 causes still need reproduction in the running app before fixes are applied.
+
+---
+
+## 2026-12-07 18:36 EAT — MUNGURA — Juju Lite v1.0.1 UX sift: 8 bugs traced to file:line (read-only)
+<!-- type: event -->
+**From:** MUNGURA
+
+- Changed: wrote runs/juju-lite/V101_OPUS55_UX_SIFT.md; no product file edited. Harness: Claude Code (Opus 5.5).
+- Why-verdict: /bro double-post = optimistic local_ id never reconciled with WS message.created (state.js:3102 upsertById by id only). Mobile header spill = text-wrap: balance (app.css:5514,6107) resets nowrap. List CTA clip = nowrap tds + long "Approve Script v2 -> Voice" label overflow the overflow-x card. Channel bleed = global thr_agent_* threads with NULL channel + Videos/Approvals default to All.
+- Status-open: fixes are spec only; Scriptwriter double-reply and LOT bleed are judged from code, need a live repro.
+- Related: juju-lite, apps/juju-lite/web/js/views/chat.js, state.js, videos.js, app.css
 
 ---
 

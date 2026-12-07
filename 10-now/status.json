@@ -1,8 +1,37 @@
 {
- "as_of": "18:27 EAT, Mon 07 Dec 2026",
+ "as_of": "20:28 EAT, Mon 07 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 43,
+   "title": "feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift",
+   "state": "MERGED",
+   "checks": [
+    "CANCELLED",
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T16:51:02Z",
+   "merged": "2026-12-07T16:51:19Z",
+   "added": 11789,
+   "removed": 1400
+  },
+  {
+   "number": 42,
+   "title": "feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-07T15:35:25Z",
+   "merged": "2026-12-07T15:35:40Z",
+   "added": 5099,
+   "removed": 554
+  },
   {
    "number": 41,
    "title": "feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law",
@@ -715,6 +744,10 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "83da3e9e 07 Dec 19:51 Merge pull request #43 from AmbessaTrades/feat/juju-lite-v101-isolation-seals-proactive-win-sift",
+  "82ceda6e 07 Dec 19:50 feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift",
+  "04488ef0 07 Dec 18:35 Merge pull request #42 from AmbessaTrades/feat/juju-lite-v100-security-guide-plain-names",
+  "b22a3661 07 Dec 18:34 feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming",
   "c03560f0 07 Dec 16:42 Merge pull request #41 from AmbessaTrades/feat/juju-lite-wave6-graphite-linear-grokbot",
   "ecb5eef0 07 Dec 16:42 feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law",
   "c46ad312 07 Dec 15:10 Merge pull request #40 from AmbessaTrades/feat/juju-lite-wave5-rust-v04-scene-cache-phone-proxy",
@@ -722,11 +755,7 @@
   "7239de79 07 Dec 13:49 Merge pull request #39 from AmbessaTrades/feat/juju-lite-wave4-vidrush-reav-mac-apk",
   "aff303e3 07 Dec 13:48 feat(juju-lite): Wave 4 VidRush 8-Look Gallery, REAV continuity, PWA/phone renderer & native Mac/APK builders",
   "323a2b88 07 Dec 12:46 Merge pull request #38 from AmbessaTrades/feat/juju-lite-wave3-reav-voice-cockpit",
-  "6a1d7e68 07 Dec 12:45 feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings",
-  "e93ca500 07 Dec 11:32 Merge pull request #37 from AmbessaTrades/feat/juju-lite-seals081-slash-models-30m",
-  "a36d7a17 07 Dec 11:30 feat(juju-lite): JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m multi-chapter LOT engine",
-  "5f7a7651 07 Dec 10:00 Merge pull request #36 from AmbessaTrades/feat/juju-lite-zero-glitch-1080p-rust",
-  "6f9b8976 07 Dec 09:59 feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline"
+  "6a1d7e68 07 Dec 12:45 feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -740,7 +769,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 28"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 29"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -785,7 +814,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now c03560f with 28, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 83da3e9 with 29, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -851,9 +880,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  3,
-  3,
-  3
+  5,
+  5,
+  5
  ],
  "sheet_written": true
 }

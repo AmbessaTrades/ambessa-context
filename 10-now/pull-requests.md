@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 18:27 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:28 EAT, Mon 07 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 43 | merged | cancelled, failure, skipped, success | feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift | +11789 -1400 |
+| 42 | merged | failure, skipped, success | feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming | +5099 -554 |
 | 41 | merged | failure, skipped, success | feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law | +3401 -426 |
 | 40 | merged | failure, skipped, success | feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing | +7914 -779 |
 | 39 | merged | cancelled, failure, skipped, success | feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders | +12114 -397 |
@@ -46,6 +48,41 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 43. feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift
+
+## Summary
+Ships verified **Juju Lite v1.0.1** (38 files, 0 protected files touched):
+
+- **Strict Channel Isolation & Scoping (`scope.py`, `auth.py`, `db.py`, `server.py`):** Per-channel data isolation, scoped queries/routes, and studio locks (`powers_state.json`).
+- **Seals 0.8.1, Channel Context & YouTube Sync (`channel_context.py`, `youtube_sync.py`, `enforcers.py`, `channel_prompts.py`, `seed.py`):** Air-gapped Seals constitution wiring, channel-specific context/prompt injection, and live YouTube sync.
+- **Proactive Engine, Tools & LLM Bridge (`proactive.py`, `tools_engine.py`, `llm_bridge.py`, `pipeline.py`, `agents_roster.py`):** Proactive suggestions, upgraded tool dispatch, and hardened LLM bridge.
+- **Web UI & PWA (`web/sw.js`, `web/styles/app.css`, `web/js/**`):** Updated views (`chat`, `ideas`, `videos`, `approvals`, `numbers`, `settings`), state, API client, modals, and guide.
+- **Cross-Platform Packaging (`apps/juju-lite-win/*`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`):** Windows launcher (`Juju Lite.bat`, `launcher.ps1`, `offline.html`, `build_win.sh`) plus v1.0.1 version bump on macOS and Android manifests.
+- **Verification Suites (`test_isolation_v101.py`, `test_ambi_sift_v101.py`, `test_security_juju_lite.py`):** Automated isolation, Ambi Sift, and security regression coverage.
+
+## Gate Checks
+- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (11,789 added lines, no key shapes, gate open).
+- Zero protected files modified; `runs/*` untouched and gitignored.
+
+## 42. feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming
+
+## What it adds
+Ships **Juju Lite v1.0.0** (`apps/juju-lite/`, `scripts/juju-lite`, macOS & Android app manifests):
+
+- **Security Hardening (`auth.py`, `llm_bridge.py`, `server.py`, `db.py`, `scripts/juju-lite`)**: Local-first auth hardening, v2 authenticated encryption for local provider vault with automatic v1 migration, strict provider key egress protection (foreign `base_url` never receives secrets; remote key writes blocked), and Mac-only CLI `./scripts/juju-lite reset-password <user>`.
+- **Interactive Guide & Contextual Tips (`web/js/guide.js`, `web/js/tips.js`, `web/styles/app.css`, `web/js/app.js`, `web/js/state.js`)**: Built-in interactive tour, plain-English hover/tap tips, and guided onboarding across Studio views.
+- **Plain-English Naming & v1.0.0 Polish (`web/index.html`, `web/manifest.webmanifest`, `web/sw.js`, `web/js/modals.js`, `web/js/views/*.js`, `__init__.py`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`)**: Clean v1.0.0 version bump across backend, macOS, Android, and PWA surfaces with jargon-free labels.
+- **Tests (`apps/juju-lite/test_security_juju_lite.py`, `apps/juju-lite/test_guide_tour.py`)**: End-to-end security hardening and interactive guide verification suites.
+
+## How it was checked
+- `python3 -m unittest apps/juju-lite/test_security_juju_lite.py apps/juju-lite/test_guide_tour.py` -> 10/10 OK
+- `python3 .github/scripts/gate_checks.py diff --base main` -> `{"check": "secrets", "ok": true, "detail": "5099 added lines, no key shapes"}` / `{"gate": "open"}`
+- `./scripts/juju-lite doctor --port 4800 --json` -> `ok: true` (`app_version: "1.0.0"`)
+- Verified zero protected files modified and zero `runs/*` artifacts staged.
+
+## Not verified
+- Live external LLM provider API calls (network calls stubbed in security unit tests).
 
 ## 41. feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law
 

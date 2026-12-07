@@ -1,39 +1,49 @@
 # Juju now
 
-As of 18:27 EAT, Mon 07 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 20:28 EAT, Mon 07 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- Now 18:27 EAT, Mon 7 Dec 2026 (facts). Last sheet was at 16:27.
-- Main head is c03560f0 (16:42): merge of PR 41, Wave 6 (Graphite stack bar, Linear 9-key speed, Grokbot voice law). Its feature commit is ecb5eef0.
-- Since the last sheet, PR 41 merged. Its checks show one FAILURE, one SKIPPED, one SUCCESS. The facts do not say which check failed.
-- Merged pull requests: 27 (was 26). Open: 5 (PRs 29 to 33, unchanged). Closed: 9.
+- Now 08:15 EAT, Wed 25 Nov 2026 is NOT the time of this sheet. This sheet is at 20:28 EAT, Mon 07 Dec 2026 (facts), last sheet 18:27 EAT, 7 Dec.
+- Main head is 83da3e9e (19:51, merge of PR 43, v1.0.1). Before it: 82ceda6e (feat, v1.0.1), b22a3661 and 04488ef0 (v1.0.0, merged 18:34 and 18:35).
+- PR 43 merged 16:51 (facts). Its checks: CANCELLED, FAILURE, SKIPPED, SUCCESS. The facts do not say which check failed. Commit time (19:50) and merge time (16:51 UTC) are in different clocks; the facts give no reconciliation.
+- Merged pull requests: 29 (was 27). Open: 5 (PRs 29 to 33). Closed: 9.
+- PRs 42 and 43 merged since the last sheet. PR 42 checks: FAILURE, SKIPPED, SUCCESS. PR 42 merged 15:35 UTC.
 - Rust: 68,780 lines in 17 crates (unchanged).
 - Finish check: 1 of 23 clauses true (unchanged). Not done.
-- Mac load (1, 5, 15 min): 3, 3, 3 (was 1, 2, 2).
-- Paid ledger, skills (60), rooms (25), decisions (35) and APK files (1) are unchanged. Ledger: $36.5517 over 13,548 calls.
+- Mac load (1, 5, 15 min): 5, 5, 5 (was 3, 3, 3).
+- Paid ledger, skills (60), rooms (25), decisions (35), APK files (1) unchanged. Ledger: $36.5517 over 13,548 calls.
 - Agent transcripts written in the last 10 minutes: 0 (facts). The live agent page did not answer, so running agents are unknown.
-- Three guide and tips specs were written at 17:43 to 17:57 by MUNGURA and TEHUTI. Those are the copy pack, the guide UX spec and the name and security blueprint. Nothing was built or run (the reports say so).
-- Lead's 17:40 to 17:57 security audit (reported on the live server): any browser page on the Mac can drive the studio; `/media/` serves the database, server log and spend ledger; default passwords are active; no login lockout; 154 old sessions never cleaned. The lead says these must be fixed before v1.0.0. Not yet fixed in any message.
+- Lead's 17:40 to 17:57 security audit (live server): any browser page on the Mac can drive the studio; `/media/` serves private files; default passwords active; no login lockout; 154 old sessions. The lead says fix before v1.0.0. A commit titled "v1.0.0 security hardening" (b22a3661, 18:34) exists. The facts do not show whether it closes these holes. Not verified.
+- Worker 18:36 UX sift (8 bugs). Six causes confirmed in code by the worker; two inferred (doubled Scriptwriter reply, channel bleed on LOT). Reproduction not reported. The worker's 20:11 note says the D5 modal claim was wrong and corrected.
+- Architecture blueprint (TEHUTI, 18:49): per-channel threads, one ownership check per route, `seal_reservations` table. Written, not built. The Mermaid chart was not rendered.
+- Google Voice red-team (MUNGURA, 20:09, corrected 20:12): Google Voice channel setting exists, nothing uses it. Voice pot balance $82.64 per the agent (not $95). The 20:12 correction drops the modal-hotkey claim. Spec only.
+- Ambi's words of 6 Dec still stand: the one-minute depiction "is very weak" (08:03); "too much shit on the screen at once" and sound effects "a mess" (08:44); agent spend "useless" (21:42).
 
 ## What worked and what failed
 
 **Worked (judged by the one who ran it; no second reader)**
-- Wave 3 verify (MUNGURA, 12:35, earlier): 32 of 33 checks pass. Local dictation returned in 1,403 ms. Superseded in part by PR 38 merge; not re-run.
-- Pre-launch blueprint (MUNGURA, 15:55): most wanted features already exist in code (Cmd+K, j/k/a/r, optimistic approve, always-gated upload, 9-pip bar). Code read only; nothing run.
-- Beginner copy pack (TEHUTI, 17:45): 45 cards written and checked by word counts, against real labels. Not wired.
-- Guide UX spec (MUNGURA, 17:46): written, self-reviewed. Not built or run.
-- Name and security blueprint (lead, 17:57): about 40 renames and 8 security steps, with a proposed 10-case test file. Reading of tests only; nothing run.
+- v1.0.0 and v1.0.1 merged to main (PRs 42, 43). Checks not all green; see Broken.
+- Beginner copy pack (TEHUTI, 17:45): 45 cards written and word-checked. Wiring not reported.
+- Guide UX spec (MUNGURA, 17:46): written. Not built or run.
+- Name and security blueprint (MUNGURA, 17:57): about 40 renames, 8 security steps. Reading of tests only; nothing run.
+- UX sift (MUNGURA, 18:36): 6 of 8 causes read in code. Not reproduced live.
+- Architecture blueprint (TEHUTI, 18:49): 174 lines, read-only.
+- Google Voice red-team (MUNGURA, 20:09, corrected 20:12): spec only.
 
 **Failed or weak**
 - Videos: the 1080p render, voice mode and mic upload routes returned 404 on the live server (seen before PR 36). Not re-tested.
-- RedSeal ideation chat: FAIL (09:27). No thumbnails. Seals route 404. Not re-tested.
-- Hades skin resets to default after sign-in (reproduced twice, 09:29). Not re-tested.
-- Mobile at 430 px: Computer and Settings hidden in the bottom bar (09:27). No tap route confirmed.
-- Settings: seals route 404 on every load; Anthropic row repeats text; Codex CLI row shows no status (09:28).
-- Render profile revert: the worker says confirmed; TEHUTI's log says not confirmed (09:28). Not settled.
-- New Video, Brew from Seal: zero seal rows (MUNGURA, 12:35). Reported, not re-run.
-- Ambi's words of 6 Dec still stand: the one-minute-three-second depiction "is very weak" (08:03); "too much shit on the screen at once" and sound effects "a mess" (08:44); agent spend "useless" (21:42).
+- RedSeal ideation chat: FAIL (09:27). Seals route 404. Not re-tested.
+- Hades skin resets to default after sign-in (09:29). Not re-tested.
+- Mobile at 430 px: Computer and Settings hidden in the bottom bar (09:27). Not re-tested.
+- Settings: seals route 404; Anthropic row repeats text; Codex CLI row shows no status (09:28).
+- Render profile revert: worker says confirmed; TEHUTI says not confirmed (09:28). Not settled.
+- New Video, Brew from Seal: zero seal rows (MUNGURA, 12:35). Not re-run.
+- Chat: `/bro` double post (cause read in code, 18:36). Not reproduced.
+- Chat: literal `**…**` shows raw when bold text holds italics (state.js:1260, reproduced in node, 20:09).
+- Videos list: Approve button cut off (cause read, 18:36). Not reproduced live.
+- Agent chats share one thread across channels (cause read, 18:49). Not fixed.
+- Voice: a Google Voice channel setting is never used (read, 20:09).
 
 ## App engine and films
 
@@ -49,35 +59,37 @@ As of 18:27 EAT, Mon 07 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 - Map spec (worker, 19:27, 6 Dec): judged, not rendered.
 - Research document: 13 candidate changes, none decided.
 - Wave 5 (PR 40) adds a parametric 8-archetype engine. Not tested or rendered in any message.
+- Videos pipeline for 4 a day at 1080p: blueprint only (TEHUTI, 20:12); session interrupted before final check.
 
 ## Web app and rooms
 
-- Juju Lite runs in a browser. Last QA at 1440 px and 390/430 px (6 to 7 Dec).
+- Juju Lite runs in a browser. Last QA at 1440 px and 390/430 px (6 to 7 Dec). Not re-run after v1.0.1.
 - 25 rooms drawn (facts).
 - Web suite: no run recorded since 5 Dec.
-- Approvals banner shows machinery counters at rest (Beats 100%, cache 100%, Rules 7, Bugs 0). TEHUTI says this breaks Ambi's rule of no scores on the surface.
-- Account page shows storage location and hashing method. People page shows a port and renderer cap. Two password forms on one page.
+- Approvals banner shows machinery counters at rest. TEHUTI says this breaks Ambi's rule of no scores on the surface.
 - Agent modal: Lessons and Memory summaries cut mid-word. Compiled prompt box fixed at 358 px over about 4,000 px of text.
-- Roundtable button icon-only at 390 px (worker, 09:37).
-- Blueprint (MUNGURA, 15:55): add one `getNextAction` helper; next-action logic duplicated across six buttons. Not built.
-- Guide spec (MUNGURA, 17:46): six-stop welcome tour, ten tips, a Guide & Tips switch in Settings. Not built. Spec requires a `sw.js` cache bump to v3 before paired phones see it.
-- Sign-in lockout: not built. Nothing limits wrong-password tries today (lead, 17:40; TEHUTI, 17:44).
+- Roundtable button icon-only at 390 px.
+- Guide spec (MUNGURA, 17:46): six-stop tour, ten tips, Guide & Tips switch. Not built. Requires `sw.js` cache bump to v3.
+- Sign-in lockout: not built. Nothing limits wrong-password tries (lead, 17:40; TEHUTI, 17:44). Not confirmed as fixed by b22a3661.
+- Blueprint (TEHUTI, 18:49): `scope.py`, schema change, thread resolver, seed fix, `test_isolation_v101.py`. Not built.
+- Ideas: titles claimed by a channel stay in the Available list (read, 20:09).
+- Calendar anchors to the oldest video (read, 20:09).
 
 ## Mac app and APK
 
-- Facts: 1 APK file built. No record of a shipped build. No Mac app build is named.
+- Facts: 1 APK file built. No record of a shipped build. No Mac app build named.
 - PR 39 (merged 13:49) claims native Mac and APK builders. Not verified.
 - Release lock stays closed until both suites pass on one build. No record that they pass.
 - Phone suite: not tested since 5 Dec. Nothing on a real phone.
-- Open PRs 29 to 33: PRs 30 to 33 show a failing check; PR 29 is mixed. PR 31 adds 51,578 lines.
+- Open PRs 29 to 33: all show a failing check; PR 29 mixed. PR 31 adds 51,578 lines.
 
 ## Agents running now
 
 - The live agent page did not answer. Running agents unknown. Facts show 0 transcripts written in the last 10 minutes.
-- Lead: last message 17:57 (security blueprint written).
-- Worker: last message 17:46 (guide spec written).
-- TEHUTI: last message 17:45 (copy pack written).
-- MUNGURA: last message 17:57 (blueprint written); its 17:46 guide spec and 17:57 audit are the last build reports.
+- MUNGURA: last log 20:12 (Google Voice dossier corrected).
+- TEHUTI: last log 20:12 (video pipeline audit, interrupted by Ambi during final edits).
+- Worker: last message 20:11 (corrected D5 and List chip in the dossier).
+- Lead: last message 17:57 (security blueprint).
 
 ## Money spent on services
 
@@ -90,45 +102,51 @@ No change since the last sheet. Total $36.5517 over 13,548 calls (facts).
 - WaveSpeed: 6 ok, 2 failed, $0.288. Last ok 25 Nov.
 - Unsettled: 0 ok, 9 failed, $0.1365. Lead-test: 0 ok, 3 failed, $0.00.
 
-No balance or spending cap is in the facts. Neon runs and local transcription are not in the ledger.
+No balance or spending cap is in the facts. Neon runs and local transcription are not in the ledger. The voice pot balance of $82.64 is the agent's reading of a file, not a facts-level figure.
 
 ## Broken, blocked or open
 
-- Security (lead, 17:41, live server): any browser page on the Mac can drive the studio; `/media/` serves private files; default passwords still active; no login lockout; 154 old sessions. Fixes proposed in the blueprint, not applied.
+- Security: the lead's 17:40 to 17:57 findings (browser drives studio; `/media/` serves private files; default passwords; no login lockout; 154 old sessions). Fix commit b22a3661 exists; closure not verified.
+- Checks on merged PRs 37 to 43: each shows a FAILURE check. Which check: unknown.
+- Open PRs 29 to 33: failing checks.
 - Videos: 1080p render, voice mode and mic upload 404. Not re-tested.
 - RedSeal: seals route 404; chat fails on thumbnails and titles.
-- New Video, Brew from Seal: zero seal rows (MUNGURA, 12:35; not re-run).
+- New Video, Brew from Seal: zero seal rows (not re-run).
 - Hades skin resets on sign-in.
 - Mobile bottom bar at 430 px: Computer and Settings not reached.
 - Render profile revert: worker and TEHUTI disagree.
 - Roundtable button icon-only at 390 px.
-- PR 41 check FAILURE; PRs 37 to 40 also show a FAILURE check. Which check: unknown.
+- Chat `/bro` double post and doubled Scriptwriter reply: cause read; not reproduced.
+- Mark-posted undo still missing (20:09).
+- Google Voice: not reachable from the voice pipeline. Expiry fallback (vault inworld versus pot silent captions) needs a decision.
 - Two servers: Python juju-lite or Rust juju-serve. Not decided.
 - Regression: root cause not confirmed.
 - Sound effects: 26 cues placed; code caps at 4.
 - Map spec: not rendered.
 - Juju Bench: six files designed. Not started.
-- Blueprint items not built: `getNextAction` helper, `a` key opening the confirm, Shift+K for catch-up, Shift+R for re-render, `voice_lint`, `→ Rule` button, the 6-card tour, the Guide & Tips switch, sign-in lockout.
-- Key storage: keys go to the Mac Keychain; fallback file is scrambled, not encrypted (`llm_bridge.py:387-417`). Copy line marked BLOCKED.
+- Blueprint items not built: guide tour, Guide & Tips switch, sign-in lockout, per-channel threads, `seal_reservations`, `getNextAction` helper, Google Voice wiring.
+- Mermaid chart in the architecture blueprint not rendered.
+- Key storage: keys go to the Mac Keychain; the fallback file is scrambled, not encrypted (`llm_bridge.py:387-417`). Copy line marked BLOCKED.
 
 ## Waiting on Ambi
 
 1. How he is. The lead asked at 21:32 on 6 Dec. No answer. Ask before any work talk.
-2. Which server runs the app: Python juju-lite or Rust juju-serve. Asked at 02:49 on 6 Dec. No answer.
-3. Read the Juju Lite QA reports (09:27 to 09:37) and the Wave 3 verifier result, then choose which bugs to fix first. None recorded.
-4. Approve the security fixes in the lead's 17:57 blueprint before v1.0.0. None recorded.
-5. Choose the label names: Channel, Rule and Skill (worker's pick) or the current "Vessels / Wards" and "channels / Rules". Not decided.
+2. Which server runs the app: Python juju-lite or Rust juju-serve. Asked 02:49 on 6 Dec. No answer.
+3. Approve or deny the security fixes before v1.0.0 tag. The fix commit landed at 18:34; no review recorded.
+4. Four decisions in the architecture blueprint: taken-title name shown to the other person; away-from-home link; Supervisor chat per channel or per person. Defaults exist; no answer recorded.
+5. Choose label names: Channel, Rule and Skill or the current "Vessels / Wards" and "channels / Rules". Not decided.
 6. Decide whether the 6-card tour, Guide & Tips switch and sign-in lockout go into v1.0.0. None recorded.
 7. Watch the 90-second R-N3 480p test once and name the worst thing in it.
 8. Decide the lead's proposal (21:47, 6 Dec): freeze, ship the test as a 10-minute 720p chapter, then approve or edit. None recorded.
 9. Agent spend: called useless (21:42, 6 Dec). No rule set since.
 10. Go-ahead for the map spec: one 10-second 360p render, then a motion check. None recorded.
 11. Go-ahead for the Juju Bench build. None recorded.
-12. Confirm Wave 3 to Wave 6 merges to main (PRs 37 to 41, merged 07 Dec) are what he wants, given failing checks on each.
+12. Decide the Google Voice expiry fallback (vault inworld or pot silent captions). None recorded.
+13. Confirm the v1.0.1 merge (PR 43) with failing checks on PRs 37 to 43, if he wants them.
 
 ## Counted by code
 
-- Pull requests: 5 open, 27 merged, 9 closed
+- Pull requests: 5 open, 29 merged, 9 closed
 - Paid calls in the test ledger: 13548, $36.5517 in all {deepseek: 11.1336, openrouter: 12.368, google: 8.7024, inworld: 3.9231, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 120 ok, 16 refused or failed, last ok 28 Nov 22:22 EAT; inworld 458 ok, 1 refused or failed, last ok 26 Nov 10:54 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
 - Rust: 68,780 lines in 17 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
@@ -138,5 +156,5 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [3, 3, 3]
+- Mac load (1, 5, 15 min): [5, 5, 5]
 - The live agent page did not answer, so running agents are unknown
