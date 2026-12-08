@@ -1,19 +1,34 @@
 {
- "as_of": "18:40 EAT, Tue 08 Dec 2026",
+ "as_of": "20:41 EAT, Tue 08 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
   {
-   "number": 47,
-   "title": "feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI",
-   "state": "OPEN",
+   "number": 48,
+   "title": "feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
-    "IN_PROGRESS",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-08T17:06:05Z",
+   "merged": "2026-12-08T17:06:10Z",
+   "added": 310,
+   "removed": 323
+  },
+  {
+   "number": 47,
+   "title": "feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI",
+   "state": "MERGED",
+   "checks": [
+    "",
+    "FAILURE",
+    "SKIPPED",
     "SUCCESS"
    ],
    "opened": "2026-12-08T15:39:49Z",
-   "merged": null,
+   "merged": "2026-12-08T15:59:39Z",
    "added": 65370,
    "removed": 6546
   },
@@ -800,6 +815,9 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "bc94d6b2 08 Dec 20:06 Merge feat/juju-lite-v121-lexicon-ekonte-untruncated: Master Lexicon, E-Konte & zero-truncation bots",
+  "211b9f67 08 Dec 20:05 feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots",
+  "e7dc0b18 08 Dec 18:49 Merge feat/juju-lite-v120-storyboard-director-motionqa: 2-pass storyboard director, cinema_primitives, motionqa & UI fixes",
   "9193620d 08 Dec 18:39 feat(juju-lite): v1.2.0 2-pass storyboard director, studio e-konte, cinema_primitives, motionqa & native UI fixes",
   "81a797b0 08 Dec 07:07 Merge feat/juju-lite-v114-autopilot-horizon-and-map-cities: autopilot horizon cap + engraved map gazetteer",
   "dad9bb19 08 Dec 07:07 fix(juju-lite): v1.1.4 Autopilot horizon cap (max 3 queued/channel) & script-wide historical city gazetteer for engraved maps",
@@ -808,10 +826,7 @@
   "fe431513 08 Dec 06:17 Merge feat/juju-lite-v112-hybrid-ear-and-visual-polish: Hybrid Living Cinema + Ear v2 + visual polish",
   "6f7b10d5 08 Dec 06:17 feat(juju-lite): v1.1.2 HyperFrames Hybrid default, Juju Ear v2 -14.2 LUFS 7-track fix, zero box-chop/collision & flat cream plates",
   "3f3276bf 08 Dec 05:54 Merge feat/juju-lite-v111-invalidate-stale-preview-manifest: auto-recompile stale preview manifests",
-  "6c3d2d9d 08 Dec 05:54 fix(juju-lite): invalidate stale preview manifest when real voice_master.wav exists (fixes V02 VOICE_DURATION_MISMATCH)",
-  "07351743 08 Dec 05:48 Merge feat/juju-lite-v110-edit-schema-and-balance-fix: V01 schema + exact Inworld balance",
-  "c4eaf2f0 08 Dec 05:48 fix(juju-lite): keep render_lane/editorial_template strictly inside beat.params (V01 schema clean) & stop Inworld balance double-deduction",
-  "8743c6b9 08 Dec 05:34 Merge feat/juju-lite-v109-cinema-craft-design-systems: v1.0.9 cinema craft"
+  "6c3d2d9d 08 Dec 05:54 fix(juju-lite): invalidate stale preview manifest when real voice_master.wav exists (fixes V02 VOICE_DURATION_MISMATCH)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -820,12 +835,12 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "6 open pull requests"
+   "detail": "5 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch feat/juju-lite-v120-storyboard-director-motionqa, ahead 22, behind 0, uncommitted files outside runs/ 0"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 7"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -870,7 +885,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9193620 with 0, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now bc94d6b with 7, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -936,9 +951,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  6,
-  3,
-  3
+  4,
+  4,
+  4
  ],
  "sheet_written": true
 }

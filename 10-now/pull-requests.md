@@ -1,11 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 18:40 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:41 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 47 | open | failure, in_progress, success | feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI | +65370 -6546 |
+| 48 | merged | failure, skipped, success | feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots | +310 -323 |
+| 47 | merged | ?, failure, skipped, success | feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI | +65370 -6546 |
 | 46 | merged | failure, skipped, success | Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof | +6929 -899 |
 | 45 | merged | failure, skipped, success | Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV | +10577 -464 |
 | 44 | merged | failure, skipped, success | feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale | +11403 -1420 |
@@ -52,6 +53,14 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 48. feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots
+
+Scoped clean release containing ONLY the 3 verified breakthroughs:
+- **Master Craft Lexicon + Studio E-Konte annotations:** `MASTER_DOMAIN_LEXICON.md` + `studio-annotations-lexicon.md` (JP/Donghua camera & timing grammar, 7-surface bot cohesion map).
+- **Zero-truncation bots:** Removed all char caps/slicing on skills, `SCRIPT STYLE GUIDE`, and `custom_instructions` in `prompt_compiler.py` & `seed.py`; fixed `scope_type=='agent'` step-leaking; wired `always_on_skills`.
+- **Bot hygiene:** Stripped paused Blender 3D clutter from `video_editor.json` and mismatched skill from `qc_checker.json`.
+- **Verified:** `test_v120_storyboard_motionqa.py` 7/7 PASS.
 
 ## 47. feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI
 
