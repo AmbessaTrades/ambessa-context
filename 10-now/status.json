@@ -1,5 +1,5 @@
 {
- "as_of": "07:00 EAT, Tue 08 Dec 2026",
+ "as_of": "08:34 EAT, Tue 08 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -786,6 +786,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "81a797b0 08 Dec 07:07 Merge feat/juju-lite-v114-autopilot-horizon-and-map-cities: autopilot horizon cap + engraved map gazetteer",
+  "dad9bb19 08 Dec 07:07 fix(juju-lite): v1.1.4 Autopilot horizon cap (max 3 queued/channel) & script-wide historical city gazetteer for engraved maps",
   "54e6975d 08 Dec 06:50 Merge feat/juju-lite-v113-micro-polish-and-g4-1080p-proof: typography polish, Check 2 obsidian fix & AAC headroom",
   "5ad0ffe7 08 Dec 06:50 fix(juju-lite): v1.1.3 clean viewer eyebrows, apostrophe-safe title case, complete headlines, obsidian-safe Check 2 blackdetect & -2.0 dBTP AAC headroom",
   "fe431513 08 Dec 06:17 Merge feat/juju-lite-v112-hybrid-ear-and-visual-polish: Hybrid Living Cinema + Ear v2 + visual polish",
@@ -795,9 +797,7 @@
   "07351743 08 Dec 05:48 Merge feat/juju-lite-v110-edit-schema-and-balance-fix: V01 schema + exact Inworld balance",
   "c4eaf2f0 08 Dec 05:48 fix(juju-lite): keep render_lane/editorial_template strictly inside beat.params (V01 schema clean) & stop Inworld balance double-deduction",
   "8743c6b9 08 Dec 05:34 Merge feat/juju-lite-v109-cinema-craft-design-systems: v1.0.9 cinema craft",
-  "839af7df 08 Dec 05:34 feat(juju-lite): v1.0.9 non-template cinema craft (5 wired Design Systems, content-driven HF presets, y<=82% lock, museum plate shield & unique Ideas hooks)",
-  "bec9f080 08 Dec 05:20 Merge feat/juju-lite-v108-pure-spoken-script-engine: pure spoken 15m script engine",
-  "2326d992 08 Dec 05:20 fix(juju-lite): pure spoken narration contract, chapter retry, SCRIPT_META_LEAK Check 1 guard & H1 hook-grading fix"
+  "839af7df 08 Dec 05:34 feat(juju-lite): v1.0.9 non-template cinema craft (5 wired Design Systems, content-driven HF presets, y<=82% lock, museum plate shield & unique Ideas hooks)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -811,7 +811,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 19, behind 0, uncommitted files outside runs/ 0"
+   "detail": "branch main, ahead 21, behind 0, uncommitted files outside runs/ 0"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -856,7 +856,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 54e6975 with 0, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 81a797b with 0, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -922,9 +922,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  8,
-  5,
-  5
+  2,
+  1,
+  1
  ],
- "sheet_written": false
+ "sheet_written": true
 }
