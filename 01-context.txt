@@ -55,18 +55,19 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 12:37 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 14:38 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- This sheet: 12:37 EAT, Tue 08 Dec 2026. Last sheet: 10:35 EAT, same day.
-- Main head unchanged: 81a797b0 (07:07). No new commits.
+- This sheet: 14:38 EAT, Tue 08 Dec 2026. Last sheet: 12:37 EAT, same day.
+- Main head unchanged: 81a797b0 (07:07). Commits on main have not moved since 07:07.
 - Pull requests unchanged: 5 open, 32 merged, 9 closed.
 - Ledger unchanged: $36.8558 over 13,745 calls. Rust unchanged: 69,391 lines in 17 crates.
 - Film runs unchanged: 4 DONE, 4 FAILED, 24 HOLD. Finish check unchanged: 1 of 23 clauses true.
-- Mac load now 9, 5, 5 (was 1, 2, 3). Agent transcripts written in the last 10 minutes: 0.
-- New, reported by MUNGURA (11:01): the 15-minute film was rebuilt as a 60-second pilot with a live model in the shot seat. Its gate receipt is clean. His own eye finds a stick figure in one shot. No human verdict yet.
-- New, MUNGURA (12:18): a three-design bakeoff ended 0 of 3 at 12:04. A rerun ended 0 of 2 at 12:08. Cause: the model returned empty replies. A new run started at 12:11 and was still running at 12:18.
+- Mac load now 1, 1, 1 (was 9, 5, 5). Agent transcripts written in the last 10 minutes: 0.
+- The live agent page did not answer. Running agents are unknown.
+- Bakeoff status: the 12:18 report (MUNGURA) said iter1 was still running with no result. No later result is on record, so its outcome is not known.
+- No new messages or day-log entries after 12:18 EAT.
 
 ## What worked and what failed
 
@@ -91,6 +92,7 @@ As of 12:37 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 - Storyboard checker returns "0 faults" without checking thoughts, literal-noun share or pauses (worker's code read).
 - 1080p render, voice mode and mic upload return 404. Not re-tested.
 - Swahili coast film, 69 s (lead): the same stock beach photo twice; labels "Kilometers Of / Merchant"; a meaningless icon; a route that does not match its line. Its maps are the best part.
+- Design bakeoff: 0 of 3 (ended 12:04) and 0 of 2 (ended 12:08). Cause: the model lane returned empty replies (MUNGURA, 12:18).
 
 ## App engine and films
 
@@ -130,9 +132,8 @@ As of 12:37 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 
 ## Agents running now
 
-- The live agent page did not answer at 12:37. Running agents are not confirmed from the record.
-- MUNGURA reports at 12:18: the new bakeoff run is still running, and four `claude -p` workers are running.
-- Last logs: MUNGURA 11:01 and 12:18; TEHUTI 10:10, whose motion check was still running when its session ended. The 10:09 and 10:10 audits changed no product code. Code changes since 10:11 are not stated.
+- The live agent page did not answer. Running agents are not confirmed from the record.
+- Last logs: MUNGURA 11:01 and 12:18; TEHUTI 10:10. The 12:18 log reports the iter1 bakeoff still running and four `claude -p` workers running at that time. Nothing after 12:18 is on record.
 - Commits on main: none since 07:07. The facts do not name their authors.
 
 ## Money spent on services
@@ -145,14 +146,14 @@ Total: $36.8558 over 13,745 calls. Unchanged.
 - WaveSpeed: 6 ok, 2 failed, $0.288. Last ok 25 Nov 11:24 EAT.
 - Unsettled: 0 ok, 9 failed, $0.1365. Lead-test: 0 ok, 3 failed, $0.00.
 
-The ledger did not move between 10:35 and 12:37. The spend of the 11:01 pilot and the 12:04 to 12:18 bakeoff is not on record. No balance or spending cap is in the facts. Ambi called agent spend "useless" (6 Dec 21:42). No spending rule is on record since.
+The ledger did not move between 10:35 and 14:38. The spend of the 11:01 pilot and the 12:04 to 12:18 bakeoff is not on record. No balance or spending cap is in the facts. Ambi called agent spend "useless" (6 Dec 21:42). No spending rule is on record since.
 
 ## Broken, blocked or open
 
 - Checks: merged PRs 34 to 46 each show a FAILURE check (which one is unknown). Open PRs 29 to 33 show failing checks.
 - Merges on main name branches not in the PR list. Not reconciled.
 - Security: no review of the 6 Dec hardening commit is on record.
-- **Design bakeoff, 0 of 3 and 0 of 2** (MUNGURA, 12:18): the model lane returned empty replies, mostly on shot s04 in all three systems. No design system has produced a shot under it. A retry or fallback lane is needed before any look comparison means anything (MUNGURA).
+- **Design bakeoff, 0 of 3 and 0 of 2** (MUNGURA, 12:18): the model lane returned empty replies, mostly on shot s04 in all three systems. No design system has produced a shot under it. A retry or fallback lane is needed before any look comparison means anything (MUNGURA). iter1 was still running at 12:18; its result is not on record.
 - **Stick figure in the 60-second pilot** (MUNGURA, 11:01): shot s05 breaks the no-stick-figure rule. No fix recorded.
 - **Shot step fix** (lead, 10:11; MUNGURA, 11:01): a model plans each shot; a missing picture stops the render; the props list leaves the script prompt; a movement check must pass. The pilot passed its movement and missing-picture gates. The props change is not confirmed. The 15-minute film is not rebuilt.
 - Movement: the 15-minute film fails its motion check (37%, lead).
@@ -187,5 +188,5 @@ The ledger did not move between 10:35 and 12:37. The spend of the 11:01 pilot an
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [9, 5, 5]
+- Mac load (1, 5, 15 min): [1, 1, 1]
 - The live agent page did not answer, so running agents are unknown
