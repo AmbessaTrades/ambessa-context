@@ -1,13 +1,12 @@
 # Juju now
 
-As of 00:43 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 02:44 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- This sheet: 00:43 EAT, Wed 09 Dec 2026. Last sheet: 22:42 EAT, Tue 08 Dec.
-- Code size grew: 71,557 lines in 18 crates (was 69,391 in 17).
-- Mac load (1, 5, 15 min) is now 1, 1, 1 (was 8, 6, 4).
-- Unchanged: no new commits on main (newest is bc94d6b2, 08 Dec 20:06 EAT). Pull requests: 5 open, 34 merged, 9 closed. Ledger: $36.8558 over 13,745 calls, not moved. Film runs: 4 DONE, 4 FAILED, 24 HOLD, no new run. Finish check: 1 of 23 clauses true. Agent transcripts written in the last 10 minutes: 0.
+- This sheet: 02:44 EAT, Wed 09 Dec 2026. Last sheet: 00:43 EAT, Wed 09 Dec.
+- Mac load (1, 5, 15 min) is now 6, 4, 3 (was 1, 1, 1). This is the only fact that moved.
+- Unchanged: no new commits on main (newest is bc94d6b2, 08 Dec 20:06 EAT). Pull requests: 5 open, 34 merged, 9 closed. Ledger: $36.8558 over 13,745 calls. Film runs: 4 DONE, 4 FAILED, 24 HOLD, no new run. Finish check: 1 of 23 clauses true. Agent transcripts written in the last 10 minutes: 0.
 - No messages, workers or day-log entries on record.
 - The live agent page did not answer. Running agents are unknown.
 - Design bakeoff iteration 1: no result on record.
@@ -15,9 +14,9 @@ As of 00:43 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 ## What worked and what failed
 
 **Worked** (judged by whoever ran it; no second reader)
-- PRs 42 to 46 merged. Their titles name v1.0.0 to v1.0.4. Commit titles on main name v1.1.1 to v1.2.1. The v1.0.5 named in the last sheet is not in the PR list.
+- PRs 42 to 46 merged. Their titles name v1.0.0 to v1.0.4. Commit titles on main name v1.1.1 to v1.2.1. The v1.0.5 named in earlier sheets is not in the PR list.
 - Line-order check (lead's measure): found 120 of 120 swapped strips, flagged 0 of 120 good ones. It does not judge taste.
-- 60-second pilot (MUNGURA, 11:01): receipt reports all gates passed, 8 of 8 shots reviewed, 0 missing pictures, 0 unplanned freezes, 100% word match. These are gate results only. MUNGURA's eye disagrees on one shot (see Waiting on Ambi).
+- 60-second pilot (MUNGURA, 11:01): receipt reports all gates passed, 8 of 8 shots reviewed, 0 missing pictures, 0 unplanned freezes, 100% word match. These are gate results only. MUNGURA's eye disagrees on one shot.
 - Juju Lite v1.0.4 live Google voice test: 3.7 minutes of proof (lead's claim).
 
 **Ambi's refusals and verdicts** (in his sense, not softened)
@@ -41,7 +40,7 @@ As of 00:43 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- `juju make` runs on disk: 4 DONE, 4 FAILED, 24 HOLD. The only DONE run is strip-japan, 60 s, 0.008751 US (25 Nov 08:34). Newest HOLD: ottoman12f (25 Nov 11:25, stopped at Pictures and form). Newest FAILED: proof12c (25 Nov 09:47, stopped at Render and mix).
+- `juju make` run record: 4 DONE, 4 FAILED, 24 HOLD. The only DONE run is strip-japan, 60 s, 0.008751 US (25 Nov 08:34). Newest HOLD: ottoman12f (25 Nov 11:25, stopped at Pictures and form). Newest FAILED: proof12c (25 Nov 09:47, stopped at Render and mix).
 - The 15-minute film and the 60-second pilot are not in the `juju make` run record.
 - Shot step: the compiler header says "Zero LLM calls", and the pipeline default is off (MUNGURA, code read, 10:09). The pilot used a live model as director (MUNGURA, 11:01). The 15-minute film has not been rebuilt.
 - 15-minute film "Why Pure Silence…" (Juju Lite, 15 m 26 s), audited by MUNGURA; TEHUTI agrees: 24 of 199 shots show a "missing picture" marker and only 7 have a real picture. The picture rule gives a warning only, so the film passed. 78 of 199 beats are 3-box diagrams split at commas. Lines with no number get fake "Stage I / II / Peak" bars. Headlines are the first 7 words of a sentence. Chapters 1, 3, 5 and 6 each open at the same kitchen table. Quality checks cover loudness, black frames and word match, not picture. The auditors did not listen to the voices.
@@ -63,7 +62,7 @@ As of 00:43 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 
 ## Mac app and APK
 
-- 1 APK file built. No record of a shipped build. No Mac app build named.
+- One APK file built. No record of a shipped build. No Mac app build named.
 - PR 39 (merged 7 Dec) claims native Mac and APK builders. Not verified.
 - Commit 9193620d (v1.2.0) names "native UI fixes". Not verified.
 - The release lock stays closed until both suites pass on one build. No record that they pass.
@@ -101,7 +100,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 - Literal versus non-literal cuts: the Blacksite rule is literal. No lesson supports non-literal cuts (lead).
 - Plate picker: zero-score plates are not rejected; ties fall to path order; one plate is held across a scene (code read). The cause of the single plate in the Vajra bell scene is inferred.
 - Style conflicts across documents: sentence limit 13.8 words in one rule, 18.0 in code. Reading level "Grade-6" in one file, "10-year-old" in another. Version 0.9.7 against 0.8.
-- Font rule: agent rules ban Boska and Ronzino and lock Switzer. Identity files use them.
+- Font rule: agent rules ban two fonts and lock Switzer. Identity files use the banned fonts.
 - Background: the direct-director doc bans cream; a world file needs it; v1.1.2 says "flat cream plates". Open.
 - DeepSeek status: one source says retired, another says default. Not checked live.
 - Two servers: Python juju-lite or Rust juju-serve. Not decided.
@@ -129,5 +128,5 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [1, 1, 1]
+- Mac load (1, 5, 15 min): [6, 4, 3]
 - The live agent page did not answer, so running agents are unknown
