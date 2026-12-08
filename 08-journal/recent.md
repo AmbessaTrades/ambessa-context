@@ -1,6 +1,38 @@
 # Juju day log, newest first
 
-Rebuilt 08:34 EAT, Tue 08 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:35 EAT, Tue 08 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-08 10:10 EAT — TEHUTI — Juju Lite v1.0.7 audit: films are slop because the shot compiler makes no model calls
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite v1.0.7 audit: films are slop because the shot compiler makes no model calls
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session be79df5e)
+- Ambi asked why the Juju Lite films are still 'such terrible slop' when the pipeline looks sophisticated, and asked for the two v1.0.6/1.0.7 videos to be audited.
+- Found the cause in code: recipe_compiler.py states 'Zero LLM calls', so the script-to-shot step never reads the script. The 5 Dec film he liked was planned shot by shot by a model.
+- In the 15-minute film, 24 of 199 shots show a green 'missing picture' triangle. Only 7 shots have a real picture. The 35% real-picture rule only logs a warning, so the film still passed.
+- Lines without numbers get fake bar charts ('Stage I / Stage II / Peak') with random heights. Written audit appended to ~/debate-agent/memory/shortterm/2026-12-08.md. No fix applied yet.
+- Still open: the motion check on the 15-minute film was running in background when the session ended; no code changes were made.
+- Files changed: apps/juju-lite/recipe_compiler.py; apps/juju-lite/motion_bridge.py; apps/juju-lite/pipeline.py
+- Status: in-progress — audit written and root cause found in code; fix and motion check of the 15-minute film still open
+
+---
+
+- Motion check (added 10:11): scripts/motionqa.py on the 15m film = FAIL, 341 s with no motion outside a planned hold (37% of 926 s), first freeze at 1 s. The film shipped as QC-passed without this check.
+
+---
+
+## 2026-12-08 10:09 EAT — MUNGURA — Juju Lite v1.0.7 films audited: slop comes from a counting compiler, not taste
+<!-- type: event -->
+**From:** MUNGURA
+Harness: Claude Code (claude-opus-5-5), read-only audit asked by Ambi. No product files edited; builder thread b9be4a12 (Gemini) owns the lane.
+
+- **Changed:** nothing in code. Watched both films (15m26s LOT "Why Pure Silence…" vid_6717f4e8ee, 69s Swahili coast proof) as 30s contact sheets + 4fps strips, and compared to the 5 Dec 60s SFE-KING proof Ambi called an excellent start.
+- **Why-verdict (measured):** all 199 beats have source=compiler; apps/juju-lite/recipe_compiler.py:3 "Zero LLM calls"; pipeline.py:1176 use_llm=False default. Picture style rotates round-robin (7 hf_* templates × 24-25 each). Headlines = first ≤7 words of the sentence (recipe_compiler.py:956) → "If that's", "Your mind can treat". 78/199 beats are 3-box diagrams from comma splits. Non-numeric lines get fake Stage I/II/Peak bars with hash-random heights (motion_bridge.py:1310-1325). 24 beats show a green-triangle placeholder when no plate exists (motion_bridge.py:2403). Origin/Shift/Leverage fallback labels (motion_bridge.py:1254). Only 7 plates for 199 beats; 35% plate floor is a warning, film still "passed". Script prompt hard-codes "table, phone, clock, doorway, coffee mug, hallway" (longform_script_engine.py:1823ff) and writes 6 chapters in parallel blind to each other → chapters 1,3,5,6 all reopen at the kitchen table. QC checks loudness/black/word-match only, never meaning. Breakthrough film = 9 hand-directed beats (real papyrus, scribe statue, 3D monk, camera feel per beat) via potion engine, which Juju Lite never calls.
+- **Status-open:** fix not started (builder lane). Recommendation: put a model back in the director seat per beat (plate/picture choice + label written for the viewer), block on missing plate instead of triangle, then 60s pilot judged by eye. Voice comparison Inworld vs Google not listened by me.
+- **Related:** runs/juju-lite/videos/vid_6717f4e8ee_*/potion/manifest_1080p.json, runs/power-proofs/20261205_juju_potion_sfe_king_60s.json
 
 ---
 
