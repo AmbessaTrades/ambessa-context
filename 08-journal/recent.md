@@ -1,6 +1,30 @@
 # Juju day log, newest first
 
-Rebuilt 10:35 EAT, Tue 08 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:37 EAT, Tue 08 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-08 12:18 EAT — MUNGURA — Juju Lite design bakeoff dead-ends at 0/3: sonnet-5-5 returns empty; iter1 relaunched and still running
+
+**Changed.** A three-design bakeoff on the same video (blank_canvas, hyperframes_living_cinema, paper_terrain_relief; 60 s, 480p) finished at 12:04 with passed_count 0/3, elapsed 621.6 s (`pilot_60s/bakeoff/bakeoff_receipt.json`). A first iter1_ekonte_0m_1m run (2 systems) also ended 0/2 at 12:08 (268 s, shots_count 0; `runs/juju-lite/bakeoff_ledger.jsonl`, ts 2026-12-08T09:08:23Z). The :4800 app server was brought back up (uvicorn pid 53281) and a fresh iter1 POST was issued at 12:11; at 12:18 the blank_canvas storyboard receipt had been rewritten (12:17:04) and four claude -p workers were still running.
+
+**Why verdict.** Every failure is `storyboard_director_failed` / `LIVE_LLM_DIRECTOR_FAILED`: claude-code/claude-sonnet-5-5 returned ok=False empty=True, with s04 failing in all three systems and further empty replies on s01, s02, s06, s07 and s08 across the runs. No design system reached render, so this bakeoff measures the model lane, not the looks — the same model produced the passing pilot at 11:01.
+
+**Status open.** iter1 (blank_canvas + hyperframes_living_cinema) is still running with no result yet; no design system has produced a single shot under bakeoff; the empty-response replies need a retry or fallback lane before any look comparison is valid.
+
+**Related.** runs/juju-lite/videos/vid_6717f4e8ee_why-pure-silence-makes-some-people-panic-in-seco/pilot_60s/bakeoff/bakeoff_receipt.json; …/bakeoff/iter1_ekonte_0m_1m/; runs/juju-lite/bakeoff_ledger.jsonl
+
+---
+
+## 2026-12-08 11:01 EAT — MUNGURA — Juju Lite 60s pilot rendered with a live model director: gates pass, a stickman still ships
+
+**Changed.** The 60-second pilot for vid_6717f4e8ee ("Why Pure Silence Makes Some People Panic In Seconds") was rebuilt with the director model in the seat: `pilot_60s/storyboard.json`, `pilot_60s/pilot_60s_480p.mp4` (41,185,662 bytes, 854x480, 60.115 s, 24 fps), `pilot_60s/pilot_receipt.json`, contact sheet `pilot_60s/storyboard_frames/storyboard_contact_sheet.jpg`. Receipt: director_mode=live_llm, source_mode=live_llm, 8 shots, missing_pictures=0, static_motion_shots=0, text_share=25%, validation passed, motionqa passed (0 s unplanned freeze), check2_tech passed, check3 STT match 100% / WER 0%, review 8/8 shots passed, llm_errors=[], render 116 s.
+
+**Why verdict.** This is the remedy the 10:09 audit named — put a model back in the director seat per beat instead of the zero-LLM compiler — and the full gate chain reported clean on that run.
+
+**Status open.** The gates passed but the picture is not clean by eye: my own read of the contact sheet shows shot s05 (33.3–41.6 s) is a literal stick figure — circle head, dot eyes, stick arms and legs — which Pass 1B's own "HARD ZERO-STICKMEN" law forbids, and s03/s06 line figures sit on the same edge. A counting reviewer approved a film its own law rejects, so a human eye verdict is still missing and the full 15m26s film is not rebuilt.
+
+**Related.** runs/juju-lite/videos/vid_6717f4e8ee_why-pure-silence-makes-some-people-panic-in-seco/pilot_60s/pilot_receipt.json; …/pilot_60s/storyboard_frames/storyboard_contact_sheet.jpg; audit entries 10:09 and 10:10 today.
 
 ---
 
