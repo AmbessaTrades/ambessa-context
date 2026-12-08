@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 16:39 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 18:40 EAT, Tue 08 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 47 | open | failure, in_progress, success | feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI | +65370 -6546 |
 | 46 | merged | failure, skipped, success | Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof | +6929 -899 |
 | 45 | merged | failure, skipped, success | Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV | +10577 -464 |
 | 44 | merged | failure, skipped, success | feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale | +11403 -1420 |
@@ -51,6 +52,23 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 47. feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI
+
+## Summary
+- **2-Pass Living Editorial Cinema Director** (`apps/juju-lite/storyboard_director.py`, `prompt_compiler.py`, `llm_bridge.py`): Replaces blind geometric template loops with Pass 1A studio e-konte shot planning + Pass 1B native-async bespoke scene forging (`hyperframes_living_cinema` golden direction proven on 3-minute `iter2_3min_mid_4m_7m_hlc`, `0.0s` MotionQA freeze, `99.89%` Cohere 2 Flash sync), lean ~9 KB prompts, `AMBI-EAR.md` fix, and `ctx.filter = blur` CPU stall guard.
+- **Offline Cinema Primitives Kit** (`apps/juju-lite/cinema_primitives/`): Pure-JS deterministic offline ports of `oil-ui`, `manim`, `anatomy` (2.5D/3D perspective camera + near-plane clipping), `matter-js` (pre-baked), and `p5` mystic fields (0 CDN, 0 WebGL).
+- **Clean 5-Column Studio E-Konte Storyboard Sheet & Fast 480p Render** (`apps/juju-lite/motion_bridge.py`, `plate_vault.py`, `pipeline.py`, `server.py`): Clean uncluttered frames (zero red arrows over art), focus/angle/lens/gaze/word-cue columns, 573 verified pre-1929 museum plates indexed, `start_offset_s` + `run_tag` audio slicing (`zsh.00` extra voice spend), `-crf 23 -preset superfast` 480p encoding, and fail-closed `MISSING_PICTURE_BLOCKER` + `motionqa.py` Check 2 gate (`qc_engine.py`).
+- **Frontend UI Fixes** (`apps/juju-lite/web/js/{app.js,modals.js,views/videos.js}`, `web/styles/app.css`): Fixed Autopilot modal click from sidebar and Cmd+K search, stopped Cmd+K search from triggering dirty unsaved prompts, replaced all native browser `confirm`/`alert` popouts with native Juju Lite dark modals, and replaced the clipped native `<select>` in `Videos -> Steps` with a custom dark obsidian dropdown.
+- **Skills & Tests**: Added `cinema-storyboard-grammar`, 4 cinema-kit skills, and `test_v120_storyboard_motionqa.py`.
+
+## Verification
+- `python3 apps/juju-lite/skill_linter.py`: **55/55 PASS** (0 errors, 0 warnings)
+- `test_v120_storyboard_motionqa.py`: **7/7 PASS**
+- `test_v108_script_purity.py`: **8/8 PASS**
+- `test_v107_autopilot_voice_credits_mobile.py`: **5/5 PASS**
+- `test_v105_skills_rules_qc_rea.py`: **9/9 PASS** (`LIVE_DB_SHA256_UNCHANGED`)
+- Live server `(local page) `ok: true`, `app_version: 1.2.0`
 
 ## 46. Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof
 
