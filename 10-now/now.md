@@ -1,56 +1,57 @@
 # Juju now
 
-As of 22:42 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 00:43 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- This sheet: 22:42 EAT, Tue 08 Dec 2026. Last sheet: 20:41 EAT, same day.
-- Mac load is now 8, 6, 4 (was 4, 4, 4). The cause is not on record.
-- Unchanged: no new commits on main (newest is bc94d6b2, 20:06 EAT). Pull requests: 5 open, 34 merged, 9 closed. Ledger: $36.8558 over 13,745 calls. Film runs: 4 DONE, 4 FAILED, 24 HOLD, no new run. Finish check: 1 of 23 clauses true. Agent transcripts written in the last 10 minutes: 0.
-- No messages, workers or day-log entries are on record.
+- This sheet: 00:43 EAT, Wed 09 Dec 2026. Last sheet: 22:42 EAT, Tue 08 Dec.
+- Code size grew: 71,557 lines in 18 crates (was 69,391 in 17).
+- Mac load (1, 5, 15 min) is now 1, 1, 1 (was 8, 6, 4).
+- Unchanged: no new commits on main (newest is bc94d6b2, 08 Dec 20:06 EAT). Pull requests: 5 open, 34 merged, 9 closed. Ledger: $36.8558 over 13,745 calls, not moved. Film runs: 4 DONE, 4 FAILED, 24 HOLD, no new run. Finish check: 1 of 23 clauses true. Agent transcripts written in the last 10 minutes: 0.
+- No messages, workers or day-log entries on record.
 - The live agent page did not answer. Running agents are unknown.
-- Design bakeoff iter1: still no result on record.
+- Design bakeoff iteration 1: no result on record.
 
 ## What worked and what failed
 
 **Worked** (judged by whoever ran it; no second reader)
-- PRs 42 to 46 merged. Their titles name v1.0.0 to v1.0.4. Commit titles on main name v1.1.1 to v1.2.1. The last sheet's "v1.0.5" is not in the PR list.
+- PRs 42 to 46 merged. Their titles name v1.0.0 to v1.0.4. Commit titles on main name v1.1.1 to v1.2.1. The v1.0.5 named in the last sheet is not in the PR list.
 - Line-order check (lead's measure): found 120 of 120 swapped strips, flagged 0 of 120 good ones. It does not judge taste.
-- 60-second pilot (MUNGURA, 11:01): receipt reports all gates passed, 8 of 8 shots reviewed, 0 missing pictures, 0 unplanned freezes, 100% word match. These are gate results. MUNGURA's eye disagrees on one shot (see below).
+- 60-second pilot (MUNGURA, 11:01): receipt reports all gates passed, 8 of 8 shots reviewed, 0 missing pictures, 0 unplanned freezes, 100% word match. These are gate results only. MUNGURA's eye disagrees on one shot (see Waiting on Ambi).
 - Juju Lite v1.0.4 live Google voice test: 3.7 minutes of proof (lead's claim).
 
 **Ambi's refusals and verdicts** (in his sense, not softened)
-- 24 Nov 13:51: code-drawn storyboard frames: "garbage".
-- 24 Nov 20:57: script line "the sun gave nothing": "What kind of slop is that?"
-- 24 Nov 23:17: the McDonald's dot strip: "the worst looking thing ive ever seen".
+- 24 Nov: code-drawn storyboard frames: "garbage".
+- 24 Nov: script line "the sun gave nothing": "What kind of slop is that?"
+- 24 Nov: the McDonald's dot strip: "the worst looking thing ive ever seen".
 - 6 Dec 08:03: the one-minute depiction "is very weak".
 - 6 Dec 08:44: "too much on the screen at once" and "a mess", on screen clutter and sound effects.
 - 6 Dec 21:42: agent spend "useless".
-- 8 Dec (per TEHUTI, 10:10): the Juju Lite films are "such terrible slop".
+- 8 Dec (reported by TEHUTI, 10:10): the Juju Lite films are "such terrible slop".
 
 **Failed or weak**
 - Three-seat taste vote: close to a coin flip (lead: 17 of 22 win or tie). It cannot hear a robotic but clean voice.
 - Judge sources hold one Ambi refusal and three praise rows (lead).
 - Storyboard checker returns "0 faults" without checking thoughts, literal-noun share or pauses (worker's code read).
 - 1080p render, voice mode and mic upload return 404. Not re-tested.
-- Swahili coast film, 69 s (lead): same stock beach photo twice; labels "Kilometers Of / Merchant"; a meaningless icon; a route that does not match its line. Its maps are the best part.
+- Swahili coast film, 69 s (lead): same stock beach photo twice; labels "Kilometers Of / Merchant"; a meaningless icon; a route that does not match its line. Its maps are the best part (lead).
 - Design bakeoff: 0 of 3 (ended 12:04) and 0 of 2 (ended 12:08). The model lane returned empty replies (MUNGURA, 12:18).
 - Regression: scores rise then fall. Root cause not confirmed.
 
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- `juju make` runs: 4 DONE, 4 FAILED, 24 HOLD. Newest DONE: strip-japan, 60 s, 0.008751 US (25 Nov 08:34). Newest HOLD: ottoman12f (25 Nov 11:25, stopped at Pictures and form). Newest FAILED: proof12c (25 Nov 09:47, stopped at Render and mix).
+- `juju make` runs on disk: 4 DONE, 4 FAILED, 24 HOLD. The only DONE run is strip-japan, 60 s, 0.008751 US (25 Nov 08:34). Newest HOLD: ottoman12f (25 Nov 11:25, stopped at Pictures and form). Newest FAILED: proof12c (25 Nov 09:47, stopped at Render and mix).
 - The 15-minute film and the 60-second pilot are not in the `juju make` run record.
 - Shot step: the compiler header says "Zero LLM calls", and the pipeline default is off (MUNGURA, code read, 10:09). The pilot used a live model as director (MUNGURA, 11:01). The 15-minute film has not been rebuilt.
-- 15-minute film "Why Pure Silence…" (Juju Lite, 15 m 26 s), audit by MUNGURA; TEHUTI agrees: 24 of 199 shots show a "missing picture" marker; only 7 have a real picture. The picture rule gives a warning only, so the film passed. 78 of 199 beats are 3-box diagrams split at commas. Lines with no number get fake "Stage I / II / Peak" bars. Headlines are the first 7 words of a sentence. Chapters 1, 3, 5 and 6 each open at the same kitchen table. Quality checks cover loudness, black frames and word match, not picture. The auditors did not listen to the voices.
+- 15-minute film "Why Pure Silence…" (Juju Lite, 15 m 26 s), audited by MUNGURA; TEHUTI agrees: 24 of 199 shots show a "missing picture" marker and only 7 have a real picture. The picture rule gives a warning only, so the film passed. 78 of 199 beats are 3-box diagrams split at commas. Lines with no number get fake "Stage I / II / Peak" bars. Headlines are the first 7 words of a sentence. Chapters 1, 3, 5 and 6 each open at the same kitchen table. Quality checks cover loudness, black frames and word match, not picture. The auditors did not listen to the voices.
 - Motion check on the 15-minute film: FAIL (lead, 10:11). 37% of its time shows no motion outside a planned hold. Not re-run. The film shipped as QC-passed without this check.
 - Autopilot scheduler and 15-minute script engine: on main by title (v1.0.7, v1.0.8, v1.1.4). The facts do not say whether the 15-minute film came from them.
-- Render speed: 4.4 seconds per film second (lead's `juju make`). The research document gives 1.32 times real time at 720p. Not measured. Any stage edit re-renders the whole film.
+- Render speed: 4.4 seconds per film second (lead's `juju make`). The research document gives 1.32 times real time at 720p; not measured. Any stage edit re-renders the whole film.
 - Pictures: 65 harvested, 22 used in the R-N3 test, 43 unused.
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive.
 - Picture-to-word match: 23 of 60 on the last film. No fix confirmed in any render.
-- Code: 69,391 lines in 17 crates. 60 skills. 35 decisions.
+- Code: 71,557 lines in 18 crates. 60 skills. 35 decisions.
 
 ## Web app and rooms
 
@@ -72,8 +73,8 @@ As of 22:42 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 ## Agents running now
 
 - The live agent page did not answer. Running agents are not confirmed.
-- No messages, workers or day-log entries are on record.
-- Last logs: MUNGURA 11:01 and 12:18; TEHUTI 10:10. The 12:18 log reports the iter1 bakeoff still running and four `claude -p` workers running at that time. Nothing later is on record.
+- No messages, workers or day-log entries on record.
+- Last logs: MUNGURA 11:01 and 12:18; TEHUTI 10:10. The 12:18 log reports the iteration 1 bakeoff still running and four `claude -p` workers running at that time. Nothing later is on record.
 - Commits 211b9f67 (20:05) and bc94d6b2 (20:06) are on main. The facts do not name their authors.
 
 ## Money spent on services
@@ -86,7 +87,7 @@ Total: $36.8558 over 13,745 calls. Unchanged.
 - WaveSpeed: 6 ok, 2 failed, $0.288. Last ok 25 Nov 11:24 EAT.
 - Unsettled: 0 ok, 9 failed, $0.1365. Lead-test: 0 ok, 3 failed, $0.00.
 
-The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04 to 12:18 bakeoff is not on record. No balance or spending cap is in the facts. No spending rule is on record since Ambi's "useless".
+The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and the 12:04 to 12:18 bakeoff is not on record. No balance or spending cap is in the facts. No spending rule is on record since Ambi's "useless".
 
 ## Broken, blocked or open
 
@@ -106,8 +107,8 @@ The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04
 - Two servers: Python juju-lite or Rust juju-serve. Not decided.
 - Google Voice: commit 4189902f is titled "glitch-free Google Voice". Not tested.
 - Map spec not rendered. Juju Bench: six files designed, not started.
-- Security: no review of the 6 Dec hardening commit is on record.
-- Design-system folders on disk: 17 items, including brand, fonts, foundry-mystic, foundry-winners, house, kits, looks, proof, proto and several work folders.
+- Security: no review of the 6 Dec hardening work is on record.
+- Design-system folders on disk: 17 items (brand, fonts, house, kits, looks, proof, proto, and several work folders).
 
 ## Waiting on Ambi
 
@@ -121,12 +122,12 @@ The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04
 - Pull requests: 5 open, 34 merged, 9 closed
 - Paid calls in the test ledger: 13745, $36.8558 in all {deepseek: 11.1336, openrouter: 12.368, google: 8.7024, inworld: 4.2272, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 120 ok, 16 refused or failed, last ok 28 Nov 22:22 EAT; inworld 655 ok, 1 refused or failed, last ok 08 Dec 05:39 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
-- Rust: 69,391 lines in 17 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
+- Rust: 71,557 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: 4 DONE, 4 FAILED, 24 HOLD
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [8, 6, 4]
+- Mac load (1, 5, 15 min): [1, 1, 1]
 - The live agent page did not answer, so running agents are unknown
