@@ -1,5 +1,5 @@
 {
- "as_of": "02:30 EAT, Tue 08 Dec 2026",
+ "as_of": "04:31 EAT, Tue 08 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -786,6 +786,9 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "d9d6a8cc 08 Dec 03:47 Merge feat/juju-lite-v106-prompts-cohere-ux-routing: Juju Lite v1.0.6",
+  "d580f32d 08 Dec 03:47 feat(juju-lite): v1.0.6 Cohere 2 Flash STT, 35 Neon High specs, auto-routing, right-click menus, UX & Focus Pipeline Loop #1",
+  "9bc6e120 08 Dec 02:42 fix(juju-lite): live Claude Code chat brain, real 1079-video /outliers, and 4 wired v1.0.5 engine tools",
   "bd5ca11f 08 Dec 02:12 Merge branch 'feat/juju-lite-v105-skills-rules-qc-rea' into main (Juju Lite v1.0.5)",
   "02be2ccc 08 Dec 02:12 feat(juju-lite): v1.0.5 scoped 9-dept skills, lexicon, Parakeet QC, REA fork, map-collage & UI overhaul",
   "4d9c9f76 08 Dec 00:39 Merge pull request #46 from AmbessaTrades/feat/juju-lite-v104-hyperframes-blank-canvas-live-voice",
@@ -794,10 +797,7 @@
   "e73b0ca5 07 Dec 23:32 feat(juju-lite): v1.0.3 taste director, semantic plates, steady chapter voice, dual meters & YouTube-to-REAV",
   "f59001d9 07 Dec 21:19 Merge pull request #44 from AmbessaTrades/feat/juju-lite-v102-vidrush-recipe-g4-voice-4x-scale",
   "aa69a4cd 07 Dec 21:19 feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale",
-  "83da3e9e 07 Dec 19:51 Merge pull request #43 from AmbessaTrades/feat/juju-lite-v101-isolation-seals-proactive-win-sift",
-  "82ceda6e 07 Dec 19:50 feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift",
-  "04488ef0 07 Dec 18:35 Merge pull request #42 from AmbessaTrades/feat/juju-lite-v100-security-guide-plain-names",
-  "b22a3661 07 Dec 18:34 feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming"
+  "83da3e9e 07 Dec 19:51 Merge pull request #43 from AmbessaTrades/feat/juju-lite-v101-isolation-seals-proactive-win-sift"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -811,7 +811,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 2, behind 0, uncommitted files outside runs/ 2"
+   "detail": "branch feat/juju-lite-v107-autopilot-voice-15m-cinema, ahead 5, behind 0, uncommitted files outside runs/ 20"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -856,7 +856,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now bd5ca11 with 2, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now d9d6a8c with 20, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -922,8 +922,8 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
-  3,
+  7,
+  4,
   3
  ],
  "sheet_written": true
