@@ -1,22 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 14:38 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 16:39 EAT, Tue 08 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
 <ul>
-<li>This sheet: 14:38 EAT, Tue 08 Dec 2026. Last sheet: 12:37 EAT, same day.</li>
-<li>Main head unchanged: 81a797b0 (07:07). Commits on main have not moved since 07:07.</li>
-<li>Pull requests unchanged: 5 open, 32 merged, 9 closed.</li>
-<li>Ledger unchanged: $36.8558 over 13,745 calls. Rust unchanged: 69,391 lines in 17 crates.</li>
-<li>Film runs unchanged: 4 DONE, 4 FAILED, 24 HOLD. Finish check unchanged: 1 of 23 clauses true.</li>
-<li>Mac load now 1, 1, 1 (was 9, 5, 5). Agent transcripts written in the last 10 minutes: 0.</li>
+<li>This sheet: 16:39 EAT, Tue 08 Dec 2026. Last sheet: 14:38 EAT, same day.</li>
+<li>Nothing new in the messages or day log after 12:18 EAT. No commits on main since 07:07. No new film run.</li>
+<li>Mac load now 2, 3, 3 (was 1, 1, 1).</li>
+<li>Unchanged: 5 pull requests open, 32 merged, 9 closed. Ledger $36.8558 over 13,745 calls. Rust 69,391 lines in 17 crates. Film runs 4 DONE, 4 FAILED, 24 HOLD. Finish check 1 of 23 clauses true. 0 agent transcripts written in the last 10 minutes.</li>
 <li>The live agent page did not answer. Running agents are unknown.</li>
-<li>Bakeoff status: the 12:18 report (MUNGURA) said iter1 was still running with no result. No later result is on record, so its outcome is not known.</li>
-<li>No new messages or day-log entries after 12:18 EAT.</li>
+<li>Design bakeoff iter1: no result on record after 12:18.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked</b> (judged by whoever ran it; no second reader)</p>
 <ul>
-<li>v1.0.0 to v1.0.4 merged (PRs 42 to 46). v1.0.5 to v1.1.4 are on main by commit title only. Nothing shows a test or render of them.</li>
+<li>PRs 42 to 46 (v1.0.0 to v1.0.4) merged. v1.0.5 to v1.1.4 are on main by commit title only. Nothing shows a test or render of them.</li>
 <li>Line-order check (lead's measure): found 120 of 120 swapped strips, flagged 0 of 120 good ones. It does not judge taste.</li>
 <li>60-second pilot (MUNGURA, 11:01): receipt reports all gates passed, 8 of 8 shots reviewed, 0 missing pictures, 0 unplanned freezes, 100% word match. These are gate results. MUNGURA's eye disagrees on one shot (see below).</li>
 <li>Juju Lite v1.0.4 live Google voice test: 3.7 minutes of proof (lead's claim).</li>
@@ -28,16 +25,16 @@
 <li>24 Nov 23:17: the McDonald's dot strip: "the worst looking thing ive ever seen".</li>
 <li>6 Dec 08:03: the one-minute depiction "is very weak".</li>
 <li>6 Dec 08:44: "too much on the screen at once" and "a mess", on screen clutter and sound effects.</li>
-<li>8 Dec (per TEHUTI): the Juju Lite films are "such terrible slop".</li>
+<li>8 Dec (per TEHUTI, 10:10): the Juju Lite films are "such terrible slop".</li>
 </ul>
 <p><b>Failed or weak</b></p>
 <ul>
 <li>Three-seat taste vote: close to a coin flip (lead: 17 of 22 win or tie). It cannot hear a robotic but clean voice.</li>
-<li>Both held-out proofs failed their own keys (lead, 7 Dec).</li>
+<li>Both held-out proofs failed their own answer sheets (lead, 7 Dec).</li>
 <li>Judge sources hold one Ambi refusal and three praise rows (lead).</li>
 <li>Storyboard checker returns "0 faults" without checking thoughts, literal-noun share or pauses (worker's code read).</li>
 <li>1080p render, voice mode and mic upload return 404. Not re-tested.</li>
-<li>Swahili coast film, 69 s (lead): the same stock beach photo twice; labels "Kilometers Of / Merchant"; a meaningless icon; a route that does not match its line. Its maps are the best part.</li>
+<li>Swahili coast film, 69 s (lead): same stock beach photo twice; labels "Kilometers Of / Merchant"; a meaningless icon; a route that does not match its line. Its maps are the best part.</li>
 <li>Design bakeoff: 0 of 3 (ended 12:04) and 0 of 2 (ended 12:08). Cause: the model lane returned empty replies (MUNGURA, 12:18).</li>
 </ul>
 <h2>App engine and films</h2>
@@ -46,10 +43,10 @@
 <li><code>juju make</code> runs: 4 DONE, 4 FAILED, 24 HOLD. Newest DONE: strip-japan, 60 s, 0.008751 US (25 Nov 08:34). Newest HOLD: ottoman12f (25 Nov 11:25, stopped at Pictures and form). Newest FAILED: proof12c (25 Nov 09:47, stopped at Render and mix).</li>
 <li>The 15-minute film and the 60-second pilot are not in the <code>juju make</code> run record.</li>
 <li>Shot step: the compiler header says "Zero LLM calls", and the pipeline default is off (MUNGURA, code read, 10:09). The 60-second pilot used a live model as director (MUNGURA, 11:01). The 15-minute film has not been rebuilt.</li>
-<li>15-minute film "Why Pure Silence…" (Juju Lite, 15 m 26 s), audit by MUNGURA, TEHUTI agrees: 24 of 199 shots show a green "missing picture" triangle; only 7 have a real picture. The 35% picture rule gives a warning only, so the film passed. 78 of 199 beats are 3-box diagrams split at commas. Lines with no number get fake "Stage I / II / Peak" bars. Headlines are the first 7 words of a sentence. The look rotates in fixed order. Chapters 1, 3, 5 and 6 each open at the same kitchen table. Quality checks cover loudness, black frames and word match, not picture. The auditors did not listen to the voices.</li>
-<li>Motion check on the 15-minute film FAILED (lead, 10:11): 341 s of 926 s (37%) show no motion outside a planned hold. Not re-run since.</li>
-<li>60-second pilot (MUNGURA, 11:01): 8 shots, 60.1 s, 854 by 480. Receipt: director live model, source live model, text share 25%, validation and motion checks passed. MUNGURA's eye: shot s05 (33.3 to 41.6 s) is a literal stick figure. His own rule "HARD ZERO-STICKMEN" forbids that. Shots s03 and s06 sit on the same edge. A counting reviewer approved what its own law rejects.</li>
-<li>Reference: 5 Dec 60 s SFE-KING proof (MUNGURA, lead): 9 shots, each planned by a model for its line, with a real papyrus, a scribe statue and a 3D monk. Ambi called it "an excellent start" (per MUNGURA). The 3D work was paused. The potion engine is not wired into Juju Lite.</li>
+<li>15-minute film "Why Pure Silence…" (Juju Lite, 15 m 26 s), audit by MUNGURA; TEHUTI agrees: 24 of 199 shots show a green "missing picture" triangle; only 7 have a real picture. The 35% picture rule gives a warning only, so the film passed. 78 of 199 beats are 3-box diagrams split at commas. Lines with no number get fake "Stage I / II / Peak" bars. Headlines are the first 7 words of a sentence. The look rotates in fixed order. Chapters 1, 3, 5 and 6 each open at the same kitchen table. Quality checks cover loudness, black frames and word match, not picture. The auditors did not listen to the voices.</li>
+<li>Motion check on the 15-minute film: FAIL (lead, 10:11). 341 s of 926 s (37%) show no motion outside a planned hold. Not re-run since. The film shipped as QC-passed without this check.</li>
+<li>60-second pilot (MUNGURA, 11:01): 8 shots, 60.1 s, 854 by 480. Receipt: director live model, source live model, text share 25%, validation and motion checks passed. MUNGURA's eye: shot s05 (33.3 to 41.6 s) is a literal stick figure, which breaks his own "HARD ZERO-STICKMEN" rule. s03 and s06 sit on the same edge. The counting reviewer approved it anyway.</li>
+<li>Reference: 5 Dec 60 s SFE-KING proof: 9 shots, each planned by a model for its line, with a real papyrus, a scribe statue and a 3D monk. Ambi called it "an excellent start" (reported by MUNGURA). The 3D work was paused. The potion engine is not wired into Juju Lite.</li>
 <li>Render speed not reconciled: 4.4 seconds per film second (lead's <code>juju make</code>) against 1.32 times real time at 720p (research document). A 32.5-minute film at 720p: about 50 minutes (lead). Not measured. Any stage edit re-renders the whole film.</li>
 <li>Pictures: 65 harvested, 22 used in the R-N3 test, 43 unused.</li>
 <li>Regression: scores rise then fall. Root cause not confirmed.</li>
@@ -64,8 +61,7 @@
 <li>Juju Lite runs in a browser. Last QA at 1440 px and 390/430 px (6 to 7 Dec). Not re-run after v1.0.1.</li>
 <li>25 rooms drawn. No web suite run since 5 Dec.</li>
 <li>The approvals banner shows machinery counters at rest. TEHUTI says this breaks Ambi's rule of no scores on the surface.</li>
-<li>Agent modal: Lessons and Memory summaries cut mid-word. The compiled prompt box is fixed at 358 px over about 4,000 px of text.</li>
-<li>Roundtable button is icon-only at 390 px.</li>
+<li>Agent modal: Lessons and Memory summaries cut mid-word. The compiled prompt box is fixed at 358 px over about 4,000 px of text. The roundtable button is icon-only at 390 px.</li>
 <li>Not built: six-stop guide tour, Guide &amp; Tips switch, sign-in lockout.</li>
 </ul>
 <h2>Mac app and APK</h2>
@@ -78,8 +74,8 @@
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>The live agent page did not answer. Running agents are not confirmed from the record.</li>
-<li>Last logs: MUNGURA 11:01 and 12:18; TEHUTI 10:10. The 12:18 log reports the iter1 bakeoff still running and four <code>claude -p</code> workers running at that time. Nothing after 12:18 is on record.</li>
+<li>The live agent page did not answer. Running agents are not confirmed.</li>
+<li>Last logs: MUNGURA 11:01 and 12:18; TEHUTI 10:10. The 12:18 log reports the iter1 bakeoff still running and four <code>claude -p</code> workers running at that time. Nothing later is on record.</li>
 <li>Commits on main: none since 07:07. The facts do not name their authors.</li>
 </ul>
 <h2>Money spent on services</h2>
@@ -92,17 +88,17 @@
 <li>WaveSpeed: 6 ok, 2 failed, $0.288. Last ok 25 Nov 11:24 EAT.</li>
 <li>Unsettled: 0 ok, 9 failed, $0.1365. Lead-test: 0 ok, 3 failed, $0.00.</li>
 </ul>
-<p>The ledger did not move between 10:35 and 14:38. The spend of the 11:01 pilot and the 12:04 to 12:18 bakeoff is not on record. No balance or spending cap is in the facts. Ambi called agent spend "useless" (6 Dec 21:42). No spending rule is on record since.</p>
+<p>The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04 to 12:18 bakeoff is not on record. No balance or spending cap is in the facts. Ambi called agent spend "useless" (6 Dec 21:42). No spending rule is on record since.</p>
 <h2>Broken, blocked or open</h2>
 <ul>
 <li>Checks: merged PRs 34 to 46 each show a FAILURE check (which one is unknown). Open PRs 29 to 33 show failing checks.</li>
 <li>Merges on main name branches not in the PR list. Not reconciled.</li>
 <li>Security: no review of the 6 Dec hardening commit is on record.</li>
-<li><b>Design bakeoff, 0 of 3 and 0 of 2</b> (MUNGURA, 12:18): the model lane returned empty replies, mostly on shot s04 in all three systems. No design system has produced a shot under it. A retry or fallback lane is needed before any look comparison means anything (MUNGURA). iter1 was still running at 12:18; its result is not on record.</li>
-<li><b>Stick figure in the 60-second pilot</b> (MUNGURA, 11:01): shot s05 breaks the no-stick-figure rule. No fix recorded.</li>
+<li><b>Design bakeoff, 0 of 3 and 0 of 2</b> (MUNGURA, 12:18): the model lane returned empty replies, mostly on shot s04. No design system has produced a shot. A retry or fallback lane is needed before any look comparison means anything. iter1's result is not on record.</li>
+<li><b>Stick figure in the pilot</b>: shot s05 breaks the no-stick-figure rule. No fix recorded.</li>
 <li><b>Shot step fix</b> (lead, 10:11; MUNGURA, 11:01): a model plans each shot; a missing picture stops the render; the props list leaves the script prompt; a movement check must pass. The pilot passed its movement and missing-picture gates. The props change is not confirmed. The 15-minute film is not rebuilt.</li>
 <li>Movement: the 15-minute film fails its motion check (37%, lead).</li>
-<li>Taste: the 5,500-word script's hold caps (4.2 s and 16 s) conflict with King's 10 to 24 s held scenes (lead).</li>
+<li>Taste: the script's hold caps (4.2 s and 16 s) conflict with the reference script's 10 to 24 s held scenes (lead).</li>
 <li>Literal versus non-literal cuts: the Blacksite rule is literal. No lesson supports non-literal cuts (lead).</li>
 <li>Plate picker: zero-score plates are not rejected; ties fall to path order; one plate is held across a scene (code read). The cause of the single plate in the Vajra bell scene is inferred.</li>
 <li>Style conflicts across docs: sentence limit 13.8 words in one rule, 18.0 in code. Reading level "Grade-6" in one file, "10-year-old" in another. Version 0.9.7 against 0.8.</li>
@@ -118,8 +114,7 @@
 <li>A human eye verdict on the 60-second pilot, especially shot s05 at 33.3 to 41.6 s (MUNGURA, 11:01). Not given.</li>
 <li>Whether the full 15-minute film is rebuilt the same way. No decision on record.</li>
 <li>The Inworld versus Google voice comparison is unjudged. The auditors did not listen. The lead leaves "Inworld was worse than Google" as Ambi's call (10:11).</li>
-<li>The 10:11 ask to paste the pilot brief into the Gemini thread is answered in part by the 11:01 pilot. The Gemini thread's own status is not on record.</li>
-<li>The asks from 6 and 7 Dec are older than 18 hours and not repeated, so they are dropped. No answer to them is on record.</li>
+<li>Pasting the pilot brief into the Gemini thread (lead, 10:11). The 11:01 pilot answers part of it. The thread's own status is not on record.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
@@ -133,7 +128,7 @@
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 581 kept, 76 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [1, 1, 1]</li>
+<li>Mac load (1, 5, 15 min): [2, 3, 3]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
