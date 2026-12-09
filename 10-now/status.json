@@ -1,8 +1,22 @@
 {
- "as_of": "16:52 EAT, Wed 09 Dec 2026",
+ "as_of": "18:53 EAT, Wed 09 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 54,
+   "title": "feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-09T14:14:03Z",
+   "merged": "2026-12-09T14:14:28Z",
+   "added": 9640,
+   "removed": 855
+  },
   {
    "number": 53,
    "title": "feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible",
@@ -890,6 +904,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "fa8bad28 09 Dec 17:14 Merge pull request #54 from AmbessaTrades/feat/juju-veve-film-engine-control-plane",
+  "db2c64ab 09 Dec 17:08 feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
   "a84393c1 09 Dec 16:05 Merge pull request #53 from AmbessaTrades/feat/juju-lite-v12-veve-and-taste-bible",
   "dfed8da0 09 Dec 16:05 docs(taste-bible): dedupe master entry point into clean index over modular parts",
   "b794358d 09 Dec 16:01 feat(juju-lite): v1.2 JUJU VEVE audit, Clear All Replies, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible",
@@ -898,11 +914,9 @@
   "a5b7ffea 09 Dec 12:39 feat(juju-veve): brand JUJU VEVE and wire native anti-template 15-30m bot engine across 3 seals",
   "466cf139 09 Dec 12:37 feat(assets): add $0 real primary-source scroll/book resolver and BiRefNet 2-layer cutout parallax",
   "9515dba1 09 Dec 12:32 fix(ear,compiler): enforce whisper-low music beds across all libraries and zero single-image depth warp",
-  "fecd0335 09 Dec 12:27 fix(monolith): lock single-image DepthRelightParallax amp_x/amp_y to 0.0 to eliminate duplication",
-  "f6b1c36a 09 Dec 12:19 Merge pull request #50 from AmbessaTrades/feat/juju-lite-3seal-4phy-spiritual-design-system",
-  "a343e790 09 Dec 12:18 docs(handoff): add next-chat JUJU VEVE 3-Seal handoff letter with Ambi's 4 surgical critiques"
+  "fecd0335 09 Dec 12:27 fix(monolith): lock single-image DepthRelightParallax amp_x/amp_y to 0.0 to eliminate duplication"
  ],
- "finish_check": "2 of 23 clauses true, so not done",
+ "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
  "attempts": "581 kept, 76 reverted, 52 inconclusive",
  "clauses": [
@@ -913,8 +927,8 @@
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
-   "ok": true,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 0"
+   "ok": false,
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 2"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -959,7 +973,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now a84393c with 0, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now fa8bad2 with 2, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1025,9 +1039,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  3
+  4,
+  7,
+  8
  ],
  "sheet_written": true
 }

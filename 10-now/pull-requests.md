@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 16:52 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 18:53 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 54 | merged | failure, skipped, success | feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane | +9640 -855 |
 | 53 | merged | failure, skipped, success | feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible | +9212 -535 |
 | 52 | merged | failure, skipped, success |  | +1534 -152 |
 | 51 | merged | failure, skipped, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
@@ -58,6 +59,26 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 54. feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane
+
+## Summary
+- **Decoupled `Your Program` Film Engine (`scripts/juju_film_engine.py`, `scripts/juju-film`, `data/golden-scene-exemplars/`):** Exemplar-driven parallel scene coding (`1 scene = 1 Neon Low worker`) with 5–7 Macro-Acts, 4-Axis Anti-Loop Rotation, 15-Video Cross-Episode Resting Shelf, Frozen-Cut Lock (`scene_locks.json`), and compounding `graduate_approved_scene()` exemplar bank seeded with 5 proven `iter2_3min` winners.
+- **Single Active Design System (`JUJU VEVE`):** Collapsed all 14 legacy design systems into backward-compatible aliases (`design_system_gallery.py`, `seed.py`), unified all 26 bot specs + prompt compiler to `JUJU VEVE` + verbatim Seals `1.2.1` title/thumbnail lock.
+- **Relay-Clean Approvals, Chat & Ideas:** Non-blocking calm QC notes (`can_approve=True`), readable script/storyboard modal with clickable scene flagging, `v1/v2` version switching, collapsed `Technical details` drawer, `Request changes` -> persistent `agent_memory`, `Approve` -> `graduate_approved_scene()`, live chat history + `Clear all`, resilient Ideas image retries, and `GET /api/film-engine/status`.
+
+## Verification
+- `python3 scripts/test_juju_film_engine.py` — **10/10 PASS**
+- `python3 scripts/test_juju_low.py` — **10/10 PASS**
+- `python3 jstack/test_jstack.py` — **27/27 PASS**
+- `python3 apps/juju-lite/test_juju_veve_bots.py` — **5/5 PASS**
+- `python3 apps/juju-lite/test_seals_121_wiring.py` — **PASS**
+- `./scripts/juju-low doctor` — `clean_for_veve_ship: true`, `legacy_active_design_systems: 0`, `shorts_ui_leaks: 0`
+- Live Playwright (`(local page) `1440x900`) — 0 console/page errors, 5/5 LOT Ideas images loaded (`naturalWidth > 0`), 3-Seal New Channel modal, Approvals & Read Deliverable, Chat, Settings verified.
+- 60s 30fps coded-cinema proof (`20261209_veve_coded_cinema_60s_720p_30fps.mp4`) — `python3 scripts/motionqa.py` `ok: true` (`0` freezes, `0` faults).
+
+## Next Craft Focus (Ambi Taste Feedback)
+- Follow-up PR will upgrade **human forms** (no blobby vector silhouettes/hands; iconic editorial figure grammar / primary archival cutouts / clean silhouette discipline) and **deep subtext storyboarding** (tighter causal scene-to-scene escalation instead of disconnected vignette jumps).
 
 ## 53. feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible
 
