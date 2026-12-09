@@ -1,12 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 12:50 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 14:51 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 52 | merged | failure, in_progress, success |  | +1534 -152 |
-| 51 | merged | failure, in_progress, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
+| 52 | merged | failure, skipped, success |  | +1534 -152 |
+| 51 | merged | failure, skipped, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
 | 50 | merged | failure, skipped, success | feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith) | +5769 -305 |
 | 49 | merged | ?, failure, skipped, success | feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock | +27138 -255 |
 | 48 | merged | failure, skipped, success | feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots | +310 -323 |

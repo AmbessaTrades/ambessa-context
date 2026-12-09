@@ -1,5 +1,5 @@
 {
- "as_of": "12:50 EAT, Wed 09 Dec 2026",
+ "as_of": "14:51 EAT, Wed 09 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -9,7 +9,7 @@
    "state": "MERGED",
    "checks": [
     "FAILURE",
-    "IN_PROGRESS",
+    "SKIPPED",
     "SUCCESS"
    ],
    "opened": "2026-12-09T09:45:54Z",
@@ -23,7 +23,7 @@
    "state": "MERGED",
    "checks": [
     "FAILURE",
-    "IN_PROGRESS",
+    "SKIPPED",
     "SUCCESS"
    ],
    "opened": "2026-12-09T09:44:31Z",
@@ -721,13 +721,13 @@
   }
  ],
  "ledger": {
-  "calls": 13795,
-  "usd_total": 39.8758,
+  "calls": 13806,
+  "usd_total": 39.8984,
   "usd_by_service": {
    "deepseek": 11.1336,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 4.2272,
+   "inworld": 4.2499,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -750,9 +750,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 655,
+   "ok": 666,
    "refused_or_failed": 1,
-   "last_ok": "08 Dec 05:39 EAT"
+   "last_ok": "09 Dec 14:11 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -876,6 +876,7 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "ab08ee85 09 Dec 14:50 feat(juju-low): add Low-Thinking Execution OS CLI, zero-@ Channel Manager routing, and 4-harness skill sync",
   "d573343a 09 Dec 12:44 Merge pull request #51 from AmbessaTrades/feat/juju-veve-4-fixes",
   "a5b7ffea 09 Dec 12:39 feat(juju-veve): brand JUJU VEVE and wire native anti-template 15-30m bot engine across 3 seals",
   "466cf139 09 Dec 12:37 feat(assets): add $0 real primary-source scroll/book resolver and BiRefNet 2-layer cutout parallax",
@@ -885,9 +886,7 @@
   "a343e790 09 Dec 12:18 docs(handoff): add next-chat JUJU VEVE 3-Seal handoff letter with Ambi's 4 surgical critiques",
   "779f584b 09 Dec 12:02 feat(3seal-4phy): promote zsh.00 White-Outline + Depth + Rust 4phy engine as primary Red/Yellow/Orange Seal design system",
   "c6f2639e 09 Dec 12:10 feat(story-drama-2d): checkpoint REAV, taste canvas, v2 zero-glitch rig prototype & paused gallery sticky note",
-  "8f9f8141 09 Dec 11:39 feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock (#49)",
-  "bc94d6b2 08 Dec 20:06 Merge feat/juju-lite-v121-lexicon-ekonte-untruncated: Master Lexicon, E-Konte & zero-truncation bots",
-  "211b9f67 08 Dec 20:05 feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots"
+  "8f9f8141 09 Dec 11:39 feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock (#49)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -901,7 +900,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 13"
+   "detail": "branch main, ahead 1, behind 0, uncommitted files outside runs/ 48"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -946,7 +945,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now d573343 with 13, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now ab08ee8 with 48, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -961,7 +960,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "39.8758 spent and 0.0000 held of 10.00 US over 13795 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "39.8984 spent and 0.0000 held of 10.00 US over 13806 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1013,8 +1012,8 @@
  "live_agents": 0,
  "load": [
   3,
-  5,
-  5
+  3,
+  4
  ],
  "sheet_written": true
 }
