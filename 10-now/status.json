@@ -1,5 +1,5 @@
 {
- "as_of": "07:00 EAT, Wed 09 Dec 2026",
+ "as_of": "08:47 EAT, Wed 09 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -745,7 +745,7 @@
   },
   "juju-monolith": {
    "files": 4,
-   "lines": 2166
+   "lines": 2441
   },
   "juju-next": {
    "files": 14,
@@ -788,7 +788,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 71557,
+ "rust_lines": 71832,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -844,7 +844,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 30"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 36"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -889,7 +889,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now bc94d6b with 30, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now bc94d6b with 36, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -955,9 +955,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  1,
-  1,
-  2
+  4,
+  7,
+  8
  ],
- "sheet_written": false
+ "sheet_written": true
 }

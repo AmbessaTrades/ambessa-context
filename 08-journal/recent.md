@@ -1,6 +1,17 @@
 # Juju day log, newest first
 
-Rebuilt 07:00 EAT, Wed 09 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 08:47 EAT, Wed 09 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-09 08:46 EAT — MUNGURA — Juju Lite second design system started: Story Drama 2D reverse of a 3-film body-swap serial
+<!-- type: event -->
+**From:** MUNGURA
+
+- **Changed:** Ran Juju Lite rea_video_fork (file-writing parts only) on all 3 donor films (178/125/123 shots) into runs/reverse-story-drama-2d/; 10 Gemini 4 Neon Low workers launched via T3, one evidence ledger each (shots x4, script lines, ear cues, captions/UI, motion strips, packaging, Nano Banana docs).
+- **Why/verdict:** Ambi ordered a second Juju Lite design system from this donor (first is the science-guy one in thread c8d1d77c). Donor: 36.5K subs, first video 3 Dec 2026, 1.56M/568K/382K views, posts every 2 days. Measured: median shot 3.3-3.8 s, ~15 cuts/min, 153-166 wpm, mix about -25 LUFS, no narrator.
+- **Status/open:** in progress; ledgers pending, then skill + taste canvas + gold stills + message to seals thread c33b197d. New files only; no edits to apps/juju-lite shared files or packaging (two Neon threads live).
+- **Related:** juju, juju-lite; Harness: Claude Code (claude-fable-5-2) in T3.
 
 ---
 
