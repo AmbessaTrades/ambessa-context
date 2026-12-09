@@ -1,5 +1,5 @@
 {
- "as_of": "08:47 EAT, Wed 09 Dec 2026",
+ "as_of": "10:48 EAT, Wed 09 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -664,12 +664,12 @@
   }
  ],
  "ledger": {
-  "calls": 13745,
-  "usd_total": 36.8558,
+  "calls": 13795,
+  "usd_total": 39.8758,
   "usd_by_service": {
    "deepseek": 11.1336,
    "openrouter": 12.368,
-   "google": 8.7024,
+   "google": 11.7224,
    "inworld": 4.2272,
    "unsettled": 0.1365,
    "lead-test": 0.0,
@@ -688,9 +688,9 @@
    "last_ok": "28 Nov 18:45 EAT"
   },
   "google": {
-   "ok": 120,
+   "ok": 170,
    "refused_or_failed": 16,
-   "last_ok": "28 Nov 22:22 EAT"
+   "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
    "ok": 655,
@@ -744,8 +744,8 @@
    "lines": 4243
   },
   "juju-monolith": {
-   "files": 4,
-   "lines": 2441
+   "files": 9,
+   "lines": 9021
   },
   "juju-next": {
    "files": 14,
@@ -788,7 +788,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 71832,
+ "rust_lines": 78412,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -819,6 +819,9 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "cc5b508f 09 Dec 09:55 fix(juju-monolith): preserve Seal light-shock grounds, cyclic AxesDimensionMeter Seal palette & continuous TargetArrows pulse",
+  "fcd8c4b7 09 Dec 09:28 feat(4phy): wire 10x pure-Rust 4phy engine, silence-pocket fix, NB3 forge, 3-Seal skins & parity training loop",
+  "f98baad8 09 Dec 09:01 feat(juju-lite): clean-sweep contradictions, pure-Rust juju-monolith, NB3 v3 engine & 4phy taste canvas",
   "bc94d6b2 08 Dec 20:06 Merge feat/juju-lite-v121-lexicon-ekonte-untruncated: Master Lexicon, E-Konte & zero-truncation bots",
   "211b9f67 08 Dec 20:05 feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots",
   "e7dc0b18 08 Dec 18:49 Merge feat/juju-lite-v120-storyboard-director-motionqa: 2-pass storyboard director, cinema_primitives, motionqa & UI fixes",
@@ -827,10 +830,7 @@
   "dad9bb19 08 Dec 07:07 fix(juju-lite): v1.1.4 Autopilot horizon cap (max 3 queued/channel) & script-wide historical city gazetteer for engraved maps",
   "54e6975d 08 Dec 06:50 Merge feat/juju-lite-v113-micro-polish-and-g4-1080p-proof: typography polish, Check 2 obsidian fix & AAC headroom",
   "5ad0ffe7 08 Dec 06:50 fix(juju-lite): v1.1.3 clean viewer eyebrows, apostrophe-safe title case, complete headlines, obsidian-safe Check 2 blackdetect & -2.0 dBTP AAC headroom",
-  "fe431513 08 Dec 06:17 Merge feat/juju-lite-v112-hybrid-ear-and-visual-polish: Hybrid Living Cinema + Ear v2 + visual polish",
-  "6f7b10d5 08 Dec 06:17 feat(juju-lite): v1.1.2 HyperFrames Hybrid default, Juju Ear v2 -14.2 LUFS 7-track fix, zero box-chop/collision & flat cream plates",
-  "3f3276bf 08 Dec 05:54 Merge feat/juju-lite-v111-invalidate-stale-preview-manifest: auto-recompile stale preview manifests",
-  "6c3d2d9d 08 Dec 05:54 fix(juju-lite): invalidate stale preview manifest when real voice_master.wav exists (fixes V02 VOICE_DURATION_MISMATCH)"
+  "fe431513 08 Dec 06:17 Merge feat/juju-lite-v112-hybrid-ear-and-visual-polish: Hybrid Living Cinema + Ear v2 + visual polish"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -844,7 +844,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 36"
+   "detail": "branch main, ahead 3, behind 0, uncommitted files outside runs/ 23"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -889,7 +889,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now bc94d6b with 36, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now cc5b508 with 23, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -904,7 +904,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "36.8558 spent and 0.0000 held of 10.00 US over 13745 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "39.8758 spent and 0.0000 held of 10.00 US over 13795 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
