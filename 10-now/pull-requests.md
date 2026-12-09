@@ -1,10 +1,14 @@
 # Pull requests on the private Juju repo
 
-As of 10:48 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 12:50 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 52 | merged | failure, in_progress, success |  | +1534 -152 |
+| 51 | merged | failure, in_progress, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
+| 50 | merged | failure, skipped, success | feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith) | +5769 -305 |
+| 49 | merged | ?, failure, skipped, success | feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock | +27138 -255 |
 | 48 | merged | failure, skipped, success | feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots | +310 -323 |
 | 47 | merged | ?, failure, skipped, success | feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI | +65370 -6546 |
 | 46 | merged | failure, skipped, success | Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof | +6929 -899 |
@@ -53,6 +57,118 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 52. 
+
+## Summary
+- **JUJU SEALS `1.2.1` 90-Pack Wired as #1 Primary Library (`seals_bridge.py`, `pipeline.py`, `tools_engine.py`, `ideas.js`, `approvals.js`):**
+  - Indexes all **30 `1.2.1` titles** (`10` Red, `10` Orange, `10` Yellow) with all **90 `1280×720` JPEGs**, **90 editable `.svg` layers**, and **6 `5×3` Master Boards** strictly FIRST across `Ideas` (`Ranked Concepts` + `Locked Seal Thumbnail Packs` + `Donor Study & Vault`) and `Approvals`.
+  - Sets `R-121-T08` (*Why You Grieve A Version Of Yourself You Never Got To Be*) at `#1` for `Library of Tehuti`, `O-121-T01` at `#1` for OrangeSeal, and `Y-121-T01` at `#1` for YellowSeal.
+  - Pre-attaches both `thumbnails` and `candidates` (with `seals_version: "1.2.1"` & `svg_url`) on brewed videos so `Approvals` renders crisp 3-up `1.2.1` previews immediately.
+- **Honest `>= 85%` Audit Cut of Old `0.8.1` Library (`packaging/seals/legacy_081_audit_85pct.json`):**
+  - Purged all **10** weak `< 85%` legacy `0.8.1` rows (`30` TNs: `R-N1`, `R-N2`, `R-N3`, `O-T1`, `O-T4`, `O-N2`, `O-N3`, `Y-N1`, `Y-N2`, `Y-N3`), the 3 weak `New_Batch_3x3` boards, pre-`1.2.1` scratch forges, and *"Why You Feel Your Chest Lock Up When Nothing Is Wrong"*.
+  - Demoted the **24** surviving `>= 85%` classics (`15` Red Golden, `4` Orange, `5` Yellow) strictly below `1.2.1` badged `0.8.1 Classic`.
+  - Atomic `BEGIN IMMEDIATE` reservation now checks BOTH `asset_key` AND normalized title globally across all channels/accounts (`409 Conflict` on any race, seamless same-channel `'reserved' -> 'in_production'` upgrade).
+  - Fixed same-account multi-channel `Mine` scoping so a new Red/Orange/Yellow channel claiming a title cleanly blocks it off from sibling channels.
+- **Persistent Thumbs-Down (`👎`) & `Passed` Bucket (`db.py`, `server.py`, `ideas.js`):**
+  - Persists `disliked` in `ideas_runs.findings_json` + per-channel `workspace_settings` (`POST /api/seals/dismiss`), moving passed concepts/packs out of `Available` into a toggleable `Passed` pill that survives reloads.
+
+## Verification
+- `python3 -m pytest -v apps/juju-lite/test_seals_121_wiring.py`: **4/4 PASSED**
+- `python3 -m pytest -q apps/juju-lite/test_isolation_v101.py`: **14/14 PASSED**
+- `python3 apps/juju-lite/test_monolith_invariants.py`: **7/7 PASSED**
+- `python3 packaging/test_packaging_mastermind.py`: **11/11 PASSED**
+- `./scripts/redseal doctor --all-seals --json`: **9/9 PASS**
+- `seals_bridge.verify_seals_integrity()`: **11/11 PASS**
+
+## 51. feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots
+
+## Summary
+Ships all 4 surgical fixes on top of PR #50 (`$0.00` local-first, `GEMINI_API_KEY=""` verified):
+
+1. **Real Primary Scrolls & Real Books ONLY (`scripts/forge_lot_spiritual_assets.py`)**
+   - Added `resolve_real_primary_source_artifact()` with verified pre-1929 PD/CC0 registry (British Museum EA10474 Amenemope, EA10470 Ani, Nag Hammadi Codex II, Mandukya, Bhagavad Gita, Tao Te Ching, etc.) + live `$0.00` Wikimedia Commons / Met Open Access / OpenLibrary / Internet Archive fallback + SHA-256 disk cache + archival `600x800` mount for `KakuTwoStage` left slot.
+   - Demoted `forge_book_cover_local()` to offline unit-test fallback only.
+2. **Music Volume WAY Lower Across ALL Libraries (`powers/ear/juju_ear_v2.py`, `fourphy_monolith_compiler.py`, `fourphy_parity_scorer.py`)**
+   - Locked EBU R128 per-track reference normalization across all libraries so music lands at **`-43.9 LUFS` (`-29.7 dB` below `-14.2 LUFS` voice)** under narration and **`-27.0 LUFS`** in solo / silent-kinetic / breath sections (0.0 dB spread between loud vs quiet source tracks).
+   - Added `M4` whisper-ceiling blocker in `fourphy_parity_scorer.py`.
+3. **Zero Single-Image Depth-Warp Duplication + `$0.00` BiRefNet 2-Layer Parallax (`crates/juju-monolith`, `fourphy_monolith_compiler.py`, `scripts/forge_lot_spiritual_assets.py`)**
+   - Locked single-image `DepthRelightParallax` & `OutlineToLivingMorph` defaults to `amp_x = 0.0, amp_y = 0.0, zoom_start = 1.00, zoom_end = 1.045` (bypassing lateral UV warping -> 0% foreground duplication while keeping volumetric depth-gradient relight, subtle optical zoom, and far-depth obsidian fog).
+   - Added `forge_birefnet_two_layer_parallax()` using local `powers/cut/weights/birefnet-lite.onnx` (CPU) + `cv2.INPAINT_TELEA` bokeh background feeding true 2-layer `Nb3MultiplaneParallax`.
+4. **Brand `JUJU VEVE` + Native Anti-Template 15–30m Bot Engine (`apps/juju-lite/juju_veve_director.py`, `prompt_compiler.py`, `storyboard_director.py`, `fourphy_training_loop.py`, `seed.py`, `bot_specs/agents/*.json`, `SKILL.md`, `docs/JUJU-3SEAL-4PHY-DESIGN-SYSTEM.md`)**
+   - Wired Director's Lens Roll (`visual_dna_seed` across 4 treatment archetypes), 15-Video Resting Shelf (`runs/juju-lite/resting_shelf.json`), 5–7 Act macro rhythm for 15–30m films, and True 3-Seal Personalities (RedSeal / YellowSeal / OrangeSeal) natively into Juju Lite's bots.
+
+## Verification (`GEMINI_API_KEY=""`, `$0.00`)
+- `cargo test --offline` (`crates/juju-monolith`): **11/11 PASS**
+- `test_lot_spiritual_design_system.py`: **4/4 PASS**
+- `test_4phy_end_to_end.py`: **7/7 PASS** (`0` freezes, `whisper_ok=True`, `-43.86 LUFS` under voice / `-27.1 LUFS` solo)
+- `test_real_archival_and_cutout.py`: **4/4 PASS** (live EA10474 papyrus + BiRefNet CPU 2-layer cutout)
+- `test_juju_veve_bots.py`: **5/5 PASS**
+- `test_voice_tightener_4phy.py`: **5/5 PASS**
+- `test_monolith_invariants.py`: **7/7 PASS**
+
+## 50. feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith)
+
+## Summary
+
+### 1. Clean Sweep & Architectural Hardening
+- Fixed live `NameError: metadata` in `apps/juju-lite/reav_bridge.py`
+- Harmonized `craft_numbers.json`, `beat_contract.py`, `map_collage_engine/{timing,scene}.py` (`24fps`, `-200ms` / `-58.5ms` J-cut pre-lap, `sfx_enabled: false`, `pass1b_llm_canvas_js_default: false`)
+- Demoted 5 colliding always-on editing skills to `on_demand` / `user`; created single always-on `monolith-cinema-system/SKILL.md` + `on_demand` `science-guy-4phy-cinema/SKILL.md` (0 skill linter errors/warnings, 0 doc drift)
+- Cut slop primitives (`mystic_25d`, `anFigure25D`, `anPerspCam`, `anRoom`, `anBox3D`, `anCylinder3D`) from `cinema_primitives/`
+- Fixed critical `apps/juju-lite/voice_tightener.py` `max_pause_s=0.22` bug via `preserve_windows` / `preserve_pause_band_s=(0.65, 1.55)` / `preserve_long_breaks_above_s=5.5` + M3 `measure_silence_pocket_retention()` (verified exact 76/76 silence-pocket retention on real 4phy donor audio)
+
+### 2. Pure-Rust Living Cinema Engine (`crates/juju-monolith/`)
+- **3 New Dynamic Esoteric Cinema Instruments (zero hand-coded SVGs/clip-art):**
+  - `xdog_white_outline_reveal`: Progressive organic white-ink contour tracing on `#0A0D0E` `32×18` micro-grid with 5-tap glow & `0.45Hz` living breath
+  - `outline_to_living_morph`: Traces pure white-ink outline -> ignites via frontier flare into living depth-relit chiaroscuro scene on the reveal word
+  - `depth_relight_parallax`: 2-iteration occlusion-aware depth-displaced 2.5D parallax (`zoom >= 1.045`, zero tearing) + `±2px` depth-gradient normals + sweeping volumetric candlelight/moonlight + obsidian depth fog
+- **Complete 4phy Visual Grammar:** 4 Background Worlds (incl. Seal-skinned `#F4F1EA`/`#F5C400` shock inversions), 15 pure-B&W Effect-Text Formats (`Switzer-Black/Regular` + `STIXTwoText-Italic`), 7 Z-Stack Recipes (incl. `07:07` Kaku 2-stage dim + book cover), Bayer `4×4` & Radial Iris Wipes, 9 refined analytical kernels, and `21ms` labeled `--contact-sheet` storyboard generator
+
+### 3. `$0.00` Local-First Asset Pipeline & Permanent Clip-Art/API Guards
+- **`scripts/forge_lot_spiritual_assets.py`:** `$0.00` local `Juju Trace` XDoG white-outline extractor (`95ms` @ 1080p, despeckled), `$0.00` local `Juju Depth` ONNX CPU 6-thread estimator (`370ms` infer — 4.81x faster than CoreML), `$0.00` local `1200×1600` Pillow Swiss editorial book cover forge (`Switzer-Black` + `STIXTwoText-Italic`), and `$0.00` local archival/mystic-sprite (`174` pre-traced museum engravings) resolver
+- **Hard-Locked Paid API Guard (`allow_paid_api=False` default)** in `scripts/forge_4phy_nb3.py` & `scripts/forge_lot_spiritual_assets.py` — ZERO automatic paid `GEMINI_API_KEY` image calls
+- **Fail-Closed Seal & Clip-Art Guards:** `apps/juju-lite/fourphy_seal_skins.py` (36/36 PASS, perceptual CIELAB cross-seal bleed + Yellow Physics + `seal_vault` ban) + `GOOFY_CLIPART_SIM_BANNED_IN_SEAL` in `fourphy_monolith_compiler.py` & `fourphy_parity_scorer.py`
+
+### 4. Juju Lite Native REAV, Taste Canvas, 3-Seal Promotion & Parity Ratchet Loop
+- Live verified Taste Canvas: `taste/4phy-science-guy/index.html` (`measure.mjs check`: 0 errors, 0 warnings)
+- Promoted as primary 3-Seal design system in `apps/juju-lite/seed.py`, `reav_bridge.py`, `prompt_compiler.py` (`[TASTE_CANVAS_LOCK]` `<= 260` tokens), `llm_bridge.py`, `motion_bridge.py`, `qc_engine.py`, and all 8 department bot specs
+- Repetitive 8-dimension 100-pt parity grader & ratchet loop (`fourphy_parity_scorer.py`, `fourphy_training_loop.py`) + canonical bible `docs/JUJU-3SEAL-4PHY-DESIGN-SYSTEM.md`
+
+### 5. Verified Test Suites & Adversarial 3-Round Live Proofs (All Green with `GEMINI_API_KEY=""`)
+- `cargo test --release --offline`: **10/10 PASS (`0.05s`)**
+- `test_monolith_invariants.py`: **7/7 PASS**
+- `test_v120_storyboard_motionqa.py`: **7/7 PASS** (0 skill err/warn, 0 doc drift)
+- `test_voice_tightener_4phy.py`: **5/5 PASS**
+- `test_4phy_end_to_end.py`: **5/5 PASS**
+- `test_lot_spiritual_design_system.py`: **4/4 PASS**
+- `fourphy_seal_skins.py`: **36/36 PASS**
+- `GEMINI_API_KEY="" python3 scripts/forge_lot_spiritual_assets.py --selftest`: **PASS (`nb3_calls: 0`, `$0.00`)**
+- **3-Round Adversarial Blind-Critic Live 720p RedSeal Spiritual Pilots:**
+  - *There Is a State Beyond Waking and Dreaming* (Mandukya Upanishad): **95.82% parity**, `0` blockers, `0` freezes (`[CRITIC_APPROVED_R3]`)
+  - *Why Certain People Drain Your Soul So Fast* (Amenemope): **98.06% parity** (8/8 dimensions), `0` blockers, `0` freezes (`[CRITIC_APPROVED_R3]`)
+
+## 49. feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock
+
+## Summary
+- **JUJU SEALS 1.2.1 Real Esoteric 2D × Surgical Layer/SVG Engine (`packaging/nb3_seal_engine.py`, `scripts/nano_banana3.py`, `packaging/nb3_sketch_blueprints.py`, `docs/NB3-SEAL-PROMPT-DOCTRINE.md`)**:
+  - Replaced AI-from-scratch generation with **100% real human esoteric 2D art** paired with surgical segmentation, layer decomposition, Keep-Clause extension, 6pt ink / selective Seal color pop unifying, and **self-contained Editable Layered SVG** (`<g id="layer-ground">`, `layer-art-bg`, live `<text>` in `layer-typography`, `layer-art-fg`, `layer-accent`) + `1280×720` (`<= 307KB`) JPEGs.
+  - Upgraded all 12 canonical `1.2.1` wireframe blueprints (big billboard Anton / Switzer zones + 4 pure `0-WORD` monumental plates + clean label-free `_clean.png` variants).
+  - Enforced **Hard `<= 14%` Glyph Occlusion & `<= 28%` Per-Letter-Band Auto-Guard** (`_measure_glyph_occlusion`) + Hard Yellow Physics + Hard 2-Font Lock.
+- **5-Law Cognitive Coherence & Real Spoken Copy Gate (`packaging/seal_coherence_gate.py`)**:
+  - Enforces Title-First Literal Visual Match, Real Spoken Human Copy (rejecting dead non-human clichés like `COLD ROOM`, `WRONG MAP`, `BOTH WRONG`, while preserving Ambi-approved visceral winners), and Title-First targeted Pinterest queries.
+- **`$0.00` No-API-Key Default Lock + Juju Lite Ideas Tab Toggle & Bot Commands (`apps/juju-lite/powers_state.json`, `seals_bridge.py`, `server.py`, `slash_commands.py`, `web/js/api.js`, `web/js/views/ideas.js`)**:
+  - Defaults `seals_no_api_key = true` so Juju Lite NEVER spends `GEMINI_API_KEY` credits unless explicitly opted in; routes cleanly to `$0.00` local studio 2D matting + Editable Layered SVG (or Antigravity Pro-plan `image-generator`).
+  - Adds `[✓] No API Key ($0.00)` checkbox pill in the Juju Lite **Ideas** tab backed by `GET/POST /api/seals/settings`, plus `C1/C2/C3` thumbnail switching & `NB3 · 1.2.1` / `SVG` badges.
+  - Adds `/no-api-key` (`/seals-local`) slash commands and natural-language chat intent detection (*"don't use the API key"*, *"don't use Nano Banana"*, *"local seals only"*).
+
+## Verification
+- `./scripts/redseal doctor --all-seals --json`: **9/9 PASS** (`all_passed: true`)
+- `python3 packaging/test_packaging_mastermind.py`: **11/11 PASS**
+- `python3 apps/juju-lite/test_monolith_invariants.py`: **7/7 PASS**
+- `seals_bridge.verify_seals_integrity()`: **10/10 PASS** (`no_api_key_mode: True`)
+- `py_compile` + `node --check`: **0 errors**
+- **90/90 `1.2.1` Thumbnails + 90 Editable Layered SVGs** (30 Red + 30 Orange + 30 Yellow) visually verified across 6 `5×3` boards and exported to `TNs Juju-seal/04_SEALS_1.2.1_90PACK/`.
 
 ## 48. feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots
 

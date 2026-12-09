@@ -1,31 +1,34 @@
 # Juju now
 
-As of 10:48 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 12:50 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- This sheet: 10:48 EAT, Wed 09 Dec 2026. Last sheet: 08:47 EAT, Wed 09 Dec 2026.
-- Three commits reached main since the last sheet: f98baad8 (09 Dec 09:01), fcd8c4b7 (09:28) and cc5b508f (09:55). Newest is now cc5b508f (was bc94d6b2, 08 Dec 20:06). Only their titles are known: "10x pure-Rust 4phy engine", "NB3 v3 engine", "preserve Seal light-shock grounds". Not tested.
-- Pull request counts did not move (5 open, 34 merged, 9 closed), so none of the three came through a pull request.
-- Rust code: 78,412 lines in 18 crates (was 71,832). Growth is 6,580 lines. Size per commit is not in the facts.
-- Ledger: $39.8758 over 13,795 calls (was $36.8558 over 13,745). The rise is 50 Google calls and $3.02, matching the lead's image run.
-- Correction: the lead's 10:37 voice figures ("$79.89 of $95 left", voice about $0.11 per 10-minute part) were wrong. At 10:39 the lead says the $79.89 came from Juju's own bookkeeping file. Google's page shows −CA$4.67, and API voice and images are blocked until the balance is above $0. The $0.11 figure is an estimate, not a measurement.
-- The lead reports (10:39) that all API calls are stopped. The ledger's last Google call is 10:35.
-- The lead reports (10:44) images made through the Gemini worker inside T3 with no API key. Only the lead has looked at them.
-- Unchanged: film run counts, finish check, Mac load, design-system libraries on disk, transcripts in the last 10 minutes (0), and the live agent page (no answer).
+- This sheet: 12:50 EAT, Wed 09 Dec 2026. Last sheet: 10:48 EAT, same day.
+- Main has ten new commits, listed newest first: d573343a (12:44, merge of PR 51), a5b7ffea (12:39), 466cf139 (12:37), 9515dba1 (12:32), fecd0335 (12:27), f6b1c36a (12:19, merge of PR 50), a343e790 (12:18, docs), 779f584b (12:02), c6f2639e (12:10), 8f9f8141 (11:39, merge of PR 49). Only titles are known. Not tested.
+- The three commits named in the last sheet (f98baad8, fcd8c4b7, cc5b508f) are not in the current listing. Not reconciled.
+- Pull requests: 5 open (29 to 33), 38 merged (was 34), 9 closed. New merges: 49, 50, 51, 52. Each lists a FAILURE check. PR 52 has no title.
+- Rust: 78,676 lines in 18 crates (was 78,412).
+- Ledger unchanged: $39.8758 over 13,795 calls. Last Google call 10:35.
+- Mac load now 3, 5, 5 (was 4, 7, 8).
+- Lead reports (11:39 to 11:50): a face fault in the test film fixed; the app's skill test at 7 of 9, with the 2 failures in the other design system's lane; final renders running; final films checked by eye, grin gone, nobody vanishing between speakers; a listening check of the sound track running. No second reader.
+- Unchanged: film run counts, finish check (1 of 23), transcripts in the last 10 minutes (0), live agent page (no answer).
 
 ## What worked and what failed
 
 **Worked** (judged by the lead; no second reader)
 - Fixed frames installed and lined up, feet line identical (10:28).
-- Living room redrawn in the figures' inked style. Kitchen, bedroom, street and shop to follow (10:30).
-- Plan-route images made with no API key, including a redraw from the lead's guide (10:44).
-- Scene reads correctly: pointing aims at the right person, no crossed arms, mouth steps while eyes hold (10:47).
-- Donor study (MUNGURA, 08:46): median shot 3.3 to 3.8 s, about 15 cuts a minute, 153 to 166 words a minute, mix about −25 LUFS, no narrator.
+- Living room redrawn in the figures' inked style (10:30).
+- Plan-route images made with no API key, including a redraw from the lead's guide (10:44). One lead test.
+- Scene reads right: pointing aims at the correct person, mouth steps while eyes hold (10:47).
+- Test film: grin on a shocked line fixed (11:39, 11:50).
+- Donor study (08:46): median shot 3.3 to 3.8 s, about 15 cuts a minute, 153 to 166 words a minute, mix about −25 LUFS, no narrator.
+- The only DONE film run on disk: strip-japan, 60 s, 0.008751 US, 25 Nov 08:34.
 
 **Failed or weak**
-- API image and voice calls are blocked by the Google balance. The lead spent about $3.02 through the API without checking the real balance first and calls it his error (10:39).
-- Every merged PR from 34 to 48 lists a FAILURE check. PRs 47 and 48 were merged with that FAILURE listed. Not reconciled.
+- API image and voice calls blocked by the Google balance. The lead spent about $3.02 through the API without checking the real balance first, and calls it his error (10:39).
+- Skill test: 2 of 9 failing (11:42).
+- Every merged PR from 34 to 52 lists a FAILURE check. Not reconciled.
 
 **Ambi's refusals and verdicts** (in his sense, not softened)
 - 24 Nov: code-drawn storyboard frames: "garbage".
@@ -35,26 +38,29 @@ As of 10:48 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 - 6 Dec 08:03: the one-minute depiction "is very weak".
 - 6 Dec 08:44: "too much on the screen at once" and "a mess", on screen clutter and sound effects.
 - 6 Dec 21:42: agent spend "useless".
-- 8 Dec (reported by TEHUTI, 10:10): the Juju Lite films are "such terrible slop".
+- 8 Dec (reported second-hand, 10:10): the Juju Lite films are "such terrible slop".
 - Undated: the lead writes "Understood: no more image generation" (10:37). Ambi's own words are not in the facts. The lead then made images through the plan route, a free path.
 
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- Film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. The only DONE run is strip-japan: 60 s, 0.008751 US, 25 Nov 08:34.
+- Film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. None newer than 25 Nov 11:25.
 - Newest HOLD: ottoman12f, 25 Nov 11:25, stopped at Pictures and form. Newest FAILED: proof12c, 25 Nov 09:47, stopped at Render and mix.
-- Of the twelve newest runs listed, five stopped at Deal and package and three at Render and mix.
+- Of the twelve newest runs, five stopped at Deal and package and three at Render and mix.
+- The lead's 11:44 final renders are not in the run list. Not reconciled.
+- Lead reports a player (story file in, video out) and a script-to-shots compiler (10:40). Not tested.
+- Lead's plan (10:47): a free-route batch of seated poses, then a 200-episode engine. Neither is started in the facts.
+- Design-system commits: 8f9f8141 claims a real 2D engine with an SVG editor and a no-API-key lock. 779f584b claims the Rust 4phy engine as the primary Seal system. c6f2639e claims a taste canvas and a paused gallery. All titles only, not tested.
+- Story Drama 2D (second design system, ordered by Ambi at 08:46): donor ledgers are not in the facts. The lead's inked-figure set is not linked to it in the facts.
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive.
-- Code: 78,412 lines in 18 crates, 60 skills, 35 decisions.
+- Code: 60 skills, 35 decisions.
 - Pictures: 65 harvested, 22 used in the R-N3 test, 43 unused.
-- The lead reports building a player (story file in, video out) and a script-to-shots compiler (10:40). Not tested. Next, per the lead: a free-route batch of seated poses, then a 200-episode engine (10:47). Neither is started in the facts.
-- Story Drama 2D (second design system): donor ledgers are not in the facts. Planned: a skill, a taste canvas, gold stills, and a message to the seals thread. New files only (MUNGURA). The lead's inked-figure set is not linked to this in the facts.
 
 ## Web app and rooms
 
 - 25 rooms drawn. No web suite run since 5 Dec.
-- Juju Lite browser QA ran at 1440 px and at 390 and 430 px (6 to 7 Dec). Not re-run after v1.0.1.
-- The approvals banner shows machinery counters at rest. TEHUTI says this breaks Ambi's rule of no scores on the surface.
+- Browser QA ran 6 to 7 Dec at 1440, 390 and 430 px. Not re-run after v1.0.1.
+- The approvals banner shows machinery counters at rest. A reviewer reports this breaks Ambi's rule of no scores on the surface.
 - Not built: six-stop guide tour, Guide & Tips switch, sign-in lockout.
 - No web or Mac surface for the lead's player is named in the facts.
 
@@ -69,32 +75,34 @@ As of 10:48 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 
 ## Agents running now
 
-- The live agent page did not answer. Running agents are not confirmed.
-- The lead wrote at 10:28, 10:30, 10:37, 10:39, 10:40, 10:44 and 10:47, so it was active at 10:47. Transcripts written in the last 10 minutes: 0. Not reconciled.
+- The live agent page did not answer at 12:50. Running agents are unknown.
+- Transcripts written in the last 10 minutes: 0. The lead's last message is 11:50. Not reconciled.
 - The plan-image probe was set to run in the background (10:40).
-- Ten Neon Low workers were reported launched (lead 08:45, MUNGURA 08:46). The WORKERS section is empty. Not confirmed.
+- Ten Neon workers were reported launched (lead 08:45; donor-study worker 08:46). The WORKERS section is empty. Not confirmed.
 
 ## Money spent on services
 
-Total: $39.8758 over 13,795 calls.
-- DeepSeek: 7,287 ok, 23 failed, $11.1336. Last ok 29 Nov 02:25 EAT. Unchanged.
-- OpenRouter: 5,574 ok, 49 failed, $12.368. Last ok 28 Nov 18:45 EAT. Unchanged.
-- Google: 170 ok, 16 failed, $11.7224. Last ok 09 Dec 10:35 EAT. Up 50 calls and $3.02 since 08:47.
-- Inworld: 655 ok, 1 failed, $4.2272. Last ok 08 Dec 05:39 EAT. Unchanged.
-- WaveSpeed: 6 ok, 2 failed, $0.288. Last ok 25 Nov 11:24 EAT. Unchanged.
+Total: $39.8758 over 13,795 calls. Unchanged since 10:48.
+- DeepSeek: 7,287 ok, 23 failed, $11.1336. Last ok 29 Nov 02:25 EAT.
+- OpenRouter: 5,574 ok, 49 failed, $12.368. Last ok 28 Nov 18:45 EAT.
+- Google: 170 ok, 16 failed, $11.7224. Last ok 09 Dec 10:35 EAT.
+- Inworld: 655 ok, 1 failed, $4.2272. Last ok 08 Dec 05:39 EAT.
+- WaveSpeed: 6 ok, 2 failed, $0.288. Last ok 25 Nov 11:24 EAT.
 - Unsettled: 0 ok, 9 failed, $0.1365. Lead-test: 0 ok, 3 failed, $0.00.
-- Google account balance: −CA$4.67, paused, as the lead reads Google's page (10:39). The lead says all API calls are stopped.
-- Juju's own $40 test line is at $39.88. The lead says the image runner checks it before every call and that it hit a limit (10:37). It is not the Google balance.
-- The spend of the ten workers is not on record. No spending rule from Ambi since his "useless" (6 Dec). The lead set its own $0 rule at 10:37.
+- Google account balance: −CA$4.67, paused, as the lead reads Google's page (10:39). API voice and images stay blocked until it is above $0.
+- The lead's earlier "$79.89 of $95 left" and "$0.11 per 10-minute part" were wrong (corrected 10:39). The $0.11 is an estimate, not a measurement.
+- Juju's own $40 test line is at $39.88. The image runner checks it before each call and hit a limit (10:37). It is not the Google balance.
+- The workers' spend is not on record. No spend rule from Ambi since "useless" (6 Dec). The lead set its own $0 rule at 10:37.
 
 ## Broken, blocked or open
 
-- Google balance below $0. API voice and API images are blocked (lead, 10:39). No top-up is on record.
-- No voice in any real film. The lead's test scene will use on-screen lines and no voice (10:39).
-- Plan-route images: one lead test. Not checked by anyone else.
-- Ten-worker launch unconfirmed: WORKERS is empty, and no transcripts were written in the last 10 minutes.
-- Merged PRs 34 to 48 each list a FAILURE check. Not reconciled.
-- Three new commits on main, 6,580 lines of growth, no pull request. Engine claims in titles are not tested.
+- Google balance below $0. API voice and images blocked (lead, 10:39). No top-up on record.
+- No voice in any real film on record. The lead's 10:39 test scene uses on-screen lines. The 11:50 sound check does not say whether it has voice.
+- Plan-route images: one lead test, checked by no one else.
+- Ten-worker launch unconfirmed.
+- Merged PRs 34 to 52 each list a FAILURE check. Not reconciled.
+- Engine and audio claims in the ten new commit titles (bot engine, primary-source scroll resolver, music beds, Seal engine). Not tested.
+- Skill test: 2 of 9 failing (11:42). Not yet explained.
 - Design bakeoff iteration 1: no result on record.
 - Security: no review of the 6 Dec hardening work on record.
 - Two servers, Python juju-lite or Rust juju-serve: not decided.
@@ -105,22 +113,21 @@ Total: $39.8758 over 13,795 calls.
 
 ## Waiting on Ambi
 
-- The lead cannot see whether Google bills images and voice from one credit (10:39). Only the Google account can answer that.
-- No request to fund the Google balance is on record, and no spend decision is on record since the balance went negative.
-- Ambi's order for the second design system (MUNGURA, 08:46) is a decision on record, not a question.
+- No top-up request or spend decision on record since the Google balance went negative. Only the Google account can say whether images and voice bill from one credit (lead, 10:39).
+- No spend rule from Ambi since "useless" (6 Dec). The lead's $0 rule is his own.
 - Questions from 8 Dec are older than 18 hours and not repeated, so they are dropped.
 
 ## Counted by code
 
-- Pull requests: 5 open, 34 merged, 9 closed
+- Pull requests: 5 open, 38 merged, 9 closed
 - Paid calls in the test ledger: 13795, $39.8758 in all {deepseek: 11.1336, openrouter: 12.368, google: 11.7224, inworld: 4.2272, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 655 ok, 1 refused or failed, last ok 08 Dec 05:39 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
-- Rust: 78,412 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
+- Rust: 78,676 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: 4 DONE, 4 FAILED, 24 HOLD
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [4, 7, 8]
+- Mac load (1, 5, 15 min): [3, 5, 5]
 - The live agent page did not answer, so running agents are unknown
