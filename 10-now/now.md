@@ -1,12 +1,12 @@
 # Juju now
 
-As of 04:45 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 06:46 EAT, Wed 09 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- This sheet: 04:45 EAT, Wed 09 Dec 2026. Last sheet: 02:44 EAT, Wed 09 Dec.
-- Mac load (1, 5, 15 min) is now 2, 1, 2 (was 6, 4, 3). This is the only fact that moved.
-- Unchanged: newest commit on main is bc94d6b2 (08 Dec 20:06 EAT). Pull requests: 5 open, 34 merged, 9 closed. Ledger: $36.8558 over 13,745 calls. Film runs: 4 DONE, 4 FAILED, 24 HOLD, no new run. Finish check: 1 of 23 clauses true. Agent transcripts written in the last 10 minutes: 0.
+- This sheet: 06:46 EAT, Wed 09 Dec 2026. Last sheet: 04:45 EAT, Wed 09 Dec 2026.
+- Mac load (1, 5, 15 min) is now 6, 3, 2 (was 2, 1, 2). This is the only fact that moved.
+- Unchanged: newest commit on main is bc94d6b2 (08 Dec 20:06 EAT). Pull requests: 5 open, 34 merged, 9 closed. Ledger: $36.8558 over 13,745 calls. Film runs: 4 DONE, 4 FAILED, 24 HOLD. Finish check: 1 of 23 clauses true. Agent transcripts written in the last 10 minutes: 0.
 - No messages, workers or day-log entries on record.
 - The live agent page did not answer. Running agents are unknown.
 - Design bakeoff iteration 1: no result on record.
@@ -90,7 +90,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 
 ## Broken, blocked or open
 
-- Checks: merged PRs 34 to 48 each show a FAILURE check (which one is unknown). PRs 47 and 48 were merged with that FAILURE listed. Open PRs 29 to 33 show failing checks. Not reconciled.
+- Checks: merged PRs 34 to 48 each show a FAILURE check (which one is unknown). PRs 47 and 48 were merged with that FAILURE listed. Not reconciled.
 - Merges on main name branches not in the PR list. Not reconciled.
 - Design bakeoff: no design system has produced a shot. The model lane returned empty replies, mostly on shot s04. A retry or fallback lane is needed.
 - Stick figure: shot s05 in the pilot breaks the no-stick-figure rule. No fix recorded.
@@ -107,7 +107,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 - Google Voice: commit 4189902f is titled "glitch-free Google Voice". Not tested.
 - Map spec not rendered. Juju Bench: six files designed, not started.
 - Security: no review of the 6 Dec hardening work is on record.
-- Design-system libraries on disk: 17 items (brand, fonts, house, kits, looks, proof, proto, and several work folders).
+- Design-system libraries on disk: 17 folders (brand, fonts, house, kits, looks, proof, proto, and work folders).
 
 ## Waiting on Ambi
 
@@ -128,5 +128,5 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [2, 1, 2]
+- Mac load (1, 5, 15 min): [6, 3, 2]
 - The live agent page did not answer, so running agents are unknown
