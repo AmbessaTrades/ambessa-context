@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 14:51 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 16:52 EAT, Wed 09 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 53 | merged | failure, skipped, success | feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible | +9212 -535 |
 | 52 | merged | failure, skipped, success |  | +1534 -152 |
 | 51 | merged | failure, skipped, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
 | 50 | merged | failure, skipped, success | feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith) | +5769 -305 |
@@ -57,6 +58,34 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
 | 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
 | 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 53. feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible
+
+## Summary
+
+1. **Ambi's Complete Video Taste Bible (`4,590` lines · `147,953` words, strictly video-production focused):**
+   - `docs/AMBI-COMPLETE-VIDEO-TASTE-BIBLE.md` + modular `docs/taste-bible/{00-AMBI-TASTE-OS-AND-REAV-GUIDE,PART-1-NOV22-NOV26,PART-2-NOV27-DEC02,PART-3-DEC03-DEC06,PART-4-DEC07-DEC09}.md` + `docs/AMBI-MASTER-CRITIQUE-LEDGER.md`.
+   - Mined 100% of untruncated video-production statements across T3 Code (`6,699` msgs), Claude Code (`1,772` msgs), and all 45 Memoir daily/shortterm/longterm files (`Nov 22 – Dec 9, 2026`), audited by `taste-overseer` into `347` verbatim entries + `25` Memoir autopsies + `15` Annotated REAV & Donor Context Cards (`Atticus King`, `4phy / JUJU VEVE`, `Jacopist`, `Calls`, `Bygone`, `Three Pillars`, `Kreelux`, `hands`, `1045HourVitality`, `Pursuit of Wonder`, `Let There Be Light`, `Moko Dusk/Day`, `Wave 6`, `Rokas`, `Seals 1.2.1`) + First-Principles Taste OS + 25-Point Pre-Ship Unbroken Checklist.
+2. **Juju Lite `v1.2 · JUJU VEVE` App & Live Chat Cohesion:**
+   - **One-click `Clear all` Replies:** `POST /api/replies/clear` + `#btn-clear-new-replies` with instant client state + WS sync (preserves all messages and approvals).
+   - **Always-Visible Chat History & Live Typing:** Added `CHATS & HISTORY` sidebar section, pre-loaded `recent_messages_by_thread` on `/api/bootstrap`, live `.typing-dots` working bubbles fed by WS `agent.status` + `step.updated`, and stage start/finish chat posts across `pipeline.py`.
+   - **New Video Modal & Version Sync:** Added `JUJU VEVE` (`juju_monolith_4phy`) as #1 default + `1m / 5m / 15m / 30m` target length selector wired before `start_now`, unified all UI badges/tour to `Juju Lite v1.2 · JUJU VEVE`, persisted tour dismissal server-side, and bumped `web/sw.js`.
+3. **Packaging Verbatim Lock, Seals `1.2.1` Preservation & Pipeline/QC Alignment:**
+   - `Packaging Strategist` locks the exact chosen Ideas/Seals title verbatim (zero invented alternative titles) and auto-facilitates into `Scriptwriter`.
+   - `Thumbnail Designer` mounts verified `JUJU SEALS 1.2.1` thumbnails verbatim (`R121_T08_C1..C3`) without overwriting via legacy `seal_forge`.
+   - Unified Online LLM + Offline `JUJU VEVE` asset hydration (`storyboard_director.py`), removed literal `[redseal]` on-screen tags (`fourphy_monolith_compiler.py`), fixed `JUJU VEVE` C9 bypass + Check 1/2/3 & `holds.json` MotionQA normalization (`qc_engine.py`, `motion_bridge.py`).
+4. **Bot Knowledge, Zero Truncation & Prod Safety:**
+   - Protected all 8 critical prompt layers in `prompt_compiler.py`, hydrated `storyboarder` (`230c -> 2,851c`), fixed mid-word `reav_bridge.py` slices, aligned 10 bot specs + 8 skills (`58/58` `skill_linter` PASS), added `seed.py` hard `RuntimeError` guard preventing accidental live-DB `force=True` wipes, and updated exhausted G4 credit status (`powers/voice/*`, `AGENTS.md`).
+   - Removed abandoned experimental `data/veve-motion-vault/` & `scripts/veve_motion_vault.py`.
+
+## Verification (`GEMINI_API_KEY=""`, `$0.00`)
+- `apps/juju-lite/test_juju_veve_bots.py`: **5/5 PASS**
+- `apps/juju-lite/test_real_archival_and_cutout.py`: **4/4 PASS**
+- `apps/juju-lite/test_lot_spiritual_design_system.py`: **4/4 PASS**
+- `apps/juju-lite/test_voice_lint.py`: **15/15 PASS**
+- `powers/voice/test_g4_voice_pot.py`: **11/11 PASS**
+- `skill_linter.lint_skills_directory("apps/juju-lite/skills")`: **58/58 PASS (0 errors)**
+- `py_compile` + `node --check` on all modified Python & JS files: **PASS**
 
 ## 52. 
 
