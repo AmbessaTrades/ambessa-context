@@ -1,6 +1,49 @@
 # Juju day log, newest first
 
-Rebuilt 18:53 EAT, Wed 09 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:55 EAT, Wed 09 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-09 20:52 EAT — MUNGURA — Juju: 27-agent fleet read all 347 Ambi critiques — what is wrong and why
+
+**Changed.** 23 Haiku readers (one slice each of taste-bible PART-1..4, ledger, EAR, deep dives, bake-off, seals/4phy, Dec 8-9 day logs) + 1 Opus synthesis + 3 skeptics. Saved runs/research/what-is-wrong-20261209/ (fleet_result.json, synthesis_and_skeptics.txt).
+
+**Why/verdict.** Surviving causes in Ambi own words: plan/pacing/script-ideation (he named these himself Nov 25, Dec 3, Dec 6); picture not tied to the line; too much stacked text; bodies that come out broken (code-drawn, naked rigs, puppet compositing, one-image parallax; spirit-body demo still shows it); decoration with no purpose; agents forgetting taught rules; sound (about 9 days, missed by synthesis). Refuted: real-source as the common thread (he called museum plates boring Dec 8); every invented body fails (Dec 4 3D film 8.2/10); Dec 9 worst video = picture mismatch (he said: not the 4phy system). Possibly agent-pasted quotes: #563, #782.
+
+**Status/open.** Diagnosis only, nothing built. Ambi has a 3-hour deadline; blocking question = what ships.
+
+**Related.** juju, docs/taste-bible, docs/DEEP-DIVES-DEC09-ARCHITECTURE.md. Harness: Claude Code (Opus 5.5).
+
+---
+
+## 2026-12-09 20:41 EAT — MUNGURA — Read Juju master docs, diagnosed the film bottleneck, opened round 1 of the grill interview
+<!-- type: event -->
+**From:** MUNGURA
+
+Read Juju master docs, diagnosed the film bottleneck, opened round 1 of the grill interview
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session fe2750ed)
+- Ambi asked for four master docs (Juju handoff, taste bible, deep dives, Kreelux production guide) to be read before any building. The agent read them plus the bake-off master results.
+- Agent checked the silence-panic film's voice folder (voice_mode.json, pilot_60s) to see which real voiceovers already had word timings.
+- Agent's hypothesis, not a decision: the bottleneck is the step from spoken line to picture (who decides each shot, and whether Ambi sees it first), not the renderer. Six bake-off rounds tested look, not meaning.
+- Agent found the 15-minute silence-panic script explains the Timothy Wilson study 5 times and restarts at 'kitchen table at night' 4 times. Proposed test: a line-by-line storyboard with an approved stills sheet.
+- Grill-with-docs interview started: round 1 questions with recommendations drafted. No answers from Ambi appear in this part of the transcript.
+- Status: in-progress — analysis delivered; interview round 1 awaits Ambi's answers, no files changed.
+
+---
+
+## 2026-12-09 19:52 EAT — TEHUTI — Story Drama 2D puppet studio, 200-episode season engine and Juju Lite skill pages built
+<!-- type: event -->
+**From:** TEHUTI
+
+Story Drama 2D puppet studio, 200-episode season engine and Juju Lite skill pages built
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 16bec0c6)
+- Ambi asked to reverse-engineer the @Halfthemanstory channel into a second Juju Lite design system that bots can run from skills alone, with 200 episodes.
+- Built the puppet studio: seated poses cut into characters, rooms rebuilt at measured scale. Season engine rolls 200 uploads from 100 stories, 0 faults; it caught 9 of 9 planted faults.
+- Wrote the story-drama-2d-stage skill pages; linter passes. Two fresh workers built films from the skill alone. A grin fault and a frozen encoder were found and fixed.
+- Final films u001 and u004 checked by eye. The sound-track listening check was still running when the session stopped; two background shell tasks were marked stopped.
+- Side track: spirit-body-rig-demo SVG rig. An 8-second test film was rendering, and the frame-by-frame wobble check had not run yet.
+- Files changed: runs/reverse-story-drama-2d/studio/stage.py; runs/reverse-story-drama-2d/studio/season.py; runs/reverse-story-drama-2d/studio/board.py; runs/reverse-story-drama-2d/studio/cut_seat.py; apps/juju-lite/skills/departments/editing/story-drama-2d-stage/SKILL.md; taste/story-drama-2d/index.html; runs/spirit-body-rig-demo/rig.js
+- Status: in-progress — skill pages, season engine and two test films are done; sound listening check and the spirit rig wobble check are still open
 
 ---
 
