@@ -1,8 +1,177 @@
 {
- "as_of": "15:23 EAT, Thu 10 Dec 2026",
+ "as_of": "17:24 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 96,
+   "title": "fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T14:23:35Z",
+   "merged": "2026-12-10T14:24:08Z",
+   "added": 2,
+   "removed": 1
+  },
+  {
+   "number": 95,
+   "title": "feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T14:03:16Z",
+   "merged": "2026-12-10T14:03:57Z",
+   "added": 3329,
+   "removed": 559
+  },
+  {
+   "number": 94,
+   "title": "feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:59:07Z",
+   "merged": "2026-12-10T13:59:42Z",
+   "added": 911,
+   "removed": 128
+  },
+  {
+   "number": 93,
+   "title": "feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:41:11Z",
+   "merged": "2026-12-10T13:42:22Z",
+   "added": 141,
+   "removed": 4
+  },
+  {
+   "number": 92,
+   "title": "fix(jlr): normalize 3-seal 20m script adapter in bench_coherence",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:36:11Z",
+   "merged": "2026-12-10T13:37:35Z",
+   "added": 149,
+   "removed": 0
+  },
+  {
+   "number": 91,
+   "title": "feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:30:50Z",
+   "merged": "2026-12-10T13:31:40Z",
+   "added": 712,
+   "removed": 7
+  },
+  {
+   "number": 90,
+   "title": "JLR-90: Brutally Honest Coherence, Pixel-Blank & 20-30m 3-Seal Stress Benchmark Engine",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:26:38Z",
+   "merged": "2026-12-10T13:27:43Z",
+   "added": 1377,
+   "removed": 0
+  },
+  {
+   "number": 89,
+   "title": "JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:26:15Z",
+   "merged": "2026-12-10T13:27:05Z",
+   "added": 266,
+   "removed": 107
+  },
+  {
+   "number": 88,
+   "title": "JLR: 3-Minute Zero-Black Three-Pillars Proof & Benchmark Runner",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T13:04:21Z",
+   "merged": "2026-12-10T13:04:28Z",
+   "added": 357,
+   "removed": 0
+  },
+  {
+   "number": 87,
+   "title": "JLR: 10x Harvester Wire-Byte Reduction & Strict Modern-vs-Ancient Visual Matcher",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T12:51:44Z",
+   "merged": "2026-12-10T12:52:31Z",
+   "added": 862,
+   "removed": 66
+  },
+  {
+   "number": 86,
+   "title": "JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T12:49:15Z",
+   "merged": "2026-12-10T12:50:03Z",
+   "added": 546,
+   "removed": 258
+  },
+  {
+   "number": 85,
+   "title": "JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T12:47:28Z",
+   "merged": "2026-12-10T12:48:14Z",
+   "added": 531,
+   "removed": 4
+  },
+  {
+   "number": 84,
+   "title": "JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T12:42:19Z",
+   "merged": "2026-12-10T12:43:13Z",
+   "added": 840,
+   "removed": 130
+  },
   {
    "number": 83,
    "title": "feat(voice): ABV v10 flagship voice + hiss-free pause wedges",
@@ -639,196 +808,16 @@
    "merged": "2026-12-07T08:32:16Z",
    "added": 13105,
    "removed": 2171
-  },
-  {
-   "number": 36,
-   "title": "feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-07T07:00:11Z",
-   "merged": "2026-12-07T07:00:32Z",
-   "added": 12581,
-   "removed": 2422
-  },
-  {
-   "number": 35,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-07T01:33:53Z",
-   "merged": "2026-12-07T01:34:15Z",
-   "added": 5745,
-   "removed": 344
-  },
-  {
-   "number": 34,
-   "title": "feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-07T00:24:08Z",
-   "merged": "2026-12-07T00:24:27Z",
-   "added": 718392,
-   "removed": 80313
-  },
-  {
-   "number": 33,
-   "title": "unit: save-big-sources (follow-up to #32)",
-   "state": "OPEN",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-11-29T05:17:29Z",
-   "merged": null,
-   "added": 740,
-   "removed": 35
-  },
-  {
-   "number": 32,
-   "title": "unit: save-off-trunk (THRESHOLD CHANGE)",
-   "state": "OPEN",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-11-29T04:49:05Z",
-   "merged": null,
-   "added": 291,
-   "removed": 34
-  },
-  {
-   "number": 31,
-   "title": "unit: screen-checks",
-   "state": "OPEN",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-11-29T01:54:08Z",
-   "merged": null,
-   "added": 51578,
-   "removed": 49
-  },
-  {
-   "number": 30,
-   "title": "Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes",
-   "state": "OPEN",
-   "checks": [
-    "",
-    "FAILURE"
-   ],
-   "opened": "2026-11-29T00:15:25Z",
-   "merged": null,
-   "added": 100,
-   "removed": 38
-  },
-  {
-   "number": 29,
-   "title": "THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened",
-   "state": "OPEN",
-   "checks": [
-    "",
-    "CANCELLED",
-    "FAILURE",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-28T19:49:54Z",
-   "merged": null,
-   "added": 108,
-   "removed": 21
-  },
-  {
-   "number": 28,
-   "title": "High Juju: two modes, the 20% plan gate, Check High Juju",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-11-26T09:01:34Z",
-   "merged": null,
-   "added": 537,
-   "removed": 3
-  },
-  {
-   "number": 27,
-   "title": "Rules agents read: WORKER.md, Ambi's eye, the film-harvest row",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:48:35Z",
-   "merged": null,
-   "added": 21,
-   "removed": 0
-  },
-  {
-   "number": 26,
-   "title": "juju-sound: a film's sound, heard by Earshot",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:20:03Z",
-   "merged": null,
-   "added": 1240,
-   "removed": 0
-  },
-  {
-   "number": 25,
-   "title": "juju-gather: a bare card to sourced facts, tables, pictures",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:18:42Z",
-   "merged": null,
-   "added": 2503,
-   "removed": 0
-  },
-  {
-   "number": 24,
-   "title": "juju-next: grounded cards, two sealed readers, one journal",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:18:29Z",
-   "merged": null,
-   "added": 8100,
-   "removed": 854
   }
  ],
  "ledger": {
-  "calls": 13806,
-  "usd_total": 39.8984,
+  "calls": 13810,
+  "usd_total": 39.9821,
   "usd_by_service": {
    "deepseek": 11.1336,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 4.2499,
+   "inworld": 4.3336,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -851,9 +840,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 666,
-   "refused_or_failed": 1,
-   "last_ok": "09 Dec 14:11 EAT"
+   "ok": 669,
+   "refused_or_failed": 2,
+   "last_ok": "10 Dec 16:34 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -911,7 +900,7 @@
   },
   "juju-potion-fast": {
    "files": 11,
-   "lines": 19106
+   "lines": 19271
   },
   "juju-pots": {
    "files": 5,
@@ -946,7 +935,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 89837,
+ "rust_lines": 90002,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -977,18 +966,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "7ef3ef51 10 Dec 15:03 feat(seal-desk): wave 8 creative messiness OS, OAuth live vision, Pinterest v2, 5x parallel harvester, 11-seat Juju Lite roster & 17.1m ABV v10 pilot",
-  "a33bbde1 10 Dec 13:17 feat(voice): upgrade JF-21 to ABV v10 (4-wave A100 loop) + fix pause-wedge hiss/micro-breaths (#83)",
-  "9233a9a0 10 Dec 12:58 feat(seal-desk): wave 7 pure 90s windows, blink-free Kingsmap/GEV maps, 10-layer anti-furniture harvester, verbatim Folio chanting & Drama 3 pause wedges",
-  "7e44c104 10 Dec 12:45 fix(voice+setup): fix Colab green live status + auto /v1/audio/voices synth, add --protocol http2 to .ipynb, promote Proton Unlimited VPN & rename Setup & Apps (#82)",
-  "97cce4d9 10 Dec 12:30 fix(juju-lite): bulletproof Colab .ipynb download, instant zero-jump Ideas C1/C2/C3 swap & cross-app mobile responsiveness (#81)",
-  "3d20cf14 10 Dec 12:21 feat(harvester): wave 6 20-50m per-video deep archival harvester, global max_uses=1 ledger, zoom regulator & batched Gemini Vision gate",
-  "323813f8 10 Dec 12:14 fix(colab): pass --tts_engine.factory.max_new_tokens 1024 on A100 40GB to fit 1434-frame vocoder budget (#80)",
-  "5dd897b1 10 Dec 12:10 fix(colab): kill stale sgl-omni GPU procs before launch, raise startup timeout to 900s & stream live log status (#79)",
-  "ec5829dd 10 Dec 11:56 feat(seal-desk): wave 5 printed-pixel truth gate, wide atmospheric bleed fix, Juju Lite Inworld VO wiring & 6-channel 3x20m training slicer",
-  "d2000e6c 10 Dec 11:45 fix(ideas): preserve .jl-stage-scroll scrollTop when clicking C1/C2/C3 concepts (#78)",
-  "f4d4e3f0 10 Dec 11:43 fix(colab): symlink /usr/local/cuda/lib64 into /opt/sgl-omni-env/lib64 so sglang JIT finds -lcudart (#77)",
-  "4147b0a0 10 Dec 11:39 fix(ui): preserve exact scroll position when clicking C1/C2/C3 in Ideas or controls in Settings (#76)"
+  "cb499d77 10 Dec 17:24 fix(jlr): pass -- separator to Claude OAuth Vision CLI & isolate flickr mock in deep harvester test (#96)",
+  "1f894560 10 Dec 17:03 feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars (#95)",
+  "49174f5f 10 Dec 16:59 feat(jlr): Pinterest-first query router, modern keyword structuring, caricature/parlor veto & 100% beat fill (#94)",
+  "3dbb616a 10 Dec 16:42 feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) and default Orange/Yellow to Fish Drama 3 JF-10 (#93)",
+  "153f0a4a 10 Dec 16:37 fix(jlr): normalize 3-seal 20m script folio citations and yellowseal beats in bench_coherence (#92)",
+  "ff1b78d9 10 Dec 16:31 feat(jlr-91): esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting (#91)",
+  "ef98513d 10 Dec 16:27 JLR-90: Brutally honest coherence, pixel-blank & 20-30m 3-Seal stress benchmark engine (#90)",
+  "0362a2f8 10 Dec 16:27 JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells (#89)",
+  "924ab51e 10 Dec 16:04 JLR: 3-minute zero-black Three-Pillars proof & benchmark runner (#88)",
+  "89bb724d 10 Dec 15:52 JLR-3: 10x harvester wire-byte reduction, compact vision sheets & strict modern-vs-ancient matcher (#87)",
+  "769c8a43 10 Dec 15:50 JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts (#86)",
+  "cf0d9e06 10 Dec 15:48 JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 73.4x Juju Lite HTTP/Delta Reduction (#85)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -1047,7 +1036,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 7ef3ef5 with 29, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now cb499d7 with 29, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1062,7 +1051,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "39.8984 spent and 0.0000 held of 10.00 US over 13806 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "39.9821 spent and 0.0000 held of 10.00 US over 13810 rows (cap file 40.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1113,8 +1102,8 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  4,
-  4,
+  3,
+  6,
   6
  ],
  "sheet_written": true

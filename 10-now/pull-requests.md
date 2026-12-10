@@ -1,10 +1,23 @@
 # Pull requests on the private Juju repo
 
-As of 15:23 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 17:24 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 96 | merged | failure, skipped | fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation | +2 -1 |
+| 95 | merged | failure, skipped | feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars | +3329 -559 |
+| 94 | merged | failure, skipped | feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto | +911 -128 |
+| 93 | merged | failure, skipped | feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only | +141 -4 |
+| 92 | merged | failure, skipped | fix(jlr): normalize 3-seal 20m script adapter in bench_coherence | +149 -0 |
+| 91 | merged | failure, skipped | feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting | +712 -7 |
+| 90 | merged | failure, skipped | JLR-90: Brutally Honest Coherence, Pixel-Blank & 20-30m 3-Seal Stress Benchmark Engine | +1377 -0 |
+| 89 | merged | failure, skipped | JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells | +266 -107 |
+| 88 | merged | failure, skipped | JLR: 3-Minute Zero-Black Three-Pillars Proof & Benchmark Runner | +357 -0 |
+| 87 | merged | failure, skipped | JLR: 10x Harvester Wire-Byte Reduction & Strict Modern-vs-Ancient Visual Matcher | +862 -66 |
+| 86 | merged | failure, skipped | JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts | +546 -258 |
+| 85 | merged | failure, skipped | JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction | +531 -4 |
+| 84 | merged | failure, skipped | JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock | +840 -130 |
 | 83 | merged | failure, skipped | feat(voice): ABV v10 flagship voice + hiss-free pause wedges | +799 -88 |
 | 82 | merged | failure, skipped | fix(voice+setup): live Colab green status + sglang-omni voice upload, http2 .ipynb, Proton Unlimited VPN guide & Setup & Apps | +402 -112 |
 | 81 | merged | failure, skipped |  | +1121 -136 |
@@ -52,19 +65,176 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 39 | merged | cancelled, failure, skipped, success | feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders | +12114 -397 |
 | 38 | merged | failure, skipped, success | feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings | +11230 -1138 |
 | 37 | merged | failure, skipped, success | feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine | +13105 -2171 |
-| 36 | merged | failure, skipped, success | feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline | +12581 -2422 |
-| 35 | merged | failure, skipped, success |  | +5745 -344 |
-| 34 | merged | failure, skipped, success | feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main | +718392 -80313 |
-| 33 | open | ?, failure, skipped | unit: save-big-sources (follow-up to #32) | +740 -35 |
-| 32 | open | ?, failure, skipped | unit: save-off-trunk (THRESHOLD CHANGE) | +291 -34 |
-| 31 | open | ?, failure, skipped | unit: screen-checks | +51578 -49 |
-| 30 | open | ?, failure | Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes | +100 -38 |
-| 29 | open | ?, cancelled, failure, success | THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened | +108 -21 |
-| 28 | closed | ?, failure, skipped | High Juju: two modes, the 20% plan gate, Check High Juju | +537 -3 |
-| 27 | closed | ?, success | Rules agents read: WORKER.md, Ambi's eye, the film-harvest row | +21 -0 |
-| 26 | closed | ?, failure, skipped, success | juju-sound: a film's sound, heard by Earshot | +1240 -0 |
-| 25 | closed | ?, success | juju-gather: a bare card to sourced facts, tables, pictures | +2503 -0 |
-| 24 | closed | ?, success | juju-next: grounded cards, two sealed readers, one journal | +8100 -854 |
+
+## 96. fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation
+
+Fixes `claude -p --allowedTools Read -- <prompt>` option terminator in `apps/juju-lite/bench_coherence.py` so prompts containing `--` never break live OAuth Vision audits, and isolates `search_flickr_cinema` in `test_modern_psych_harvester_never_calls_museum_search`. Verified 40/40 tests PASS.
+
+## 95. feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars
+
+## Summary
+- **A. Expanded `apps/juju-lite/harvester/pinterest_ideas_graph.json`**: Polite BFS crawl expanded from 62 nodes to **200 LIVE verified-200 modern/relatable/cinema/esoteric Pinterest `/ideas/` nodes** (201 fetches), tagged with rich mood/era tags (`modern_despair`, `genz_solitude`, `bw_cinema`, `spiritual_dilemma`, `film_noir_power`, `time_perception`, `esoteric_ink`, `liminal_shadow`, `modern_psych`) and strictly stripped of food/fashion/nails/decor/memes/cartoon junk via `_NODE_DENY_RE`.
+- **B. Upgraded `apps/juju-lite/harvester/pinterest_connector.py`**: `search_ideas_live()` now matches structured modern/esoteric keywords against expanded node slugs + tags, follows up to **2 live child `/ideas/` hops**, extracts pin alt-text + titles + `v1.pinimg.com/...720w.mp4` video clips, enforces `packaging/seal_lexicon.py` `ANTI_SLOP_NEGATIVE_RE` + `REP_MODES["non_raced_or_melanated"]` bans, and returns `>= 12` fresh candidates per call while keeping Mode A (`PINTEREST_SESSION_COOKIE`) seamlessly wired.
+- **C. Added `apps/juju-lite/harvester/flickr_cinema_connector.py`**: Zero-key `zsh.00` Flickr public tag-intersection connector (`tagmode=all`, polite `0.35s` pacing, `_m.jpg -> _b.jpg` 1024px upgrade, slop/watermark/tourist filtering, structured query-to-tag routing, `source="flickr_cinema"`).
+- **D. Fixed raw scraped OS window titlebars in `scripts/potion_flow/os_director.py`**: Rejects raw scraped filenames/SEO junk (`ALONE UNSPLASH NATR6`, `MODERN REFORMERS IN`, `FILM NOIR LIGHTING`, `BUST MAN FACING`, `HEAD VIRGIN IN`) and derives clean 2–4 word ALL-CAPS diegetic titles from `concept`/`spoken`.
+
+## Verification
+- `python3 -m pytest apps/juju-lite/harvester/test_pinterest_first_engine.py scripts/potion_flow/test_os_director_wave8.py -q` -> **15 passed in 10.66s** (including live Pinterest Ideas `>= 12` candidates and live Flickr Cinema `>= 5` 1024px `_b.jpg` candidates).
+
+## 94. feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto
+
+## Summary
+- **Structured Relatable Pinterest Keyword Formulas** (`query_architect.py`): emits tailored Pinterest & Modern Cinema formulas per beat meaning + Seal (Modern Despair, RedSeal Spiritual Dilemma, OrangeSeal Social Power, YellowSeal Time/Perception Glitch) with cached `packaging/seal_lexicon.py` integration (`< 0.25s`).
+- **Hard Source Priority Flip** (`query_architect.py` + `longform_harvester.py`):
+  - `MODERN_PSYCH`: strictly routes to `["pinterest_rabbit_hole", "flickr_cinema"]` and hard-locks out museum APIs.
+  - `SYMBOLIC_ESOTERIC`: Pass 1 = 100% Pinterest + Flickr; curated museum monochrome etchings/woodcuts only on Pass 2 fallback if `< 2` candidates.
+  - `HISTORICAL_ANCIENT`: triggered only on explicit historical/ancient era/tradition/figure cues.
+- **100% Beat Fill Guarantee** (`longform_harvester.py`): automatic Pass 2 Pinterest `/ideas/` child-hop (`hops=2`) + Flickr fallback with `0.62` retry bond floor while keeping anti-slop & anti-caricature hard.
+- **Permanent Museum Caricature & Parlor Slop Veto** (`museum_connectors.py` + `vision_decision_gate.py`): hard-vetoes Gillray, Rowlandson, Cruikshank, Hogarth, Daumier cartoons, Regency ballrooms, Victorian parlors, tavern barroom brawls, bullfights, powdered wigs, pastel crowds, harp parlors, and sombrero street portraits, plus tightened OAuth Vision prompt (`INSTANT REJECT (score < 20)`).
+
+## Verification
+- `python3 -m pytest apps/juju-lite/harvester/test_deep_harvester.py -q`: **19 passed**
+- `python3 apps/juju-lite/harvester/query_architect.py`: **50m synthetic 300-beat self-test PASS**
+
+## 93. feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only
+
+Enforces Ambi's hard voice-routing law across Juju Lite and `powers/voice`:
+
+- **OrangeSeal & YellowSeal default to Fish Drama 3 (`fish_colab`)** with `JF-10 · Banyan` (`SEAL_DEFAULT_FISH_VOICE["orange"]="JF-10"`, `["yellow"]="JF-10"`), while keeping all Drama 3 vault voices (`JF-01..JF-20`) selectable.
+- **Patched files (4):**
+  - `apps/juju-lite/server.py` (`_write_autopilot_voice_mode`)
+  - `apps/juju-lite/tools_engine.py` (`tool_voice_synthesize` non-LOT Inworld 409 guard)
+  - `powers/voice/voice_engine.py` (`is_lot_channel`, `enforce_inworld_lot_only`, CLI `--channel` / `--allow-non-lot-inworld-test`)
+  - `powers/voice/test_fish_drama3_takegate.py` (unit tests: **16 passed**)
+
+## 92. fix(jlr): normalize 3-seal 20m script adapter in bench_coherence
+
+## Summary
+Fixes 3 real field-mapping bugs in `apps/juju-lite/bench_coherence.py`'s `benchmark_longform_3seals_20m()` discovered during the 3-Seal 20m stress audit:
+1. Maps real verified `folio_anchors` / `powers/folio/quotes.json` citations onto `folio_quote` beats for `redseal` and `orangeseal` (zero fake/placeholder citations).
+2. Flattens `spoken_md` paragraph chapters in `yellowseal_20m_script.json` into timed director beats with chapter `folio_anchors` attached.
+
+## Verification
+- `python3 -m pytest -q apps/juju-lite/test_bench_coherence.py`: **6/6 PASS** (1.72s)
+- `benchmark_longform_3seals_20m()`: **3/3 PASS** (`redseal` 38 beats, `orangeseal` 35 beats, `yellowseal` 36 beats; `max_gap_s=0.0` across all 3)
+- Consolidated report: `runs/jlr_x3_seals/stress_3seals_20m.json`
+
+## 91. feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting
+
+## Summary
+Eliminates off-topic ancient landmarks (e.g. Temple at Dendur on Friday dinner beat) and military/aircraft slop (e.g. WW2 Lancaster Bomber on digital distraction beat), upgrades query architecture to 3 meaning layers, enforces 3-sub-score vision coherence gating with 3-round parallel reharvest, and adds zero-login Pinterest MP4 video clip harvesting.
+
+## Changes
+- **Pinterest MP4 Video Clip Harvesting** (`apps/juju-lite/harvester/pinterest_connector.py`): Added `search_pinterest_video_clips(query, seal, max_clips=6)` parsing direct `v*.pinimg.com/...*.mp4` URLs + poster thumbnails + alt text from public `/ideas/` pages (0 login, 0 CAPTCHA), filtering slop, downloading compact clips (<= 3.0 MB), validating via `ffprobe` (3-15s, width >= 480), and returning `HarvestCandidate` dicts with `media_type="video_clip"`.
+- **Hard Anti-Vehicle & Anti-Landmark Guards** (`apps/juju-lite/harvester/museum_connectors.py`, `vision_decision_gate.py`, `longform_harvester.py`): Added `is_offtopic_vehicle_or_military` and `is_unjustified_ancient_landmark`, wired into vision post-validation and fallback selection.
+- **3-Layer Meaning Architecture** (`apps/juju-lite/harvester/query_architect.py`): Upgraded `extract_human_reasoning_queries` to encode Literal/Concrete Moment, Esoteric/Symbolic Resonance, and Instructive Clarity.
+- **Strict Vision Coherence Gate** (`apps/juju-lite/harvester/vision_decision_gate.py`, `longform_harvester.py`): Added `coherence`, `purity`, `resonance` sub-scores to OAuth Vision prompt, hard-gating `coherence < 65` OR `purity < 75` OR `bond_score < 68` into targeted `REHARVEST` (up to 3 parallel rounds).
+
+## Verification
+- Live proof: `search_pinterest_video_clips` discovered & `ffprobe`-validated real Pinterest MP4 (`720x1280`, `12.6s`, `1.62 MB`, `https://v1.pinimg.com/videos/iht/expMp4/d5/61/87/d561871a7fbd48050bbc1579218e9e68_720w.mp4`).
+- `python3 -m pytest apps/juju-lite/test_deep_harvester.py -q`: **19 passed in 18.25s**.
+
+## 90. JLR-90: Brutally Honest Coherence, Pixel-Blank & 20-30m 3-Seal Stress Benchmark Engine
+
+Implements PR JLR-90 on `jlr/true-coherence-benchmark`:
+- `apps/juju-lite/bench_coherence.py`: fail-closed `audit_pixel_blanks` (FFmpeg `fps=2,signalstats` YAVG < 18.0), `audit_visual_voice_coherence` (880x640 JPEG Q70 contact sheet + Claude Code OAuth Vision critic), `audit_audio_and_pacing` (motionqa, ebur128, silencedetect, visual cadence), `benchmark_longform_3seals_20m` (3-Seal end-to-end compile & 20m/30m 6-stage budget projection), and `compute_overall_pass` hard gate.
+- `apps/juju-lite/server.py`: adds `GET /api/bench/coherence`.
+- `apps/juju-lite/test_bench_coherence.py`: 6/6 pytest passing.
+
+## 89. JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells
+
+## Summary
+- **BIG Switzer-Black `Breathe...`**: Removed `stroke_ring` completely in `render_thought_card` and `render_breathe_beat` (`crates/juju-potion-fast/src/scenes.rs`); rendered `Breathe...` in `Switzer-Black` (`148.0 * s` in `thought_card` with `±2.5%` breathing scale pulse, `132.0 * s` in `render_breathe_beat`).
+- **Unclipped `thought_card`**: Raised word cap from `7` to `10` words cleanly with smooth auto-scaled sizing (`<=3w: 110-114px`, `4-5w: 90-94px`, `6-7w: 70-74px`, `8-10w: 56-60px`, `max_width = 0.82 * w`) so 8-word lines like `"The moment you perform stillness, you lose it."` never clip. Added Rust unit tests for both.
+- **Zero Unscheduled Mid-Speech Blanks**: Removed auto-injection of dark `Breathe...` cards during active narration in `scripts/potion_flow/os_director.py`; `Breathe...` now only renders on explicit script-marked breath beats. Enforced `windows[0].open_t = 0.0` and `fade_in_s <= 0.12` on every `os_window` beat, and extended `assert_zero_timeline_gaps` to verify `window[0].open_t <= 0.15`.
+- **Musical Turn Swells & 3.0s Chapter Handoffs**: Added `build_musical_turn_swell_envelope` (+10 dB smooth `0.45s` cosine swell for `1.2-2.2s` at chapter boundaries & explicit silent pockets, strictly gated on silent speech RMS) and `CHAPTER_XFADE_S = 3.0` in `powers/ear/juju_ear_v2.py`, keeping general SFX frozen and `-36 dBFS` clicks intact.
+
+## Verification
+- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml`: 64 passed (both new `scenes::tests` passed; 2 pre-existing worktree-only missing-untracked-asset tests)
+- `python3 scripts/potion_flow/os_director.py --self-test`: PASS (24/24 planted faults blocked)
+- `python3 -m pytest scripts/potion_flow/test_os_director_wave8.py -q`: 10 passed
+- `powers/ear/juju_ear_v2.py` swell unit check: `EAR_V2_SWELL_TEST_PASS 1 3.162`
+
+## 88. JLR: 3-Minute Zero-Black Three-Pillars Proof & Benchmark Runner
+
+Adds scripts/render_jlr_3min_proof.py verifying zero accidental black drops, Three Pillars 7.2s stacking-window cadence, JLR-3 modern-vs-ancient era wall, JLR-2 dead-air trim, and 0.0% frozen_pct MotionQA PASS.
+
+## 87. JLR: 10x Harvester Wire-Byte Reduction & Strict Modern-vs-Ancient Visual Matcher
+
+## Summary
+- **Right-Sized Wire Downloads & Gzip**: AIC IIIF `/full/843,`, V&A & Wellcome IIIF `/full/900,`, Wikimedia `iiurlwidth=960` (`thumburl`), Met `primaryImageSmall`, Pinterest `/736x/` over multi-MB `/originals/`, plus `Accept-Encoding: gzip, deflate` with transparent decode on all HTTP API calls.
+- **Compact OAuth Vision Sheets & Ultra-Dense JSON**: `build_chapter_contact_sheet` now renders 4×4 `220×160` cells (`880×640` JPEG Q68, **51.65 KB** avg vs 500–900 KB = **~12–17× smaller**); `curate_chapter_batch` uses ultra-compact `{"b","p","s","d","q"}` JSON output.
+- **Real Wire Telemetry**: `harvest_telemetry.json` records `wire_bytes_sent`, `wire_bytes_received`, `image_bytes_received`, `image_downloads`, `avg_image_kb`, `vision_sheet_kb`, `vision_sheets`, and `beat_era_counts`.
+- **Strict Modern-vs-Ancient Visual Matcher**: Added `classify_beat_era(spoken_text, beat_lane)` (`MODERN_PSYCH` | `HISTORICAL_ANCIENT` | `SYMBOLIC_ESOTERIC`), HARD SOURCE & ERA WALL (blocks `objectEndDate < 1915`, powdered wigs, Baroque nobility, Renaissance anatomy sketches, caricatures on modern beats), 19 verified modern monochrome/noir/solitude `/ideas/` nodes in `pinterest_ideas_graph.json`, and `era_mismatch` VETO (`bond_score=0.0`, `REHARVEST`) in `vision_decision_gate.py`.
+
+## Live Measured Proof (6 Beats: 3 MODERN_PSYCH + 3 HISTORICAL_ANCIENT)
+- **Wire bytes received**: `46,197,613 B` (pre-`/736x/` originals) → `5,049,413 B` (**9.15× drop**, 89.1% reduction)
+- **`avg_image_kb`**: `1,152.15 KB` → `125.01 KB` (**9.22× reduction**; modern beats: `76.4 KB`, `76.9 KB`, `107.1 KB`)
+- **`vision_sheet_kb`**: `51.65 KB` (`880×640` JPEG Q68; **~12–17× smaller** than 500–900 KB baseline)
+- **Harvest wall time**: `82s` → `30s` (**2.7× faster**)
+- **Modern era mismatches**: **0** powdered wigs / anatomy sketches / French caricatures on all 3 modern beats.
+
+## Tests
+- `pytest apps/juju-lite/test_deep_harvester.py`: **16/16 PASS**
+- `pytest apps/juju-lite/test_vision_art_director.py`: **15/15** non-worktree tests PASS (tests 16–17 fail pre-existing only because gitignored `runs/juju-lite/seal_pools/` is absent in worktree).
+
+## 86. JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts
+
+## Summary
+1. **Zero-Black Contiguous Timeline Law** (`os_director.py`, `render_pilot_20m_full.py`, `test_os_director_wave8.py`):
+   - Enforces gapless contiguity (`S[i].t_end = S[i+1].t_start`) via `enforce_zero_timeline_gaps` so outgoing visuals hold calmly across breath pauses instead of dropping to black.
+   - Hard invariant `assert_zero_timeline_gaps(spec)` (`max_gap_s <= 0.001`) wired into `assert_seal_desk_invariants` + planted-fault self-test `zero_black_timeline_gap` (24/24 planted faults PASS).
+2. **Three Pillars 5–9s Pacing Density** (`os_director.py`, `storyboard_director.py`):
+   - Automatically subdivides any long visual beat (`> 12s`) into sentence-aligned `5.5–9.0s` stacked-window evolutions (`PACING_MAX_UNEVOLVED_S = 9.5s`), killing 33s–76s frozen scenes while keeping the 0:00–0:45 Cold Open clean.
+3. **Subtle `thought_card` Living Breath in Pure Rust** (`seal_desk_os.rs`, `scenes.rs`):
+   - Adds `±0.4%` scale/luminance drift at `0.15 Hz` (`thought_card_breath_scale`, `apply_thought_card_breath`) so `motionqa.py` sees 0 unplanned flat seconds while obsidian ground stays pure `#000000`.
+   - Unit test `thought_card_breath_has_nonzero_luma_delta_and_stays_subtle` PASS + `cargo build --release` PASS.
+4. **Compact Bot-Prompt Wire-Byte Compression** (`agents_roster.py`, 11 active `bot_specs/agents/*.json`):
+   - Total active prompt wire bytes (11 active specs + `UNIVERSAL_STUDIO_FLOOR` + `HOUSE_RULES_BLOCK`): **66,676 B → 40,550 B (-39.2% / -26,126 B)**
+   - 11 active specs: **65,212 B → 39,590 B (-39.3%)**; floors: **1,464 B → 960 B (-34.4%)**.
+   - 100% of Seal Desk laws, backticked tokens, thresholds, bans, lanes, tools/commands, and handoffs preserved.
+
+## Verification
+- `python3 scripts/potion_flow/os_director.py --self-test`: **24/24 planted faults PASS**
+- `python3 apps/juju-lite/skill_linter.py`: **58/58 PASS**
+- `python3 -m pytest -q scripts/potion_flow/test_os_director_wave8.py apps/juju-lite/test_v120_storyboard_motionqa.py`: **18/18 PASS**
+- `apps/juju-lite/test_v106_prompts_cohere_routing.py`: **5/5 unit tests PASS** (the 6th, `test_2_knowledge_hygiene_and_v106_migration`, fails pre-existing in worktrees where `runs/juju-lite/juju_lite.db` is absent)
+- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml` (`thought_card_breath_has_nonzero_luma_delta_and_stays_subtle` PASS; 61/64 pass, 3 pre-existing worktree/timing failures unrelated to diff) + `cargo build --release` PASS
+
+## 85. JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction
+
+## Summary
+Internal wire-byte & latency benchmark engine (`apps/juju-lite/bench_jlr.py`) + **73.41× (98.64%)** Juju Lite HTTP wire-byte reduction via Brotli/GZip compression middleware, weak ETag + `If-None-Match` → `304 Not Modified` on hot read endpoints & static assets, compact wire projection for disabled/retired/paused agents, client-side ETag caching in `web/js/api.js`, and `GET /api/bench/jlr` telemetry.
+
+## Exact Before / After Wire-Byte Measurements (`bench_jlr.py --compare baseline`)
+| Metric | Before (Baseline) | After (JLR-1) | Reduction |
+|---|---:|---:|---:|
+| **Total Wire Bytes (Cold + 5m Session)** | **68,425,502 B** | **932,103 B** | **73.41× (98.64%)** |
+| Cold Load Wire Bytes | 1,814,882 B | 331,727 B | 5.47× (81.72%) |
+| Static JS/CSS Bundle Bytes | 647,483 B | 142,189 B | 4.55× (78.04%) |
+| `/api/bootstrap` First Load | 1,005,704 B | 159,231 B | 6.32× (84.17%) |
+| 5-Minute Active Session (240 polls) | 66,610,620 B | 600,376 B | **110.95× (99.10%)** |
+| 6 Creative Video Team Bot Specs | 38,989 B | 38,989 B | tracked per-seat |
+| WebSocket Upgrade + Initial Frames | 445 B | 445 B | verified |
+
+## Verification
+- `python3 -m pytest apps/juju-lite/test_jlr_wire_bench.py apps/juju-lite/test_one_message_orchestrator.py` → **13 passed**
+- `node --check apps/juju-lite/web/js/api.js apps/juju-lite/web/js/state.js` → **PASS**
+
+## 84. JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock
+
+Owned files only: fish_drama3_colab.py, voice_engine.py, test_fish_drama3_takegate.py (new), scripts/synthesize_banyan_proof.py (new).
+
+- Chunker: MAX_CHUNK_CHARS 720->450, abbreviation-glued (port of TubeLoop chunk.ts). voice_engine: 1800-char continuous chunks for Inworld 1.5 Max (LOT).
+- Dead air: -42 dB gate; lead keep 0.08s, trail keep 0.14s (natural decay kept), internal >0.85s -> 0.48s; 12ms half-cosine only at cut points.
+- TAKEGATE: score_chunk_take (centroid drift >12%, 3-band cosine <0.94, <6 chars/s) -> up to 3 attempts (seed+attempt, tighter temp), closest pick, +/-1.5 dB RMS match, 24ms equal-power splice within a beat. Chunk 0 is the anchor.
+- Wire: response_format opus default, graceful fallback to wav.
+- Seals: orange/yellow -> JF-10 Banyan (e686ae64...), red -> JF-21 / Inworld abv_v9.
+
+Measured on real 1026.5s pilot_20m_voice_abv10.wav (non-destructive): stalls 2.35/5.14/2.0/2.09/8.07/6.81/2.03/9.03/2.09s -> max silence 9.03s -> 0.85s, 0 runs >=2s remain, 46.2s removed.
+Wire (60s slice, 16-bit 48k mono WAV 93.8 KB/s): opus 24k 3.24 KB/s = 28.9x; mp3 48k 5.87 KB/s = 16.0x.
+Live Colab was offline (no FISH_DRAMA3_ENDPOINT): no synthesis faked; synthesize_banyan_proof.py ran the offline benchmark.
+Tests: pytest test_fish_drama3_takegate.py test_pause_wedge.py -> 21 passed. Note: pre-existing test_fish_drama3_colab.py::test_vault_and_gpu_routing fails identically on main (env: no endpoint).
 
 ## 83. feat(voice): ABV v10 flagship voice + hiss-free pause wedges
 
@@ -640,340 +810,3 @@ Ships the verified Wave-2 changes for `juju-lite` and `juju-potion-fast`:
 ## Gate & Verification
 - `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (13,105 added lines, 0 protected-file violations, 0 secret patterns).
 - 27 files changed strictly inside `apps/juju-lite/` and `crates/juju-potion-fast/`.
-
-## 36. feat(juju-lite): zero-glitch chat/login/responsive UX, Show-Dont-Tell UI, full Seals catalog, live Zero-Bugs scanner & Rust 1080p pipeline
-
-## Summary
-- Zero-glitch chat, login, and responsive UX across Juju Lite views (`apps/juju-lite/web/`)
-- Show-Dont-Tell UI polish, Approvals/Ideas/Numbers/Videos/Settings/Computer view upgrades
-- Full Seals catalog bridge (`apps/juju-lite/seals_bridge.py`), live Zero-Bugs scanner & enforcers (`apps/juju-lite/enforcers.py`, `server.py`, `tools_engine.py`, `llm_bridge.py`)
-- Rust 1080p pipeline & bridge (`apps/juju-lite/rust_bridge.py`, `pipeline.py`, modularized `crates/juju-potion-fast/src/{main,canvas,drift,manifest,render,scenes,bench_legacy}.rs`)
-
-## Verification
-- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (12,581 added lines, 0 key shapes, gate open)
-- Zero protected files touched; zero secrets, `runs/`, `__pycache__/`, or `target/` staged
-
-## 35. 
-
-## What it adds
-- **Color-Coded Juju Witch-Cat Icons (`apps/juju-lite/web/js/icons.js`, `web/styles/app.css`)**: removes Relay ghost icons completely and replaces them with Ambi's Juju Witch-Cat SVG filled per-bot with each agent's distinct accent color.
-- **Image-Enabled Chat & 9-Agent LOT Neon Medium Warmup (`apps/juju-lite/llm_bridge.py`, `server.py`, `seed.py`, `agents_roster.py`, `tools_engine.py`, `web/js/views/chat.js`, `API_CONTRACT.md`)**: wires native Gemini 4 Neon Medium OAuth routing for all 9 core Library of Tehuti agents, inline image attachments/cards in DMs and team roundtables, and persisted memory/lesson capture.
-- **Rust 1080p Fast-Renderer (`crates/juju-potion-fast/`, `apps/juju-lite/LOT_1080P_BENCHMARK.md`)**: adds standalone pure-Rust fast 1080p Potion frame/video renderer crate (`Cargo.toml`, `Cargo.lock`, `src/main.rs`) and benchmark documentation.
-- **Verification Suite (`apps/juju-lite/test_lot_warmup_and_ui.py`)**: automated end-to-end UI, login, icon, image-chat, and 9-agent LOT warmup test script.
-
-## How it was checked
-- `python3 -m py_compile` passed on all 7 modified/added Python modules (`0` errors).
-- `python3 .github/scripts/gate_checks.py diff --base main` passed (`ok: true`, `5,745` added lines, `0` secret key shapes).
-- Verified `0` protected files modified and `crates/juju-potion-fast/target/` excluded via `.gitignore`.
-- Phase 2 QA verified: live `:4800` Playwright UI checks (`0` console/page/HTTP >=400 errors), 9/9 LOT agents pinned to `gemini-4-neon-medium` (`agent_memory: 22`, `agent_lessons: 23`), 4-frame 1080p visual proof, `./scripts/juju-lite doctor --port 4800 --json` (`ok: true`, `doc_drift: 0`, `sqlite_integrity: ok`), `./scripts/juju-lite verify --quick --json` (`ok: true`, `verdict: "clean"`), and `python3 -s apps/juju-lite/test_mental_models_qa.py` (`ok: true`, median tab switch `37.28ms`).
-
-## Not verified
-- GitHub Actions Linux `cargo test` CI run (standalone crate `crates/juju-potion-fast` verified locally on macOS arm64).
-
-## 34. feat(juju-lite): ship Juju Lite 0.0.1 + Poteto/Linear/JStack engines & clean repo to main
-
-## What it adds
-- Ships the complete **Juju Lite 0.0.1** desktop web studio (`apps/juju-lite/`, `scripts/juju-lite`, `.agents/skills/verify-juju-lite/`) wired to Poteto, Linear, and JStack 2.0 statecharts, beat gates, immutable film logs, code enforcers, and local-first SQLite UX (preserving commits `587306dc` and `e4d04306`).
-- Ships **JUJU SEALS 0.8.1** (`packaging/redseal*`, `packaging/seals/`, `packaging/tubelab_juju/`), **JUJU POTION (SFE-KING)** (`systems/lot_jade_core/`, `scripts/juju-potion`, `scripts/render_potion.py`, `scripts/motionqa.py`, `scripts/qa_onepass.py`), **J-Stack 2.0** (`jstack/`), **Juju Ear v2** (`powers/ear/juju_ear_v2.py`, `golden_chapter_music.json`), **Voice Engine / G4 Pot** (`powers/voice/`), **Kora** (`powers/kora/`), **Bench** (`bench/`), and locked studio typography (`Switzer-Black.otf`).
-- Cleans up repository clutter and hardens `.gitignore` so generated caches (`**/__pycache__/`, `*.pyc`, `*.pyo`, `.DS_Store`), SQLite state (`*.db*`), generated run artifacts (`/runs/*` while preserving protected `runs/meter/{cap.json,ledger.jsonl}`), local media drops (`Juju Files/`, `TNs Juju-seal/`, `ps1 styled 3d imgs gifs models/`), paused 3D binaries (`*.blend*`, `*.glb`, `*.obj`, `powers/jolteon/`, `powers/forma/cast/ps1_jade_cast/`), and compiled local binaries (`juju-maps/timemap/bin/`) stay intact on disk without dirtying `git status`.
-- Removes 4 accidentally tracked `.pyc` cache binaries and 3 dead `drawing_powers` symlinks, archives 7 legacy docs into `docs/_archive_legacy/`, and reconciles cleanly with `origin/main`.
-
-## How it was checked
-- Verified `0` modified protected files (`WORKER.md`, `scripts/gate.sh`, `scripts/exit-predicate`, `scripts/test_contract.py`, `scripts/pr_state.py`, `scripts/purse.py`, `scripts/meter.py`, `runs/meter/cap.json`, `runs/meter/ledger.jsonl`, `crates/juju-conduct/src/pins.txt`, `crates/juju-skills/packs/*/skill.json`, `.github/*`).
-- Verified `python3 .github/scripts/gate_checks.py diff --base origin/main` passed (`ok: true`, `718,391` added lines, `0` secret key shapes).
-- Verified `0` blobs over 10 MB in `origin/main..HEAD` (max blob size `2.58 MB`).
-- Verified `0` Python syntax errors across all tracked and newly added `.py` files.
-- Verified `python3 -s -m jstack status` returns J-Stack 2.0 ready (`17/17` taste rules enforced, `sfx_frozen: true`, `4` golden beats).
-- Verified `./scripts/juju-lite doctor --port 4800 --json` returns `ok: true` (server health, SQLite WAL integrity, craft numbers + planted-fault self-tests).
-- Verified all 203+ Seal vault masters in `assets/{red,orange,yellow}seal_vault/` remain intact on disk.
-
-## Not verified
-- Full GitHub Actions `cargo test` Linux runner matrix on CI (local verification covered JStack 2.0, Juju Lite doctor/planted-fault suite, Python compilation, secret scan, blob-size audit, and clean tree checks).
-
-## 33. unit: save-big-sources (follow-up to #32)
-
-THRESHOLD CHANGE: the 1 MB walk limit gets one exception, 17 listed paths with a 25 MB ceiling and the key scan at any size. Every other walked file keeps 1 MB and is named on the output.
-
-Follow-up to #32. **Stacks on #32** (`unit/save-off-trunk`, head 8145a4a2): the diff also shows #32's three commits until #32 merges. Merge this after #32. Not merged.
-
-**What changed**
-- `scripts/save-big-sources.txt`: the 17 sources. Evidence per file for all 230 over-1 MB walked files: `runs/wire/save-off-trunk/big-sources-evidence.tsv`.
-- `scripts/juju-save.py`: `BIG_OK` carries the same 17 paths (the proof checks the list file equals it). Listed paths that the walk does not reach are named.
-- Merge conflict writes `runs/save/CONFLICT` under the source folder; every run names it loudly; a successful save removes it.
-
-**Classification rule (applied in order)**
-1. Binary (Mach-O, ELF, archives, fonts, `.bin`) is generated.
-2. Gitignored is generated.
-3. Derived folders (dates, films `_data` and outputs, make `_out` and fixtures, qa, sound proofs, velocity, worlds, timemap, chrome vendor, bakeoff, v02 packed html, board html) are generated.
-4. Hand-edited evidence (dirty in the live folder, or 2+ commits with median change ≤200 lines) is source.
-5. Written by a repo script, or marked generated, is generated.
-6. Anything else in text (tracked or not) is source: lost work costs more than bytes.
-
-**Judgment calls for the reviewers**
-- `mockups/v5/art5-light.js`: its header says "generated, never edit by hand", but it has 4 commits and is dirty in the live folder. Kept as source.
-- `mockups/r2/light.js` and `juju-poly-assets/catalog.json`: named by the lead. Evidence is weaker: one commit each. `light.js` is written by `mockups/r2/build/pack.py` from `out/` (not saved), so the save is its only copy. `catalog.json` is read by `build_index.py`; no script writes it.
-- Book OCR pages (`juju-maps/roots/pages/*.txt`, `juju-maps/films/aral/pages/e2f87d19.txt`) are source: tracked text with no writer.
-- Count: 230 over-1 MB files at this head; the review said 231 (the live folder has moved). Measured.
-
-**Proof** (scratch origin, `JUJU_SAVE_*`, live folder only read; output `runs/wire/save-off-trunk/proof-big-sources-run.txt`)
-- Bar 7: listed 2 MB source saved (2000000 bytes on save/live).
-- Bar 8: unlisted 2 MB file skipped and named.
-- Bar 9: planted conflict writes the flag; next run names it; a clean run clears it.
-- Bar 10: list file equals BIG_OK; 17 of 17 reached by the live walk; 213 unlisted over 1 MB.
-- Earlier bars (2-6, 8a-8c) rerun from the repo and still TRUE.
-
-**Not green**: CI jobs have not started at this head (GitHub billing). The merge door needs green checks.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 32. unit: save-off-trunk (THRESHOLD CHANGE)
-
-THRESHOLD CHANGE: the walk limit for the save drops from 3 MB to 1 MB (lead ruling, runs/pr/NEXT.md, 29 Nov 2026). A countersign from someone who did not write this file is needed (WORKER.md, "Gates and money"). The file is scripts/juju-save.py, which is itself on the protected list, so its change is held by the save until this merges.
-
-Finding F05: the 30-minute autosave pushed the live folder, protected gate and money files included, straight to main. After this change it pushes only to refs/heads/save/live.
-
-What changed in scripts/juju-save.py
-- Pushes `HEAD:refs/heads/save/live`. No branch of main is named in the script (grep: 0 matches).
-- Each run fetches, commits what changed, merges origin/save/live and origin/main, then pushes. A merge conflict runs `git merge --abort`, prints the path, exits 1, and pushes nothing. `-X ours` is gone.
-- Held, named, never committed: the 11 protected files of WORKER.md's gate list, scripts/juju-save.py itself, and every file under .github/, when a file differs from origin/main or is absent from the live folder. Append-only: runs/meter/ledger.jsonl and runs/decision.tsv need both their origin/main copy and their last saved copy to be prefixes of the new file.
-- Size: walked files over 1 MB are named on one output line and left out (was 3 MB, silent). The fixed runs/ files stop the run before anything is written when over their limit (ledger 25 MB, others 1 MB).
-- --dry no longer commits (it used to commit before checking --dry). It prints the three paths, the held list and what it would save, and writes nothing.
-- Env overrides for proofs only: JUJU_SAVE_SRC, JUJU_SAVE_HOME, JUJU_SAVE_REPO.
-
-Proof (receipts in runs/wire/save-off-trunk/)
-- scratch-proof.txt: bars 2-9 on a synthetic origin and live folder: 13 of 13 protected paths held and named; dry run changes no HEAD; ordinary change lands on save/live; appended rows reach save/live, edited rows are held; a planted conflict exits 1 with no MERGE_HEAD and a clean status; 1.1 MB file named and skipped, 0.9 MB carried; a 1.1 MB runs/decision.tsv stops the run before any write.
-- dry-default-after.txt: the defaults resolve to the live folder, ~/.juju-save and ~/.juju-save/repo.
-- bar10-run.txt, ls-remote-before/after.txt: one real run under the held ~/.juju-save/lock. refs/heads/main stayed at dfc76c63; refs/heads/save/live was created at 476373ba. save-live-vs-main-files.txt lists the 150 files that differ; none is a protected file.
-
-Known effects, for the reviewer
-- 230 walked files are now over 1 MB and are no longer saved (they are not deleted from save/live). Film data among them, for example juju-maps/roots/data/geonames/index.json (398 MB). This is the 1 MB ruling; the big-file untrack is a separate step.
-- A conflict between the live folder and GitHub stops the save with exit 1 until someone resolves it in the live folder.
-- The real run used the real save clone (~/.juju-save/repo) and a scratch HOME with a copy of the real manifest, not a fresh clone: a fresh clone of the 943 MB main tree does not fit on the disk, which was at 90% use with about 2 GB free.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 31. unit: screen-checks
-
-Unit `screen-checks` of `runs/wire/plan.json`. The owned paths are `scripts/screen-checks.py`, `flow/tool.py` and `runs/wire/screen-checks/`.
-
-**What it adds**
-- `scripts/screen-checks.py` checks the rendered page at 390x844 and 1440x900 with two passes:
-  - **The engine:** Impeccable's detector, engine 0.1.32 (Apache-2.0), at its sha256 pin. Its LICENSE and NOTICE are in `runs/wire/screen-checks/`. Project config and DESIGN.md are off, so `waivers.json` is the only way to waive a finding. A missing or changed engine stops the run with exit 3.
-  - **Our own laws:** text at 12 px or more; no template tokens on screen; contrast measured on the pixels under each text box (4.5:1, or 3:1 for large text); at most one primary; spacing on the 4–64 scale; no overshooting ease; and the quiet law at rest, with the caps (24 words at 390, 30 at 1440) read from the `impeccable-juju-ui` pack.
-  - It also has a `--cdp` mode that checks a page as it stands, for press-journey.
-- `flow/tool.py board` calls it on every frame and counts its faults as board faults.
-
-**Fixes in `flow/tool.py`**
-- No text under 12 px, including fit step 7.
-- `<price>`, `<left>` and `<phone name>` are filled with examples; the catch-all "…" is gone, so a token with no example now fails the check.
-- Glows replaced by rings.
-- Faces are a flat colour; the letters are white or dark, whichever reads, and the face darkens a step at a time until white reads.
-- No neon purple.
-- At 1440, no outer card around the room.
-- Buttons are real `<button>` elements.
-- Inside sheets and dialogs, rows are flat with dividers.
-- The dimmed room behind a sheet keeps its shapes but not its words.
-- A line that only repeats a name already drawn is cut, along with the line describing it.
-
-**Proof (Measured)**
-- `scripts/screen-checks.py --plant`: 9 of 9 planted cases caught, and the clean page has 0 faults.
-- The lab's old frames had 2,545 faults: `runs/wire/screen-checks/before-frames/report.json`. `parts.html` shows the faults the verdict lists for it: `before-parts/report.json`.
-- `python3 flow/tool.py board`: browser checks 0 at 390 and 0 at 1440; screen checks 0 faults on 522 frames, 5 waived (the Lato font, Ambi's call), 483 s: `runs/wire/screen-checks/board/`.
-- `python3 flow/tool.py check`: 3 faults, the same as the base.
-
-**Open**
-- `parts.html` belongs to the kit unit and still has its faults.
-- One engine pass over 522 frames takes about 8 minutes.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 30. Rooms 0.4.5: Gate, New Vessel, Crossroads and Mojo Bag fixes
-
-## What it changes
-
-Seven room fixes from 28 Nov (branch fix/rooms-045). They touch only `mockups/r2`, in 8 files (+96 / -37):
-- **Gate.** Keys typed in the setup code stay there. There is no "Again" while a first PIN is being sent. A Door with no setup code no longer says "Wrong code". `?next=` is kept.
-- **New Vessel.** A paid watch shows its price and asks first. A film already learned sends nothing. A failed watch of the best film says so on its own line.
-- **Crossroads.** A card turned down at "Make this film?" works again (Not now, x, veil, Escape). The phone has one Settings, so the room's name reads whole.
-- **Mojo Bag.** No more $NaN. A pot with no figure says the Door's plain reason. A long reason wraps under its pot.
-- Tell Juju shows only once the program answers the mend route.
-
-First of the eight app branches, in the merge order in runs/pr/NEXT.md (29 Nov). It merges cleanly onto main: `git merge-tree` reports no conflict.
-
-## How it was checked
-
-- `git merge-tree --write-tree origin/main fix/rooms-045`: clean, 8 files.
-- Not run here: the walk at 390 and 1440, and GitHub's checks. GitHub's own machines refuse this repo, and the Mac runner arrives with #29.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 29. THRESHOLD CHANGE: run every check on our own Mac (runner auh-mac), nothing loosened
-
-## What it adds
-
-Every check of this private repo now runs on our own Mac, which costs nothing. GitHub's machines have refused every check since 25 Nov 2026 because the paid minutes ran out. Ambi approved this on 28 Nov 2026: "set up the Mac as the check runner".
-
-- A self-hosted runner `auh-mac` (labels `self-hosted, macOS, ARM64, juju-mac`) is registered for AmbessaTrades/juju only. It lives in `~/AUH/actions-runner-juju` and runs as a launchd agent of this user that starts at login.
-- Every job in `gate.yml`, `train.yml`, `pr-state.yml` and `gate-body.yml` has `runs-on: [self-hosted, macOS, ARM64, juju-mac]`.
-- The GitHub-only steps are kept behind `if: runner.os == 'Linux'`: the `apt-get` of the web view and ffmpeg, `dtolnay/rust-toolchain`, `Swatinem/rust-cache`, the bare `cargo test`, and the `train-variant` action. The file still works on a GitHub machine if `runs-on` is switched back.
-- On the Mac, every cargo command runs through `scripts/heavy` with `/usr/bin/nice -n 11`. Heavy adds nice 8, so cargo runs at nice 19.
-  - In `train.yml`, `train.py run` runs inside heavy, so every cargo it starts runs under heavy too.
-  - `.github/actions/train-variant/action.yml` is unchanged and is still what Linux uses.
-- Every job has a `timeout-minutes`. A job that checks out gets at least 30, because the first full clone of this repo into the runner's work folder takes about 10 minutes. The cargo jobs set `JUJU_HEAVY_MAX_S` a little under their job limit.
-
-## THRESHOLD CHANGE
-
-This edits gate files (gate.yml, train.yml, pr-state.yml, gate-body.yml), so `gate_checks.py` counts every replaced line as a removed line. **Nothing is loosened.** Check by check:
-
-- **gate.yml / tests**: same matrix (`conduct`: `-p juju-conduct -p juju-stage`; `rest`: `--workspace --exclude juju-conduct --exclude juju-stage`), same `cargo test ... --no-fail-fast`, `fail-fast: false`. No test is skipped, ignored or excluded beyond what was excluded before. Changed: the machine, the toolchain (see below), cargo through heavy at nice 19, `timeout-minutes: 150`.
-- **gate.yml / shipped**: same `cargo test --release -p juju-conduct --test attacks2 panic`. Changed: the machine, heavy, `timeout-minutes: 120`.
-- **gate.yml / rust**: same test that `tests` and `shipped` are both `success`, same `if: always()`. Changed: the machine, `timeout-minutes: 5`.
-- **gate.yml / skills**: same Python, byte for byte (the skill.json id must match its folder; SKILL.md must start with `---`). Changed: the machine, `timeout-minutes: 30`.
-- **gate.yml / checks**: same five commands with the same conditions: `gate_checks.py tree`, `gate_checks.py diff --base` on pull requests, `test_money.py`, `runs/fresh/test_meter.py`, `test_gate_checks.py`. Changed: the machine, `timeout-minutes: 40`.
-- **train.yml / plan, run, decide, bisect, report**: the same `train.py` commands with the same arguments, the same matrix (`main`, `full`), the same bisect condition, statuses and artifacts. Changed: the machine; on the Mac the action's last step (`git fetch` of the pull heads, `train.py run`) is inlined with `train.py` inside heavy; timeouts 40 / 180 / 30 / 180 / 30 minutes.
-- **pr-state.yml**: same `scripts/pr_state.py sync` from main's copy, same triggers and permissions. Changed: the machine, `timeout-minutes: 30`.
-- **gate-body.yml**: same `gate_checks.py body --base`. Changed: the machine, `timeout-minutes: 30`.
-- **Concurrency**: every group is unchanged (`gate-<pr or ref>` cancels only the same pull request's older run, `train` and `pr-state` queue, `gate-body-<pr>`). No Mac-wide group is added on purpose. GitHub keeps only one pending run per group, and a newer pending run cancels the older one even with `cancel-in-progress: false`, so a shared group would cancel other pull requests' runs. One runner already takes one job at a time.
-- **Build scripts**: on the Mac the build folder outlives each checkout, and `actions/checkout` cleans the checkout. So the Mac steps `touch` every tracked `build.rs` first, and cargo runs each build script again, as on a fresh GitHub machine. Without this, `juju-shell` failed to compile in the train's `full` variant (`frontendDist ./ui` missing; its build.rs writes `ui/`). That failure was the Mac's.
-- **No** `continue-on-error`, `|| true`, `exit 0`, `--skip`, `if: false` or `#[ignore]` was added. No count and no threshold moved. `.github/gate/*`, `gate_checks.py`, `train.py` and `action.yml` are untouched.
-- **Toolchain**: GitHub used `dtolnay/rust-toolchain@stable`. The Mac now uses rustup's `stable` too (rustc 1.100.1, installed 28 Nov with `--profile minimal`; the rustup default and Homebrew's rust are unchanged). The Mac steps select it with `RUSTUP_TOOLCHAIN=stable` and `~/.cargo/bin` first on PATH. Homebrew's 1.88 could not build `juju-shell` (tauri and muda need 1.90) or `juju-cli` (`file_lock`), so that was the Mac's fault, not a test's.
-
-## Added 29 Nov by the PR lane (1252e66f): the build folder and the disk
-
-- **Build folder.** `scripts/heavy` defaults `CARGO_TARGET_DIR` to the live folder's `target/`. The app and the films run the release binaries there, and the shipped job builds `--release -p juju-conduct`. So a pull request's build replaced the live binaries, with another toolchain (rustup's 1.100.1, not Homebrew's 1.88). Every Mac cargo step (gate tests, gate shipped, train run x2) now sets `CARGO_TARGET_DIR=~/AUH/actions-runner-juju/_target`. Linux is unchanged.
-- **Disk.** Every one of those steps first reads the free space on `/System/Volumes/Data`. Under 6 GB, the job fails red: it is never skipped, and nothing is loosened. It is a new way for a check to fail, never a way for one to pass. Measured 10 GB free on 29 Nov 02:55.
-- Still open, for the reviewers to weigh: `gate` also runs on every push to main, and the save pushes every 30 minutes. Its comment gives the reason as "so main holds a build cache", and the Mac keeps its build folder anyway. With `cancel-in-progress: true`, a 2-hour main run is cancelled by the next save, so it runs and never finishes. This PR keeps the trigger.
-
-## How it was checked
-
-- `gh repo view` reports the repo as PRIVATE. `gh api repos/AmbessaTrades/juju/actions/runners` lists `auh-mac` as online with the four labels.
-- The runner tarball's sha256 matches the one on the v2.338.2 release page.
-- All four files parse as YAML.
-- This pull request's own gate, train and gate-body runs on `auh-mac` are the proof. Their result per job is in the thread.
-
-## Results on auh-mac
-
-Last complete run, head `faddec3e` (main `7008b053`):
-- gate-body/body, gate/skills, train/plan, run (main), run (full), decide: success.
-- gate/tests (conduct), gate/tests (rest), gate/shipped: failure. Main does not compile: `juju-conduct` and `juju-script` call `juju_skills::raw`, which is not on main.
-- gate/checks: failure. `gate_checks.py tree` shut on skills versions and line counts, file sizes and new Python under apps. `test_money.py` failed (4 failures, 11 errors: `reserve() got an unexpected keyword argument 'job'`, inside the checkout). `test_meter.py` (47 tests) and `test_gate_checks.py` (6 tests) passed.
-- gate/rust: failure, as the tests failed. train/report: failure (#29 "not proven green: compile:juju-shell", see the build-scripts item above).
-- In train's main variant, `juju-cli` `make.rs` `a_paragraph_that_never_gets_better_is_a_hold_and_the_draft_stands` and `juju-shell` `every_skill_is_inside_the_app_with_its_rules` failed on the Mac at main `7008b053`. Their cause is not separated.
-
-Head `98c75cf2` (the build-script touch): the gate cargo jobs hit the same `raw` error. Gate and train were then cancelled by hand, because the Mac had about 4 GB of disk left.
-- pr-state, dispatched on this branch: success on auh-mac.
-
-## Not verified
-
-- The build-script touch is unproven: no run reached a `juju-shell` compile after it.
-- Disk: this Mac had about 4 to 5 GB free on 28 Nov. The runner uses about 3.2 GB of clones in its work folder, 451 MB of toolchain and up to 0.6 GB of build output. Free disk before merging.
-- `pr-state.yml` runs from main's copy (`pull_request_target`, `workflow_run`), so this pull request cannot run its new version before merge.
-- Every push to main (about every 30 min) starts gate and train on this Mac. That is steady cargo load at nice 19.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-
-## 28. High Juju: two modes, the 20% plan gate, Check High Juju
-
-One unit: the mode knob and the gate for Claude (Ambi, 26 Nov 2026; ADR 0027 item 56).
-
-**What**
-- `crates/juju-conduct/src/claude.rs` (new): Gris-gris and High Juju, the role table, the lean Claude Code CLI call (empty folder, no settings, hooks, tools or MCP, API key removed from the environment), the weekly reading from its `rate_limit_event`, and two ways in: the plan (open at ≥ 20% of the week left) and the API through `scripts/purse.py` with caching (closed: the purse has no Claude door). `juju-conduct high check|off|lean|ask`. 7 unit tests.
-- `crates/juju-serve/src/mode.rs` (new) plus one `pub mod` line and three route arms: `GET /api/mode`, `POST /api/mode`, `POST /api/mode/check`. No model name leaves the server.
-- `mockups/r2/api.js`: the head chip "Gris-gris · Recommended" and a sheet with Check High Juju, Lean on the plan, and Lean on the API (cached). The check's call gets 16 s.
-- `scripts/high-juju-check`: AVAILABLE or NOT AVAILABLE, with the reason for each way.
-
-**Proof (Measured, 26 Nov):** the check printed NOT AVAILABLE in 10.2 s: "only 15% of this week left; it opens at 20%" and "the money gate has no Claude door yet". Clicked on a test server at 1440x900 and 390x844: the refusal reads in plain words, the mode stays Gris-gris, the toggles work, and the page threw no errors.
-
-**Not in this PR:** a real High Juju conductor call. The gate refuses today (14 to 15% left, no API door), as Ambi's rule says. Adding a Claude door to `scripts/purse.py` would be a THRESHOLD CHANGE that needs a countersign.
-
-**Note:** juju-conduct on main uses `File::try_lock`, which this Mac's Rust 1.88 does not build. `claude.rs` was tested on the earlier head.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 27. Rules agents read: WORKER.md, Ambi's eye, the film-harvest row
-
-## What it adds
-
-`WORKER.md` as the main checkout holds it (two more rules: films come out of Juju; the Mac is for films and a lane's own build), `runs/scriptlab/AMBI-EYE.md`, `runs/scriptlab/AMBI-EAR.md` as a link to `docs/AMBI-EAR.md` (the same bytes, already in main), and the `film-harvest` row of `ask-juju`, section D, as `reach-and-pins.patch` gives it. The one ADR main lacks, 0021, comes with #22; four ADRs of the main checkout are older than main's and were left.
-
-## How it was checked
-
-`scripts/test_contract.py`: held, 0 failed, pins match. `gate_checks.py tree` open. `skills_routed` and every pin are unchanged.
-
-## Not verified
-
-- `skills_routed` says 32 and was not raised for the new row: it is pinned, and the lead's to change.
-- No agent has been started from these files in a clean checkout.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 26. juju-sound: a film's sound, heard by Earshot
-
-## What it adds
-
-The crate `juju-sound`: places for sound found by rule in a film, kept sounds offered, the Watcher picks, Earshot hears each cue, one mix at -14 LUFS, or a refusal. Its two glue files stand in `scripts/sound` (same bytes; the paid call still goes through the gate of `scripts/purse.py` with a `scripts/meter.py` reservation; the lead's ruling of 25 Nov 07:28, gate untouched). `scripts/sound/BEDS.md` holds licence and source of the two beds that are real recordings. From the main checkout (the same files as `unit/sound`), with one change for GitHub's machines: ffmpeg, ffprobe and python3 are taken from the path where this Mac's own are absent. No receipts, replies or sounds are in it.
-
-## How it was checked
-
-Measured by the maker, 25 Nov, not run again: a 60 s film at -14.1 LUFS with 2 of 2 cues heard, 9 planted faults refused, a silent kit at -14.2 with 4 cues. Here: `cargo check --all-targets`. The tests run on GitHub.
-
-## Not verified
-
-- The Vision frame test (`the_frames_of_the_film_are_really_read`, Mac only) is left out: it reads two film frames, and no film frame goes in. So reading real frames has no test in main. The test and frames stay in the main checkout.
-- The 1.28 s hush on silent films: `make-mongols` is refused at -21 LUFS, open, not a blocker (lead). Levels of a film with no voice are Judged.
-- Under a fast narrator a cue is heard only in its pause (about 0.2 s). No listen on a phone speaker.
-- A 20 minute film takes 912 s at load 35 to 49. The beds' licences are the shelf's own record, not read again at the source.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 25. juju-gather: a bare card to sourced facts, tables, pictures
-
-## What it adds
-
-The crate `juju-gather` as it stands (freeze 14): from a bare card, the sourced facts, the tables `juju-stage` draws and the pictures, or an honest no. It joins the workspace by the glob; its own `[workspace]`, lock and profiles are removed and two `[profile]` lines are added to the root `Cargo.toml`. It builds against main's `juju-reliquary`. Source as in the main checkout, with one repair round:
-
-- `docs.rs`, `spot.rs`: official is the last address's host, equal to or under a listed one.
-- `door.rs`: promises are never under main's `prices.py`; the film limit and the 0.20 ceiling are counted over paid rows and open promises under one lock across processes.
-
-## How it was checked
-
-
-## Not verified
-
-- The lane's predicate is not TRUE: 0 of 100 second readings done, no cold run of the newest binary (about 0.08 US; the lead's limit of 0.35 allows it once).
-- Moons and the Ottoman film carry; Black Death, Zulu and Magellan are honest holds.
-- The maker's proofs ran with the main checkout's `juju-reliquary`, which is not main's; here the two only compile together.
-- Open for the stage lane: rims drawn between pieces of one owner, invented days on year tables, stairs on wide coasts. Map tables may carry no take rows; Borodino stood at 94.9 E in one table.
-- A page that answers only http is now lost. Official pages an older program kept have no last address: they are refused until fetched again into a new shelf. The second reader's model (gpt-6-luna) has no price in main's `prices.json`, so main's gate refuses it.
-- Needs data that is not in the repo (`JUJU_DATA`, `runs/gather/data`, `runs/stage-y/fonts`) and the local gate.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 24. juju-next: grounded cards, two sealed readers, one journal
-
-## What it adds
-
-`juju-next` as it stands in the main checkout (work of 25 Nov, 05:26): cards built from their answer outward, words of a title held to its passage, two readers sealed to the card, pictures from their own records, bends on the donor's shape, one journal for a deal. `juju-core` and `juju-script` are no longer needed by it; `glue/bend.py` is no longer called, and stays because `scripts/tests/test_money.py` tests it. It stays a workspace member, with main's `Cargo.toml` lines. Two edits for GitHub's machines: the program and one test fall back to `python3` where `/usr/local/bin/python3` is absent, and `glue/checks.py` reads the checkout it stands in, not a fixed path.
-
-Repair round: `door.rs` reserves as the job `juju-next`, so main's cap of 0.06 US a UTC day in `scripts/prices.json` is asked inside `meter.reserve`; the 0.12 and `JUJU_NEXT_DAY_USD` are gone; one lock across processes. A missing or empty word list refuses to start; tests carry `tests/words.txt` (2,535 words).
-
-## How it was checked
-
-Repair, on the Mac: 43 and 14 tests pass, with main's own `meter.py` in a temp folder: 20 callers at once stop at the day cap with the old env set to 99; a task ceiling only stops sooner; an unreadable book stops; no list and an empty list are refused.
-
-Here: `cargo check --all-targets`, `gate_checks.py tree` and `diff` open. Measured by the maker, not run again: 15 of 15 planted false titles passed before, 0 of 15 now; two deals at once and kills lose nothing (13 of 13).
-
-## Not verified
-
-- Its predicate is FALSE: 0 cards stand, the readers give pull 2 to 5 where 6 is the bar. No hand is dealt with this version.
-- `test_money.py` still tests the old door; the new one is tested in `door.rs`. `gpt-6-luna` and `gemini-3.5-flash-lite` have no price in main's `prices.json`, so main's gate refuses those readers. At 0.06 a day a deal may stop early.
-- No vote, no paste, no timing under load 20. Judges were weak in the earlier vote (3 of 6 plants).
-- Map checks return early where the Natural Earth data is absent, so GitHub does not run them.
-- The door is this Mac's: yt-dlp, `ytlocal.py`, the local gate.
-
-## THRESHOLD CHANGE
-
-- `main.rs`: three added lines trip the loosening pattern by their words: yt-dlp's `--skip-download` flag and two help lines that say `exit 0`. No test is skipped. The day cap of 0.06 US stays and is asked (an earlier head of this pull request did not ask it).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
