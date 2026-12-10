@@ -1,8 +1,73 @@
 {
- "as_of": "19:25 EAT, Thu 10 Dec 2026",
+ "as_of": "21:26 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 110,
+   "title": "fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T17:30:19Z",
+   "merged": "2026-12-10T17:30:25Z",
+   "added": 51,
+   "removed": 11
+  },
+  {
+   "number": 109,
+   "title": "refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T17:17:53Z",
+   "merged": "2026-12-10T17:18:29Z",
+   "added": 0,
+   "removed": 839818
+  },
+  {
+   "number": 108,
+   "title": "refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T17:17:49Z",
+   "merged": "2026-12-10T17:18:24Z",
+   "added": 1,
+   "removed": 269174
+  },
+  {
+   "number": 107,
+   "title": "refactor(purge): delete 68.6K dead juju-lite lines & shrink agent prose 99.75% (AGENTS.md 2.0 KB)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T17:17:44Z",
+   "merged": "2026-12-10T17:18:20Z",
+   "added": 160,
+   "removed": 91436
+  },
+  {
+   "number": 106,
+   "title": "feat(jlr): executable repo-law linter, prose ablation proof & 4 video circuit breakers",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T17:17:16Z",
+   "merged": "2026-12-10T17:18:15Z",
+   "added": 8626,
+   "removed": 19
+  },
   {
    "number": 105,
    "title": "fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer",
@@ -19,13 +84,13 @@
   {
    "number": 104,
    "title": "feat(jlr): Bygone × Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
    "opened": "2026-12-10T16:04:59Z",
-   "merged": null,
+   "merged": "2026-12-10T16:25:53Z",
    "added": 1451,
    "removed": 38
   },
@@ -725,78 +790,6 @@
    "merged": "2026-12-09T09:44:54Z",
    "added": 5521,
    "removed": 491
-  },
-  {
-   "number": 50,
-   "title": "feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-09T09:03:23Z",
-   "merged": "2026-12-09T09:19:30Z",
-   "added": 5769,
-   "removed": 305
-  },
-  {
-   "number": 49,
-   "title": "feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-09T08:32:25Z",
-   "merged": "2026-12-09T08:39:24Z",
-   "added": 27138,
-   "removed": 255
-  },
-  {
-   "number": 48,
-   "title": "feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-08T17:06:05Z",
-   "merged": "2026-12-08T17:06:10Z",
-   "added": 310,
-   "removed": 323
-  },
-  {
-   "number": 47,
-   "title": "feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-08T15:39:49Z",
-   "merged": "2026-12-08T15:59:39Z",
-   "added": 65370,
-   "removed": 6546
-  },
-  {
-   "number": 46,
-   "title": "Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-07T21:39:36Z",
-   "merged": "2026-12-07T21:39:50Z",
-   "added": 6929,
-   "removed": 899
   }
  ],
  "ledger": {
@@ -851,14 +844,6 @@
  },
  "skills": 60,
  "rust": {
-  "juju-absorb": {
-   "files": 15,
-   "lines": 1288
-  },
-  "juju-cli": {
-   "files": 24,
-   "lines": 3569
-  },
   "juju-conduct": {
    "files": 30,
    "lines": 6218
@@ -867,33 +852,17 @@
    "files": 5,
    "lines": 416
   },
-  "juju-db": {
-   "files": 16,
-   "lines": 2095
-  },
-  "juju-gather": {
-   "files": 23,
-   "lines": 2837
-  },
-  "juju-lens": {
-   "files": 5,
-   "lines": 4243
-  },
   "juju-monolith": {
-   "files": 9,
-   "lines": 9285
+   "files": 0,
+   "lines": 0
   },
   "juju-next": {
-   "files": 14,
-   "lines": 5150
+   "files": 0,
+   "lines": 0
   },
   "juju-potion-fast": {
    "files": 11,
    "lines": 19271
-  },
-  "juju-pots": {
-   "files": 5,
-   "lines": 421
   },
   "juju-reliquary": {
    "files": 12,
@@ -904,29 +873,21 @@
    "lines": 2880
   },
   "juju-serve": {
-   "files": 33,
-   "lines": 22940
-  },
-  "juju-sigil": {
-   "files": 13,
-   "lines": 1287
+   "files": 0,
+   "lines": 0
   },
   "juju-skills": {
    "files": 1,
    "lines": 154
-  },
-  "juju-sound": {
-   "files": 12,
-   "lines": 1339
   },
   "juju-stage": {
    "files": 49,
    "lines": 5209
   }
  },
- "rust_lines": 90002,
- "rooms": 25,
- "decisions": 35,
+ "rust_lines": 35548,
+ "rooms": 0,
+ "decisions": 0,
  "apk_files": 1,
  "design_libraries": [
   ".DS_Store",
@@ -955,18 +916,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "bffdebaa 10 Dec 19:24 Merge remote-tracking branch 'origin/main' into jlr/126-reav-wavelength-cadence",
+  "e482f6ef 10 Dec 21:00 feat(juju-lite): add VidRush-style Timeline & Shot-Swap sub-tab in videos.js",
+  "9537de74 10 Dec 21:05 feat(juju-lite): add editable timeline, shot-swap, and re-render HTTP API",
+  "b39614bc 10 Dec 21:03 feat(seal-desk): single-door seal_desk_engine + direct pipeline.py wiring",
+  "ef283e1a 10 Dec 21:05 feat(harvester): Wave 2 non-stock open-web + IIIF connector, retry budget, resilient vision fallback, beat alternatives",
+  "11b050d2 10 Dec 20:30 fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool, self-contained takegate helper, strict folio assertion (#110)",
+  "8248235b 10 Dec 20:18 chore(purge): delete 839,818 lines (142.78 MB) of dead powers, mockups, bakeoff, and throwaway dirs (#109)",
+  "302574ac 10 Dec 20:18 chore(purge): delete 269,174 lines of dead scripts, systems, packaging, and Rust crates (#108)",
+  "d358f2f9 10 Dec 20:18 JLR: Purge dead apps/juju-lite subsystems (~68.6k LOC) & bloated agent prose (99.75%) (#107)",
+  "fbdda867 10 Dec 20:18 feat(jlr-126): prose inventory, executable law linter, ablation proof, and 4 pipeline bug fixes (#106)",
+  "db713235 10 Dec 19:25 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle (#104)",
   "b493163c 10 Dec 19:23 fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer (#105)",
-  "841f444c 10 Dec 19:03 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle",
-  "3da5f751 10 Dec 18:40 juju-lite 1.2.6 version parity + auto live wire telemetry in master bench (#103)",
-  "1415f61e 10 Dec 18:26 feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer (#102)",
-  "9ca2762e 10 Dec 18:23 feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark (#101)",
-  "dcdd29b7 10 Dec 18:21 feat(jlr): standalone 1.2.6 UX benchmark and approvals hygiene (#100)",
-  "043c6880 10 Dec 18:20 feat(jlr-126): 6-structure storyboard & OS director + creative Linux filenames + zero dropped spoken (#99)",
-  "35ce67ca 10 Dec 18:19 feat(juju-lite): 1.2.6 de-bloat chat history, compact references & 6-bot baton handoff (#98)",
-  "476ec5d5 10 Dec 18:18 JLR 1.2.6: permanent Jonah voice ban + concise 6-bot creative team handoffs (#97)",
-  "cb499d77 10 Dec 17:24 fix(jlr): pass -- separator to Claude OAuth Vision CLI & isolate flickr mock in deep harvester test (#96)",
-  "1f894560 10 Dec 17:03 feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars (#95)"
+  "3da5f751 10 Dec 18:40 juju-lite 1.2.6 version parity + auto live wire telemetry in master bench (#103)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -980,7 +941,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "git fetch failed, so origin/main is not known: error: cannot lock ref 'refs/remotes/origin/main': is at db71323525c9b0e4cc92ca25aefd9b59e39ebba1 but expected b4"
+   "detail": "branch jlr-126-unified-juju-lite-engine, ahead 4, behind 0, uncommitted files outside runs/ 48"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1025,7 +986,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now b493163 with 29, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now e482f6e with 48, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1091,9 +1052,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  3,
-  2,
-  2
+  10,
+  5,
+  4
  ],
  "sheet_written": true
 }

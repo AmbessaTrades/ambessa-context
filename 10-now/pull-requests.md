@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 19:25 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 21:26 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 110 | merged | failure, skipped | fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check | +51 -11 |
+| 109 | merged | failure, skipped | refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character | +0 -839818 |
+| 108 | merged | failure, skipped | refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates | +1 -269174 |
+| 107 | merged | failure, skipped | refactor(purge): delete 68.6K dead juju-lite lines & shrink agent prose 99.75% (AGENTS.md 2.0 KB) | +160 -91436 |
+| 106 | merged | failure, skipped | feat(jlr): executable repo-law linter, prose ablation proof & 4 video circuit breakers | +8626 -19 |
 | 105 | merged | failure, skipped | fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer | +1665 -369 |
 | 104 | merged | failure, skipped | feat(jlr): Bygone × Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle | +1451 -38 |
 | 103 | merged | failure, skipped | JLR: 1.2.6 version parity + master bench live wire | +17 -2 |
@@ -60,11 +65,26 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 53 | merged | failure, skipped, success | feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible | +9212 -535 |
 | 52 | merged | failure, skipped, success |  | +1534 -152 |
 | 51 | merged | failure, skipped, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
-| 50 | merged | failure, skipped, success | feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith) | +5769 -305 |
-| 49 | merged | ?, failure, skipped, success | feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock | +27138 -255 |
-| 48 | merged | failure, skipped, success | feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots | +310 -323 |
-| 47 | merged | ?, failure, skipped, success | feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI | +65370 -6546 |
-| 46 | merged | failure, skipped, success | Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof | +6929 -899 |
+
+## 110. fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check
+
+Fixes 3 test regressions surfaced by the Great Purge + strict circuit breakers: (1) supplies 4x unique synthetic assets in `benchmark_longform_3seals_20m` so 20-minute 3-Seal stress runs satisfy `max_uses=1` without disabling the no-recycle breaker; (2) inlines `_load_wav`/`_silence_runs` in `powers/voice/test_fish_drama3_takegate.py` after deleting one-off proof scripts; (3) asserts `q-red-amenemapt-silence` resolves strictly to `budge-amen-em-apt-1924` (never `ptah-hotep-1918`) when plates exist on disk. Verified: 123/123 pytest pass, 66/66 cargo test pass, 8/8 `juju_law_lint.py` pass.
+
+## 109. refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character
+
+Great Purge Worker 2 (PR 4/4): removes 839,818 dead lines across 2,487 legacy files in `powers/bakeoff/`, `runs/character/`, `flow/`, `mockups/`, dead `powers/{kora,motion,hand,quill,board,relic,score,forma}`, `taste/`, `harvest/wave1/`, `juju-lowpoly/`, and `tools/`. Preserves `powers/{voice,ear,folio,jolteon}`, `powers/forma/cast/library/`, `runs/meter/*`, and all protected/pinned files. 58/58 pytest pass, `server.APP_VERSION=1.2.6`, 0 pin regressions.
+
+## 108. refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates
+
+Great Purge Worker 3 (PR 3/4): removes 269,174 dead lines across 606 files in legacy `scripts/`, `systems/lot_jade_core/`, `packaging/`, and 11 unreferenced Rust crates in `crates/`. Preserves all protected files, `juju-potion-fast`, `juju-conduct`, `juju-skills`, Seals `doctor --all-seals`, and `scripts/potion_flow/`. 75/75 pytest pass, 0 pin regressions.
+
+## 107. refactor(purge): delete 68.6K dead juju-lite lines & shrink agent prose 99.75% (AGENTS.md 2.0 KB)
+
+Great Purge Worker 4 (PR 2/4): removes 91,436 lines across 427 files (68,597 dead `apps/juju-lite/` lines + 3,531,568 B -> 8,995 B agent prose, 99.75% reduction; root `AGENTS.md` shrunk 8,626 B -> 2,055 B). Preserves `server.py`, `ideas.js`, `app.css`, `WORKER.md`, `docs/AMBI-EAR.md`, `CANON.md`, `jstack/PRINCIPLES.md`, `contracts/*.schema.json`. 77/77 pytest pass, `server.APP_VERSION=1.2.6`.
+
+## 106. feat(jlr): executable repo-law linter, prose ablation proof & 4 video circuit breakers
+
+Great Purge Worker 1 (PR 1/4): adds `scripts/audit_repo_prose.py` + `docs/PROSE_AUDIT_INVENTORY.json` (464 prose files, 5.30 MB / 1.33M tokens audited -> 99.55% dead weight), `scripts/juju_law_lint.py` (8/8 executable laws PASS in 17ms), `scripts/bench_prose_ablation.py` (6/6 vs 0/6 empirical proof, 99.8% context savings), `tests/test_juju_law_lint.py`, and fixes 4 silent-fallback video bugs in `scripts/potion_flow/os_director.py` (strict book_id folio, zero modulo image recycling, beat-content Linux filenames) + `apps/juju-lite/bench_master_126.py` (multiplicative coherence gate). 40/40 pytest pass.
 
 ## 105. fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer
 
@@ -846,113 +866,3 @@ Ships all 4 surgical fixes on top of PR #50 (`$0.00` local-first, `GEMINI_API_KE
 - `test_juju_veve_bots.py`: **5/5 PASS**
 - `test_voice_tightener_4phy.py`: **5/5 PASS**
 - `test_monolith_invariants.py`: **7/7 PASS**
-
-## 50. feat(juju-lite): Primary 3-Seal 4phy Spiritual Living Cinema Design System (zsh.00 Local Trace + Depth + Pure-Rust Monolith)
-
-## Summary
-
-### 1. Clean Sweep & Architectural Hardening
-- Fixed live `NameError: metadata` in `apps/juju-lite/reav_bridge.py`
-- Harmonized `craft_numbers.json`, `beat_contract.py`, `map_collage_engine/{timing,scene}.py` (`24fps`, `-200ms` / `-58.5ms` J-cut pre-lap, `sfx_enabled: false`, `pass1b_llm_canvas_js_default: false`)
-- Demoted 5 colliding always-on editing skills to `on_demand` / `user`; created single always-on `monolith-cinema-system/SKILL.md` + `on_demand` `science-guy-4phy-cinema/SKILL.md` (0 skill linter errors/warnings, 0 doc drift)
-- Cut slop primitives (`mystic_25d`, `anFigure25D`, `anPerspCam`, `anRoom`, `anBox3D`, `anCylinder3D`) from `cinema_primitives/`
-- Fixed critical `apps/juju-lite/voice_tightener.py` `max_pause_s=0.22` bug via `preserve_windows` / `preserve_pause_band_s=(0.65, 1.55)` / `preserve_long_breaks_above_s=5.5` + M3 `measure_silence_pocket_retention()` (verified exact 76/76 silence-pocket retention on real 4phy donor audio)
-
-### 2. Pure-Rust Living Cinema Engine (`crates/juju-monolith/`)
-- **3 New Dynamic Esoteric Cinema Instruments (zero hand-coded SVGs/clip-art):**
-  - `xdog_white_outline_reveal`: Progressive organic white-ink contour tracing on `#0A0D0E` `32×18` micro-grid with 5-tap glow & `0.45Hz` living breath
-  - `outline_to_living_morph`: Traces pure white-ink outline -> ignites via frontier flare into living depth-relit chiaroscuro scene on the reveal word
-  - `depth_relight_parallax`: 2-iteration occlusion-aware depth-displaced 2.5D parallax (`zoom >= 1.045`, zero tearing) + `±2px` depth-gradient normals + sweeping volumetric candlelight/moonlight + obsidian depth fog
-- **Complete 4phy Visual Grammar:** 4 Background Worlds (incl. Seal-skinned `#F4F1EA`/`#F5C400` shock inversions), 15 pure-B&W Effect-Text Formats (`Switzer-Black/Regular` + `STIXTwoText-Italic`), 7 Z-Stack Recipes (incl. `07:07` Kaku 2-stage dim + book cover), Bayer `4×4` & Radial Iris Wipes, 9 refined analytical kernels, and `21ms` labeled `--contact-sheet` storyboard generator
-
-### 3. `$0.00` Local-First Asset Pipeline & Permanent Clip-Art/API Guards
-- **`scripts/forge_lot_spiritual_assets.py`:** `$0.00` local `Juju Trace` XDoG white-outline extractor (`95ms` @ 1080p, despeckled), `$0.00` local `Juju Depth` ONNX CPU 6-thread estimator (`370ms` infer — 4.81x faster than CoreML), `$0.00` local `1200×1600` Pillow Swiss editorial book cover forge (`Switzer-Black` + `STIXTwoText-Italic`), and `$0.00` local archival/mystic-sprite (`174` pre-traced museum engravings) resolver
-- **Hard-Locked Paid API Guard (`allow_paid_api=False` default)** in `scripts/forge_4phy_nb3.py` & `scripts/forge_lot_spiritual_assets.py` — ZERO automatic paid `GEMINI_API_KEY` image calls
-- **Fail-Closed Seal & Clip-Art Guards:** `apps/juju-lite/fourphy_seal_skins.py` (36/36 PASS, perceptual CIELAB cross-seal bleed + Yellow Physics + `seal_vault` ban) + `GOOFY_CLIPART_SIM_BANNED_IN_SEAL` in `fourphy_monolith_compiler.py` & `fourphy_parity_scorer.py`
-
-### 4. Juju Lite Native REAV, Taste Canvas, 3-Seal Promotion & Parity Ratchet Loop
-- Live verified Taste Canvas: `taste/4phy-science-guy/index.html` (`measure.mjs check`: 0 errors, 0 warnings)
-- Promoted as primary 3-Seal design system in `apps/juju-lite/seed.py`, `reav_bridge.py`, `prompt_compiler.py` (`[TASTE_CANVAS_LOCK]` `<= 260` tokens), `llm_bridge.py`, `motion_bridge.py`, `qc_engine.py`, and all 8 department bot specs
-- Repetitive 8-dimension 100-pt parity grader & ratchet loop (`fourphy_parity_scorer.py`, `fourphy_training_loop.py`) + canonical bible `docs/JUJU-3SEAL-4PHY-DESIGN-SYSTEM.md`
-
-### 5. Verified Test Suites & Adversarial 3-Round Live Proofs (All Green with `GEMINI_API_KEY=""`)
-- `cargo test --release --offline`: **10/10 PASS (`0.05s`)**
-- `test_monolith_invariants.py`: **7/7 PASS**
-- `test_v120_storyboard_motionqa.py`: **7/7 PASS** (0 skill err/warn, 0 doc drift)
-- `test_voice_tightener_4phy.py`: **5/5 PASS**
-- `test_4phy_end_to_end.py`: **5/5 PASS**
-- `test_lot_spiritual_design_system.py`: **4/4 PASS**
-- `fourphy_seal_skins.py`: **36/36 PASS**
-- `GEMINI_API_KEY="" python3 scripts/forge_lot_spiritual_assets.py --selftest`: **PASS (`nb3_calls: 0`, `$0.00`)**
-- **3-Round Adversarial Blind-Critic Live 720p RedSeal Spiritual Pilots:**
-  - *There Is a State Beyond Waking and Dreaming* (Mandukya Upanishad): **95.82% parity**, `0` blockers, `0` freezes (`[CRITIC_APPROVED_R3]`)
-  - *Why Certain People Drain Your Soul So Fast* (Amenemope): **98.06% parity** (8/8 dimensions), `0` blockers, `0` freezes (`[CRITIC_APPROVED_R3]`)
-
-## 49. feat(seals-1.2.1): real esoteric 2D + editable SVG engine, 5-law coherence gate & $0.00 no-API-key lock
-
-## Summary
-- **JUJU SEALS 1.2.1 Real Esoteric 2D × Surgical Layer/SVG Engine (`packaging/nb3_seal_engine.py`, `scripts/nano_banana3.py`, `packaging/nb3_sketch_blueprints.py`, `docs/NB3-SEAL-PROMPT-DOCTRINE.md`)**:
-  - Replaced AI-from-scratch generation with **100% real human esoteric 2D art** paired with surgical segmentation, layer decomposition, Keep-Clause extension, 6pt ink / selective Seal color pop unifying, and **self-contained Editable Layered SVG** (`<g id="layer-ground">`, `layer-art-bg`, live `<text>` in `layer-typography`, `layer-art-fg`, `layer-accent`) + `1280×720` (`<= 307KB`) JPEGs.
-  - Upgraded all 12 canonical `1.2.1` wireframe blueprints (big billboard Anton / Switzer zones + 4 pure `0-WORD` monumental plates + clean label-free `_clean.png` variants).
-  - Enforced **Hard `<= 14%` Glyph Occlusion & `<= 28%` Per-Letter-Band Auto-Guard** (`_measure_glyph_occlusion`) + Hard Yellow Physics + Hard 2-Font Lock.
-- **5-Law Cognitive Coherence & Real Spoken Copy Gate (`packaging/seal_coherence_gate.py`)**:
-  - Enforces Title-First Literal Visual Match, Real Spoken Human Copy (rejecting dead non-human clichés like `COLD ROOM`, `WRONG MAP`, `BOTH WRONG`, while preserving Ambi-approved visceral winners), and Title-First targeted Pinterest queries.
-- **`$0.00` No-API-Key Default Lock + Juju Lite Ideas Tab Toggle & Bot Commands (`apps/juju-lite/powers_state.json`, `seals_bridge.py`, `server.py`, `slash_commands.py`, `web/js/api.js`, `web/js/views/ideas.js`)**:
-  - Defaults `seals_no_api_key = true` so Juju Lite NEVER spends `GEMINI_API_KEY` credits unless explicitly opted in; routes cleanly to `$0.00` local studio 2D matting + Editable Layered SVG (or Antigravity Pro-plan `image-generator`).
-  - Adds `[✓] No API Key ($0.00)` checkbox pill in the Juju Lite **Ideas** tab backed by `GET/POST /api/seals/settings`, plus `C1/C2/C3` thumbnail switching & `NB3 · 1.2.1` / `SVG` badges.
-  - Adds `/no-api-key` (`/seals-local`) slash commands and natural-language chat intent detection (*"don't use the API key"*, *"don't use Nano Banana"*, *"local seals only"*).
-
-## Verification
-- `./scripts/redseal doctor --all-seals --json`: **9/9 PASS** (`all_passed: true`)
-- `python3 packaging/test_packaging_mastermind.py`: **11/11 PASS**
-- `python3 apps/juju-lite/test_monolith_invariants.py`: **7/7 PASS**
-- `seals_bridge.verify_seals_integrity()`: **10/10 PASS** (`no_api_key_mode: True`)
-- `py_compile` + `node --check`: **0 errors**
-- **90/90 `1.2.1` Thumbnails + 90 Editable Layered SVGs** (30 Red + 30 Orange + 30 Yellow) visually verified across 6 `5×3` boards and exported to `TNs Juju-seal/04_SEALS_1.2.1_90PACK/`.
-
-## 48. feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots
-
-Scoped clean release containing ONLY the 3 verified breakthroughs:
-- **Master Craft Lexicon + Studio E-Konte annotations:** `MASTER_DOMAIN_LEXICON.md` + `studio-annotations-lexicon.md` (JP/Donghua camera & timing grammar, 7-surface bot cohesion map).
-- **Zero-truncation bots:** Removed all char caps/slicing on skills, `SCRIPT STYLE GUIDE`, and `custom_instructions` in `prompt_compiler.py` & `seed.py`; fixed `scope_type=='agent'` step-leaking; wired `always_on_skills`.
-- **Bot hygiene:** Stripped paused Blender 3D clutter from `video_editor.json` and mismatched skill from `qc_checker.json`.
-- **Verified:** `test_v120_storyboard_motionqa.py` 7/7 PASS.
-
-## 47. feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI
-
-## Summary
-- **2-Pass Living Editorial Cinema Director** (`apps/juju-lite/storyboard_director.py`, `prompt_compiler.py`, `llm_bridge.py`): Replaces blind geometric template loops with Pass 1A studio e-konte shot planning + Pass 1B native-async bespoke scene forging (`hyperframes_living_cinema` golden direction proven on 3-minute `iter2_3min_mid_4m_7m_hlc`, `0.0s` MotionQA freeze, `99.89%` Cohere 2 Flash sync), lean ~9 KB prompts, `AMBI-EAR.md` fix, and `ctx.filter = blur` CPU stall guard.
-- **Offline Cinema Primitives Kit** (`apps/juju-lite/cinema_primitives/`): Pure-JS deterministic offline ports of `oil-ui`, `manim`, `anatomy` (2.5D/3D perspective camera + near-plane clipping), `matter-js` (pre-baked), and `p5` mystic fields (0 CDN, 0 WebGL).
-- **Clean 5-Column Studio E-Konte Storyboard Sheet & Fast 480p Render** (`apps/juju-lite/motion_bridge.py`, `plate_vault.py`, `pipeline.py`, `server.py`): Clean uncluttered frames (zero red arrows over art), focus/angle/lens/gaze/word-cue columns, 573 verified pre-1929 museum plates indexed, `start_offset_s` + `run_tag` audio slicing (`zsh.00` extra voice spend), `-crf 23 -preset superfast` 480p encoding, and fail-closed `MISSING_PICTURE_BLOCKER` + `motionqa.py` Check 2 gate (`qc_engine.py`).
-- **Frontend UI Fixes** (`apps/juju-lite/web/js/{app.js,modals.js,views/videos.js}`, `web/styles/app.css`): Fixed Autopilot modal click from sidebar and Cmd+K search, stopped Cmd+K search from triggering dirty unsaved prompts, replaced all native browser `confirm`/`alert` popouts with native Juju Lite dark modals, and replaced the clipped native `<select>` in `Videos -> Steps` with a custom dark obsidian dropdown.
-- **Skills & Tests**: Added `cinema-storyboard-grammar`, 4 cinema-kit skills, and `test_v120_storyboard_motionqa.py`.
-
-## Verification
-- `python3 apps/juju-lite/skill_linter.py`: **55/55 PASS** (0 errors, 0 warnings)
-- `test_v120_storyboard_motionqa.py`: **7/7 PASS**
-- `test_v108_script_purity.py`: **8/8 PASS**
-- `test_v107_autopilot_voice_credits_mobile.py`: **5/5 PASS**
-- `test_v105_skills_rules_qc_rea.py`: **9/9 PASS** (`LIVE_DB_SHA256_UNCHANGED`)
-- Live server `(local page) `ok: true`, `app_version: 1.2.0`
-
-## 46. Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof
-
-## Summary
-Ships **Juju Lite v1.0.4** with the HyperFrames `0.10.21` + Rust hybrid motion engine, 3-rule Blank Canvas default look, zero-assumption YouTube-to-REAV deconstructor/bridge with fail-closed lock gate, and live Google G4 voice E2E test harness.
-
-### Key Changes (25 files)
-- **Motion Power (`powers/motion/`)**: Upgraded vendored HyperFrames bridge to `0.10.21` (`power.json`, `PROVENANCE.json`, `bin/motion`, `patches/apply.mjs`, `vendor.sh`, notices; vendor binaries remain gitignored).
-- **Hybrid Motion & Pipeline (`apps/juju-lite/motion_bridge.py`, `pipeline.py`, `server.py`, `db.py`)**: Added HyperFrames + Rust hold hybrid rendering bridge, `/api/motion/status` probe, and lane telemetry.
-- **3-Rule Blank Canvas & Zero-Assumption REAV (`apps/juju-lite/reav_bridge.py`, `reav_deconstructor.py`, `design_system_gallery.py`, `seed.py`)**: Defaults new channels to Blank Canvas (3-rule floor), hides legacy presets behind opt-in disclosure (`legacy_count: 6`), reports Measured/Unknown fields transparently, and gates `Lock as Channel Look` on rendered pilot parity.
-- **Web UI & App Manifests (`apps/juju-lite/web/*`, `apps/juju-lite/__init__.py`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`)**: Bumped app version to `1.0.4`, wired Blank Canvas + REAV parity UI in Settings, HyperFrames/Rust Hold badges in Videos, and live Motion status pill.
-- **Live Voice E2E Harness (`apps/juju-lite/test_v104_live_g4_voice_2m.py`)**: End-to-end live Google G4 voice + hybrid 1080p render proof test.
-
-## Verification
-- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (`6929 added lines, no key shapes`, `gate: open`)
-- `python3 powers/motion/laws_test.py`: **7/7 PASS**
-- `python3 powers/voice/test_g4_voice_pot.py`: **4/4 OK**
-- `python3 jstack/test_jstack.py`: **27/27 OK**
-- `python3 -m pytest apps/juju-lite/test_voice_lint.py apps/juju-lite/test_isolation_v101.py apps/juju-lite/test_security_juju_lite.py`: **39/39 PASS**
-- `python3 apps/juju-lite/test_mental_models_qa.py`: **PASS** (`ok: true`, median tab switch `39.23ms`, `0` console/page/HTTP errors, `0px` overflow across 9 screens)
-- `./scripts/juju-lite doctor --port 4800 --json`: **PASS** (`ok: true`, `app_version: "1.0.4"`, `doc_drift: 0 issues`)
-- Live Chrome proof (`1440x900` + `390x844`): `0` console/page/HTTP errors, `0px` overflow.
