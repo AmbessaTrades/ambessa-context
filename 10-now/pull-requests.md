@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 21:26 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 23:27 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 112 | merged | failure, skipped | feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish | +2035 -107 |
+| 111 | merged | failure, skipped | feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap | +3936 -24 |
 | 110 | merged | failure, skipped | fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check | +51 -11 |
 | 109 | merged | failure, skipped | refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character | +0 -839818 |
 | 108 | merged | failure, skipped | refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates | +1 -269174 |
@@ -63,8 +65,55 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 55 | merged | failure, skipped, success | feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI | +3025 -8 |
 | 54 | merged | failure, skipped, success | feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane | +9640 -855 |
 | 53 | merged | failure, skipped, success | feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible | +9212 -535 |
-| 52 | merged | failure, skipped, success |  | +1534 -152 |
-| 51 | merged | failure, skipped, success | feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots | +5521 -491 |
+
+## 112. feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish
+
+## Summary
+Rigorous Wave-3 + visual-audit polish across all 3 Seals (`RedSeal`, `OrangeSeal`, `YellowSeal`), verified end-to-end strictly through Juju Lite HTTP API + Pure-Rust `juju-potion-fast` 1080p30 renders.
+
+### What Shipped
+1. **Crawler Taste & Era Intelligence (`apps/juju-lite/harvester/web_crawl_connector.py`):**
+   - 4-mode era classifier (`modern_cinema`, `archival_esoteric`, `strategic_noir`, `surreal_liminal`) with semantic token-overlap relevance scoring (`score_candidate_relevance`).
+   - Parallel `site:pinterest.com` `ddgs` fetcher + Wikimedia fallback-only on `modern_cinema` beats (removed `"35mm"` lens-chart trigger).
+   - **Zero-token local Tesseract OCR gate** (`detect_burned_in_text_slop`) blocking blog banners, lens charts (`50mm`/`85mm`), medical diagrams, `.ai` watermarks, and stock watermark brands (`videvo`, `shutterstock`, `getty`, `istock`, `alamy`, `pond5`).
+   - PIL pixel aesthetic vetoes (`assess_image_aesthetics`): white-border cutouts (`>48%`), flat frames (`<14` std), bright SaaS UI headers, and rainbow mobile-game/cartoon screenshots (`vivid_pct >= 0.22` across `>= 8` hue buckets).
+2. **Director Thought Cards & Curated-Shot Preservation (`scripts/potion_flow/os_director.py`):**
+   - `extract_punchy_thought_line` ensures complete sentences/clauses with zero dangling truncations or clock-colon splits (`5:15`).
+   - 5-pivot `REAV_CENTER_ROTATION` with zero back-to-back duplicate thought cards.
+   - Fixed `_auto_wire_6_structures` so films with authored `thought_card`s never have curated `os_window` visual shots overwritten with `"Notice that."`.
+   - Allowed genuine widescreen cinema windows (`rh < 0.45 and rw < 0.44`).
+3. **Juju Lite Readiness, Auto-Polish, Cross-Seal Uniqueness & UI (`apps/juju-lite/seal_desk_engine.py`, `server.py`, `videos.js`):**
+   - `evaluate_timeline_readiness` + `auto_polish_timeline` + `POST /api/videos/{id}/timeline/auto-polish`.
+   - Shared cross-seal visual ledger (`JUJU_SHARED_VISUAL_LEDGER`) enforcing **0% image overlap** across channels.
+   - Readiness pill, `Auto-Polish` button, and inline `titlebar` editor in `videos.js`.
+
+### Verification (Exact Gates Run on This Commit)
+- `python3 scripts/juju_law_lint.py` -> **8/8 PASS** (20.93 ms)
+- `python3 scripts/pins-check.py .` -> **gone: 0**
+- `node --check apps/juju-lite/web/js/views/videos.js` -> **OK**
+- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml` -> **66 passed, 0 failed**
+- 12-suite `pytest` -> **149 passed, 0 failed** (including 120-beat 20-minute stress test, OCR/cartoon/watermark vetoes, and auto-wire preservation)
+- Live 3-Seal 1080p30 E2E through Juju Lite HTTP API: **20/20 unique images (0 cross-seal dupes)**, real pre-1929 Folio scans (Ptah-Hotep 1918, Sun Tzu 1910, Bergson 1910), visually inspected frame-by-frame across all 3 approval sheets and 1080p 12-frame MP4 strips.
+
+## 111. feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap
+
+## What Changed
+- **Guaranteed $0.00 Non-Stock Open-Web + IIIF Harvester** (`apps/juju-lite/harvester/web_crawl_connector.py`, `longform_harvester.py`):
+  - 3-tier zero-key parallel supply: `ddgs` open-web + direct `i.pinimg.com/originals/` Pinterest index, live-verified V&A / Wellcome / Cleveland IIIF (with 2-word anchor distillation), and Wikimedia / Flickr `_b.jpg` / NASA.
+  - Strict anti-stock & anti-AI-slop domain blocklist (zero Pexels/Pixabay/Unsplash/Shutterstock/Craiyon/Stockcake) + cinematic aspect-ratio guard (`0.58 <= w/h <= 2.35`).
+  - Fixed all 4 DR2 `0/7` harvester root causes: raised `retry_budget_s_param` `17s -> 45s` + guaranteed `20s` post-Stage-1 retry budget, relaxed Stage-0 deadlines, wired non-stock crawl into `MODERN_PSYCH`, resilient fallback on OAuth Vision 429/timeout, and persisted `alternatives[]` per beat.
+- **Single-Door Seal Desk Engine Wired Directly into Juju Lite** (`apps/juju-lite/seal_desk_engine.py`, `apps/juju-lite/pipeline.py`, `scripts/potion_flow/os_director.py`):
+  - `pipeline.py::render_video_1080p` now short-circuits `is_seal_desk` BEFORE legacy `recipe_compiler` straight into `seal_desk_engine.render_seal_desk_mp4`.
+  - Hydrates real pixel-space Folio `line_rects`, enforces exact editable shot titlebars (zero fallback title leaks), enforces `max_uses=1` (zero modulo recycling), generates 4-column visual `approval_sheet.jpg`, and widens 3-window layout slots so 16:9/3:2 photography never triggers tiny-window rejections.
+- **VidRush-Style Editable Timeline & Targeted Shot-Swap (API + UI)** (`apps/juju-lite/server.py`, `apps/juju-lite/web/js/views/videos.js`):
+  - Added `GET /api/videos/{video_id}/timeline`, `POST /api/videos/{video_id}/timeline/swap-shot`, and `POST /api/videos/{video_id}/timeline/re-render`.
+  - Added `Timeline` sub-tab in `videos.js` (zero edits to `ideas.js`, `app.css`, or Fish Drama 3 `.ipynb` files).
+
+## Verification (Live End-to-End Through Juju Lite HTTP API)
+- `GET /api/videos/vid_jlr126_e2e_redseal_proof/timeline?build=1` -> HTTP 200, **7/7 unique non-stock images** (0 repeats, 0 stock slop, 3 alternatives/shot, real 1918 Ptah-Hotep Folio scan on `approval_sheet.jpg`).
+- `POST /api/videos/vid_jlr126_e2e_redseal_proof/render-1080p` -> HTTP 200, **86.355s 720p30 Pure-Rust MP4** (`48.51 MB`, `-14.3 LUFS`, `-1.9 dBTP`, `0` freezes, `0.0s` unintended silence).
+- `POST /api/videos/vid_jlr126_e2e_redseal_proof/timeline/swap-shot` + `POST /timeline/re-render` -> HTTP 200, cleanly swapped `shot_009` live, refreshed `approval_sheet.jpg`, re-rendered MP4 with exact titlebars (`HALF BREATH`, `LATE LAMP`, `IRON HINGE`, `STEADY HAND`, `WINDOW RAIN`, `CALM LEDGER`).
+- Gates: 137 pytest PASS (12 suites), 66 Rust `cargo test` PASS, `juju_law_lint.py` 8/8 PASS, `pins-check.py` `gone: 0`, `node --check videos.js` OK.
 
 ## 110. fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check
 
@@ -817,52 +866,3 @@ Fixed JSON `false`/`true` literals inside Cell 3 `TOP_21_VOICES` to valid Python
 - `powers/voice/test_g4_voice_pot.py`: **11/11 PASS**
 - `skill_linter.lint_skills_directory("apps/juju-lite/skills")`: **58/58 PASS (0 errors)**
 - `py_compile` + `node --check` on all modified Python & JS files: **PASS**
-
-## 52. 
-
-## Summary
-- **JUJU SEALS `1.2.1` 90-Pack Wired as #1 Primary Library (`seals_bridge.py`, `pipeline.py`, `tools_engine.py`, `ideas.js`, `approvals.js`):**
-  - Indexes all **30 `1.2.1` titles** (`10` Red, `10` Orange, `10` Yellow) with all **90 `1280×720` JPEGs**, **90 editable `.svg` layers**, and **6 `5×3` Master Boards** strictly FIRST across `Ideas` (`Ranked Concepts` + `Locked Seal Thumbnail Packs` + `Donor Study & Vault`) and `Approvals`.
-  - Sets `R-121-T08` (*Why You Grieve A Version Of Yourself You Never Got To Be*) at `#1` for `Library of Tehuti`, `O-121-T01` at `#1` for OrangeSeal, and `Y-121-T01` at `#1` for YellowSeal.
-  - Pre-attaches both `thumbnails` and `candidates` (with `seals_version: "1.2.1"` & `svg_url`) on brewed videos so `Approvals` renders crisp 3-up `1.2.1` previews immediately.
-- **Honest `>= 85%` Audit Cut of Old `0.8.1` Library (`packaging/seals/legacy_081_audit_85pct.json`):**
-  - Purged all **10** weak `< 85%` legacy `0.8.1` rows (`30` TNs: `R-N1`, `R-N2`, `R-N3`, `O-T1`, `O-T4`, `O-N2`, `O-N3`, `Y-N1`, `Y-N2`, `Y-N3`), the 3 weak `New_Batch_3x3` boards, pre-`1.2.1` scratch forges, and *"Why You Feel Your Chest Lock Up When Nothing Is Wrong"*.
-  - Demoted the **24** surviving `>= 85%` classics (`15` Red Golden, `4` Orange, `5` Yellow) strictly below `1.2.1` badged `0.8.1 Classic`.
-  - Atomic `BEGIN IMMEDIATE` reservation now checks BOTH `asset_key` AND normalized title globally across all channels/accounts (`409 Conflict` on any race, seamless same-channel `'reserved' -> 'in_production'` upgrade).
-  - Fixed same-account multi-channel `Mine` scoping so a new Red/Orange/Yellow channel claiming a title cleanly blocks it off from sibling channels.
-- **Persistent Thumbs-Down (`👎`) & `Passed` Bucket (`db.py`, `server.py`, `ideas.js`):**
-  - Persists `disliked` in `ideas_runs.findings_json` + per-channel `workspace_settings` (`POST /api/seals/dismiss`), moving passed concepts/packs out of `Available` into a toggleable `Passed` pill that survives reloads.
-
-## Verification
-- `python3 -m pytest -v apps/juju-lite/test_seals_121_wiring.py`: **4/4 PASSED**
-- `python3 -m pytest -q apps/juju-lite/test_isolation_v101.py`: **14/14 PASSED**
-- `python3 apps/juju-lite/test_monolith_invariants.py`: **7/7 PASSED**
-- `python3 packaging/test_packaging_mastermind.py`: **11/11 PASSED**
-- `./scripts/redseal doctor --all-seals --json`: **9/9 PASS**
-- `seals_bridge.verify_seals_integrity()`: **11/11 PASS**
-
-## 51. feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots
-
-## Summary
-Ships all 4 surgical fixes on top of PR #50 (`$0.00` local-first, `GEMINI_API_KEY=""` verified):
-
-1. **Real Primary Scrolls & Real Books ONLY (`scripts/forge_lot_spiritual_assets.py`)**
-   - Added `resolve_real_primary_source_artifact()` with verified pre-1929 PD/CC0 registry (British Museum EA10474 Amenemope, EA10470 Ani, Nag Hammadi Codex II, Mandukya, Bhagavad Gita, Tao Te Ching, etc.) + live `$0.00` Wikimedia Commons / Met Open Access / OpenLibrary / Internet Archive fallback + SHA-256 disk cache + archival `600x800` mount for `KakuTwoStage` left slot.
-   - Demoted `forge_book_cover_local()` to offline unit-test fallback only.
-2. **Music Volume WAY Lower Across ALL Libraries (`powers/ear/juju_ear_v2.py`, `fourphy_monolith_compiler.py`, `fourphy_parity_scorer.py`)**
-   - Locked EBU R128 per-track reference normalization across all libraries so music lands at **`-43.9 LUFS` (`-29.7 dB` below `-14.2 LUFS` voice)** under narration and **`-27.0 LUFS`** in solo / silent-kinetic / breath sections (0.0 dB spread between loud vs quiet source tracks).
-   - Added `M4` whisper-ceiling blocker in `fourphy_parity_scorer.py`.
-3. **Zero Single-Image Depth-Warp Duplication + `$0.00` BiRefNet 2-Layer Parallax (`crates/juju-monolith`, `fourphy_monolith_compiler.py`, `scripts/forge_lot_spiritual_assets.py`)**
-   - Locked single-image `DepthRelightParallax` & `OutlineToLivingMorph` defaults to `amp_x = 0.0, amp_y = 0.0, zoom_start = 1.00, zoom_end = 1.045` (bypassing lateral UV warping -> 0% foreground duplication while keeping volumetric depth-gradient relight, subtle optical zoom, and far-depth obsidian fog).
-   - Added `forge_birefnet_two_layer_parallax()` using local `powers/cut/weights/birefnet-lite.onnx` (CPU) + `cv2.INPAINT_TELEA` bokeh background feeding true 2-layer `Nb3MultiplaneParallax`.
-4. **Brand `JUJU VEVE` + Native Anti-Template 15–30m Bot Engine (`apps/juju-lite/juju_veve_director.py`, `prompt_compiler.py`, `storyboard_director.py`, `fourphy_training_loop.py`, `seed.py`, `bot_specs/agents/*.json`, `SKILL.md`, `docs/JUJU-3SEAL-4PHY-DESIGN-SYSTEM.md`)**
-   - Wired Director's Lens Roll (`visual_dna_seed` across 4 treatment archetypes), 15-Video Resting Shelf (`runs/juju-lite/resting_shelf.json`), 5–7 Act macro rhythm for 15–30m films, and True 3-Seal Personalities (RedSeal / YellowSeal / OrangeSeal) natively into Juju Lite's bots.
-
-## Verification (`GEMINI_API_KEY=""`, `$0.00`)
-- `cargo test --offline` (`crates/juju-monolith`): **11/11 PASS**
-- `test_lot_spiritual_design_system.py`: **4/4 PASS**
-- `test_4phy_end_to_end.py`: **7/7 PASS** (`0` freezes, `whisper_ok=True`, `-43.86 LUFS` under voice / `-27.1 LUFS` solo)
-- `test_real_archival_and_cutout.py`: **4/4 PASS** (live EA10474 papyrus + BiRefNet CPU 2-layer cutout)
-- `test_juju_veve_bots.py`: **5/5 PASS**
-- `test_voice_tightener_4phy.py`: **5/5 PASS**
-- `test_monolith_invariants.py`: **7/7 PASS**

@@ -1,8 +1,34 @@
 {
- "as_of": "21:26 EAT, Thu 10 Dec 2026",
+ "as_of": "23:27 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 112,
+   "title": "feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T19:39:34Z",
+   "merged": "2026-12-10T19:40:02Z",
+   "added": 2035,
+   "removed": 107
+  },
+  {
+   "number": 111,
+   "title": "feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T18:35:47Z",
+   "merged": "2026-12-10T18:36:46Z",
+   "added": 3936,
+   "removed": 24
+  },
   {
    "number": 110,
    "title": "fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check",
@@ -762,34 +788,6 @@
    "merged": "2026-12-09T13:05:53Z",
    "added": 9212,
    "removed": 535
-  },
-  {
-   "number": 52,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-09T09:45:54Z",
-   "merged": "2026-12-09T09:48:10Z",
-   "added": 1534,
-   "removed": 152
-  },
-  {
-   "number": 51,
-   "title": "feat(juju-veve): real archival scrolls, whisper music ceiling, zero-warp depth + BiRefNet parallax, and native 3-seal bots",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-09T09:44:31Z",
-   "merged": "2026-12-09T09:44:54Z",
-   "added": 5521,
-   "removed": 491
   }
  ],
  "ledger": {
@@ -916,10 +914,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "e482f6ef 10 Dec 21:00 feat(juju-lite): add VidRush-style Timeline & Shot-Swap sub-tab in videos.js",
-  "9537de74 10 Dec 21:05 feat(juju-lite): add editable timeline, shot-swap, and re-render HTTP API",
-  "b39614bc 10 Dec 21:03 feat(seal-desk): single-door seal_desk_engine + direct pipeline.py wiring",
-  "ef283e1a 10 Dec 21:05 feat(harvester): Wave 2 non-stock open-web + IIIF connector, retry budget, resilient vision fallback, beat alternatives",
+  "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)",
+  "74cc6fe5 10 Dec 21:36 feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap (#111)",
   "11b050d2 10 Dec 20:30 fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool, self-contained takegate helper, strict folio assertion (#110)",
   "8248235b 10 Dec 20:18 chore(purge): delete 839,818 lines (142.78 MB) of dead powers, mockups, bakeoff, and throwaway dirs (#109)",
   "302574ac 10 Dec 20:18 chore(purge): delete 269,174 lines of dead scripts, systems, packaging, and Rust crates (#108)",
@@ -927,7 +923,9 @@
   "fbdda867 10 Dec 20:18 feat(jlr-126): prose inventory, executable law linter, ablation proof, and 4 pipeline bug fixes (#106)",
   "db713235 10 Dec 19:25 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle (#104)",
   "b493163c 10 Dec 19:23 fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer (#105)",
-  "3da5f751 10 Dec 18:40 juju-lite 1.2.6 version parity + auto live wire telemetry in master bench (#103)"
+  "3da5f751 10 Dec 18:40 juju-lite 1.2.6 version parity + auto live wire telemetry in master bench (#103)",
+  "1415f61e 10 Dec 18:26 feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer (#102)",
+  "9ca2762e 10 Dec 18:23 feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark (#101)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -941,7 +939,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch jlr-126-unified-juju-lite-engine, ahead 4, behind 0, uncommitted files outside runs/ 48"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 43"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -986,7 +984,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e482f6e with 48, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 1b90674 with 43, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1052,9 +1050,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  10,
-  5,
-  4
+  1,
+  1,
+  1
  ],
  "sheet_written": true
 }
