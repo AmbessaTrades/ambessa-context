@@ -1,8 +1,60 @@
 {
- "as_of": "09:18 EAT, Thu 10 Dec 2026",
+ "as_of": "11:19 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 72,
+   "title": "fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:15:42Z",
+   "merged": "2026-12-10T08:15:46Z",
+   "added": 19,
+   "removed": 7
+  },
+  {
+   "number": 71,
+   "title": "feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:09:38Z",
+   "merged": "2026-12-10T08:09:43Z",
+   "added": 359,
+   "removed": 199
+  },
+  {
+   "number": 70,
+   "title": "fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T07:01:37Z",
+   "merged": "2026-12-10T07:01:41Z",
+   "added": 104,
+   "removed": 69
+  },
+  {
+   "number": 69,
+   "title": "feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T06:30:16Z",
+   "merged": "2026-12-10T06:30:20Z",
+   "added": 241,
+   "removed": 86
+  },
   {
    "number": 68,
    "title": "feat(browser): live progress bar, ETA & Cancel button for Camoufox installer",
@@ -772,62 +824,6 @@
    "merged": "2026-11-24T19:59:02Z",
    "added": 41,
    "removed": 0
-  },
-  {
-   "number": 12,
-   "title": "Conductor: keep or revert, one step up, Earshot hears the mix",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T17:34:34Z",
-   "merged": "2026-11-24T19:48:46Z",
-   "added": 542,
-   "removed": 51
-  },
-  {
-   "number": 11,
-   "title": "Run-until-done contract: worker contract, exit predicate, attempt log",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T15:03:40Z",
-   "merged": "2026-11-24T19:02:25Z",
-   "added": 1283,
-   "removed": 8
-  },
-  {
-   "number": 10,
-   "title": "Integration 24 Nov",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T13:59:06Z",
-   "merged": "2026-11-24T19:48:07Z",
-   "added": 64252,
-   "removed": 1698
-  },
-  {
-   "number": 9,
-   "title": "PR gauntlet: merge train, gate checks without a model, review states",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "FAILURE",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T11:05:30Z",
-   "merged": "2026-11-24T19:48:10Z",
-   "added": 1284,
-   "removed": 2
   }
  ],
  "ledger": {
@@ -919,8 +915,8 @@
    "lines": 5150
   },
   "juju-potion-fast": {
-   "files": 10,
-   "lines": 15087
+   "files": 11,
+   "lines": 17076
   },
   "juju-pots": {
    "files": 5,
@@ -955,7 +951,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 85818,
+ "rust_lines": 87807,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -986,18 +982,17 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "9b6e50a3 10 Dec 11:15 fix(colab): hot-patch vllm_omni cumem.unmap_and_release AttributeError on latest vllm/Python 3.13 (#72)",
+  "85b24554 10 Dec 11:09 feat(studio): fix Colab A100 INT4 serving, add 4-step beginner setup playbook, remake zero-version guide & quiet rail Online dot (#71)",
+  "c85ac272 10 Dec 10:01 fix(browser): direct native Camoufox launch (zero Playwright lock), Spotlight symlink & top-level Open Camoufox button (#70)",
+  "50e8f6cb 10 Dec 09:50 feat(seal-desk): Wave-3 3-plane human reasoning, anti-random-art veto, true 90s Linux Z-stacking, dark MAPS, and 20m freshness",
   "032523b7 10 Dec 09:17 feat(browser): add live progress bar, ETA/speed parser & 1-click Cancel to Camoufox installer (#68)",
   "7c145b85 10 Dec 09:09 fix(ui): remove confusing Standalone Browser App card & make SW network-first for JS/CSS (#67)",
   "e343700c 10 Dec 09:06 feat(seal-desk): Wave-2 cinema polish, 6-sim arbitrary-script adapter, Ear 3-Seal arcs, Windows parity, and zero-defect Desktop+Mobile UI",
   "fa6a3677 10 Dec 09:03 Merge remote-tracking branch 'origin/main'",
   "15f5eb93 10 Dec 09:02 feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite (#66)",
   "902d4ffc 10 Dec 08:35 feat(seal-desk): unify pure-Rust renderer, 3-Seal whisper Folio, 20-50m story/vision stack, and Relay Juju Lite overhaul",
-  "1445c42f 10 Dec 08:24 Merge remote-tracking branch 'origin/main'",
-  "f53f2057 10 Dec 08:24 fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3 (#65)",
-  "0256dc8d 10 Dec 07:45 Merge remote-tracking branch 'origin/main'",
-  "28baf9f8 10 Dec 07:44 fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard (#64)",
-  "5fc27e2f 10 Dec 07:17 Keep adaptive E-Konte storyboarding, Kallaway L4-6 depth, and Dec 10 Bygone REAV handoff",
-  "7901a526 10 Dec 07:06 fix(colab): use Python False/True booleans in Cell 3 TOP_21_VOICES + AST-verified all cells (#63)"
+  "1445c42f 10 Dec 08:24 Merge remote-tracking branch 'origin/main'"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -1056,7 +1051,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 032523b with 36, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9b6e50a with 36, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1122,9 +1117,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  35,
-  22,
-  16
+  3,
+  14,
+  18
  ],
  "sheet_written": true
 }

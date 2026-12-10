@@ -1,10 +1,14 @@
 # Pull requests on the private Juju repo
 
-As of 09:18 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 11:19 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 72 | merged | failure, skipped | fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4 | +19 -7 |
+| 71 | merged | failure, skipped | feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot | +359 -199 |
+| 70 | merged | failure, skipped | fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button | +104 -69 |
+| 69 | merged | failure, skipped | feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI | +241 -86 |
 | 68 | merged | failure, skipped | feat(browser): live progress bar, ETA & Cancel button for Camoufox installer | +200 -30 |
 | 67 | merged | failure, skipped | fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS | +21 -26 |
 | 66 | merged | failure, skipped | feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite | +23792 -10359 |
@@ -61,10 +65,41 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 15 | closed | skipped, success | A head keeps its train light while a later train runs | +23 -6 |
 | 14 | merged | ?, skipped, success | ADR 0020: one unit, one pull request, one round | +23 -3 |
 | 13 | merged | ?, success | Ambi's ear table and the script lessons, under docs | +41 -0 |
-| 12 | merged | ?, skipped, success | Conductor: keep or revert, one step up, Earshot hears the mix | +542 -51 |
-| 11 | merged | ?, skipped, success | Run-until-done contract: worker contract, exit predicate, attempt log | +1283 -8 |
-| 10 | merged | ?, skipped, success | Integration 24 Nov | +64252 -1698 |
-| 9 | merged | ?, failure, success | PR gauntlet: merge train, gate checks without a model, review states | +1284 -2 |
+
+## 72. fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4
+
+Automatically patches `vllm_omni/patch.py` when latest `vllm` renames `cumem.unmap_and_release` to `python_unmap_and_release` on Colab Python 3.13.
+
+## 71. feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot
+
+## Summary
+- **Colab A100 SM80 fix (`systems/gpu_factory/juju_fish_drama3_colab_h100.ipynb`)**: Routes A100 (Ampere SM80, 40/80GB) to `fishaudio/drama-3-int4` (GPTQ-Marlin built for SM80+) with safe memory-fraction fallback + `FISH_DRAMA3_CUDA_GRAPH=0`, H100/H200 (Hopper SM90) to `fishaudio/drama-3` FP8, and L4 24GB to `fishaudio/s2-pro`.
+- **4-Step Beginner Setup Playbook (`apps/juju-lite/web/js/views/settings.js`)**: Minimal 4-row checklist at top of Settings -> Apps & Mobile (1. Free VPN · 2. Colab GPU inline link + 60s live health probe · 3. Channel browsers / Camoufox · 4. One message -> Open Chat) with expandable `!` gotcha notes (Windscribe Split Tunnel + Firewall Manual + Stealth 443, Brave/Chrome Colab app pinning, Windows SmartScreen/Firewall).
+- **Zero-Version Interactive Guide (`apps/juju-lite/web/js/guide.js`)**: Remade all 6 stops (One-message chat -> Three-Seal ideas -> Seal Desk videos -> Approve & swap -> Four-step setup -> Tips & tour) with zero version numbers; removed `v1.2` labels across `app.js` and `settings.js` (keeping Seals versions in Ideas).
+- **Quiet Status Indicator (`apps/juju-lite/web/js/app.js`)**: Permanently removed the overlapping bottom-right `Motion · HyperFrames ...` and `Connected to Mac · Rust 1080p Ready` floating pills; replaced with a quiet 6px `Online` / `Offline` indicator in the left rail footer above the avatar.
+
+## Verification
+- `node --check` on `app.js`, `guide.js`, `settings.js`, `sw.js` (PASS)
+- `python3 powers/voice/test_fish_drama3_colab.py` & `test_camoufox_bridge.py` (PASS)
+- Zero-version-number & floating-pill removal guard (PASS)
+
+## 70. fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button
+
+## Summary
+- Fixed `launch_channel_browser()` in `powers/browser/camoufox_bridge.py` to launch Camoufox's native binary directly via `launch_options()` env + `user.js` prefs (zero Playwright version lock on Mac/Windows).
+- Hardened `_detect_camoufox_binary()` to verify `launch_path()` executable exists on disk, added automatic HTTP Range retry loops so partial downloads never extract, and symlinked `/Applications/Camoufox.app` on macOS so Spotlight finds it.
+- Added a prominent top-right **Open Camoufox ↗** button right next to green **Camoufox Ready** in Settings -> Apps & Mobile.
+
+## Verification
+- Verified real native Camoufox launch alive on macOS arm64 (`Camoufox.app/Contents/MacOS/camoufox`).
+- `python3 powers/browser/test_camoufox_bridge.py` (PASS) & `node --check` (PASS).
+
+## 69. feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI
+
+## Summary
+- **Free Open-Source VPN card** at the top of Settings -> Apps & Mobile:
+- **Resumable Camoufox downloader (`powers/browser/camoufox_bridge.py`)**: Replaces the 600s-timeout CLI call with an HTTP `Range` resumable chunked downloader showing exact `MB / MB · MB/s · ETA` + instant Cancel (never loses progress on 1.24 GB download).
+- **Cleaned up Apps & Mobile UI (`settings.js`)**: Stripped bloated eyebrows and filler paragraphs across the page.
 
 ## 68. feat(browser): live progress bar, ETA & Cancel button for Camoufox installer
 
@@ -1156,212 +1191,5 @@ Two documents, so a fresh checkout holds what Ambi's ear refused. Until now both
 - The documents hold no check in place: nothing in code on this branch refuses a line because it is in the ear table.
 - One of Ambi's orders is quoted word for word and names the browser; no account is in it. The repository is private.
 - `juju-cli` `words.rs`, live on this Mac and not on this branch, names `runs/scriptlab/AMBI-EAR.md` in a comment. It is left alone: its lane owns it, and that is still the copy worked on.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 12. Conductor: keep or revert, one step up, Earshot hears the mix
-
-## What it adds
-
-The three rows of `docs/poteto/runtime-loop.md` that said "not held" are now code in the conductor.
-
-1. **Keep or revert** (`run.rs`: `put_back`, `fewer`, `make_part`). After a repair the same checks run again, for each part. Fewer findings keeps it. The same or more discards it: the earlier output goes back in the part's newest file and in the record, the round stays spent, and the discarded text is kept in `parts/discarded/` where nothing reads it. What a critic rejected in a discarded repair stays rejected, and a quote still in a text that was put back is a finding even if the critics go quiet. The comparison is written on disk with the repair, so a run that dies before measuring does not trust the newer file. A repair that brings a finding a person must decide still holds the film at once, as before; it is not kept, and a run again holds the same way and buys nothing. When critics looked at only one of the two texts, code may not find more than it did, and only a quote that is gone counts as mended. If the first answer could not be read there is no earlier output, so whatever can be read after it is kept.
-2. **One step up** (`run.rs`: `above`, `afford`, `stuck`; `provider.rs`: `LADDER`). After two rounds a writing part gets one try on the next model up, through the same `call()`: reserved first, settled, saved. A try that was promised in any attempt and has no reply on disk is never bought again (`Meter::of` reads the run's own spend file). The hold names what failed and the way out.
-   The repair loop also has a step limit of its own (`Steps`): the most measures its rounds can need, then a hold.
-3. **Earshot at stage 7** (`acts.rs`: `house/earshot`; `work.rs`: the `mix` job). It reads `sound/mix.wav` and `sound/earshot.json` in the run folder: `verdict` "pass", `synthetic_cues` 0, `listening_model`, `integrated_lufs` at the skill's `film_lufs` (-14) within 1, `mix_sha256` equal to the hash of the bytes, and `heard` {voice, bed, effects}. Missing, unreadable, stale or failing holds. A silent film keeps every clause and needs bed and effects heard and no voice. The film is sealed with the mix's hash. A receipt a Mock wrote is refused in a run that is no Mock, and is Unproven in one that is.
-
-Candidates, not decided by Ambi: the ladder `glm-5.3-flash`, `glm-5.3`, `gemini-4-neon`; and a part's budget, which nothing defined. It is the film's tapped `pool.cost_per_film_usd` shared by the writing parts of its stage, or `part_budget_usd` on the film when a person sets it. That field is left out of the stage hashes, because raising it is the way out of the hold.
-
-THRESHOLD CHANGE (new and stricter, nothing looser): `("earshot-sound-engine", "film_lufs", -14, -14)` is added to the bounds table in `acts.rs`, so a looser number in the pack would hold. No pin and no pack changes. Countersign: the lead, who did not write it, after the review at this head.
-
-Two existing expectations changed. The two tests that count repairs now name the one try on the next model up (still exactly 2 repairs, then hold), and a finished run makes 38 calls instead of 37, the mix job at $0.
-
-## How it was checked
-
-`scripts/heavy cargo test -p juju-conduct` at f0490fe, on integration head 2c640bd: **212 passed, 0 failed** (Measured). `gate_checks.py` diff, body and tree: open; no key shapes in the added lines, nothing loosened.
-
-17 new tests in `tests/runtime_loop.rs`. All were red on the integration branch's own `src` (0 passed, 17 failed; one row each in `runs/decision.tsv`, lane `conduct`), and one unit test for the step limit. Every call is the Mock's: $0 spent.
-
-Changes made on purpose to break the code, each caught by a new test (Measured):
-
-- rejected quotes not looked for in a text that was put back
-- put back in memory only, not on disk
-- the round refunded when a repair is put back. First run: it looped for ever, and its test held the heavy lane until the lead stopped it. That is why the step limit exists; with it the same change ends red in 8 s
-- the promise of the one try not looked up
-
-## Not verified
-
-- No real model, engine or listening model has run through this; the crate has no network code and refuses any provider that is not a Mock.
-- No real engine does the `mix` job or writes `sound/earshot.json` yet. The film lane's `runs/films/ten/earshot.json` has three of the fields and would need `integrated_lufs`, `mix_sha256` and `heard`.
-- Loudness is read from the receipt. The conductor does not measure it.
-- The receipt counts synthetic cues. It does not say that every cue of the film was listened to.
-- A resume that finds some of a round's acts repaired and others not asks the critics about a mixture the first run never made, so a later replay can hold with "gone" replies. It was so before this change.
-- `docs/poteto/runtime-loop.md` still says "not held": it is in #11, not on this branch.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-
-## 11. Run-until-done contract: worker contract, exit predicate, attempt log
-
-## What it adds
-
-- `WORKER.md`: the contract every agent obeys, with line 1 of every kickoff. `AGENTS.md` and `CLAUDE.md`: the front door.
-- `docs/poteto/`: five playbooks (lead, hillclimb, live proof, the loop inside Juju, the one report), written from pstack's originals for one Mac and a fixed purse.
-- `scripts/exit-predicate`: 23 clauses read from receipts on disk; a clause that cannot be read is false; film receipts carry the film's sha256. `scripts/decide`: one row per attempt.
-- `scripts/kickoff-line.py`: a SubagentStart hook that tells every sub-agent and workflow agent (seen in 4 of 4 workflow agents' transcripts), and a PreToolUse hook that puts the line first on kickoffs. `scripts/heavy`: four jobs side by side, first come first served, memory guarded, each with a time limit, one shared build folder (Ambi, 20:04). `scripts/light`: two at a time for click walks and probes. `scripts/pins-check.py`: recomputes the pins without a build.
-- `scripts/test_contract.py`: 62 planted faults and controls for those tools.
-- Pack `juju-poteto-autopilot`, with its three rows in `reach.rs` and its 18 pins. `ask-juju` gets section 0.
-- ADR 0018 (the order, what it supersedes, what was found) and ADR 0019 (Ambi's answers on what ready means).
-
-THRESHOLD CHANGE: `scripts/heavy` is looser on Ambi's order of 20:04 ("remove 1 job at a time limit"): three slots become four, and an empty pool takes a job whatever the memory. Nothing else is loosened. `scripts/gate.sh` changes one line (the build folder it uses; what it checks is the same). `pins.txt` gains the 18 lines of the new pack and no existing line changes. `scripts/heavy` goes from 3 slots to 4 with a load guard, a time limit and a fair queue, on Ambi's order.
-
-## How it was checked
-
-- `python3 scripts/test_contract.py`: 62 of 62 hold, with the false passes the reviewers of 2611544 and 181246f showed, and a control that a true film passes all 11 film clauses.
-- `python3 scripts/pins-check.py .`: 784 of 784. `gate_checks.py` tree, diff and body: open.
-- A kickoff without the line reached a fresh Haiku worker with the line first; two later workers of the old lead also open with it (read from their first message).
-- `scripts/exit-predicate` ran on the main checkout: 3 of 23 true.
-
-## Not verified
-
-- `scripts/exit-predicate walk` and `gate` have not been run end to end.
-- Hermes, Codex and agents started by a program are reached by text only; no hook covers them.
-- Two findings belong to other files and are open: `pr_state.py` PROTECTED is shorter than WORKER.md's list, and `purse.py` opens the voice gate on an empty LEAD-PASS.json.
-- Rules R9, R10 and R12 of the pack describe the runtime loop; no merged code holds them yet.
-- The merge door needs docs/MERGE-LOG.md on main, which lands with PR 10. No workflow runs test_contract.py yet. Not every fix has its own planted fault.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 10. Integration 24 Nov
-
-## What it adds
-
-One branch that holds everything finished on 24 Nov 2026, with nothing left out of the tests.
-
-- **Pull requests 1 to 9, merged in number order.** No conflict came up. 9 was red alone because its new skill pack `pr-gauntlet` had no row in juju-conduct; that is fixed here.
-- **Live state of the folder, 16:46 EAT:** crates core, skills (51 packs), script, conduct, reliquary, absorb and next; decision records 0010, 0012 and 0014 to 0017 (0011 and 0013 do not exist); scripts (meter, route proof, purse, heavy; no key); `design/looks`, `design/fonts` with their licences, palettes and camera motion; the round 2 rooms, kit tools, flows and wiring; the swarm toolkit.
-- **juju-stage** is commit 669deb1 of this branch: the live folder as it stood at 16:29 EAT, quiet for 17 minutes when it was copied at 16:46 and still the same at 16:58. The Films fleet has edited it since; that newer state is not here. main's copy has tests that never compiled on GitHub, so there was no older green state to fall back to.
-- **juju-next** joins the workspace. It is the live state of 16:39 (copied 16:46, unchanged at 16:58) plus fixes: it was its own workspace root, its glue pointed at one Mac, and its test file did not compile (an index inside `json!`). Commit 669deb1; it needs `runs/packaging/check.py` and `runs/fresh`, which come with it.
-- **A skill pack with no row** in `reach.rs` warns and places itself by the `stage` word of its own `skill.json`. Where a model writes at that stage its fragment is sent; anywhere else, or when the pack is broken, it waits for a builder. Its rules are listed on the receipt as not enforced. It never stops the app or holds a film. A pack that was reviewed still stops the app when it is changed, renamed or gone.
-- **Critics that say nothing hold.** Every critic of every stage (9 critics at 5 stages) is run against 17 answers that judge nothing (empty, blank, `{}`, `null`, prose, cut-off, error bodies, HTML and others), a blind answer, a call that fails and a call that times out; both viewers against 21 answers, a failed call and a timed-out one. A last test fails when a stage with a critic is left out.
-- **Round 1 findings** (commits ee7558c, 0ba8749, 37f8662 and 2c640bd): what was fixed and what was not is in the comment of that name below. In one line each: one `Skill::sha()` over the whole pack for pins and `input_sha`; the money gate uses a reservation up once, prices the body itself and writes the row; one Vessel, one Rights shape and one clock door in juju-core; a stage's behaviour in one place a stage; locks, deadlines and honest failures in reliquary, absorb, next and conduct.
-- **The gate** runs every crate and app on GitHub, in two halves side by side (`conduct` and `rest`), the panic tests once more as a release build, and the Python that holds money on stand-in servers; on main too, so main keeps a build cache. The merge train leaves no crate out either. From a cold start 12 min 59 s became 7 min 5 s.
-
-## THRESHOLD CHANGE
-
-**How each row was told.** An independent reviewer (opus-ready, 24 Nov about 19:20 EAT) ran main's linter and this branch's linter (2c640bd) on the same texts: 1,188 planted ones (every row's example and clean sentences, old and new, every sentence of `gates.rs`, and near misses the reviewer wrote) and 8,396 three-sentence windows of 31 published transcripts on disk. "Planted" and "windows" below are texts the old row hit and the new row does not; windows overlap, so one sentence can count three times. The reason for every healer row is in `clean-calabash-42tic-healer/SKILL.md` lines 71 and 72 (it flagged plain writing), and each has sentences in `gates.rs` that must still hit. Measured: no row hit fewer of its own planted examples.
-
-Looser, healer rows (18):
-
-- `A-its-not-x-its-y`: looser. A sentence with a proper name after `not`, a thing that looks or seems like another, and a kind told from a kind pass (This is not the road to Nairobi). Planted 9, windows 5. It also lets through: It is not the Nile. It is your own blood.
-- `A-isnt-x-its-y`: looser. Only the looks-like and kind-from-kind exits open (the proper-name exit reads the word `not`, which `isn't` has not). Planted 2 (two sentences written after the first set), windows 0.
-- `A-the-problem-isnt`: looser. A problem that is hard, easy, new, old, small, fixed and so on passes (The problem is not hard). Planted 5, windows 0.
-- `A-paragraph-opens-on-denial`: looser. The exits of A-its-not-x-its-y, plus a boundary (not a reason to, not an excuse to, not medical advice). Planted 11, windows 0.
-- `A-comma-not-tail`: looser. More instructions (Use warm water, not hot), not a promise or a cure, a sentence that opens on he, she, I or we, and a proper name after `not`. Planted 14, windows 6. It also lets through: I trained my body, not my mind.
-- `A-did-not-echo`: looser. It needs a link word after the object (for, to, as, in ...), and a reason in the pair (because, since) passes. Planted 5, windows 0.
-- `A-not-verb-echo`: looser. I or we do not know, think, see, remember, believe, understand, recall or hear, and a next sentence that opens on nobody, no one, none, nor or neither. Planted 9, windows 9.
-- `A-stop-start`: looser. The two words must be the same, or both sentences three words or fewer. Planted 6, windows 0. It also lets through: Stop chasing women. Start building the man you were meant to be.
-- `A-all-along`: looser. It dropped "with you" (The ring was with you all along). Planted 3, windows 0.
-- `B-to-be-honest`: looser. A stop or a short list of openers must follow (To be honest with a child passes). Planted 4, windows 0.
-- `B-first-second-third`: looser. Each first point must open on why, what, the, we ... so plain steps pass (First, boil the water). Planted 4, windows 0.
-- `C-nobody-tells-you`: looser. Past tense with us, and most people never with because or since, pass (Nobody told us the bridge was out). Planted 6, windows 0.
-- `C-everything-changed`: looser. A stop, forever, for you, about, or a person's knowing must follow (changed everything in Ireland passes). Planted 8, windows 0.
-- `D-crucial`: looser. Crucial to turn off, shut, check, cut and the like passes. Planted 5, windows 0.
-- `D-elevate`: looser. A person or an abstract noun from a list must follow. Planted 6, windows 0. It also lets through: Fasting elevates mood.
-- `D-revolutionary`: looser. Revolutionary war, army, papers, movement, era, press and the like pass. Planted 4, windows 0.
-- `D-something-in-you`: looser. Something in him of his grandfather passes. Planted 3, windows 0.
-- `E-quote-straight`: looser, the widest of them. Words in straight or curly double quotes said by I, he, she, we, you, a family member or a common role (teacher, doctor, coach ...) no longer hold for a person. Planted 10, windows 26. A named source a sentence earlier is enough to open it (Seneca wrote about this from exile. He said, "..."). The claims gate still asks any quotation of four words or more for a source that holds it word for word (`claims.rs:148`, `house/claims`); on those sentences that second net was read, not run.
-
-Looser, and outside what the body check can see (code, or `crates/juju-script/rows/extra-tells.json`):
-
-- `A-split-not-it-is`: both ways. Looser by the proper-name, looks-like and kind-from-kind exits (planted 13, windows 9; it also lets through: The enemy was not Babylon. It was the mirror). Stricter: it now reads was never the, was never a (planted 2).
-- `A-never-the-problem`: looser. He, she, I, we or they as the subject passes (He was never the problem in class). Planted 4, windows 0.
-- `D-scare-quoted-buzzword`: looser, in `lint.rs` (`NAMED_AFTER`): a naming noun right after the quoted word passes (the "windowpane" test). Planted 6, windows 0. It also lets through: the "miracle" method.
-- `E-comma-anaphora`: looser, in `lint.rs` (`PLACE_OPENERS`): with your fingers, with your palm. Planted 5, windows 0. It also lets through: With your fear, with your shame, with your hunger.
-- A denial is allowed when one of the three sentences before it states a belief (it was one sentence), and when a source passage holds the contrast word for word (`lint.rs`, `BELIEF_BACK` and `sourced`).
-- A stated belief counts as a first-minute turn, and a passage shorter than the seed's plant-by time is not asked for link notes (`story.rs`; both are named in its output for a person).
-- In `claims.rs`: the ledger may say that two amounts are one (three days, 72 hours) with a reason, `a day` answers for `one day`, and Nobody, Everyone, People and fourteen more sentence openers are no longer names. Many more words ask for a source now, so the gate as a whole asks for more.
-- The rights check (`reliquary/src/pixels.rs`, `agency`): looser than main's. An agency name inside an XMP namespace, right after `<`, `</` or `xmp.`, or before `gift`, is software and passes; main's copy flagged every occurrence. A credit with a colon (`Getty Images: J. Smith`) still hits, as on main.
-
-Neither way, or stricter:
-
-- `B-sit-with-that`: stricter. It also reads sit with it, sit with this, and for one breath. Planted 2 more hits, none lost.
-- `E-triple-comparative`: both ways. Stricter by seventeen more words and far, much, even. Looser when three physical comparatives end on than and a thing (stronger, lighter, and cheaper than chain). Planted 1 gained, 3 lost, windows 0. It also lets through: stronger, faster, and harder than the world.
-- 21 new healer rows: stricter.
-- Round 1 tightened six of the rows above again (commits ee7558c, 37f8662); the four sentences the reviewer found hit again (run).
-
-Other thresholds and gate files:
-
-- `max_still_s` in juju-stage's `gates.rs`: looser, 7 to 20 seconds. The brief says 20 (line 1244) and docs/STAGE-FORM.md line 42 says so now. No test of `gates()` is in this branch; the patch for the Films fleet has one.
-- `scripts/prices.py`, `scripts/purse.py`: stricter. A paid body is read to its last field; a field, part, address, resolution or plugin that is not named is refused; a picture is a picture only as an `image_url` part that carries its own bytes; what is sent is the JSON that was priced (40 planted bodies in `test_money.py`, red on ba9b9b1). Two rounds of one review found the class; the second is closed by naming every field, not by another list of exceptions. Lead's exception to ADR 0020 rule 3: this pull request only carries the trunk, so it is repaired in place.
-- New gate files, all stricter (from #11): `scripts/exit-predicate`, `scripts/test_contract.py`, `scripts/pins-check.py`, `scripts/decide`, `scripts/kickoff-line.py`; `scripts/pr_state.py` is new in #9. `.gitignore` hides the spend ledger `runs/meter/*.jsonl`; it was never tracked on main and stays on the Mac.
-- A whole new skill pack: looser. It warns where it used to stop the app (two old tests that asserted the stop now assert the warning).
-- juju-next's own cap of 0.06 US: looser. It is a UTC day's now and was a life's (`scripts/prices.json`).
-- `gate.yml`: lines removed, and stricter in effect. `on: [pull_request]` became pull requests and main; the one `rust` job became two halves side by side, `--exclude juju-conduct --exclude juju-stage` in one of them because the other runs exactly those two; the old `--exclude juju-shell` is gone, so the shell is tested too. The `rust` check is still one name, red when any part is.
-- `gate.sh`: stricter. The line removed is `--exclude juju-shell`.
-- `gate_checks.py`: stricter. New on main; the lines the check flags in it are its own pattern for loosening lines and its own words about ignored tests.
-- `speed.rs`: neither. A timing print marked `#[ignore]`; main's copy did not compile. It asserts nothing, so the fast drawing pass has no test.
-- `pins.txt` is new in git. Its pins are of the whole skill file now, and its header says who has not read which packs.
-- Stricter: every audit that compared modelled fields compares the whole file; `impeccable-juju-ui/R2` is a gate at 30 words (24 on a phone), was craft at 40; the drawn gate (`max_bare`) is new.
-
-Rows and pins written here for a person to read: `crossroads-chain-outliner` R9 to R15 (the ladder, builder only, off for titles in its own data), `evergreen-brand`, `idea-before-picture`, `no-tell-frames` and `pr-gauntlet` (builder only); `pins.txt` lists at its head what nobody but its builder has read.
-
-## How it was checked
-
-- GitHub's machines ran the Rust tests: 409 passed, 0 failed, 1 ignored (a timing print) on 2c640bd. Rounds 1 and 2 of this set were green; 37f8662 was red on one test that had been a coin toss: a time read back one step off, so juju-next refused its own file (fixed at the root in 2c640bd; how often it happened was not measured, and the rate in that commit's message is a guess). On the Mac only `cargo check` and builds of juju-conduct: `pins` prints exactly the pins of `pins.txt`, and `plan` answers with no error and no warning.
-- Python, on this Mac and in the gate: 29 tests of the book, the gate and the paid door (made-up keys, stand-in servers, no cost), 47 of the freshness meter, 6 of the gate's own checks. `route_proof.py` was not run against a real service.
-- The old and the new linter side by side on 9,584 texts (the counts under THRESHOLD CHANGE). Rust, on the Mac, by the reviewer; every changed row and every unchanged one.
-- `gate_checks.py tree`, `diff` and `body` against origin/main: open. Each commit's staged diff was searched for key shapes; none.
-
-## Not verified
-
-- juju-next: `deal` on a fixture and the reading of recorded listings ran on GitHub. `read` and `add` still call yt-dlp and ytlocal by paths of one Mac, and a real `deal` also needs `runs/meter/cap.json` (not in git), the gate on port 4610 and the keys. Its Python glue imports `runs/packaging/check.py` and `runs/fresh/meter.py`. The live folder's juju-next has moved on since (17:43).
-- **The money fixes protect nothing until the gate is started again from them**: the purse on 4610 is the copy of 16:50.
-- **juju-stage is the copy of 16:29 and still has the render blocker** (a lawless film passes when it is rendered again). The patch is for the newer live copy, in `runs/pr/for-films.md`; it type-checks there and none of its tests has run. The same copy has no lock on its pieces folder, waits for ever when a drawer panics (the comment in `Cargo.toml` line 16 says otherwise), and writes `--part` over the finished film.
-- 13 packs cite files under `runs/` that are on the maker's Mac only; each says so at its end now.
-- **The rooms are drawings made before the laws of this pull request, and break some of them**: 16 of 20 pages carry or draw from the first film (ADR 0012.7), `pact.html` and `cauldron.html` open on a 50 minute length (ADR 0014.1), sample tags and sentences remain (ADR 0009), 494 of 653 controls are cut (ADR 0014.16), their pictures come from git-ignored `runs/stage-y`, and `shot.py` reads a page's first state only. The lines are in `runs/pr/for-app.md`.
-- No pack places itself today: all four packs that had no row got rows here, and only made-up packs in tests take that path. `evergreen-brand` (stage `crossroads`, with a fragment) would have placed itself at stage 1; its row makes it builder only, because no stage asks for its form. That is the lead's to accept or reverse.
-- `crates/juju-stage/fixtures/fonts/OFL.txt` was put together from the font's own name table and the standard licence text.
-- The four critic holes were not reproduced on the old code; the tests ran only against the new.
-- **Not in this branch:** juju-cli and juju-serve (both began after 16:50 and are being written; neither has ever compiled on GitHub). `spirit-tongue` was being edited at 16:56; this holds the 16:46 state.
-- Over 1 MB, so left out: `mockups/r2/light.js` (make it with `python3 mockups/r2/build/pack.py`; without it the rooms draw no light maps) and `design/looks/sources` (one map of 1875).
-- No film was rendered and no screen was looked at here. `scripts/gate.sh` (screens and truth checks) was not run.
-- juju-absorb reads on-screen text with macOS Vision and uses the hardware encoder on the Mac only; GitHub runs neither.
-- A pack that places itself has its fragment sent to the writer before anyone reviewed it. If its words ask for fields the stage's shape refuses, the film is repaired and can hold on the shape. Today the only provider is a Mock.
-- New conduct rules with no code yet, listed on receipts as not enforced: ladder, narrators and looks (`ghost-onions/R10` among them), and four more that film stages meet: `crossroads-chain-outliner/R8`, `diviner-12-equation-mint/R11`, `shadow-sieve-flop-differ/R12`, `voice-vm01-elder-brother/R8` (`rising-river-tam-expander/R15` has code since round 1).
-- The body check reads `skill.json`, a few named Rust files and the gate's own files. It does not see `lint.rs`, `story.rs`, `claims.rs` or `extra-tells.json`, so a loosening there is named only because a person looked.
-- The live folder still holds the old juju-conduct, juju-next and five `SKILL.md` descriptions; the fixes of this branch reach it only when main is brought into it. A fleet's next save must not undo them.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-
-
-
-## 9. PR gauntlet: merge train, gate checks without a model, review states
-
-## What it adds
-
-- **Merge train** (`.github/workflows/train.yml`, `.github/scripts/train.py`): on every pull request update, push to main, or on demand, it merges main plus every open non-draft head in number order and gates the result on GitHub's runners. Cargo runs per crate; a crate that does not compile on main is known red, one that stops compiling on the train is a break. When the train is red it leaves suspects out (in parallel) and names who broke it. Each head gets a commit status `train`; a new commit has none, by construction.
-- **Checks with no model** (`.github/scripts/gate_checks.py`, job `checks` in `gate.yml`, `gate-body.yml`): flows, skills and copy list are valid JSON; every Python file compiles; every skill pack is valid and links into both harnesses (real `link-skills.sh`, throwaway HOME); every workspace crate has a test; no file over 1 MB; no key shapes on the added lines; the body has the three headings; a loosened skill threshold or gate needs the words THRESHOLD CHANGE.
-- **State labels** (`scripts/pr_state.py`, `pr-state.yml`): needs-review, reviewed-1, reviewed-2, train-green, ready, computed from review comments that carry the head they reviewed. A pull request that touches the gate, the train or `pr_state.py` is ready only with the lead's approval. CI runs main's copy of the script.
-- **Merge log** (`docs/MERGE-LOG.md`): one line per merge, written by `pr_state.py merge` (the lead runs it); `--fixes` marks a repaired one; `streak` counts towards the 20.
-- **Skill** `pr-gauntlet`: how to review in two lenses, answer findings, close, and stay fast.
-
-**THRESHOLD CHANGE.** Two allow lists are new: `no-test-ok.txt` lets `apps/juju-shell` have no test, `size-allow.txt` starts empty. This branch also carries PR 1's looser `gate.yml` (stage and reliquary block only a PR that touches them). `gate.yml` here only gains a job; nothing in it is removed.
-
-## How it was checked
-
-- `gate_checks.py tree` and `diff` on main and all eight open heads: only `juju-shell` has no test (now on the allow list). `body` on all eight: headings pass; the threshold check flags every one of them, because each carries PR 1's looser gate without the words THRESHOLD CHANGE.
-- `train.py plan` on the live repo (read only, from a scratch clone): all eight merge cleanly in order. `run` without cargo: no new red. `decide` and `report` with injected failures: the right PR is blamed, innocents come out green, a trigger that broke the train exits 1.
-- `pr_state.py status` on the open pull requests (read only), comment parsing, log lines and the streak count.
-- The checks of this pull request.
-
-## Not verified
-
-- The merge train's cargo steps on GitHub before this run; `merge` beyond a dry run (the lead's to run); `sync` writing labels.
-- `pr-state.yml` and the train on other pull requests start only once this file is on main, because those events run main's workflow files.
-- "Different reviewers" are different names, all posting through one GitHub login. Nothing proves they are different minds.
-- A threshold can be loosened in Rust constants, flows or prompts without the words; the check reads `skill.json` numbers and gate files only.
-- Screens and truth checks still run only in `scripts/gate.sh` on the Mac, not in CI.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
