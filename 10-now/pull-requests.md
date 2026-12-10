@@ -1,10 +1,18 @@
 # Pull requests on the private Juju repo
 
-As of 05:16 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:00 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 62 | merged | failure, skipped | feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test | +189 -35 |
+| 61 | merged | failure, skipped, success | feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API | +101 -4 |
+| 60 | merged | failure, skipped, success | fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh | +91 -12 |
+| 59 | merged | failure, success | fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board | +323 -70 |
+| 58 | merged | failure, success | feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing | +174 -167 |
+| 57 | merged | failure, success | feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack | +1187 -484 |
+| 56 | merged | failure, skipped, success | feat(voice): JF-21 ABV v9 (LOT Flagship) H100 LoRA Pipeline & Clean LOT-Enabled Voice UI | +629 -70 |
+| 55 | merged | failure, skipped, success | feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI | +3025 -8 |
 | 54 | merged | failure, skipped, success | feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane | +9640 -855 |
 | 53 | merged | failure, skipped, success | feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible | +9212 -535 |
 | 52 | merged | failure, skipped, success |  | +1534 -152 |
@@ -57,8 +65,75 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 5 | merged | ?, success | Reliquary: patient archives, fewer wrong refusals, tests compile again | +84 -37 |
 | 4 | merged | ?, success | Decision record: fixed money, looks, taste | +34 -2 |
 | 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
-| 2 | merged | ?, success | Script gates, rounds 3 and 4 | +4319 -133 |
-| 1 | merged | ?, success | Workspace list is a glob | +15 -2 |
+
+## 62. feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test
+
+## Summary
+
+## 61. feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API
+
+## Summary
+- **Studio De-Static & Mastering (`powers/voice/refine_fish_samples.py`):** Cleaned all 21 local Fish reference clips (`JF-01..JF-21`) with `highpass=65,lowpass=13500,afftdn=nf=-26:tn=1,loudnorm=-16 LUFS` and applied the same de-static filter to Colab Cell 3 so zero-shot Drama 3 clones stay static-free.
+- **4-Round 1,800-Step Deep Generalization LoRA (`juju_fish_drama3_train_abv_v9_h100.ipynb`):** Expanded ABV v9 LoRA curriculum to 4 progressive rounds (`timbre_warmup -> cadence_lock -> generalization_fit -> micro_nuance_polish`) and repacked `abv_v9_colab_pack.zip` (282 MB).
+- **Bulk Queue Endpoint (`POST /api/voice/fish/queue-bulk`):** Added `pack_colab_voice_queue_bulk()` for 1-to-1,000 video overnight H100 batch queuing across all bots & channels. Verified live on port `4800`.
+
+## 60. fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh
+
+## Root Causes Fixed
+1. **"Browser blocked audio playback" on Play:** `mediaFileUrl()` in `apps/juju-lite/web/js/api.js` did not pass through `/api/*` URLs, mangling `/api/voice/fish/sample/JF-XX` into `/api/media/file?path=...` (404). Fixed regex to allow `/api/` and bumped `sw.js` cache to `juju-lite-shell-v1.2.1-fish21`.
+2. **Refresh jumping to Chat / top of page:** Persisted active `tab`, `settingsTab`, subtabs, and every scrolled container's `scrollTop` in `sessionStorage` (`state.js` + `app.js`). Verified live on `(local page)`: `jlv-set-pane` restored pixel-exact (`1025px -> 1025px`) on `settings / ai` across `page.reload()`, and `/api/voice/fish/sample/JF-01` streamed `206 audio/mpeg`.
+
+## 59. fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board
+
+## Root Causes Fixed
+1. **Play button 403:** `/media/powers/voice/samples/fish/*.mp3` was blocked by `/media/` allowlist -> added dedicated `GET /api/voice/fish/sample/{voice_code}` returning `200 audio/mpeg`.
+2. **All (0) empty picker:** Restarted live server on port `4800` AND added automatic `apiGetFishVoiceStatus()` fallback fetch inside `voice_picker.js` & `settings.js` so pickers never show `All (0)`.
+3. **Unwired Google Voice Expired Banner:** Removed Google Voice expired/credit error cards and Google Voice chip from Voice controls.
+4. **Stripped Channel Subtitle Clutter:** Removed all `Policy:` / `Flagship · ...` subtitles under channel names.
+5. **Standalone Audition Board (`/voice-audition`):** Added clean dark HTML page (`(local page) with native HTML5 audio players for all 21 voices (incl. `ABV v9 (LOT)`) + checkboxes + 1-click `Save Selected` to Juju.
+
+## 58. feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing
+
+## Summary
+- **Updated Voice Samples List:** Replaced old Google Voice samples with all **21 Juju-Ear-audited philosophical/spiritual/meditative Fish voices** (`ABV v9 (LOT)` pinned #1), each with instant `▶ Play` audition + 1-click `Use` selection inside a clean scrollable list.
+- **Tighter Native UI:** Merged the duplicate Fish card & Inworld sync bar into a single compact 2-column top header (~40% less vertical sprawl while preserving 100% of controls & nuance).
+- **Ironclad Bot, Pipeline & Multi-Login Routing:**
+  - Wired `fish_colab` directly into `apps/juju-lite/pipeline.py` so automated bot/pipeline runs route to Fish Drama 3 + the channel's chosen voice (`JF-21` or `JF-01..20`) instead of falling back to preview.
+  - Preserved `voice_code` in `_write_autopilot_voice_mode()` in `server.py`.
+  - Updated `apps/juju-lite/bot_specs/agents/vo_artist.json` so `@vo_artist` knows about Fish Drama 3 Colab Ultra across all logins & channels.
+
+## 57. feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack
+
+## Summary
+- **Juju Ear Acoustic Voice Auditor (`powers/voice/juju_ear_voice_audit.py`):** Replaced hype/warm-storytelling/accented voices by measuring real waveform acoustics against `ABV v9 (LOT)`'s own benchmark (`93.0 Hz`, `117.5 WPM`, `0.15` pitch variance, `857 Hz` warm dark spectral centroid).
+- **21 Audited Philosophical / Spiritual / Meditative Voices:** 15 deep calm males (`Stillness`, `Stoic`, `Monolith`, `Vesper`, `Sovereign`, `Ashram`, `Solstice`, `Hermit`, `Cipher`, `Banyan`, `Obsidian`, `Loom`, `Zenith`, `Kestrel`, `Cairn`) + 5 grounded contemplative females (`Veda`, `Aurelia`, `Sera`, `Noor`, `Lyra`) + `JF-21 · ABV v9 (LOT)`.
+- **Synced Everywhere:** Updated `juju_fish_voice_vault.json`, permanent local audition clips (`powers/voice/samples/fish/JF-01..21.mp3`), `juju_fish_drama3_colab_h100.ipynb` Cell 3, and added `scripts/train-abv-v9` (auto-syncs to Google Drive or bundles 282 MB `abv_v9_colab_pack.zip`).
+
+## 56. feat(voice): JF-21 ABV v9 (LOT Flagship) H100 LoRA Pipeline & Clean LOT-Enabled Voice UI
+
+## Summary
+- **21st Fish Voice (`JF-21 · ABV v9 (LOT)`):** Prepared directly from `abv v9 Audio Trainingpart 2.wav` (55.74 min -> **298 clean breath-aligned 44.1 kHz clips** + 12.59s golden studio reference + exact Whisper transcript).
+- **Colab Ultra H100 Iterative LoRA Trainer:** Added [`systems/gpu_factory/juju_fish_drama3_train_abv_v9_h100.ipynb`](systems/gpu_factory/juju_fish_drama3_train_abv_v9_h100.ipynb) (faster-whisper large-v3 transcription in ~12s + 3-round progressive LoRA fine-tuning on H100 80GB).
+- **Cleaner, Simpler Juju Lite Voice UI:** Removed the `Locked off on LOT` dead-end badge; Library of Tehuti now picks cleanly from `ABV v9 (LOT)` (pinned #1 with `LOT Flagship (1)` filter pill) and all 21 Fish voices, collapsed the noisy Google Voice error banner when Fish Drama 3 is active, and tucked tunnel/LoRA controls into a clean collapsible disclosure.
+
+## Verification
+- `python3 powers/voice/test_fish_drama3_colab.py`: 4/4 PASS (21 voices: 16M / 5F + JF-21 LOT Flagship)
+- `python3 powers/voice/test_g4_voice_pot.py`: 11/11 PASS
+- Live Playwright Chrome snapshots verified for redesigned Settings card + 21-voice LOT picker modal.
+
+## 55. feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI
+
+## Summary
+- **Fish Audio Drama 3 (`fishaudio/drama-3`) Colab Ultra GPU Engine:** Zero local GPU TTS; runs remotely on Google Colab Ultra H100 80GB (FP8, 64× concurrency, ~8.3h / 1,000 × 20m videos) with A100 80GB (32×) and L4 24GB INT4 (8×) fallbacks.
+- **Top 20 Curated Fish Voices (15 Male, 5 Female):** Verified storytelling & serious narration voices (`JF-01`..`JF-20`) with mtime-cached vault (`powers/voice/juju_fish_voice_vault.json`), pooled `httpx.AsyncClient` fan-out, SHA-256 chunk caching, and `-14.2 LUFS` / 48 kHz mastering.
+- **Colab Batch Factory Notebook:** `systems/gpu_factory/juju_fish_drama3_colab_h100.ipynb` with auto-GPU detection, `sglang-omni` / `vllm-omni` serving, 10× parallel reference-voice sync, optional Cloudflare Quick Tunnel, and resume-safe Google Drive checkpointing.
+- **Native Juju Lite UI:** Dedicated `Fish Drama 3` checkbox, GPU chips (`H100 80GB` / `A100 80GB` / `L4 24GB`), simple voice picker sheet with `All (20) / Male (15) / Female (5)` filter + live `▶ Play` audition, and REST endpoints (`/api/voice/fish/{status,config,queue,verify}`).
+
+## Verification
+- `python3 powers/voice/test_fish_drama3_colab.py`: 4/4 PASS
+- `python3 powers/voice/test_g4_voice_pot.py`: 11/11 PASS
+- `node --check` on all 5 edited JS files: PASS
+- Live Playwright Chrome snapshots verified for Settings card + Top 20 Voice Picker modal.
 
 ## 54. feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane
 
@@ -1367,49 +1442,5 @@ Contains the two-file change of #1 (merge #1 first; then this page shows only it
 **What the owner sees differently.** New rooms carry names and verbs only.
 
 Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 2. Script gates, rounds 3 and 4
-
-**What it adds.** Rounds 3 and 4 of the script gates: what attackers and forgers got past rounds 1 and 2 is now caught.
-- 21 new "sounds like AI" rows in the healer pack (104 to 125), and scoped ones that flagged plain human writing.
-- The claim reader asks for a source when a script says an amount, a crowd, a decade or a half-hidden book title it used to miss.
-- A denial the source itself makes word for word is not treated as an AI trick.
-- The round 4 trial scripts and ledger the tests read, and the round 4 reports on the sample film (largest 28 KB).
-
-**How it was checked.**
-- `python3 -m json.tool` on every JSON file in the change: all valid. Healer rows: 125, all ids unique.
-- The gate's own pack check: 44 skills, none bad.
-- Test count in `tests/gates.rs`: 48 before, 64 after. In the PR's gate: 64 of 64 pass, and all 74 `juju-conduct` tests pass against the new script code.
-- Key scan: clean. The only plain hit on `sk-` is the row name `B-ask-yourself`.
-
-**Not verified.** No new script has been judged by a person against these rows. The pack's own notes list what no rule can hold: stock metaphors, a quip after a fact, triads of nouns.
-
-**What the owner sees differently.** Fewer AI tells survive in a script, and more unsourced claims stop before recording.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 1. Workspace list is a glob
-
-**What it adds.**
-- `Cargo.toml`: the crate list becomes "every folder under `crates/` and `apps/`", so two pull requests that each add a crate never collide on that line.
-- `gate.yml`: main's own tests are broken in two crates. They still run on every pull request, but each now blocks only a pull request that touches that crate.
-
-**Why the gate changed.** The gate had never run before today. Its first run was red on main itself:
-- `juju-stage`: `tests/laws.rs` does not compile against `src/heal.rs` (4 errors, for example "expected `Healed`, found `(_, _)`"). It also reads `runs/stage-x` and `runs/lot-r01-proof`, which `.gitignore` keeps out of the repo.
-- `juju-reliquary`: `tests/laws.rs` does not compile against main's `juju-stage` (4 errors).
-
-This is looser than before on purpose. It is undone crate by crate: when a crate lands green, its name goes back in the main line and its step is deleted.
-
-**How it was checked.**
-- The PR's gate: cargo accepted the glob and all six crates compiled. 138 tests pass in conduct, script, skills and core. The stage and reliquary steps show red inside a green job.
-- All 7 folders on main have a `Cargo.toml`. Key scan of the diff: clean.
-
-**Not verified.** `apps/juju-shell` is left out of the gate, as before. Cargo was not run on the Mac. A folder under `crates/` without a `Cargo.toml` would now break the build.
-
-**What the owner sees differently.** Nothing in the app. Pull requests can now go green.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)

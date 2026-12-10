@@ -1,8 +1,116 @@
 {
- "as_of": "05:16 EAT, Thu 10 Dec 2026",
+ "as_of": "07:00 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 62,
+   "title": "feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T03:43:55Z",
+   "merged": "2026-12-10T03:43:59Z",
+   "added": 189,
+   "removed": 35
+  },
+  {
+   "number": 61,
+   "title": "feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T03:33:48Z",
+   "merged": "2026-12-10T03:33:52Z",
+   "added": 101,
+   "removed": 4
+  },
+  {
+   "number": 60,
+   "title": "fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T03:25:30Z",
+   "merged": "2026-12-10T03:25:34Z",
+   "added": 91,
+   "removed": 12
+  },
+  {
+   "number": 59,
+   "title": "fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T03:21:54Z",
+   "merged": "2026-12-10T03:21:58Z",
+   "added": 323,
+   "removed": 70
+  },
+  {
+   "number": 58,
+   "title": "feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T03:13:41Z",
+   "merged": "2026-12-10T03:13:46Z",
+   "added": 174,
+   "removed": 167
+  },
+  {
+   "number": 57,
+   "title": "feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T03:02:13Z",
+   "merged": "2026-12-10T03:02:18Z",
+   "added": 1187,
+   "removed": 484
+  },
+  {
+   "number": 56,
+   "title": "feat(voice): JF-21 ABV v9 (LOT Flagship) H100 LoRA Pipeline & Clean LOT-Enabled Voice UI",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T02:52:32Z",
+   "merged": "2026-12-10T02:52:57Z",
+   "added": 629,
+   "removed": 70
+  },
+  {
+   "number": 55,
+   "title": "feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED",
+    "SUCCESS"
+   ],
+   "opened": "2026-12-10T02:35:03Z",
+   "merged": "2026-12-10T02:35:21Z",
+   "added": 3025,
+   "removed": 8
+  },
   {
    "number": 54,
    "title": "feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
@@ -720,32 +828,6 @@
    "merged": "2026-11-24T19:48:10Z",
    "added": 1292,
    "removed": 19
-  },
-  {
-   "number": 2,
-   "title": "Script gates, rounds 3 and 4",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:04:03Z",
-   "merged": "2026-11-24T19:48:10Z",
-   "added": 4319,
-   "removed": 133
-  },
-  {
-   "number": 1,
-   "title": "Workspace list is a glob",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T09:48:14Z",
-   "merged": "2026-11-24T19:48:09Z",
-   "added": 15,
-   "removed": 2
   }
  ],
  "ledger": {
@@ -904,17 +986,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "0737d0ee 10 Dec 06:43 feat(voice): update voice-ear-pass skill & all channel VO prompts for Fish Drama 3 + add cross-login live Test button (#62)",
+  "5629c16d 10 Dec 06:33 feat(voice): studio de-static all 21 Fish clips, 4-round 1800-step ABV v9 H100 LoRA trainer & bulk queue API (#61)",
+  "669aee63 10 Dec 06:25 fix(ui): fix mediaFileUrl /api/ audio playback, bust sw cache, and persist exact route/subtab/scroll across refresh (#60)",
+  "fb7a95a2 10 Dec 06:21 fix(voice): add /api/voice/fish/sample/{code} audio endpoint, unwire Google Voice expired banner, strip channel subtitles & add /voice-audition board (#59)",
+  "39a09ea4 10 Dec 06:13 feat(voice): tighten Voice UI, update Voice Samples to 21 audited voices incl. ABV v9, wire pipeline/bot/multi-login routing (#58)",
+  "1e615ba2 10 Dec 06:02 feat(voice): Juju Ear acoustic audit for 21 philosophical/spiritual/meditative Fish voices + ABV v9 pack launcher (#57)",
+  "a9491ad0 10 Dec 05:52 feat(voice): add JF-21 ABV v9 (LOT Flagship) 55.7m LoRA pipeline & clean LOT-unlocked Juju Lite voice UI (#56)",
+  "7e2817b1 10 Dec 05:35 feat(voice): wire Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 voices & native Juju Lite checkbox (#55)",
   "fa8bad28 09 Dec 17:14 Merge pull request #54 from AmbessaTrades/feat/juju-veve-film-engine-control-plane",
   "db2c64ab 09 Dec 17:08 feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
   "a84393c1 09 Dec 16:05 Merge pull request #53 from AmbessaTrades/feat/juju-lite-v12-veve-and-taste-bible",
-  "dfed8da0 09 Dec 16:05 docs(taste-bible): dedupe master entry point into clean index over modular parts",
-  "b794358d 09 Dec 16:01 feat(juju-lite): v1.2 JUJU VEVE audit, Clear All Replies, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible",
-  "ab08ee85 09 Dec 14:50 feat(juju-low): add Low-Thinking Execution OS CLI, zero-@ Channel Manager routing, and 4-harness skill sync",
-  "d573343a 09 Dec 12:44 Merge pull request #51 from AmbessaTrades/feat/juju-veve-4-fixes",
-  "a5b7ffea 09 Dec 12:39 feat(juju-veve): brand JUJU VEVE and wire native anti-template 15-30m bot engine across 3 seals",
-  "466cf139 09 Dec 12:37 feat(assets): add $0 real primary-source scroll/book resolver and BiRefNet 2-layer cutout parallax",
-  "9515dba1 09 Dec 12:32 fix(ear,compiler): enforce whisper-low music beds across all libraries and zero single-image depth warp",
-  "fecd0335 09 Dec 12:27 fix(monolith): lock single-image DepthRelightParallax amp_x/amp_y to 0.0 to eliminate duplication"
+  "dfed8da0 09 Dec 16:05 docs(taste-bible): dedupe master entry point into clean index over modular parts"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -928,7 +1011,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 5"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 18"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -973,7 +1056,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now fa8bad2 with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 0737d0e with 18, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1039,9 +1122,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  3
+  3,
+  4,
+  5
  ],
- "sheet_written": true
+ "sheet_written": false
 }
