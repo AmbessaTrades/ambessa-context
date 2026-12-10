@@ -1,8 +1,21 @@
 {
- "as_of": "07:00 EAT, Thu 10 Dec 2026",
+ "as_of": "07:17 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 63,
+   "title": "fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T04:06:44Z",
+   "merged": "2026-12-10T04:06:48Z",
+   "added": 21,
+   "removed": 21
+  },
   {
    "number": 62,
    "title": "feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test",
@@ -815,19 +828,6 @@
    "merged": "2026-11-24T19:48:10Z",
    "added": 34,
    "removed": 2
-  },
-  {
-   "number": 3,
-   "title": "Quiet screens: names and verbs only, checked by code",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:04:13Z",
-   "merged": "2026-11-24T19:48:10Z",
-   "added": 1292,
-   "removed": 19
   }
  ],
  "ledger": {
@@ -986,6 +986,7 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "7901a526 10 Dec 07:06 fix(colab): use Python False/True booleans in Cell 3 TOP_21_VOICES + AST-verified all cells (#63)",
   "0737d0ee 10 Dec 06:43 feat(voice): update voice-ear-pass skill & all channel VO prompts for Fish Drama 3 + add cross-login live Test button (#62)",
   "5629c16d 10 Dec 06:33 feat(voice): studio de-static all 21 Fish clips, 4-round 1800-step ABV v9 H100 LoRA trainer & bulk queue API (#61)",
   "669aee63 10 Dec 06:25 fix(ui): fix mediaFileUrl /api/ audio playback, bust sw cache, and persist exact route/subtab/scroll across refresh (#60)",
@@ -996,8 +997,7 @@
   "7e2817b1 10 Dec 05:35 feat(voice): wire Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 voices & native Juju Lite checkbox (#55)",
   "fa8bad28 09 Dec 17:14 Merge pull request #54 from AmbessaTrades/feat/juju-veve-film-engine-control-plane",
   "db2c64ab 09 Dec 17:08 feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
-  "a84393c1 09 Dec 16:05 Merge pull request #53 from AmbessaTrades/feat/juju-lite-v12-veve-and-taste-bible",
-  "dfed8da0 09 Dec 16:05 docs(taste-bible): dedupe master entry point into clean index over modular parts"
+  "a84393c1 09 Dec 16:05 Merge pull request #53 from AmbessaTrades/feat/juju-lite-v12-veve-and-taste-bible"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -1011,7 +1011,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 18"
+   "detail": "branch main, ahead 1, behind 0, uncommitted files outside runs/ 4"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1056,7 +1056,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 0737d0e with 18, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 5fc27e2 with 4, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1122,9 +1122,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  3,
   4,
-  5
+  3,
+  4
  ],
- "sheet_written": false
+ "sheet_written": true
 }

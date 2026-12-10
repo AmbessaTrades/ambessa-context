@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:17 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 63 | merged | failure, skipped | fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook | +21 -21 |
 | 62 | merged | failure, skipped | feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test | +189 -35 |
 | 61 | merged | failure, skipped, success | feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API | +101 -4 |
 | 60 | merged | failure, skipped, success | fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh | +91 -12 |
@@ -64,7 +65,10 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 6 | merged | ?, success | Library of Tehuti channel record and variety rules | +2519 -2 |
 | 5 | merged | ?, success | Reliquary: patient archives, fewer wrong refusals, tests compile again | +84 -37 |
 | 4 | merged | ?, success | Decision record: fixed money, looks, taste | +34 -2 |
-| 3 | merged | ?, success | Quiet screens: names and verbs only, checked by code | +1292 -19 |
+
+## 63. fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook
+
+Fixed JSON `false`/`true` literals inside Cell 3 `TOP_21_VOICES` to valid Python `False`/`True`, and AST-verified every code cell in both Colab notebooks.
 
 ## 62. feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test
 
@@ -1417,29 +1421,6 @@ The split of the 135 (voice 55, flagship scripts 21, daily scripts and checks 22
 **Not verified.** The quotes were not checked against the recording. No call has been metered yet. `docs/DESIGN-SYSTEMS.md`, which the page points to, is not written yet.
 
 **What the owner sees differently.** Nothing on screen.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 3. Quiet screens: names and verbs only, checked by code
-
-**What it adds.** The owner's "stop writing subtext everywhere", as a decision and as code.
-- ADR 0009 records his words and the rule. His direction; the numbers (30 words wide, 24 on the phone, no text of 5 words) are the lead's.
-- `mockups/kit/shot.py` fails a room that has a sentence, a line under a name, or too many words.
-- The maker law, the art brief and the two screen skills (`impeccable-juju-ui`, `calm-room-and-mind-touch`) now say the same.
-- `mockups/kit/copy.json` and `COPY.md`: every word each of the 19 rooms may show.
-
-**How it was checked.**
-- `python3 -m py_compile mockups/kit/shot.py`: compiles. `json.tool` on the three JSON files: valid.
-- `copy.json`: 925 strings, none of 5 words or more. Gate's own pack check: 44 skills, none bad.
-- Rust tests run in the PR's gate. Key scan: clean.
-
-**Not verified.**
-- `shot.py` was not run on a room here (the Mac is busy). Older rooms were drawn under the old law, so expect `QUIET` faults in them, and `scripts/gate.sh` reads that tool.
-- One leftover: `impeccable-juju-ui/skill.json` still says "at most 40" under `done_when`. The real limit is 30.
-
-**What the owner sees differently.** New rooms carry names and verbs only.
 
 Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
 
