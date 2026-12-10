@@ -1,8 +1,73 @@
 {
- "as_of": "07:17 EAT, Thu 10 Dec 2026",
+ "as_of": "09:18 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 68,
+   "title": "feat(browser): live progress bar, ETA & Cancel button for Camoufox installer",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T06:17:20Z",
+   "merged": "2026-12-10T06:17:24Z",
+   "added": 200,
+   "removed": 30
+  },
+  {
+   "number": 67,
+   "title": "fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T06:09:31Z",
+   "merged": "2026-12-10T06:09:35Z",
+   "added": 21,
+   "removed": 26
+  },
+  {
+   "number": 66,
+   "title": "feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T06:02:42Z",
+   "merged": "2026-12-10T06:02:47Z",
+   "added": 23792,
+   "removed": 10359
+  },
+  {
+   "number": 65,
+   "title": "fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T05:24:45Z",
+   "merged": "2026-12-10T05:24:48Z",
+   "added": 23,
+   "removed": 16
+  },
+  {
+   "number": 64,
+   "title": "fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T04:44:33Z",
+   "merged": "2026-12-10T04:44:36Z",
+   "added": 972,
+   "removed": 59
+  },
   {
    "number": 63,
    "title": "fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook",
@@ -763,71 +828,6 @@
    "merged": "2026-11-24T19:48:10Z",
    "added": 1284,
    "removed": 2
-  },
-  {
-   "number": 8,
-   "title": "One command to see balances and models",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:05:07Z",
-   "merged": "2026-11-24T19:48:09Z",
-   "added": 30,
-   "removed": 2
-  },
-  {
-   "number": 7,
-   "title": "The sample film the rooms are drawn from",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:04:58Z",
-   "merged": "2026-11-24T19:48:09Z",
-   "added": 5951,
-   "removed": 2
-  },
-  {
-   "number": 6,
-   "title": "Library of Tehuti channel record and variety rules",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:04:43Z",
-   "merged": "2026-11-24T19:48:10Z",
-   "added": 2519,
-   "removed": 2
-  },
-  {
-   "number": 5,
-   "title": "Reliquary: patient archives, fewer wrong refusals, tests compile again",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:04:33Z",
-   "merged": "2026-11-24T19:48:09Z",
-   "added": 84,
-   "removed": 37
-  },
-  {
-   "number": 4,
-   "title": "Decision record: fixed money, looks, taste",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T10:04:23Z",
-   "merged": "2026-11-24T19:48:10Z",
-   "added": 34,
-   "removed": 2
   }
  ],
  "ledger": {
@@ -919,8 +919,8 @@
    "lines": 5150
   },
   "juju-potion-fast": {
-   "files": 8,
-   "lines": 7945
+   "files": 10,
+   "lines": 15087
   },
   "juju-pots": {
    "files": 5,
@@ -955,7 +955,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 78676,
+ "rust_lines": 85818,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -986,18 +986,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "7901a526 10 Dec 07:06 fix(colab): use Python False/True booleans in Cell 3 TOP_21_VOICES + AST-verified all cells (#63)",
-  "0737d0ee 10 Dec 06:43 feat(voice): update voice-ear-pass skill & all channel VO prompts for Fish Drama 3 + add cross-login live Test button (#62)",
-  "5629c16d 10 Dec 06:33 feat(voice): studio de-static all 21 Fish clips, 4-round 1800-step ABV v9 H100 LoRA trainer & bulk queue API (#61)",
-  "669aee63 10 Dec 06:25 fix(ui): fix mediaFileUrl /api/ audio playback, bust sw cache, and persist exact route/subtab/scroll across refresh (#60)",
-  "fb7a95a2 10 Dec 06:21 fix(voice): add /api/voice/fish/sample/{code} audio endpoint, unwire Google Voice expired banner, strip channel subtitles & add /voice-audition board (#59)",
-  "39a09ea4 10 Dec 06:13 feat(voice): tighten Voice UI, update Voice Samples to 21 audited voices incl. ABV v9, wire pipeline/bot/multi-login routing (#58)",
-  "1e615ba2 10 Dec 06:02 feat(voice): Juju Ear acoustic audit for 21 philosophical/spiritual/meditative Fish voices + ABV v9 pack launcher (#57)",
-  "a9491ad0 10 Dec 05:52 feat(voice): add JF-21 ABV v9 (LOT Flagship) 55.7m LoRA pipeline & clean LOT-unlocked Juju Lite voice UI (#56)",
-  "7e2817b1 10 Dec 05:35 feat(voice): wire Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 voices & native Juju Lite checkbox (#55)",
-  "fa8bad28 09 Dec 17:14 Merge pull request #54 from AmbessaTrades/feat/juju-veve-film-engine-control-plane",
-  "db2c64ab 09 Dec 17:08 feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
-  "a84393c1 09 Dec 16:05 Merge pull request #53 from AmbessaTrades/feat/juju-lite-v12-veve-and-taste-bible"
+  "032523b7 10 Dec 09:17 feat(browser): add live progress bar, ETA/speed parser & 1-click Cancel to Camoufox installer (#68)",
+  "7c145b85 10 Dec 09:09 fix(ui): remove confusing Standalone Browser App card & make SW network-first for JS/CSS (#67)",
+  "e343700c 10 Dec 09:06 feat(seal-desk): Wave-2 cinema polish, 6-sim arbitrary-script adapter, Ear 3-Seal arcs, Windows parity, and zero-defect Desktop+Mobile UI",
+  "fa6a3677 10 Dec 09:03 Merge remote-tracking branch 'origin/main'",
+  "15f5eb93 10 Dec 09:02 feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite (#66)",
+  "902d4ffc 10 Dec 08:35 feat(seal-desk): unify pure-Rust renderer, 3-Seal whisper Folio, 20-50m story/vision stack, and Relay Juju Lite overhaul",
+  "1445c42f 10 Dec 08:24 Merge remote-tracking branch 'origin/main'",
+  "f53f2057 10 Dec 08:24 fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3 (#65)",
+  "0256dc8d 10 Dec 07:45 Merge remote-tracking branch 'origin/main'",
+  "28baf9f8 10 Dec 07:44 fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard (#64)",
+  "5fc27e2f 10 Dec 07:17 Keep adaptive E-Konte storyboarding, Kallaway L4-6 depth, and Dec 10 Bygone REAV handoff",
+  "7901a526 10 Dec 07:06 fix(colab): use Python False/True booleans in Cell 3 TOP_21_VOICES + AST-verified all cells (#63)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -1011,7 +1011,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 1, behind 0, uncommitted files outside runs/ 4"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 36"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1056,7 +1056,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 5fc27e2 with 4, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 032523b with 36, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1122,9 +1122,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  4,
-  3,
-  4
+  35,
+  22,
+  16
  ],
  "sheet_written": true
 }

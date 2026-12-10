@@ -1,6 +1,6 @@
 # Decisions (ADRs)
 
-As of 07:17 EAT, Thu 10 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
+As of 09:18 EAT, Thu 10 Dec 2026. Copied from the Juju repo. These outrank the master brief and every page here except a newer sentence from Ambi.
 A line marked candidate, inferred or "the lead's" is not Ambi's.
 
 | No. | Decision |

@@ -55,28 +55,30 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 07:17 EAT, Thu 10 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 09:18 EAT, Thu 10 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-- As of 07:17 EAT, Thu 10 Dec 2026. Last sheet: 05:16 EAT, same day.
-- Nine pull requests merged, numbers 55 to 63, between 05:35 and 07:06 EAT. All are voice work or UI fixes. The count now reads 5 open, 46 merged, 9 closed. The count rose by six, not nine. Not reconciled.
-- Newest commit on main: 7901a526 (10 Dec 07:06), replacing fa8bad28.
-- Mac load (1, 5, 15 min): 4, 3, 4. It was 2, 2, 3.
-- No messages from the lead or workers. No day log entries.
+- As of 09:18 EAT, Thu 10 Dec 2026. Last sheet: 07:17 EAT, same day.
+- Pull requests 64 to 68 merged, between 02:35 and 06:17 UTC on 10 Dec (new pull requests since the last sheet: 55 to 63 were already in the last sheet). Pull requests 55 to 68 are all merged. No new open or closed pull requests are named in FACTS. The count now reads 5 open, 46 merged, 9 closed. The count is the same as the last sheet and does not match the list of merged numbers. Not reconciled.
+- Newest commit on main: 032523b7 (10 Dec 09:17), replacing 7901a526. Commits since the last sheet: 5fc27e2f, 28baf9f8, 0256dc8d, f53f2057, 1445c42f, 902d4ffc, 15f5eb93, fa6a3677, e343700c, 7c145b85, 032523b7. Several commit messages say "Merge" or name the seal-desk and browser work.
+- Rust code: 85,818 lines in 18 crates. It was 78,676 at the last sheet.
+- Mac load (1, 5, 15 min): 35, 22, 16. It was 4, 3, 4.
+- Logged attempts, paid calls, spend, finish check, film runs and APK count: unchanged from the last sheet.
 - The live agent page did not answer. Running agents are unknown. Transcripts in the last 10 minutes: 0.
-- Unchanged: spend ($39.8984 over 13,806 calls), finish check (1 of 23), film runs (4 DONE, 4 FAILED, 24 HOLD), logged attempts (581 kept, 76 reverted, 52 inconclusive), one APK file built.
+- No messages from the lead or workers. No day log entries.
 
 ## What worked and what failed
 
-**Worked:** nothing in this window is shown to work. The nine merged pull requests list their own features. Every one of them lists a FAILURE check (9 of 9). No test output is on record for any of them.
+**Worked:** nothing in this window is shown to work by any test output. Every merged pull request since the last sheet lists a FAILURE check.
 
-**Claimed, not tested** (pull request titles and commit messages):
-- 21 Fish voice samples "audited" by Juju Ear (PR 57).
-- An ABV v9 LoRA trainer, "4-round 1800-step" on H100 (PR 61). No training run on record.
+**Claimed, not tested** (commit messages and pull request titles):
+- Camoufox installer with a live progress bar and a Cancel button (PRs 66, 68). Not tested.
+- Seal-desk "Wave-2 cinema polish", a 6-sim script adapter, "zero-defect Desktop+Mobile UI" (commit e343700c). Not tested.
+- Cross-device Mac and phone Fish sync, Drive fallback, Colab VRAM guard (PR 64). Not tested.
+- Colab routing: L4 to one Fish model, A100 and H100 to another (PR 65). Not tested.
 - Notebook cells "AST-verified" (PR 63). That is a parse check. No notebook run on record.
-- Live voice playback and refresh fix (PRs 59, 60).
-- Live cross-login Test button (PR 62).
+- Earlier claims from the last sheet still stand as not tested: 21 Fish voice samples "audited", ABV v9 LoRA "4-round 1800-step" on H100 (PR 61), live voice playback and refresh fix (PRs 59, 60), live cross-login Test button (PR 62).
 
 **Failed or weak, from earlier:**
 - Skill test: 7 of 9 pass (11:42, 09 Dec). Two failures, not explained.
@@ -104,16 +106,16 @@ As of 07:17 EAT, Thu 10 Dec 2026. Written every two hours by claude-haiku-5-5 (m
 - No voice in any real film. No sound check has a result.
 - Story Drama 2D: TEHUTI built a puppet studio, a 200-episode season engine and skill pages. The season engine check (0 faults, 9 of 9 planted faults caught) is the agent's own check. Donor ledgers pending. In progress.
 - Worker's diagnosis, in Ambi's terms: no plan before the picture; pictures not tied to the line; broken bodies from code drawing; stacked text; agents forgetting taught rules.
-- Code: 78,676 lines in 18 crates, 60 skills, 35 decisions, 17 design-system libraries on disk.
+- Code: 85,818 lines in 18 crates, 60 skills, 35 decisions, 17 design-system libraries on disk.
 
 ## Web app and rooms
 
 - 25 rooms drawn. No web suite run since 5 Dec. Browser checks on 6 and 7 Dec were not re-run after v1.0.1.
+- New since the last sheet: a Camoufox browser installer with progress and Cancel (PR 68), a Juju Lite browser setup (PR 66), and a removed "Standalone Browser App" card with a network-first service worker (PR 67). All claimed, not tested.
 - The approvals banner shows machinery counters at rest. A reviewer says this breaks Ambi's rule of no scores on the surface.
 - Not built: the six-stop guide tour, the Guide & Tips switch, sign-in lockout.
 - PR 60 claims route and scroll now survive a refresh. Not tested.
 - PR 58 claims a tightened voice page with 21 voice samples. Not tested.
-- PR 54 (merged 09 Dec) names a control plane. Not tested.
 
 ## Mac app and APK
 
@@ -145,14 +147,14 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 
 - Google balance below $0. API voice and images blocked.
 - No voice in any real film. The 11:50 listening check, 09 Dec, has no result.
-- Nine merged pull requests, each with a FAILURE check. Not reconciled.
-- Earlier pull requests 34 to 54 each list a FAILURE check. Not reconciled.
-- Commit-title claims (db2c64ab and the commits after it): not tested.
+- Pull requests 34 to 68 each list a FAILURE check. Not reconciled.
+- Commit-title claims (db2c64ab and the commits after it, including 032523b7): not tested.
 - Colab notebook: no run on record. The "10x faster" claim is not measured.
 - Design bake-off iteration 1: no result on record.
 - Security: no review of the 6 Dec hardening work on record.
 - Two servers, Python or Rust: not decided. DeepSeek status: one source says retired, another says default. Not checked live.
 - Style conflicts: sentence limit 13.8 words in one rule, 18.0 in code.
+- Mac load rose from 4 to 35 (1 min) since the last sheet. Cause not on record.
 
 ## Waiting on Ambi
 
@@ -167,12 +169,12 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 - Pull requests: 5 open, 46 merged, 9 closed
 - Paid calls in the test ledger: 13806, $39.8984 in all {deepseek: 11.1336, openrouter: 12.368, google: 11.7224, inworld: 4.2499, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 666 ok, 1 refused or failed, last ok 09 Dec 14:11 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
-- Rust: 78,676 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
+- Rust: 85,818 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: 4 DONE, 4 FAILED, 24 HOLD
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [4, 3, 4]
+- Mac load (1, 5, 15 min): [35, 22, 16]
 - The live agent page did not answer, so running agents are unknown

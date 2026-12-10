@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 07:17 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 09:18 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 68 | merged | failure, skipped | feat(browser): live progress bar, ETA & Cancel button for Camoufox installer | +200 -30 |
+| 67 | merged | failure, skipped | fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS | +21 -26 |
+| 66 | merged | failure, skipped | feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite | +23792 -10359 |
+| 65 | merged | failure, skipped | fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3 | +23 -16 |
+| 64 | merged | failure, skipped | fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard | +972 -59 |
 | 63 | merged | failure, skipped | fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook | +21 -21 |
 | 62 | merged | failure, skipped | feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test | +189 -35 |
 | 61 | merged | failure, skipped, success | feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API | +101 -4 |
@@ -60,11 +65,45 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 11 | merged | ?, skipped, success | Run-until-done contract: worker contract, exit predicate, attempt log | +1283 -8 |
 | 10 | merged | ?, skipped, success | Integration 24 Nov | +64252 -1698 |
 | 9 | merged | ?, failure, success | PR gauntlet: merge train, gate checks without a model, review states | +1284 -2 |
-| 8 | merged | ?, success | One command to see balances and models | +30 -2 |
-| 7 | merged | ?, success | The sample film the rooms are drawn from | +5951 -2 |
-| 6 | merged | ?, success | Library of Tehuti channel record and variety rules | +2519 -2 |
-| 5 | merged | ?, success | Reliquary: patient archives, fewer wrong refusals, tests compile again | +84 -37 |
-| 4 | merged | ?, success | Decision record: fixed money, looks, taste | +34 -2 |
+
+## 68. feat(browser): live progress bar, ETA & Cancel button for Camoufox installer
+
+Streams `pip` and `camoufox fetch` output in real time to expose live percent, MB/speed/ETA, elapsed timer, and a 1-click `POST /api/browser/camoufox/cancel` kill button in Settings -> Apps & Mobile -> Camoufox Multi-Browser.
+
+## 67. fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS
+
+Removes the confusing dead Standalone Browser App PWA card from Settings -> Apps & Mobile and switches `/static/js/*` and `/static/styles/*` to network-first in `sw.js` so UI updates like Camoufox Multi-Browser show up immediately on refresh.
+
+## 66. feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite
+
+## Summary
+- Added cross-platform (macOS + Windows Pro x64) `powers/browser/camoufox_bridge.py` with auto-detection, 1-click background install (`camoufox[geoip]` + `camoufox fetch`), isolated persistent per-channel profiles, optional SOCKS5/HTTP proxy with automatic `geoip=True` WebRTC/timezone/locale lock, and `bot_web_guard()`.
+- Added `/api/browser/camoufox/{status,install,profile,launch}` in `apps/juju-lite/server.py` + WebSocket `camoufox.updated` broadcast.
+- Added clean **Camoufox Multi-Browser** card in **Settings → Apps & Mobile** (`settings.js`) with 1-click Install, optional per-channel proxy slot, and 1-click **Open ↗** launch.
+
+## Verification
+- `python3 powers/browser/test_camoufox_bridge.py` (PASS)
+- `node --check` on `api.js`, `state.js`, `settings.js`, `sw.js` (PASS)
+- Live `GET /api/browser/camoufox/status` verified on port `4800`
+
+## 65. fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3
+
+Automatically selects `fishaudio/drama-3` on H100/A100 80GB, `akhaliq/drama-3-int4` on A100 40GB, and `fishaudio/s2-pro` (5B BF16, same `sgl-omni` API & 21 voices) on L4 24GB so Colab runs cleanly whenever H100/A100 is temporarily out of regional capacity.
+
+## 64. fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard
+
+## Summary
+- **Colab GPU VRAM guard (`systems/gpu_factory/juju_fish_drama3_colab_h100.ipynb`)**: Detects exact GPU VRAM in Cell 1 & Cell 4; auto-selects `fishaudio/drama-3` FP8 on H100/A100 80GB, `akhaliq/drama-3-int4` on 40GB A100, and fails fast with a clear instructions error on 24GB L4 (since Drama 3 35B MoE + DAC vocoder requires >=40 GB VRAM). Also persists the self-healing `sgl-omni`/`vllm` installer & early-exit log dump.
+- **Dead-tunnel resilience for bots (`powers/voice/fish_drama3_colab.py`)**: Added 2s pre-flight health check so expired 24h Colab tunnels automatically fall back to Google Drive batch queue instead of crashing bots/pipelines (while `Test live` sets `require_live=True` to report offline cleanly).
+  - Self-healing on-demand sample cache for `JF-01..20` + bundled `powers/voice/samples/fish/JF-21.mp3` so ABV v9 works immediately on fresh clones.
+  - Inline `Content-Disposition` + `HEAD`/`GET` Range support on `/api/voice/fish/sample/*` and `/api/voice/fish/live-sample/*` for iOS Safari audio playback.
+  - Live WebSocket `fish.updated` broadcast across all connected Macs & phones + `credentials: 'same-origin'` on `/voice-audition` + `sw.js` cache bump.
+
+## Verification
+- `python3 powers/voice/test_fish_drama3_colab.py` (PASS — including dead-tunnel fallback & `require_live=True`)
+- `python3 powers/voice/test_g4_voice_pot.py` (11/11 OK)
+- `node --check` on all edited JS files (PASS)
+- Live `HEAD 200` & `GET Range 206 audio/mpeg` verified on `(local page)
 
 ## 63. fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook
 
@@ -1324,104 +1363,5 @@ Rows and pins written here for a person to read: `crossroads-chain-outliner` R9 
 - "Different reviewers" are different names, all posting through one GitHub login. Nothing proves they are different minds.
 - A threshold can be loosened in Rust constants, flows or prompts without the words; the check reads `skill.json` numbers and gate files only.
 - Screens and truth checks still run only in `scripts/gate.sh` on the Mac, not in CI.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 8. One command to see balances and models
-
-**What it adds.** `scripts/keys-check.sh`: one command that asks each paid service for the balance and the models on offer (OpenRouter, DeepSeek, Gemini, WaveSpeed). It only reads; it makes nothing and spends nothing.
-
-
-**How it was checked.**
-- `zsh -n scripts/keys-check.sh`: no errors. Read line by line.
-- Key scan: clean, no literal hit either. Rust tests run in the PR's gate; this change holds no Rust.
-
-**Not verified.** It was not run here, because it would use the owner's live keys. It was written on this Mac and names `/usr/local/bin/python3`. If a service answers with an error page, the script prints the first 200 to 300 letters of it.
-
-**What the owner sees differently.** A way to see what money is left without opening four websites.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 7. The sample film the rooms are drawn from
-
-**What it adds.** The sample film every room is drawn from: `runs/first-film/film.json`, "The ENTIRE Journey After Death in 52 Minutes", with the nine act files it was written from. Main already holds its research and spine, and `MAKER.md` and `ART-BRIEF.md` already point at this file, but the file itself was missing from the repo.
-
-**How it was checked.**
-- All ten JSON files open in Python.
-- `film.json`: nine acts numbered 0 to 8. Counting the spoken words gives 5,943, the number it claims. Its ledger holds 75 claims.
-- Key scan: clean. Largest file 179 KB. Rust tests run in the PR's gate; none reads these files.
-
-**Not verified.**
-- It is short of its title: the file says 41.9 minutes, the title says 52. The title or the script has to change before it is ever used as a film.
-- The act files hold earlier wording; `film.json` is the later text. `act-09.json` is only a "skip" mark.
-- The 75 quoted passages were not checked against the books here, and the script was not run through the round 4 gates.
-
-**What the owner sees differently.** Nothing new on screen; a fresh copy of the repo now has the film the rooms show.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 6. Library of Tehuti channel record and variety rules
-
-**What it adds.** The channel record for Library of Tehuti, as data.
-- `vessels/lot.json`: the first real channel file.
-- `vessels/lot-variety.json` and `LOT-VARIETY.md`: ten kinds of film, when each may come back, the rules code can check, and a 28 day sample calendar.
-
-Most of it is marked candidate or inferred; what the owner said is quoted with the date.
-
-**How it was checked.**
-- `python3 -m json.tool` on both JSON files: valid.
-- A Python copy of the Rust rules in `crates/juju-core/src/vessel.rs` run on `lot.json`: only known fields, all eight layers present, versions above 0, keeper, sound mode and slug allowed. 6 of 6 true.
-- Key scan: clean. Rust tests run in the PR's gate; none of them reads these files yet.
-
-**Not verified.** The Rust loader itself has not opened `lot.json`. The calendar's measured numbers were not re-run. The judge test (can a fresh eye tell two films apart) has not been run; no film exists yet. The voice is still empty.
-
-**What the owner sees differently.** Nothing on screen yet. The day's kind can be dealt from this file.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 5. Reliquary: patient archives, fewer wrong refusals, tests compile again
-
-**What it adds.** The archive-picture finder, made patient and readable by the stage.
-- A busy archive is rested 30 seconds and asked again; four refusals in a row count as a shut door. Before, one refusal ended that archive.
-- Slower calls to the Met (0.7 seconds apart instead of 0.3).
-- A picture is no longer thrown out because editing software once wrote a Getty tag name in it. A real "Photo: Getty Images" line still throws it out.
-- `sheet --all` draws one last page of every kept picture.
-- The candidates file holds only what the stage reads; the full licence record moves to `rights.json`.
-
-It also repairs this crate's tests, which do not compile on main, and puts the crate back into the full gate in `gate.yml`.
-
-**How it was checked.** In the PR's gate, now with this crate in the main line: 26 of 26 laws pass (on main they do not compile). Key scan: clean. No file over 1 MB.
-
-**Not verified.** No live archive was called from this pull request; the tests use recorded answers. Not run against the newer stage engine that is still being written, so it may need a touch when that lands.
-
-**What the owner sees differently.** Fewer "archive closed" stops while pictures are gathered.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 4. Decision record: fixed money, looks, taste
-
-**What it adds.** One page, `docs/adr/0008-fixed-money-looks-taste.md`, with the owner's words of 24 Nov:
-- The money is fixed at 135 CAD, WaveSpeed is only for thumbnails, and the app never asks for more.
-- 24 ready-made looks, exactly four for spirituality; none built on a count of pictures.
-- Taste comes from his faceless-only YouTube account; never Shorts.
-- Fonts, palettes, quotes and motion live as libraries of data, and nothing invents a one-off style.
-
-The split of the 135 (voice 55, flagship scripts 21, daily scripts and checks 22, picture checker 14, thumbnails 14, outlines 9) is marked as the lead's candidate. He said "I agree with your exact mapping of the money"; it is open until metered.
-
-**How it was checked.** Read in full. The split adds up: 55 + 14 + 14 + 21 + 22 + 9 = 135. Key scan: clean. Rust tests run in the PR's gate; this change holds no code.
-
-**Not verified.** The quotes were not checked against the recording. No call has been metered yet. `docs/DESIGN-SYSTEMS.md`, which the page points to, is not written yet.
-
-**What the owner sees differently.** Nothing on screen.
-
-Contains the two-file change of #1 (merge #1 first; then this page shows only its own files).
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
