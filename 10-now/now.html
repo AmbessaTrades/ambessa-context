@@ -1,32 +1,33 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 11:19 EAT, Thu 10 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 13:22 EAT, Thu 10 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
 <ul>
-<li>As of 11:19 EAT, Thu 10 Dec 2026. Last sheet: 09:18 EAT, same day.</li>
-<li>Pull requests 69 to 72 merged (06:30 to 08:15 UTC, 10 Dec). The count stays at 5 open, 46 merged, 9 closed, so it did not rise by four. The list now has 46 merged, so count and list agree.</li>
-<li>Newest commit on main: 9b6e50a3 (10 Dec 11:15), replacing 032523b7. New since the last sheet: 50e8f6cb, c85ac272, 85b24554, 9b6e50a3.</li>
-<li>Rust code: 87,807 lines in 18 crates. It was 85,818.</li>
-<li>Mac load (1, 5, 15 min): 3, 14, 18. It was 35, 22, 16.</li>
-<li>Unchanged: paid calls, spend, finish check, film runs, logged attempts, APK count, and agent transcripts (0 in the last 10 minutes).</li>
-<li>The live agent page did not answer. Running agents are unknown.</li>
-<li>New message: the lead, 11:03, a plan for the setup playbook, the guide and the status dot. The lead says he edited no files. Nothing in the plan is built.</li>
-<li>Day log: none.</li>
+<li>As of 13:22 EAT, Thu 10 Dec 2026. Last sheet: 11:19 EAT, same day.</li>
+<li>Pull requests 73 to 83 merged, all since the last sheet. Count now: 5 open, 50 merged, 5 closed. The last sheet read 46 merged and 9 closed. 46 plus 11 would be 57, so the old count was wrong. Not reconciled.</li>
+<li>Newest commit on main: a33bbde1 (10 Dec 13:17). Twelve commits listed from 11:28 to 13:17.</li>
+<li>Rust code: 89,336 lines in 18 crates. It was 87,807.</li>
+<li>Mac load (1, 5, 15 min): 2, 3, 3. It was 3, 14, 18.</li>
+<li>Day log: two entries by MUNGURA, 12:14 and 12:21, on the voice lane and on Juju Lite's browser and harvester work.</li>
+<li>Messages: none after the lead's 11:03 plan. No Ambi decision on it.</li>
+<li>Unchanged: paid calls, spend, finish check, film runs, logged attempts, APK count.</li>
+<li>Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.</li>
 </ul>
 <h2>What worked and what failed</h2>
-<p><b>Worked:</b> no test output in this window shows anything working. Every merged pull request from 34 to 72 lists a FAILURE check.</p>
-<p><b>Claimed, not tested</b> (PR titles and commits):</p>
+<p><b>Worked:</b> no test output in this window shows anything working.</p>
+<p><b>Claimed, not tested</b> (PR titles, commits, day log):</p>
 <ul>
-<li>PR 69: free open-source VPN card, resumable browser downloader, cleaner Apps screen.</li>
-<li>PR 70: direct native browser launch, Spotlight link, top-level Open button.</li>
-<li>PR 71: Colab A100 fix, four-step beginner playbook, zero-version guide, quiet status dot. It merged at 11:09, after the lead's 11:03 note that the guide still showed a version. Whether PR 71 and the lead's plan are the same work is not on record.</li>
-<li>PR 72: hot-patch for a newer vllm and Python 3.13 in the Colab notebook.</li>
-<li>Commit 50e8f6cb: Wave-3 seal-desk reasoning, anti-random-art veto, dark maps.</li>
-<li>Still untested from earlier: 21 Fish voice samples; ABV v9 LoRA on H100; live voice playback; live cross-login test; browser installer progress and Cancel (PR 68); Mac and APK builders (PR 39); Colab routing (PR 65); cross-device Fish sync (PR 64). Notebook "AST-verified" (PR 63) is a parse check only.</li>
+<li>PRs 73 to 82: Colab Python 3.12 venv, uv and protobuf fixes, CUDA link, stale GPU kill, 900 s startup, A100 token limit, live Colab status, voice upload, Ideas and Settings scroll fixes (76, 78, 81), mobile fixes (81), Proton Unlimited VPN guide (82).</li>
+<li>PR 83 and commit a33bbde1: JF-21 upgraded to ABV v10 on a four-wave A100 loop; hiss-free pause wedges. No listen on record.</li>
+<li>Commit 9233a9a0: seal desk wave 7, blink-free maps, anti-furniture harvester, Folio chanting, Drama 3 pause wedges.</li>
+<li>Commit 3d20cf14: wave 6 harvester. Day log: test file exists, never run.</li>
+<li>Still untested from earlier: 21 Fish voice samples; ABV v9 LoRA on H100; live voice playback; live cross-login test; browser installer progress and Cancel (PR 68); Mac and APK builders (PR 39); cross-device Fish sync (PR 64). Notebook "AST-verified" (PR 63) is a parse check only.</li>
 </ul>
 <p><b>Failed or weak:</b></p>
 <ul>
-<li>Spirit-body demo, 20:44 on 09 Dec: the worker judged arms rigid tubes, hands flat paddles, head flat. The lead calls the look "vector", the clean style Ambi rejected. The lead reports a wobble check passed; no output on record.</li>
+<li>Every merged PR from 34 to 83 lists a FAILURE check, including all eleven new ones.</li>
+<li>Day log, 12:14: no A100 run receipt. The notebook fixes are committed; the end-to-end Colab render is not evidenced.</li>
+<li>Spirit-body demo, 20:44 on 9 Dec: the worker judged arms rigid tubes, hands flat paddles, head flat. The lead calls the look "vector", the clean style Ambi rejected. The lead reports a wobble check passed; no output on record.</li>
 </ul>
 <p><b>Ambi's refusals and verdicts</b> (his sense, not softened):</p>
 <ul>
@@ -47,22 +48,23 @@
 <li>Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD. None since 25 Nov 11:25.</li>
 <li>The one DONE run: strip-japan, 60 s, 0.008751 US, 25 Nov 08:34.</li>
 <li>Newest HOLD: ottoman12f, stopped at Pictures and form. Newest FAILED: proof12c, stopped at Render and mix.</li>
-<li>The lead's 09 Dec final renders are not in the run list. Not reconciled.</li>
+<li>The lead's 9 Dec final renders are not in the run list. Not reconciled.</li>
 <li>Logged attempts: 581 kept, 76 reverted, 52 inconclusive.</li>
 <li>No voice in any real film. No sound check has a result.</li>
-<li>Story Drama 2D: TEHUTI built a puppet studio, a 200-episode season engine and skill pages. Its season check (9 of 9 planted faults caught) is the agent's own. Donor ledgers pending. In progress.</li>
-<li>Worker's diagnosis, in Ambi's terms: no plan before the picture; pictures not tied to the line; broken bodies from code drawing; stacked text; agents forgetting taught rules.</li>
-<li>Code: 87,807 lines in 18 crates; 60 skills; 35 decisions; 17 design-system entries on disk.</li>
+<li>Story Drama 2D: TEHUTI built a puppet studio, a season engine and skill pages. Its season check (9 of 9 planted faults caught) is the agent's own. Its session stopped on 9 Dec before the sound check. Donor ledgers pending.</li>
+<li>Worker's diagnosis, in Ambi's terms (9 Dec): no plan before the picture; pictures not tied to the line; broken bodies from code drawing; stacked text; agents forgetting taught rules.</li>
+<li>Code: 89,336 lines in 18 crates; 60 skills; 35 decisions; 17 design-system libraries on disk.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>25 rooms drawn. No web suite run since 5 Dec. Browser checks of 6 and 7 Dec were not re-run after v1.0.1.</li>
-<li>Claimed, not tested: browser installer with progress, Cancel, resume and direct launch (PRs 68 to 70); removed "Standalone Browser App" card and network-first cache (PR 67); Juju Lite browser setup (PR 66).</li>
+<li>25 rooms drawn. No web suite run since 5 Dec. Browser checks of 6 and 7 Dec not re-run after v1.0.1.</li>
+<li>Claimed, not tested: browser installer progress, Cancel, resume and direct launch (PRs 68 to 70); removed "Standalone Browser App" card and network-first cache (PR 67); Juju Lite browser setup (PR 66); scroll and mobile fixes (76, 78, 81); instant Ideas swap (81).</li>
+<li>PR 71 claims a zero-version guide and a quiet Online dot. PR 82 claims the Setup and Apps rename. The lead's 11:03 plan asked for both. Whether they match the plan is not on record.</li>
 <li>The approvals banner shows machinery counters at rest. A reviewer says this breaks Ambi's rule of no scores on the surface.</li>
-<li>Not built: the Guide &amp; Tips switch and sign-in lockout.</li>
-<li>Lead's plan, not built: one setup playbook with four rows (free VPN, Colab GPU, channel browsers, one message); a six-stop guide that opens the same playbook; a status dot with one word, "Online" or "Offline", replacing the two floating pills.</li>
-<li>The lead says a whole-machine VPN would route the browser with the LOT login, so the plan limits the VPN to the Colab app. The lead also flags Windows first-launch warnings for the browser and a browser-specific menu path. No fix built.</li>
-<li>No Ambi decision on the 11:03 plan is on record.</li>
+<li>Not built, as far as on record: the Guide and Tips switch; the sign-in lockout.</li>
+<li>Lead's 11:03 plan: one setup playbook with four rows (free VPN, Colab GPU, channel browsers, one message); a six-stop guide that opens the same playbook; a status dot with one word. No Ambi decision.</li>
+<li>VPN scope: the plan limits the VPN to the Colab app. The plan names Windscribe; PR 82 names Proton Unlimited VPN. Which one ships, and whether it is scoped as the plan says, is not on record.</li>
+<li>Windows first-launch warnings for the browser: no fix on record.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
@@ -75,8 +77,8 @@
 <h2>Agents running now</h2>
 <ul>
 <li>The live agent page did not answer. Running agents are unknown. No transcripts in the last 10 minutes. This is not proof that nothing runs.</li>
-<li>From messages only: the lead's latest report is the 11:03 plan, and it edited no files. No worker message in this window.</li>
-<li>Earlier, 09 Dec: the lead's spirit-body work ended 19:54. TEHUTI's session stopped before its sound check. The worker's fleet finished by 20:52.</li>
+<li>From messages only: the lead's latest is the 11:03 plan; it says he edited no files.</li>
+<li>Day log: MUNGURA's 12:14 and 12:21 entries both report committed work and both say verification was not run.</li>
 </ul>
 <h2>Money spent on services</h2>
 <p>Total: $39.8984 over 13,806 calls. Unchanged.</p>
@@ -87,7 +89,7 @@
 <li>Inworld: $4.2499, 666 ok, 1 failed. Last ok 09 Dec 14:11.</li>
 <li>WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.</li>
 <li>Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.</li>
-<li>Fish Audio: no line in the ledger. Colab and H100 runs not on record.</li>
+<li>Fish Audio: no line in the ledger. Colab and A100 runs not on record.</li>
 <li>Google account balance: −CA$4.67, read by the lead at 10:39 on 09 Dec. Not re-read. API voice and images blocked until above $0. No top-up on record.</li>
 <li>No spend rule from Ambi since "useless" (6 Dec).</li>
 </ul>
@@ -95,37 +97,41 @@
 <ul>
 <li>Google balance below $0. API voice and images blocked.</li>
 <li>No voice in any real film.</li>
-<li>Merged PRs 34 to 72 each list a FAILURE check. Not reconciled.</li>
-<li>Claims in PR titles and commits from PR 63 on: not tested.</li>
-<li>Colab notebook: no run on record. The "10x faster" claim is not measured.</li>
+<li>Every merged PR from 34 to 83 lists a FAILURE check. Not reconciled.</li>
+<li>PR count: 50 merged and 5 closed now; 46 and 9 on the last sheet. Not reconciled.</li>
+<li>Claims in PR titles, commits and day log from PR 63 on: not tested.</li>
+<li>Colab: no end-to-end render on record. The "10x faster" claim is not measured.</li>
+<li>Harvester: test file exists, never run.</li>
+<li>VPN: two names on record (Proton, Windscribe); scope on PR 82 not on record.</li>
 <li>Design bake-off iteration 1: no result on record.</li>
 <li>Security: no review of the 6 Dec hardening work on record.</li>
 <li>Two servers, Python or Rust: not decided. DeepSeek status: one source says retired, another says default. Not checked live.</li>
 <li>Style conflict: sentence limit 13.8 words in one rule, 18.0 in code.</li>
-<li>Setup plan (lead, 11:03) and PR 71 may overlap. Not on record.</li>
+<li>Setup plan and PRs 71 and 82 may overlap. Not on record.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
 <li>What is due in 3 hours: which upload, which channel, how long. The worker's deadline passed 23:52, 09 Dec. No answer on record.</li>
 <li>The worker's five questions, no answer on record: keep 3D paused for this pilot; lift the 8 Dec ban on coded scenes, with conditions; use the silence-panic cold open as the pilot voice; hand-direct the pilot as the gold example; no bodies drawn in code.</li>
 <li>Spirit-body demo: play the 8-second video and say whether the motion feels right (lead, 19:54, 09 Dec).</li>
+<li>ABV v10 voice (PR 83): no listen on record.</li>
 <li>Story Drama 2D: direction on the season engine and the unfinished sound check.</li>
 <li>Google balance: no top-up or spend decision on record.</li>
 <li>The lead's 11:03 setup plan: no decision on record.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
-<li>Pull requests: 5 open, 46 merged, 9 closed</li>
+<li>Pull requests: 5 open, 50 merged, 5 closed</li>
 <li>Paid calls in the test ledger: 13806, $39.8984 in all {deepseek: 11.1336, openrouter: 12.368, google: 11.7224, inworld: 4.2499, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 666 ok, 1 refused or failed, last ok 09 Dec 14:11 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
-<li>Rust: 87,807 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1</li>
+<li>Rust: 89,336 lines in 18 crates. Skills: 60. Rooms drawn: 25. Decisions: 35. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 581 kept, 76 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [3, 14, 18]</li>
+<li>Mac load (1, 5, 15 min): [2, 3, 3]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

@@ -1,8 +1,151 @@
 {
- "as_of": "11:19 EAT, Thu 10 Dec 2026",
+ "as_of": "13:22 EAT, Thu 10 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 83,
+   "title": "feat(voice): ABV v10 flagship voice + hiss-free pause wedges",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T10:17:26Z",
+   "merged": "2026-12-10T10:17:30Z",
+   "added": 799,
+   "removed": 88
+  },
+  {
+   "number": 82,
+   "title": "fix(voice+setup): live Colab green status + sglang-omni voice upload, http2 .ipynb, Proton Unlimited VPN guide & Setup & Apps",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T09:45:02Z",
+   "merged": "2026-12-10T09:45:05Z",
+   "added": 402,
+   "removed": 112
+  },
+  {
+   "number": 81,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T09:30:39Z",
+   "merged": "2026-12-10T09:30:43Z",
+   "added": 1121,
+   "removed": 136
+  },
+  {
+   "number": 80,
+   "title": "fix(colab): set max_new_tokens=1024 for A100 40GB vocoder budget",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T09:14:01Z",
+   "merged": "2026-12-10T09:14:06Z",
+   "added": 4,
+   "removed": 0
+  },
+  {
+   "number": 79,
+   "title": "fix(colab): single-process sgl-omni launch with stale GPU kill & live status lines",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T09:10:21Z",
+   "merged": "2026-12-10T09:10:25Z",
+   "added": 98,
+   "removed": 84
+  },
+  {
+   "number": 78,
+   "title": "fix(ideas): preserve .jl-stage-scroll scrollTop on C1/C2/C3 click",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:45:06Z",
+   "merged": "2026-12-10T08:45:10Z",
+   "added": 4,
+   "removed": 0
+  },
+  {
+   "number": 77,
+   "title": "fix(colab): link /usr/local/cuda/lib64 for sglang JIT -lcudart",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:43:04Z",
+   "merged": "2026-12-10T08:43:08Z",
+   "added": 30,
+   "removed": 10
+  },
+  {
+   "number": 76,
+   "title": "fix(ui): preserve exact scroll position on Ideas C1/C2/C3 and Settings re-renders",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:39:12Z",
+   "merged": "2026-12-10T08:39:16Z",
+   "added": 121,
+   "removed": 1
+  },
+  {
+   "number": 75,
+   "title": "fix(colab): pass --clear to uv venv & print full install logs",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:28:36Z",
+   "merged": "2026-12-10T08:28:45Z",
+   "added": 56,
+   "removed": 46
+  },
+  {
+   "number": 74,
+   "title": "fix(colab): use uv sync --extra fishaudio with protobuf override in notebook",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:25:26Z",
+   "merged": "2026-12-10T08:25:30Z",
+   "added": 62,
+   "removed": 44
+  },
+  {
+   "number": 73,
+   "title": "fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-10T08:21:18Z",
+   "merged": "2026-12-10T08:21:23Z",
+   "added": 711,
+   "removed": 51
+  },
   {
    "number": 72,
    "title": "fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4",
@@ -676,154 +819,6 @@
    "merged": null,
    "added": 8100,
    "removed": 854
-  },
-  {
-   "number": 23,
-   "title": "Style kits and their checker, as they are",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:17:42Z",
-   "merged": null,
-   "added": 5284,
-   "removed": 0
-  },
-  {
-   "number": 22,
-   "title": "scripts/harvest and ADR 0021: take a film apart",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:17:36Z",
-   "merged": null,
-   "added": 2153,
-   "removed": 0
-  },
-  {
-   "number": 21,
-   "title": "juju-sigil: thumbnails from a film's own data, gates in code",
-   "state": "CLOSED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-25T04:15:12Z",
-   "merged": null,
-   "added": 1378,
-   "removed": 0
-  },
-  {
-   "number": 20,
-   "title": "Skill film-harvest: take a film apart, with its rows and pins",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T23:33:38Z",
-   "merged": "2026-11-25T00:14:22Z",
-   "added": 5730,
-   "removed": 0
-  },
-  {
-   "number": 19,
-   "title": "Six looks: One Ink and Downlink in, with their fonts and tools",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T20:57:39Z",
-   "merged": "2026-11-24T21:14:07Z",
-   "added": 1305,
-   "removed": 560
-  },
-  {
-   "number": 18,
-   "title": "Pack spirit-tongue 0.3.0: numbers, event times, needs, facts told",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T20:15:31Z",
-   "merged": "2026-11-24T23:46:56Z",
-   "added": 104,
-   "removed": 43
-  },
-  {
-   "number": 17,
-   "title": "ADR 0017: Ambi's gates of 16:48",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T19:53:01Z",
-   "merged": "2026-11-24T20:12:34Z",
-   "added": 7,
-   "removed": 0
-  },
-  {
-   "number": 16,
-   "title": "The job queue: eight side by side, the load is not asked",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T19:49:40Z",
-   "merged": "2026-11-24T20:11:58Z",
-   "added": 7,
-   "removed": 7
-  },
-  {
-   "number": 15,
-   "title": "A head keeps its train light while a later train runs",
-   "state": "CLOSED",
-   "checks": [
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T19:49:32Z",
-   "merged": null,
-   "added": 23,
-   "removed": 6
-  },
-  {
-   "number": 14,
-   "title": "ADR 0020: one unit, one pull request, one round",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T19:30:23Z",
-   "merged": "2026-11-24T19:59:07Z",
-   "added": 23,
-   "removed": 3
-  },
-  {
-   "number": 13,
-   "title": "Ambi's ear table and the script lessons, under docs",
-   "state": "MERGED",
-   "checks": [
-    "",
-    "SUCCESS"
-   ],
-   "opened": "2026-11-24T19:22:17Z",
-   "merged": "2026-11-24T19:59:02Z",
-   "added": 41,
-   "removed": 0
   }
  ],
  "ledger": {
@@ -916,7 +911,7 @@
   },
   "juju-potion-fast": {
    "files": 11,
-   "lines": 17076
+   "lines": 18605
   },
   "juju-pots": {
    "files": 5,
@@ -951,7 +946,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 87807,
+ "rust_lines": 89336,
  "rooms": 25,
  "decisions": 35,
  "apk_files": 1,
@@ -982,17 +977,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "9b6e50a3 10 Dec 11:15 fix(colab): hot-patch vllm_omni cumem.unmap_and_release AttributeError on latest vllm/Python 3.13 (#72)",
-  "85b24554 10 Dec 11:09 feat(studio): fix Colab A100 INT4 serving, add 4-step beginner setup playbook, remake zero-version guide & quiet rail Online dot (#71)",
-  "c85ac272 10 Dec 10:01 fix(browser): direct native Camoufox launch (zero Playwright lock), Spotlight symlink & top-level Open Camoufox button (#70)",
-  "50e8f6cb 10 Dec 09:50 feat(seal-desk): Wave-3 3-plane human reasoning, anti-random-art veto, true 90s Linux Z-stacking, dark MAPS, and 20m freshness",
-  "032523b7 10 Dec 09:17 feat(browser): add live progress bar, ETA/speed parser & 1-click Cancel to Camoufox installer (#68)",
-  "7c145b85 10 Dec 09:09 fix(ui): remove confusing Standalone Browser App card & make SW network-first for JS/CSS (#67)",
-  "e343700c 10 Dec 09:06 feat(seal-desk): Wave-2 cinema polish, 6-sim arbitrary-script adapter, Ear 3-Seal arcs, Windows parity, and zero-defect Desktop+Mobile UI",
-  "fa6a3677 10 Dec 09:03 Merge remote-tracking branch 'origin/main'",
-  "15f5eb93 10 Dec 09:02 feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite (#66)",
-  "902d4ffc 10 Dec 08:35 feat(seal-desk): unify pure-Rust renderer, 3-Seal whisper Folio, 20-50m story/vision stack, and Relay Juju Lite overhaul",
-  "1445c42f 10 Dec 08:24 Merge remote-tracking branch 'origin/main'"
+  "a33bbde1 10 Dec 13:17 feat(voice): upgrade JF-21 to ABV v10 (4-wave A100 loop) + fix pause-wedge hiss/micro-breaths (#83)",
+  "9233a9a0 10 Dec 12:58 feat(seal-desk): wave 7 pure 90s windows, blink-free Kingsmap/GEV maps, 10-layer anti-furniture harvester, verbatim Folio chanting & Drama 3 pause wedges",
+  "7e44c104 10 Dec 12:45 fix(voice+setup): fix Colab green live status + auto /v1/audio/voices synth, add --protocol http2 to .ipynb, promote Proton Unlimited VPN & rename Setup & Apps (#82)",
+  "97cce4d9 10 Dec 12:30 fix(juju-lite): bulletproof Colab .ipynb download, instant zero-jump Ideas C1/C2/C3 swap & cross-app mobile responsiveness (#81)",
+  "3d20cf14 10 Dec 12:21 feat(harvester): wave 6 20-50m per-video deep archival harvester, global max_uses=1 ledger, zoom regulator & batched Gemini Vision gate",
+  "323813f8 10 Dec 12:14 fix(colab): pass --tts_engine.factory.max_new_tokens 1024 on A100 40GB to fit 1434-frame vocoder budget (#80)",
+  "5dd897b1 10 Dec 12:10 fix(colab): kill stale sgl-omni GPU procs before launch, raise startup timeout to 900s & stream live log status (#79)",
+  "ec5829dd 10 Dec 11:56 feat(seal-desk): wave 5 printed-pixel truth gate, wide atmospheric bleed fix, Juju Lite Inworld VO wiring & 6-channel 3x20m training slicer",
+  "d2000e6c 10 Dec 11:45 fix(ideas): preserve .jl-stage-scroll scrollTop when clicking C1/C2/C3 concepts (#78)",
+  "f4d4e3f0 10 Dec 11:43 fix(colab): symlink /usr/local/cuda/lib64 into /opt/sgl-omni-env/lib64 so sglang JIT finds -lcudart (#77)",
+  "4147b0a0 10 Dec 11:39 fix(ui): preserve exact scroll position when clicking C1/C2/C3 in Ideas or controls in Settings (#76)",
+  "435b5e6d 10 Dec 11:28 fix(colab): pass --clear to uv venv, apply protobuf override directly & print full stderr on error (#75)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -1006,7 +1002,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 36"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 21"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1051,7 +1047,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9b6e50a with 36, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now a33bbde with 21, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1117,9 +1113,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
+  2,
   3,
-  14,
-  18
+  3
  ],
  "sheet_written": true
 }

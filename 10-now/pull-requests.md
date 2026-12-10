@@ -1,10 +1,21 @@
 # Pull requests on the private Juju repo
 
-As of 11:19 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 13:22 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 83 | merged | failure, skipped | feat(voice): ABV v10 flagship voice + hiss-free pause wedges | +799 -88 |
+| 82 | merged | failure, skipped | fix(voice+setup): live Colab green status + sglang-omni voice upload, http2 .ipynb, Proton Unlimited VPN guide & Setup & Apps | +402 -112 |
+| 81 | merged | failure, skipped |  | +1121 -136 |
+| 80 | merged | failure, skipped | fix(colab): set max_new_tokens=1024 for A100 40GB vocoder budget | +4 -0 |
+| 79 | merged | failure, skipped | fix(colab): single-process sgl-omni launch with stale GPU kill & live status lines | +98 -84 |
+| 78 | merged | failure, skipped | fix(ideas): preserve .jl-stage-scroll scrollTop on C1/C2/C3 click | +4 -0 |
+| 77 | merged | failure, skipped | fix(colab): link /usr/local/cuda/lib64 for sglang JIT -lcudart | +30 -10 |
+| 76 | merged | failure, skipped | fix(ui): preserve exact scroll position on Ideas C1/C2/C3 and Settings re-renders | +121 -1 |
+| 75 | merged | failure, skipped | fix(colab): pass --clear to uv venv & print full install logs | +56 -46 |
+| 74 | merged | failure, skipped | fix(colab): use uv sync --extra fishaudio with protobuf override in notebook | +62 -44 |
+| 73 | merged | failure, skipped | fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile | +711 -51 |
 | 72 | merged | failure, skipped | fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4 | +19 -7 |
 | 71 | merged | failure, skipped | feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot | +359 -199 |
 | 70 | merged | failure, skipped | fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button | +104 -69 |
@@ -54,17 +65,71 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 26 | closed | ?, failure, skipped, success | juju-sound: a film's sound, heard by Earshot | +1240 -0 |
 | 25 | closed | ?, success | juju-gather: a bare card to sourced facts, tables, pictures | +2503 -0 |
 | 24 | closed | ?, success | juju-next: grounded cards, two sealed readers, one journal | +8100 -854 |
-| 23 | closed | ?, success | Style kits and their checker, as they are | +5284 -0 |
-| 22 | closed | ?, success | scripts/harvest and ADR 0021: take a film apart | +2153 -0 |
-| 21 | closed | ?, success | juju-sigil: thumbnails from a film's own data, gates in code | +1378 -0 |
-| 20 | merged | ?, skipped, success | Skill film-harvest: take a film apart, with its rows and pins | +5730 -0 |
-| 19 | merged | ?, skipped, success | Six looks: One Ink and Downlink in, with their fonts and tools | +1305 -560 |
-| 18 | merged | ?, skipped, success | Pack spirit-tongue 0.3.0: numbers, event times, needs, facts told | +104 -43 |
-| 17 | merged | ?, skipped, success | ADR 0017: Ambi's gates of 16:48 | +7 -0 |
-| 16 | merged | ?, success | The job queue: eight side by side, the load is not asked | +7 -7 |
-| 15 | closed | skipped, success | A head keeps its train light while a later train runs | +23 -6 |
-| 14 | merged | ?, skipped, success | ADR 0020: one unit, one pull request, one round | +23 -3 |
-| 13 | merged | ?, success | Ambi's ear table and the script lessons, under docs | +41 -0 |
+
+## 83. feat(voice): ABV v10 flagship voice + hiss-free pause wedges
+
+Upgrades JF-21 from ABV v9 to ABV v10 via 4-wave live A100 optimization (110.2 dB SNR, -4.36 dB clarity, 0.998 timbre match, content-hashed Colab registration, early-EOS/dead-tail retry guard, internal dead-air clamp) and replaces granular 40ms trough splicing in pause_wedge.py with phase-randomized stationary warm booth air (HF >=2.5kHz hiss dropped from 35-86% to 0.005%).
+
+## 82. fix(voice+setup): live Colab green status + sglang-omni voice upload, http2 .ipynb, Proton Unlimited VPN guide & Setup & Apps
+
+## Summary
+- **Fixed false red `Colab restarted` status:** `settings.js` now checks `fish.endpoint?.reachable === true` (and `fish_drama3_colab.fish_status()` also returns `endpoint_live` / `live_reachable`, with 5s timeout for Cloudflare tunnels over VPN).
+- **Fixed live Fish Drama 3 synthesis (`Test live` + all VO bots):** `powers/voice/fish_drama3_colab.py` now auto-detects the live `sglang-omni` model ID via `/v1/models` and auto-registers each requested voice (`JF-01..21`, including `JF-21 · ABV v9 (LOT)`) via `POST /v1/audio/voices` before calling `/v1/audio/speech`. Verified live on Ambi's A100 (`5.82s` mastered WAV in `4.97s`, `ok: true`).
+
+## Verification
+- Live `GET /api/voice/fish/status?check_live=true` → `endpoint_live: True, reachable: True`.
+- Live `POST /api/voice/fish/test-line` (`JF-21`) → `ok: True, duration_s: 5.819, elapsed_s: 4.974`.
+- All 6 Colab notebook cells pass `ast.parse`; JS files pass `node --check`.
+
+## 81. 
+
+## Summary
+- **Zero-Jump Ideas `C1 / C2 / C3` Swap & Spacing:** Converted `[data-pick-thumb-idea]` to an instant in-place DOM update (no full `root.innerHTML` rebuild → 0px scroll jump on desktop & mobile), extended scroll preservation across `.jl-ideas-workspace`, `.jl-stage-scroll`, `.jl-ideas-rail`, and `window`, and fixed the `<=1020px` CSS Grid overlap where `.jl-ideas-stage` spilled onto `.jl-ideas-rail`.
+- **Full Mobile & Narrow-Viewport Responsiveness Across Every Page:** Added high-specificity `apps/juju-lite/web/styles/responsive.css` (wired into `index.html` + `sw.js`) + targeted wrapping cleanups covering App Shell/Bottom Nav/Scrim, Chat, Ideas, Videos (pure-CSS overrides), Approvals, Numbers, Computer, Settings (including 4-Step Beginner Setup Playbook), Guide, Modals, and `/voice-audition`.
+
+## Verification
+- Verified all 6 Colab notebook cells pass `ast.parse`, live HTTP `200` on `/static/downloads/juju_fish_drama3_colab_h100.ipynb?dl=a100-ready` and `/static/styles/responsive.css`.
+- Verified `node --check` on all modified JS files.
+- Verified headless Brave at `390x844`, `600x844`, `768x1024`, and `1440x900`: `docOverflow=0px`, `Ideas` stacked cleanly with `overlap=False` (`stageBottom === railTop`), desktop untouched.
+- Passed `python3 powers/browser/test_camoufox_bridge.py`.
+
+## 80. fix(colab): set max_new_tokens=1024 for A100 40GB vocoder budget
+
+Fixes `ValueError: leaves room for 1434 padded frames per decode, fewer than one request of max_new_tokens=2048` on Colab A100-SXM4-40GB by passing `--tts_engine.factory.max_new_tokens 1024` (~47s/chunk).
+
+## 79. fix(colab): single-process sgl-omni launch with stale GPU kill & live status lines
+
+Prevents Attempt 1 & Attempt 2 from deadlocking on the same A100 GPU by killing stale `sgl-omni` processes first, launching a single clean process with `SGLANG_OMNI_STARTUP_TIMEOUT=900`, checking both `/health` and `/v1/models`, and streaming live log status lines.
+
+## 78. fix(ideas): preserve .jl-stage-scroll scrollTop on C1/C2/C3 click
+
+Snapshots and restores `.jl-stage-scroll` (the actual scrollable container in Ideas) across `root.innerHTML` re-renders so clicking C1/C2/C3 never jumps to the top.
+
+## 77. fix(colab): link /usr/local/cuda/lib64 for sglang JIT -lcudart
+
+Symlinks `/usr/local/cuda/lib64` to `/opt/sgl-omni-env/lib64` and exports `CUDA_HOME`/`LIBRARY_PATH` so `sgl_kernel_jit_gptq_marlin_repack` links `-lcudart` cleanly on Colab A100.
+
+## 76. fix(ui): preserve exact scroll position on Ideas C1/C2/C3 and Settings re-renders
+
+Snapshots and restores `scrollTop` across `root.innerHTML` re-renders in `ideas.js` and `settings.js` so clicking C1/C2/C3 concepts, filters, or Settings toggles never jumps back to the top of the page.
+
+## 75. fix(colab): pass --clear to uv venv & print full install logs
+
+Fixes `uv venv` exit code 2 when `.venv` already exists, uses `--clear` + `--override protobuf>=6.33.5,<7.0.0`, and prints full stderr on any failure.
+
+## 74. fix(colab): use uv sync --extra fishaudio with protobuf override in notebook
+
+Fixes `descript-audiotools` `protobuf<3.20` conflict during `uv pip install` by using `uv sync --python 3.12 --extra fishaudio --prerelease=allow` (which honors `[tool.uv] override-dependencies` in `sglang-omni/pyproject.toml`).
+
+## 73. fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile
+
+## Summary
+- Fixed Colab Python 3.13 / `vllm-omni` version mismatch permanently by installing Fish Audio's official `sglang-omni[fishaudio]` inside an isolated **Python 3.12 `uv venv`** (`/opt/sgl-omni-env`) in Cell 2 & Cell 4 of `juju_fish_drama3_colab_h100.ipynb`.
+
+## Verification
+- AST-verified all cells of `juju_fish_drama3_colab_h100.ipynb`.
+- Verified live `HTTP 200` download at `(local page)
+- `node --check apps/juju-lite/web/js/views/settings.js` (PASS).
 
 ## 72. fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4
 
@@ -910,286 +975,5 @@ Here: `cargo check --all-targets`, `gate_checks.py tree` and `diff` open. Measur
 ## THRESHOLD CHANGE
 
 - `main.rs`: three added lines trip the loosening pattern by their words: yt-dlp's `--skip-download` flag and two help lines that say `exit 0`. No test is skipped. The day cap of 0.06 US stays and is asked (an earlier head of this pull request did not ask it).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 23. Style kits and their checker, as they are
-
-## What it adds
-
-Five style kits (`design/kits/kit-*.json` and `.md`), the liked films, worlds and Vault part names they read, and their checker `design/kits/check` (Rust, its own root, not a workspace member), as they stand on 25 Nov 2026. Working documents: nothing in them is decided until Ambi says so.
-
-## How it was checked
-
-Here: `cargo check --locked` of the checker, `gate_checks.py tree` open. `kits check` and `selftest` were the maker's, on the Mac, not run again. GitHub does not build the checker, because it is no member, and it has no `#[test]`.
-
-## Not verified
-
-- The pour is not proved: 11 of 15 strips were never asked. No kit has passed a blind sheet.
-- The checker reads files that are not in main: `runs/sound`, `runs/kits/tools/ask.py`, `runs/films/arcs`, `runs/character/narrators`, `crates/juju-db`, `~/AUH/DATA`. From a clean checkout it cannot pass.
-- Faults open for the engine (each kit's `engine_lacks`): the date line runs through invented days, the last thing of a scale rests off centre, a route shows the Sun alone on a long leg, the counter's words cross borders.
-- Lines are true and plain; a viewer may find them flat. Bygone Philosophy is in `liked.json` and no kit learns from it (ADR 0014 point 9).
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 22. scripts/harvest and ADR 0021: take a film apart
-
-## What it adds
-
-`scripts/harvest` and `scripts/harvest_lib`, the command the merged skill `film-harvest` already names, and `docs/adr/0021-harvest-first.md`. No film, no frame, no model: `mdx_cpu.npy` (12 KB) is a 4 x 48 x 16 slice of one model's answer that `check_models.py` compares with. `STEMS-OFF` is the lead's switch of 25 Nov 03:16, kept.
-
-## How it was checked
-
-The maker's runs (Measured by the maker, 25 Nov, not run again here): windows answer the same as upstream; three windows scored against hand truth. Here: `gate_checks.py tree` open (the Python compiles), `scripts/harvest` parses. `scripts/tests/test_harvest.py` (repair round: a survey that dies silent is refused; the old source fails it) was run on the Mac; GitHub's workflow does not name it, and the workflow was not touched.
-
-## Not verified
-
-- The 3 times speed target was not reached (about 1.2 times, Measured by the maker).
-- Works on this Mac only: `~` paths, `.toolchain/rea`, CoreML, Vision. rea-video itself and its models are not in the repo.
-- `--vision` gives other text tracks on busy maps. The sound split is off.
-- The whole flow by a fresh agent.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 21. juju-sigil: thumbnails from a film's own data, gates in code
-
-## What it adds
-
-The crate `juju-sigil`: three free thumbnail layouts from a film's own data, gates G1 to G6 in code, a blind vote, and one buy only when a bought picture wins. It joins the workspace by the glob; its own `[workspace]`, lock and profiles are removed and two `[profile]` lines for it are added to the root `Cargo.toml`. Source and tests are the main checkout's, with one repair round: the cost and time of a bought picture are read from the book's row, which main's gate writes at the POST.
-
-## How it was checked
-
-The lane's own check (Measured by the maker, 25 Nov 03:36, not run again for this pull request): `runs/sigil/receipt.json` all true, 20 of 20 fault tests, 19 of which fail on the older source; lane spend 0.0903 US. Here: `cargo check --all-targets` in this workspace, `gate_checks.py tree` open (39 tests counted). The repair is tested against main's own `purse.py`, `meter.py` and `prices.py` on a book in a temp folder, the sending replaced (no paid call): `tests/buy.rs`, 6 of 6 on the Mac. The tests run on GitHub.
-
-## Not verified
-
-- The medium buy path ran only against a mock door; two real low proofs were bought and both lost the vote.
-- Fixtures are written by hand; hue is not judged in G4; no outside reader has judged the pictures.
-- A package that asks for a picture its film does not hold is a HOLD; `juju-cli` does not expect that yet.
-- The door is this Mac's: `/usr/local/bin/python3`, `scripts/meter.py`, the local gate on port 4610.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 20. Skill film-harvest: take a film apart, with its rows and pins
-
-## What it adds
-
-The skill pack `film-harvest`: how a film is taken apart shot by shot, upstream's method exactly (rea-video fc69e19, Apache-2.0, licence and notice in the pack), all thirteen of its references in English, answer forms as JSON schemas, kickoff texts, a self test, and step 8, which is ours (hand truth, motion language, blind rebuild, systems). Its rows in `reach.rs` and 16 pins, additions only.
-
-## How it was checked
-
-`pins-check.py`: 800 of 800. `gate_checks.py tree`: open. The maker's own run: skills check at main passes, 8 of 8 juju-skills tests; a fresh agent given the pack alone made a package of a 20 s film that passes `videomd --check` and answered the self test 6 of 6.
-
-## Not verified
-
-Films over 20 s by this pack, `scripts/harvest`'s whole flow, step 8, and the Watcher and Scribe forms. The lead countersigns the pins: every changed line is an addition.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 19. Six looks: One Ink and Downlink in, with their fonts and tools
-
-## What it adds
-
-The six looks as they closed at 19:33 on 24 Nov. `design/looks` is the live folder, byte for byte, except the source picture that stays out of git.
-
-1. **Two looks replaced.** One Ink (`map-one-ink`) takes the place of Broadsheet, Downlink (`space-downlink`) the place of Space Age. The other four (Survey File, Bartholomew 1875, Signal, Ledger) are the newer files.
-2. **Fonts.** B612 and VT323 come in, each with its SIL Open Font License. Michroma and Share Tech Mono go out: no tracked file names them, nor the two old looks (`git grep`, Measured).
-3. **Tools.** `needs.py` writes `ENGINE-NEEDS.md` from the look files, so its tables cannot drift. `territory.py` computes contrast under territory names. `gen.py`, `distinct.py` and `proof.py` are the versions that made these files.
-4. **Pack `ghost-onions` 0.3.0.** It names the two new looks and the two new tools. The branch's own text of R10 and R11 stays. Two edits in `SKILL.md` say what the looks are: candidates, with contrast recorded on composited stills only.
-
-THRESHOLD CHANGE (a pin change; nothing is loosened): two existing lines of `crates/juju-conduct/src/pins.txt` change, `data ghost-onions` 476d9628cab97f1b to 4bf06da14c3ab392 and `skill ghost-onions` 35d9679069118bdf to 46c3fbd5fa86a209, because the pack's data and skill text changed as in 4. No line is added or removed, no rule, limit, kind or stage in the pack changes; its version goes 0.2.0 to 0.3.0. Also named here so it is seen: the list of fields `design/looks/tools/distinct.py` counts has changed. A name-size field came in, and the black-point half of the relief field went out, because the looks dropped black point. The bar stays at 3 and the closest pair scores 7 with the base's list and with this one. Countersign: the lead, who did not write it.
-
-## How it was checked
-
-At this head, on main at 2f7f6bc:
-
-- `python3 design/looks/tools/gen.py` and `python3 design/looks/tools/needs.py`: `git diff` stays empty (Measured).
-- `/usr/local/bin/python3 design/looks/tools/distinct.py`: all pairs at 3 or more, smallest 7; `git diff` stays empty (Measured). The base's own `distinct.py`, run over the new look files, says the same: all at 3 or more, smallest 7 (Measured).
-- `python3 scripts/pins-check.py .`: 784 of 784 (Measured).
-- `gate_checks.py` tree, diff and body: open (Measured).
-- Both new fonts open, and their ten digits have one advance each (Measured).
-- `scripts/heavy cargo test --offline -j 3 -p juju-conduct -p juju-skills`: 220 passed, 0 failed (Measured), built from this worktree in a build folder of its own, with debug info off to save disk. A first run in the shared build folder was thrown away: cargo called it finished and ran the binaries of another worktree.
-
-`scripts/gate.sh` was not run whole: this unit has no room and no Rust source, so its Rust part is the two crates above and the rest is the GitHub gate.
-
-## Not verified
-
-- **The engine cannot draw these looks.** On this branch it reads fonts, six colours and side colours; sizes, tracking, case, bed, sea, relief, lamp and finish are hard-coded (`ENGINE-NEEDS.md`).
-- A fresh critic of the six looks is still owed. Ambi has not chosen one. No film wears a look and no blind judge saw one.
-- `proof.py` and `territory.py` were not run again here. The contrast, spacing and safe-box numbers in the look files come from one engine build (16:42, 24 Nov) and need `runs/stage-y` and `runs/engines`, which are not in git.
-- No proof frame carries a territory name, so those names are unproven on screen. `map-bartholomew-1875` says of itself that some side tints are hard to tell apart.
-- Paths that are named but not in git: the 3.1 MB picture `design/looks/sources/bartholomew-africa-1875.jpg`, and four narrator files under `runs/character/narrators/`.
-- The licence text of VT323 carries its author's public contact address. It is the upstream copyright line, so it stays whole.
-- The unit was cut from integration/2026-11-24b at ba9b9b1. Pull request 10 merged while it was checked, so it is opened on main (ADR 0020, 1 and 5); the patch is the same bytes.
-- This pull request and the spirit-tongue one both edit `pins.txt`; the second to land may need a rebase.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 18. Pack spirit-tongue 0.3.0: numbers, event times, needs, facts told
-
-## What it adds
-
-Pack `spirit-tongue` 0.2.0 to 0.3.0, with its pins. No Rust code changes.
-
-- **R15** numbers and lengths of time: each is on the fact list beside its event, or worked out by code. **R16** event times: an event is told with its own clock, within 1 minute. **R17** needs: a habit, opening or ending goes to the writer only when a fact carries its tag. **R18** facts told: at least 0.9 of a part's facts. Candidates, run once, held by no crate.
-- **flight-engineer v6** (from v3): quieter habits, endings and number line, and a `needs` list for code.
-- The deal for a film of several parts (one habit a part, the number habit in one part only), marked as candidates run once and not shown to work.
-- The measured four part Apollo 13 film: 949 and 1,197 words, 36 and 37 of 37 facts told, and the character did not hold. The pack says: do not ship the film recipe.
-- `chapter_card` leaves the narrator routes: a chapter card is type on the screen.
-- `SKILL.md`: the running text of 24 Nov, 17:02, with the branch's order line, Pinned line and Mac-only footer kept; wrapped paragraphs are joined to fit the gate's 110 lines (107).
-- The header of `pins.txt` now says nobody but its builder has read spirit-tongue R10 to R18 (it said R14).
-
-**THRESHOLD CHANGE** (countersign: the lead, who did not write it). `gate_checks.py` finds no loosening; these are the pins, and what a person should rule on:
-
-- `pins.txt`: three pins change (`data`, `params` and `skill` spirit-tongue), four are new (`rule spirit-tongue/R15`, R16, R17, R18), one header line changes. No other pin changes.
-- `narrator_routes.kinds` drops `chapter_card`, so a chapter card is no longer sent to a narrator. This is the one change that narrows what a rule covers. R1 to R14 are unchanged.
-- New candidate numbers: `facts_told_share_min` 0.9 and `event_clock_tolerance_min` 1.
-
-**Left out of the cut on purpose.** The patch for this unit also added R15, R16 and R18 to the builder-only list in `crates/juju-conduct/src/reach.rs`, so that the ear critic would not be shown gates it cannot judge. No critic is shown them without those lines: `lens_rules` shows a critic only rules named in `READS_WORK`, and no spirit-tongue rule is there. The lines would only have taken the three gates off the list of gates not enforced. Without them they stand on that list beside R10 and R12 to R14, which is the truth.
-
-## How it was checked
-
-At fdfd6fa, whose parent is 74a8604:
-
-- `scripts/heavy cargo test --offline -j 3 -p juju-conduct -p juju-skills -p juju-script --no-fail-fast`: **272 passed, 0 failed, 0 ignored**, exit 0 (Measured).
-- `scripts/pins-check.py .`: 788 of 788 (Measured). `gate_checks.py` tree and diff: open; this body: open.
-- `juju-conduct plan`, built from this commit (binary sha256 464356d6d63d141a): spirit-tongue's gates not enforced are R7, R8, R9, R10, R12, R13, R14, R15, R16, R18; none is builder-only; no warnings (Measured).
-- `skill.json` is byte for byte the lane's file of 17:02 (sha1 2b1a3066858e, Measured).
-- The four commits that landed on the base since 74a8604 touch none of these three files.
-
-## Not verified
-
-- No crate runs R15 to R18. They ran only in Python stand-ins on the maker's Mac (`runs/character/narrators`, not in git), so the steps that name those files cannot be followed in a clone. The pack says so.
-- The film numbers are the maker's, read in its report and not run again here. The pack's words "no false sheet number found by code" are that report's; the code check has known holes ("one day" and "one year" pass, comparisons with no unit pass).
-- flight-engineer v6 ran once, on one fact list, and was never in the blind sort. R17 was never run on a list without tags. The paid rewrite call has no valid measurement. No voice was heard. A 2,400 word film was not run.
-- No person has read R10 to R18.
-- `SKILL.md` still says `order` printed 26 rules and 500 words; that was an earlier build and it was not run again.
-- The room checks of `scripts/gate.sh` were not run: no room changes.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 17. ADR 0017: Ambi's gates of 16:48
-
-## What it adds
-
-- `docs/adr/0017-fleets.md` gains the section "Gates of 16:48 (Ambi), binding" (+7 lines, nothing removed): the 10 minute film first, the eight core rooms first, seven to ten lanes with one owner each. Gate 1 names the code that holds it, `scripts/purse.py`. ADR 0018 (point 5) already cites these gates; this is their text.
-
-## How it was checked
-
-- Base 639dc85. `scripts/purse.py` lines 36, 37 and 57 to 64 hold the refusal gate 1 claims: a voice reservation that names the fifty film, and any voice past 0.30 US since 13:48 UTC (16:48 EAT), until `runs/films/ten/LEAD-PASS.json` exists.
-- "Tested: both refused" was run, not only read: `python3 scripts/tests/test_money.py`, 30 of 30. `test_ten_first` sends a voice call named fifty, one whose sender is named fifty and one that names no film (402 each, nothing reached the stand-in service), then twelve calls at once for the ten film (some 200, some 402, at most 0.30 US spent).
-- Planted fault on a copy: with the `ten_first` check switched off, the same file fails `test_ten_first` (200 != 402). So the test sees the refusal.
-- `python3 .github/scripts/gate_checks.py tree`: open. `diff` and `body` against the base: open. No threshold, gate or code changes here.
-
-## Not verified
-
-- The voice gate opens on an empty `LEAD-PASS.json`: `purse.py` line 60 asks only whether the file exists (PR 11's body says the same). "The lead's alone" is a rule in words; no code checks who wrote the file.
-- The fifty film is known by its label: `film` starts with "fifty", or `who` holds it. A caller who names it something else is held only by the 0.30 US budget.
-- The gate running on port 4610 is the older copy in the live folder (read there, not called). It refuses by the same two rules, with 403 for 402, and sees a fifty film only by `who`. This pull request does not restart it.
-- Gates 2 and 3 are rules for people: no code holds the room order or the lane count.
-- `scripts/gate.sh` was not run whole: its Rust, skill and room checks read none of this file. GitHub's checks run them on this head.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 16. The job queue: eight side by side, the load is not asked
-
-## What it adds
-
-`scripts/heavy` lets eight jobs run side by side and no longer asks the load. Measured 24 Nov 22:15 to 22:45: 36 jobs stood behind one build with three of four slots empty, because small work outside the pool held the load over 24; then three of four slots held cargo builds waiting for one build folder at no processor.
-
-## THRESHOLD CHANGE
-
-Looser: `JUJU_HEAVY_SLOTS` 4 to 8, and the load limit of 3 a core is gone. Kept: memory free under 18 percent holds a job back, first come first served, the time limit, the guard.
-
-## How it was checked
-
-`scripts/heavy /bin/echo runs` on its own pool; live on this Mac since 22:45 with 53 to 67 percent memory free. `scripts/test_contract.py` sets `JUJU_HEAVY_ANYLOAD`, which is now read by nothing; its tests do not depend on it.
-
-## Not verified
-
-`scripts/test_contract.py` whole at this head.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 15. A head keeps its train light while a later train runs
-
-## What it adds
-
-A head that already has its train light keeps it while a later train runs. Until now every new pull request set every open head back to "running", so with five pull requests opening in an hour nothing could merge: 639dc85 was green at 22:42:46 on 24 Nov and "running" again at 22:43:08.
-
-## THRESHOLD CHANGE
-
-Looser in one way: `train.py` no longer takes a light away before the next train has answered, so for the length of one train a head may show the green of the train before it, made against an older main. The next report overwrites it, green or red. A head with no light is set to "running" as before. Two ways an older green could outlive its report, both named: the write of the new light fails (now tried four times over 85 s, and then the report job is red and says not to merge), and a person cancels a train after its plan (then no report is written; the concurrency group does not cancel a running train, and nothing else does). `pr_state.py` also needs every check at the head green and two clean reviews.
-
-## How it was checked
-
-`light()` run against two real commits of this repository: f0490fe gives its newest light, an unknown commit gives None. `status()` against a stub: four failures give False, a success at the third try gives True.
-
-## Not verified
-
-A whole train with the change: the first one after the merge is the proof.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 14. ADR 0020: one unit, one pull request, one round
-
-## What it adds
-
-One unit: the rule for small pull requests. Words only, no code (+23 -3 in three files).
-
-1. `docs/adr/0020-small-prs-one-round.md` (new): one unit, one pull request, one round of two reviewers started together. Only a block is FINDINGS (wrong result, hang, lost work or money, a leaked secret, a loosened gate). A fix or a note is CLEAN and goes to the next pull request. Ambi's words and what went wrong in #11 are at the top.
-2. `docs/poteto/root.md` rule 7: the same rule for a leading agent.
-3. `WORKER.md`, the merge line: the same rule in one sentence.
-
-Unchanged: two reviewers who did not write it, green checks at that head, the lead's word on a gate change, `scripts/pr_state.py merge` as the only door. The ADR narrows what a reviewer reports as FINDINGS, on Ambi's words; no threshold, gate file or script is touched.
-
-The base is `integration/2026-11-24b` and not `main`, because `WORKER.md` and `docs/poteto/root.md` reached that branch with #11 and are not on `main` yet.
-
-## How it was checked
-
-On base 74a8604 plus this commit, in a worktree of its own (all Measured):
-
-- `python3 scripts/test_contract.py`: `{"contract": "held", "failed": 0}`, exit 0, 63 tests passed.
-- `python3 .github/scripts/gate_checks.py tree`: open. `diff --base origin/integration/2026-11-24b`: open, 23 added lines, no key shapes. `body` on this text: open, nothing loosened.
-- The three files are byte for byte the lead's live copies. The patch, cut against ba9b9b1, applied clean.
-- No crate, script or workflow reads the three files' text: `git grep` finds only the kickoff line, which names the path of `WORKER.md`, and one Rust comment that names another ADR.
-
-## Not verified
-
-- `crates/juju-skills/packs/pr-gauntlet/SKILL.md` still says three rounds and "answer every finding" (lines 29, 38, 47, 63), and its `skill.json` line 105 asks for a reply to every finding. `docs/adr/0017-fleets.md` line 15 says "every finding answered". ADR 0020 replaces all of them; the pack's edit is a follow-up, not in this unit.
-- Nothing in code holds the rule yet. `scripts/pr_state.py` takes CLEAN or FINDINGS as the reviewer gives it; it does not know block, fix or note, and does not stop a push into an open pull request.
-- `runs/pr/NEXT.md`, named by the rule, is not in git. It is a file on this Mac.
-- `scripts/gate.sh` was not run in full. Its four checks are Rust tests, installed skills, room faults and room truth, and none of them reads these files.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 13. Ambi's ear table and the script lessons, under docs
-
-## What it adds
-
-Maker: ship-script-lessons
-
-Two documents, so a fresh checkout holds what Ambi's ear refused. Until now both lived only under `runs/` on this Mac. No code, no check and no number changes.
-
-1. `docs/AMBI-EAR.md` (19 lines): the line Ambi refused ("The sun gave nothing"), what was ordered in the same message, and the three kinds of film praised, in quotes. Copied byte for byte from `runs/scriptlab/AMBI-EAR.md`.
-2. `docs/SCRIPT-LESSONS.md` (22 lines): the nine script lessons of the ten minute film. Copied from `runs/predicate/notes/script-lessons-2026-11-24.md`; line 20 names `docs/AMBI-EAR.md` where the source names `runs/scriptlab/AMBI-EAR.md`.
-
-**Which copy is worked on:** until the open script and words lanes close, a new refused line is written in `runs/scriptlab/AMBI-EAR.md` and a new lesson in `runs/predicate/notes/script-lessons-2026-11-24.md`, and the copies here are taken again from them. When those lanes close, the docs copies are the ones worked on and the `runs/` ones stop.
-
-## How it was checked
-
-- sha256, first 12, of the two live sources, read again just before the commit: `84505a6595ce` and `221fcea7460a`, the same as when the patch was cut (Measured).
-- `diff` of each docs file against its source: none for the ear table; one line, the path, for the lessons (Measured).
-- `gate_checks.py tree`: open. `gate_checks.py diff`: no key shapes in the added lines. `gate_checks.py body`: open, nothing loosened.
-- `test_gate_checks.py`: 6 tests OK.
-- No email shape and no long dash in either file, by grep; both read whole: no key, account or address.
-
-## Not verified
-
-- Cargo, the rooms and the rest of `scripts/gate.sh` were not run on the Mac: the diff is two new text files and no code, test or workflow reads them. The pull request's own checks run the Rust tests.
-- The numbers inside the lessons (0.13 US for four drafts, 1,591 to 1,655 words, 0.03 to 0.04 US for the empty call, the order of the two listeners) are the earlier lane's and were not measured again here.
-- The documents hold no check in place: nothing in code on this branch refuses a line because it is in the ear table.
-- One of Ambi's orders is quoted word for word and names the browser; no account is in it. The repository is private.
-- `juju-cli` `words.rs`, live on this Mac and not on this branch, names `runs/scriptlab/AMBI-EAR.md` in a comment. It is left alone: its lane owns it, and that is still the copy worked on.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)

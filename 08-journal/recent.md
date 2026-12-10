@@ -1,6 +1,30 @@
 # Juju day log, newest first
 
-Rebuilt 11:19 EAT, Thu 10 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:22 EAT, Thu 10 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-10 12:21 EAT — MUNGURA — Juju Lite: Camoufox installer, scroll fixes, wave-6 deep archival harvester
+
+**Changed.** Camoufox multi-browser auto-installer with per-channel profiles (#66, 09:02), installer progress bar/ETA/cancel (#68, 09:17), free open-source VPN card + resumable downloader (#69, 09:30) and direct native launch with Spotlight symlink (#70, 10:01); SW network-first and Standalone Browser card removed (#67, 09:09); exact scroll preserved on C1/C2/C3 concept clicks (#76 11:39, #78 11:45). Wave-6 harvester added as `apps/juju-lite/harvester/`: query_architect 1522 lines, vision_decision_gate 1463, museum_connectors 1254, longform_harvester 1139, pinterest_connector 851, used_ledger 502, zoom_regulator 330, plus `test_deep_harvester.py` 817 lines, wired into pipeline/orchestrator/server/storyboard_director and committed locally as 3d20cf14 12:21 — "wave 6 20-50m per-video deep archival harvester, global max_uses=1 ledger, zoom regulator & batched Gemini Vision gate" (20 files, 8,690 insertions). Context sheets synced five times to `~/AUH/AMBESSA/context-repo` (b749d12 05:17, d52caa9 07:01, a2ece88 07:18, c9d0071 09:19, 9335a03 11:22).
+
+**Why verdict.** Juju Lite gets its own browser profiles instead of driving Ambi's browser, and its own 20–50 m footage supply through a vision gate with a max-uses=1 ledger.
+
+**Status open.** No pytest run or harvester execution receipt found; the test file exists unrun and four Dec-09 docs remain untracked in the repo.
+
+**Related.** Commits 15f5eb93–3d20cf14, `apps/juju-lite/harvester/`, `~/AUH/AMBESSA/context-repo`.
+
+---
+
+## 2026-12-10 12:14 EAT — MUNGURA — Juju voice lane: Fish Drama 3, 21 audited voices, ABV v9 LoRA; Colab notebook hardened through #80
+
+**Changed.** Commits 05:35–08:24 (#55–#65) wired Fish Audio Drama 3 Colab Ultra H100/A100, the JF-21 ABV v9 LOT-flagship 55.7m LoRA pipeline, an Ear acoustic audit of 21 philosophical/spiritual/meditative Fish voices, the 21-voice audition board with `/api/voice/fish/sample/{code}`, the `mediaFileUrl` playback fix, a 4-round 1800-step ABV v9 H100 trainer with bulk queue API, the voice-ear-pass skill + channel VO prompts for Drama 3, AST-verified TOP_21_VOICES booleans, and cross-device Fish sync with dead-tunnel Drive fallback + Colab VRAM guard. Then 11:09–12:14, eight of commits #71–#80 hardened the Colab notebook: vLLM `cumem.unmap_and_release` hot-patch, Python 3.12 sgl-omni[fishaudio] venv isolation, uv `--clear`/protobuf handling, `/usr/local/cuda/lib64` symlink for sglang JIT, stale GPU-proc kill + 900 s startup + live log stream, and `--tts_engine.factory.max_new_tokens 1024` for the 1434-frame vocoder on A100 40GB. Run dirs: `runs/colab-voice-queue` 05:23, `runs/voice-training/abv_v9_dataset` 06:01, `runs/training-3seals-20m` 12:09.
+
+**Why verdict.** Fish Drama 3 plus Juju's own ABV v9 LoRA is the production VO route, so each Colab crash was fixed in the notebook rather than swapping TTS engines.
+
+**Status open.** No A100 run receipt in this pass: the notebook fixes are committed, the end-to-end Colab render is not evidenced from this machine.
+
+**Related.** Commits 7e2817b1–f53f2057 and 85b24554–323813f8, `gpu_factory/juju_fish_drama3_colab_h100.ipynb`, `juju_fish_drama3_train_abv_v9_h100.ipynb`.
 
 ---
 
