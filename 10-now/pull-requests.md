@@ -1,10 +1,19 @@
 # Pull requests on the private Juju repo
 
-As of 17:24 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 19:25 EAT, Thu 10 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 105 | merged | failure, skipped | fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer | +1665 -369 |
+| 104 | merged | failure, skipped | feat(jlr): Bygone × Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle | +1451 -38 |
+| 103 | merged | failure, skipped | JLR: 1.2.6 version parity + master bench live wire | +17 -2 |
+| 102 | merged | failure, skipped | feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer | +1281 -418 |
+| 101 | merged | failure, skipped | feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark | +1665 -72 |
+| 100 | merged | failure, skipped | feat(jlr): standalone 1.2.6 UX benchmark & approvals hygiene | +751 -9 |
+| 99 | merged | failure, skipped | feat(jlr-126): 6-structure storyboard & OS director + creative Linux filenames + zero dropped spoken | +581 -14 |
+| 98 | merged | failure, skipped | Juju Lite 1.2.6: De-bloat Chat History, Compact References & 6-Bot Baton Handoff | +499 -11 |
+| 97 | merged | failure, skipped | JLR 1.2.6: Permanent Jonah Voice Ban & Concise 6-Bot Creative Team Handoffs | +340 -15 |
 | 96 | merged | failure, skipped | fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation | +2 -1 |
 | 95 | merged | failure, skipped | feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars | +3329 -559 |
 | 94 | merged | failure, skipped | feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto | +911 -128 |
@@ -56,15 +65,308 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 48 | merged | failure, skipped, success | feat(juju-lite): v1.2.1 Master Craft Lexicon, Studio E-Konte annotations & zero-truncation bots | +310 -323 |
 | 47 | merged | ?, failure, skipped, success | feat(juju-lite): v1.2.0 2-Pass Storyboard Director, Studio E-Konte, Cinema Primitives, MotionQA & Native UI | +65370 -6546 |
 | 46 | merged | failure, skipped, success | Juju Lite v1.0.4: HyperFrames 0.10.21 Hybrid Motion Engine, 3-Rule Blank Canvas, Zero-Assumption REAV & 3.7m Live Google Voice Proof | +6929 -899 |
-| 45 | merged | failure, skipped, success | Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV | +10577 -464 |
-| 44 | merged | failure, skipped, success | feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale | +11403 -1420 |
-| 43 | merged | cancelled, failure, skipped, success | feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift | +11789 -1400 |
-| 42 | merged | failure, skipped, success | feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming | +5099 -554 |
-| 41 | merged | failure, skipped, success | feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law | +3401 -426 |
-| 40 | merged | failure, skipped, success | feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing | +7914 -779 |
-| 39 | merged | cancelled, failure, skipped, success | feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders | +12114 -397 |
-| 38 | merged | failure, skipped, success | feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings | +11230 -1138 |
-| 37 | merged | failure, skipped, success | feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine | +13105 -2171 |
+
+## 105. fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer
+
+## Summary
+
+Wave 2 `red_opening` took 173.9 s for 12 beats and kept 2 images, one of them the Juneteenth press photo. This PR finds the root causes and replaces the per-beat loop with a batched two-stage model.
+
+**Root causes found (all on disk / measured):**
+
+| # | Cause | Effect |
+|---|---|---|
+| 1 | Wikimedia `240px` thumb is not a standard thumb size, so it returns **HTTP 400** | every triage cell fell back to a 960px download (115 downloads, 11.9 MB, queued per domain) |
+| 2 | `_finalize_decision` stripped `_is_triage_thumb` | Stage-2 judged 240px Flickr/Pinterest thumbs against the 200px full-res floor → `VETO_LOW_RES_OR_BLUR`, and winners were never upgraded to full-res. **This is why only `wikimedia_commons` survived.** |
+| 3 | IA `services/img` returns ~180px thumbs | always failed the 500px floor, so IA = 0 |
+| 4 | Pinterest `_ideas_fetch` held the global pacing lock during the HTTP read | every beat's Pinterest call ran one after another (~6 s per query); pins got in on a mood-node slug match ("lonely city night") |
+| 5 | Modern REHARVEST default query was `"night street solitary figure"` | retries filled up with lone-figure-at-night junk |
+| 6 | Stage-2 matched only literally at 65 and never saw the file title | "two people talking" let Juneteenth through; calm evocative stand-ins were rejected |
+| 7 | `claude -p` cold start with hooks, MCP, plugins and slash commands | 9.6 s (haiku) / 13.9 s (sonnet) on a 1-tile probe; with lean flags 4.2 / 4.9 s |
+
+```text
+harvest chapter
+  STAGE 0  all beats at once: 2-3 concurrent lead queries per beat
+           x {wikimedia | flickr | IA | pinterest}, one future per source, 4.5 s deadline
+           -> parallel 250px thumbs -> source-diverse 4 cells (<= 2 per source)
+  STAGE 1  <= 2 batched calls (6 beats x 4 cells, <= 75 KB sheet) -> pick + runner-up per beat
+           (full-res of the top cells prefetched while the call runs)
+  STAGE 2  ONE sheet: winners + runner-ups (<= 12 tiles), with spoken line + visual_subject + file title
+           LITERAL floor 62 | EVOCATIVE floor 55 | alien-event and stock-product vetoes
+           || concurrent: budget-gated Stage-1 retry for REHARVEST beats -> 2nd sheet only if needed
+  COMMIT   only Stage-1 + Stage-2 approved images; others go to folio_quote / thought_card
+```
+
+Ambi's Bygone × Three Pillars steer (#459) is built into both prompts and a deterministic veto: product shots, plastic wall clocks, watch-movement macros, medical eyeball close-ups, clipart and textbook diagrams are rejected.
+
+## Evidence
+
+Live `$0.00` runs on `red_opening` (fresh ledgers, OAuth `claude -p`):
+
+| run | beats | wall | s/beat | fresh | rejected_used | junk | vision calls |
+|---|---|---|---|---|---|---|---|
+| **before** (main) | 12 | **173.9 s** | 14.5 | **2/12** | 0 | Juneteenth | 3 Stage-1 + chunked Stage-2 |
+| after, final | 6 (b01 b03 b05 b08 b09 b12) | **25.9 s** | 4.3 | **4/6** | 0 | none | 1 + 1 |
+| after (runs 1, 2, 3, 5) | 6 | 63.9 → 45.2 → 31.9 → 35.0 s | | 4/6 each | 0 | none | |
+| after | 12 | **28.5–39.0 s** | 2.4–3.2 | 3–7/12 | 0 | none | 2 + 1 |
+
+Stage timings on the final 6-beat run: fetch 8.5 s, Stage-1 8.8 s, promote 1.6 s, Stage-2 6.7 s.
+
+Tests:
+
+```text
+pytest apps/juju-lite/harvester/test_deep_harvester.py apps/juju-lite/harvester/test_pinterest_first_engine.py
+  before: 27 passed   after: 44 passed (17 new)
+apps/juju-lite/test_deep_harvester.py: same 5 failures on HEAD 1415f61e and on this branch (they fail on main too)
+```
+
+New regression tests cover: the 250px Wikimedia thumb size; `_is_triage_thumb` and the runner-up surviving finalize; the beat-subject reharvest query; literal vs evocative mode; Juneteenth, NLGRF and eyeball/product vetoes; JSON with fences, trailing commas and stray brackets; one Stage-2 sheet with tile-number mapping; a parse glitch (retried once, then Stage-1 verdicts kept); a partial Stage-1 reply; the lean-flag fallback; Pinterest fetches no longer held behind the lock, plus its cache; the IA full-res resolver; and the end-to-end path (one sheet, runner-up recovered, zero leakage).
+
+## Merge Danger
+
+**Door:** two-way. No data or ledger schema change. Lean CLI flags and unknown `--model` aliases fall back on their own.
+
+**Blast Radius:** harvester
+
+- **Still mostly one source.** Flickr's CDN (`live.staticflickr.com`) returns **403** to our honest harvester User-Agent and 200 to a browser UA. I did **not** fake a browser UA to get around this. The sanctioned way is a Flickr API key (`flickr.photos.search` with a CC licence filter); that needs Ambi's decision. Pinterest `/ideas/` modern nodes are mood categories that share no subject nouns with these beats, so they now return 0 instead of junk. IA mostly returns spam. Wikimedia is the only source that currently delivers relevant modern photos.
+- **Haiku was tested.** `--model haiku` is accepted, but on the same 24-cell sheet it took 14.9–15.6 s against 7.7 s for `claude-sonnet-5-5`. Both stages default to sonnet; set `JUJU_STAGE1_VISION_MODEL=haiku` to opt in.
+- **The retry is gated by time.** On 12-beat chapters the Stage-1 retry usually skips (telemetry `retry_skipped_for_budget`) to stay under about 35 s. `retry_budget_s_param` trades speed for hit rate.
+- **Timing varies with machine load.** One 12-beat run hit 51.7 s while other agents were rendering; sum of stage times was 34 s.
+
+## 104. feat(jlr): Bygone × Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle
+
+## Why
+
+Ambi, Dec 10: *"You're gathering a literal watch and a literal eye? ... Go back to the REAVs of the two people and try to understand why the image is on screen based off of what they said for that sentence. And for on and off, and then how often they change."*
+
+Bygone Philosophy ties 95–98% of its shots to what each sentence means. Three Pillars builds one stage, adds 2–3 windows one sentence at a time, then clears it. We were doing neither. The storyboard sent the harvester the sentence's nouns (`archival scene of clock minutes...` → a wall clock, an eyeball, laptops), and nothing set how often the stage changes.
+
+## What changed
+
+**1. Sentence meaning (`apps/juju-lite/storyboard_director.py`)**
+- `derive_bygone_subtext_visual_brief()` gives every sentence:
+  - a `psychological_act`: what the mind or body is doing (e.g. *suspended waiting*, *performative dominance versus quiet observation*, *the subtle hollowness after oversharing*).
+  - a `visual_subject`: a human, room or still-life image that shows that act. People are drawn from a varied, Seal-aware list (Ambi turned down Bygone's Eurocentric museum look).
+  - `literal_props_rejected`: the literal props the brief refuses.
+- `audit_literal_stock_subject()` sorts a subject into stock literalism, generic moodboard or random drift. If a `visual_note` is a literal prop or a moodboard, it is rejected and never reaches the harvester.
+- `plan_reav_on_off_roles()` gives every sentence one of `STAGE_OPEN`, `STACK_LAYER`, `CLEAR_TO_FOLIO`, `CLEAR_TO_CENTER` or `THOUGHT_PAUSE`:
+  - Stacks: at most 3 windows within 24s. Each new window opens 235ms before its sentence starts. The window underneath dims to 25% with a 2px blur.
+  - Clears: one every 25–40s.
+  - Centre text: 78px Switzer-Black. `Breathe...` only when there is a real silence of 1.5s or more after the sentence; otherwise `Hold still.`.
+- `extract_visual_subject()` and `assign_six_structure_direction()` now use this path.
+
+**2. On/off cadence (`scripts/potion_flow/os_director.py`)**
+- `enforce_reav_stage_clear_cadence()`: when about 25s have passed since the last clear and no planned clear comes before the 40s mark, it picks one sentence in the 25–40s window and turns it into a clear.
+  - It prefers the sentence that calls for it: old wisdom becomes an unused real `folio_quote` page, a turn or command word becomes a centre line. Otherwise it picks the sentence closest to 32s.
+  - It never touches the longform cold open, and it never removes a spoken line.
+- Each stacked window opens 235ms early. `spoken_t0` and `spoken_t1` stay on the window, and any reframe of the shared stage moves 235ms earlier too, so Anti-Glitch Law 2 still holds.
+- A stack now ends when it would run past 24s (it used to be 45s).
+- Every multi-window stack now dims the window underneath to 0.25 with a 2px blur.
+- `Breathe...` font: 148px → **78px** (`BREATHE_FONT_PX`, allowed range 72–84).
+- Centre lines never repeat back to back, and `Breathe...` is never shown over narration.
+- `annotate_reav_on_off_cadence()` tags each beat and window with its role and writes `potion["reav_cadence"]`: events per minute, clear gaps, stack lengths, any pre-lead misses, any window-0 blanks.
+- Unchanged: the creative Linux window filenames and `window[0].open_t = 0.0`.
+
+**3. Oracle (`apps/juju-lite/bench_coherence.py`)**
+- The vision rubric now names three failure modes and asks the critic to report `failure_mode` for each frame:
+  - `random_unrelated_drift`: capped at **15** (keeps the old calibration: Orange ≤15, Red 0:52/1:13/1:25 ≤25).
+  - `dumb_stock_literalism`: capped at **35** (Walmart clock, watch gears, optometry eyeball, clipart).
+  - `bygone_bonded`: 75–95+.
+- `classify_frame_failure_mode()` applies the caps even when the critic misses the problem. It checks the critic's culprit flag, and a literal planned subject alone is enough to cap the frame.
+- `audit_reav_on_off_cadence()` grades the compiled spec on its own and ignores the director's self-report. It checks 7–9 events/min, stack → clear rhythm with no gap over 40s (including the opening stretch), a real folio page, centre text ≤84px, no window-0 blanks, and zero rejected leakage.
+- The result is wired into `audit_visual_voice_coherence` (`failure_mode_counts`, `bygone_three_pillars_score`), `compute_overall_pass(reav_cadence_score=...)` and the summary of `run_full_coherence_benchmark`.
+
+## Proof
+
+```
+python3 -m pytest scripts/potion_flow/test_os_director_wave8.py apps/juju-lite/test_bench_coherence.py -q
+31 passed   (was 24; 7 new)
+python3 scripts/potion_flow/os_director.py --self-test   -> PASS, 24/24 planted faults blocked
+python3 apps/juju-lite/bench_coherence.py --stress-3seals-20m   -> passed: true
+```
+
+On a 168s, 24-sentence test film: **8.57 events/min**, 7.0s mean focus, clears at 35/70/105/140s (exactly 35s apart), stacks of 14–21s, `STAGE_OPEN → STACK_LAYER → STACK_LAYER → … → CLEAR_TO_FOLIO / CLEAR_TO_CENTER → STAGE_OPEN`, every spoken line kept, no timeline gaps.
+
+New tests:
+- (a) subtext briefs reject the Walmart clock, eyeball, laptop and noir props, and `os_director` drops a "Sharp wall clock" image description;
+- (b) the exact ON/OFF order, 7–9 events/min, clears every 25–40s, 12–24s stacks, 235ms pre-lead and 0.0s window-0;
+- (c) `Breathe...` at 78px, never over narration, and no repeated centre lines;
+- (d) the oracle caps drift at 15 and stock literalism at 35, keeps the old calibration examples, and grades cadence (a true rhythm scores ≥95; a monotonous wall with a 148px `Breathe` fails).
+
+Six tests in `test_v102`, `test_v103`, `test_v107` and `test_vision_art_director` fail with and without this change: they need gitignored plates and voice assets. There are no new failures.
+
+Scope: only the 5 assigned files. `apps/juju-lite/harvester/*` belongs to `opus-harvester-10x` and is untouched.
+
+## 103. JLR: 1.2.6 version parity + master bench live wire
+
+Adds 1.2.6 to index.html/manifest; bench_master_126 auto-runs bench_jlr when no telemetry; test added. F2=100, F3=98.25, wire 547328 B, p50 5.91ms.
+
+## 102. feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer
+
+## Summary
+Fixes all 4 harvest/source root causes and implements the **10× Lightning Two-Stage Decision Model + Strict Visual Reviewer (1.26)**:
+
+1. **Concrete Subject Queries (`query_architect.py`):**
+   - Added `build_concrete_subject_queries()` reading `visual_subject` + concrete nouns/actions/settings.
+   - Permanently stopped hijacking search queries with `black and white`, `film noir`, or `monochrome` (color grade is applied at Rust render time).
+2. **Kill the Flickr Smoking-Man Loop (`flickr_cinema_connector.py`):**
+   - Rewrote `map_query_to_flickr_tags()` to extract 2–3 actual concrete subject nouns (`conference,meeting,office`, `clock,watch,timepiece`, `dinner,restaurant,table`).
+   - Searches `tagmode=all` first, then `tagmode=any` with `>= 1` subject token match, exposing 240px `thumb_url` (`_m.jpg`) alongside 1024px `_b.jpg`.
+3. **Subject-Faithful Multi-Source Routing (`pinterest_connector.py` + `museum_connectors.py`):**
+   - Hard-gated `pinterest_connector.py` `search_ideas_live()` to require `>= 1` concrete subject token match (zero `gothic-apartment` / `vintage-goth` leakage; returns `[]` cleanly on 0 match).
+   - Unlocked polite `0.42s`-paced **Wikimedia Commons** (`modern=True`, `filemime:image/jpeg`, 240px triage thumbs) and added zero-key **Internet Archive** (`search_internet_archive`).
+4. **10× Lightning Two-Stage Decision Model + Strict Visual Reviewer (`vision_decision_gate.py` + `longform_harvester.py`):**
+   - **Stage 1:** Parallel source search (up to 8 threads) + tiny ~240px thumbnail triage (`download_candidate_thumbnail`) + 6-beat × 4-candidate (24-cell, `<= 65 KB`) compact contact sheet; full-res downloaded ONLY for winners.
+   - **Stage 2:** Added `review_selected_suite()` inspecting full-res winners against `spoken` + `visual_subject`. Killed silent rejected-candidate fallback leakage (`assert rejected_used_count == 0`); unapproved beats route cleanly to `lane_fallback: "folio_quote" | "thought_card"`.
+
+## Verification
+- `python3 -m pytest apps/juju-lite/harvester/test_deep_harvester.py apps/juju-lite/harvester/test_pinterest_first_engine.py -q`: **27 passed in 7.42s** (down from 38.81s baseline).
+- Live 3-query parallel smoke benchmark:
+  - `'glass conference room laptops'`: **8 cands in 1.63s** (`goth_leaks=0`, `wikimedia_commons: 4, flickr_cinema: 4`)
+  - `'analog clock second hand'`: **8 cands in 1.83s** (`goth_leaks=0`, `wikimedia_commons: 4, flickr_cinema: 4`)
+  - `'two friends dinner table night'`: **12 cands in 5.84s** (`goth_leaks=0`, `pinterest_ideas_live: 4, flickr_cinema: 4, internet_archive: 4`)
+  - `rejected_used_count == 0` enforced in code and unit tests.
+
+## 101. feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark
+
+## Summary
+Upgrades `apps/juju-lite/bench_coherence.py` to the **Calibrated Sentence-to-Frame Visual Coherence Oracle (`1.26`)** and adds the unified **3-Fleet Master Benchmark (`apps/juju-lite/bench_master_126.py`)**.
+
+### Strictly Scoped Files (3)
+- `apps/juju-lite/bench_coherence.py`
+- `apps/juju-lite/test_bench_coherence.py`
+- `apps/juju-lite/bench_master_126.py` (NEW)
+
+### Key Changes
+1. **Per-Sentence Synced Frame Extraction (`extract_sentence_windows`)**: Reconstructs exact sentence spans `(t0, t1, text)` from `words.json`/`timestamps.json` + `subdivided_script.json`/`slice_script.json`, extracts exact midpoints + explicit drift/regression check frames (`00:52`, `01:13`, `01:25`, post-60s).
+2. **5 Brutal Dimensions + OAuth Vision (`claude -p --allowedTools Read --`, `ANTHROPIC_API_KEY` stripped)**: `literal_subject_match` (strict `<= 15` penalty on generic portrait/tree/radio/doodle mismatches), `structure_diversity` (6 proven structures + zero raw query labels), `emotional_resonance`, `purity_anti_slop`, and `anti_drift_stability` (`first_60s_coherence` vs `after_60s_coherence`).
+3. **Harvest Speed & Rejected Leakage (`audit_harvest_telemetry`)**: Measures `sec_per_beat`, `imgs_per_sec`, and `rejected_leakage_count` (hard fail-closed if `> 0`).
+4. **Unified 3-Fleet Master Benchmark (`apps/juju-lite/bench_master_126.py`)**: Aggregates Fleet 1 (`coherence_and_harvest`), Fleet 2 (`team_handoff_and_bloat`), and Fleet 3 (`standalone_app_ease_of_use`, gracefully importing `bench_ux_standalone.py` + `bench_jlr.py`) into `master_score_100` + before/after delta JSON.
+
+### Live Calibration Proof (`runs/jlr_126_bench/calibration_proof_126.json`)
+- **Old Orange (`20261210_jlr_orangeseal_pinterest_v2_720p30.mp4`)**: `coherence_avg = 4.43` (`<= 15` PASS), `structure_diversity_avg = 0.0`, `rejected_leakage_count = 8`, `harvest = 30.537 s/beat (0.491 imgs/sec)`.
+- **Old Red (`20261210_jlr_redseal_pinterest_v2_720p30.mp4`)**: `coherence_avg = 16.74`, `00:52 = 8.0` (`<= 25` PASS), `01:13 = 3.0` (`<= 25` PASS), `01:25 = 3.0` (`<= 25` PASS), post-1:00 drift detected (`first_60s = 23.33 -> after_60s = 4.38`, `anti_drift_stability = 0.0`), `rejected_leakage_count = 8`.
+- **Tests**: `python3 -m pytest apps/juju-lite/test_bench_coherence.py -q` -> **11 passed**.
+
+## 100. feat(jlr): standalone 1.2.6 UX benchmark & approvals hygiene
+
+## Summary
+- **Approvals Hygiene (`seed.py`, `server.py`, `approvals.js`):**
+  - Stopped `seed_if_empty()` and `cleanup_legacy_sample_clutter()` from auto-seeding sample/test videos unless `seed_samples=True`, and added `vid_f5df1a4c65` (*"Why You Grieve A Version Of Yourself You Never Got To Be"*) to legacy clutter IDs/prefixes.
+  - Filtered `is_sample=1`, archived, and stale Dec-9 test videos out of default `GET /api/approvals` unless `?include_samples=1`.
+  - Added `POST /api/maintenance/purge-test-videos` with audit summary JSON and wired a **Clear Test Videos** button in `apps/juju-lite/web/js/views/approvals.js`.
+- **Standalone Ease-of-Use Benchmark (`bench_ux_standalone.py`, `server.py`):**
+  - Added `apps/juju-lite/bench_ux_standalone.py` measuring `clicks_to_publish`, `approvals_hygiene_score`, `standalone_step_coverage`, `ui_calm_and_text_economy`, and honest composite `ease_of_use_score` completely outside T3.
+  - Wired `GET /api/bench/ux` and `GET /api/bench/master` in `apps/juju-lite/server.py`.
+- **Verification:**
+  - `node --check apps/juju-lite/web/js/views/approvals.js` PASS
+  - `python3 -m pytest apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_jlr_wire_bench.py -q` -> **10 passed**
+
+## 99. feat(jlr-126): 6-structure storyboard & OS director + creative Linux filenames + zero dropped spoken
+
+## Summary
+- Wired all **6 Proven Visual Structures** (, , , , , ) organically across  and , including real verified pre-1929 quotes from  (whisper-light Seal paper tints, zero Jade Mint) and REAV  (, zero rings/circles).
+- Stopped dropping  text on compiled beats () and added concrete  extraction ( / ) so Harvester receives literal scene/object/action briefs rather than raw  copies.
+- Added  + final compilation sanitization pass so OS windows carry varied, deterministic emotional Linux filenames (, , , etc.) and NEVER leak raw scraped titles (, , , , ).
+- Preserved  timeline gaps, , and .
+
+## Verification
+- .............                                                            [100%]
+13 passed in 0.65s — **13 passed**
+- {
+  "status": "PASS",
+  "schema": "juju-seal-desk-manifest/1.0",
+  "seals_verified": {
+    "redseal": {
+      "beats": 6,
+      "duration_s": 29.274,
+      "highlight_hex": "#F7E3E4",
+      "tonal_grade": "warm_parchment",
+      "tracks": [
+        "mysterious_lights",
+        "ambient_bongos"
+      ],
+      "clicks": 5
+    },
+    "orangeseal": {
+      "beats": 6,
+      "duration_s": 29.274,
+      "highlight_hex": "#F8ECE1",
+      "tonal_grade": "archival_bw_graphite",
+      "tracks": [
+        "mysterious_lights",
+        "blacksmith"
+      ],
+      "clicks": 5
+    },
+    "yellowseal": {
+      "beats": 6,
+      "duration_s": 29.274,
+      "highlight_hex": "#F8F5DF",
+      "tonal_grade": "cool_lunar_chiaroscuro",
+      "tracks": [
+        "mysterious_lights",
+        "aquatic_city_vanished"
+      ],
+      "clicks": 5
+    }
+  },
+  "stateful_map_chain_stops": 3,
+  "consecutive_blink_free_map_stops": 3,
+  "pure_90s_window_law": true,
+  "verbatim_folio_metadata_verified": true,
+  "planted_faults_blocked": {
+    "zero_black_timeline_gap": true,
+    "jade_mint_highlight": true,
+    "classical_music": true,
+    "general_sfx_enabled": true,
+    "wrong_duck_db": true,
+    "notes_txt_titlebar": true,
+    "narration_titlebar": true,
+    "truncated_titlebar": true,
+    "snake_case_titlebar": true,
+    "placeholder_map_labels": true,
+    "tiny_postage_stamp": true,
+    "noisy_cursor_point_detail": true,
+    "placeholder_folio_quote": true,
+    "slow_folio_blur_heal": true,
+    "aspect_ratio_distortion": true,
+    "hero_face_occlusion": true,
+    "invalid_lane": true,
+    "seal_vault_image": true,
+    "oval_on_multi_figure_print": true,
+    "oval_on_wide_architectural_scene": true,
+    "oval_on_centered_portrait": true,
+    "fuzzy_bleed_wide_canvas": true,
+    "excessive_window_zoom": true,
+    "consecutive_map_blink": true
+  },
+  "all_planted_faults_count": 24
+} — **PASS** (24/24 planted faults blocked)
+
+## 98. Juju Lite 1.2.6: De-bloat Chat History, Compact References & 6-Bot Baton Handoff
+
+### Summary
+- **De-bloated Chat History**: Collapses long bot messages (>220 chars or >3 lines) by default into a scannable card (Bot Badge -> 1-line Action/Result + metric pills + `Show full` / `Show less` toggle), cutting visible text clutter by >60% (85.7% on multi-paragraph bot walls).
+- **6-Bot Baton Handoff Pills**: Renders inline `Researcher -> Scriptwriter -> VO -> Storyboarder -> Director -> Editor` chain pills on bot handoff messages and the live handoff banner.
+- **Compact Right-Hand References Drawer**: Groups references by beat/chapter with deduplication, visual-first icon/thumb + title + source tag + 1-line why-it-matters capped at <=24 visible words with a `More` / `Less` toggle.
+- **Version Sync (1.2.6)**: Updated `state.js`, `app.js`, and `views/chat.js` to `1.2.6` with live `store.getAppVersion()` preference. Zero edits to `ideas.js`, `approvals.js`, `app.css`, `server.py`, or `seed.py`.
+
+### Verification
+- `node --check` passed on `state.js`, `app.js`, `views/chat.js`
+- `python3 -m pytest apps/juju-lite/test_ui_text_economy_126.py -q`: 7 passed
+
+## 97. JLR 1.2.6: Permanent Jonah Voice Ban & Concise 6-Bot Creative Team Handoffs
+
+## Summary
+- **Unified App Version 1.2.6:** Bumped `apps/juju-lite/__init__.py` `__version__ = "1.2.6"` and exposed `APP_VERSION = "1.26"` in `__init__.py` and `orchestrator_flow.py`.
+- **Permanent Jonah Voice Ban:** Added `BANNED_WEAK_VOICES = frozenset({"jonah"})` and `assert_voice_not_banned()` raising `ValueError` in both `powers/voice/voice_engine.py` and `powers/voice/fish_drama3_colab.py`. Verified zero `Jonah` references in `agents_roster.py`, `orchestrator_flow.py`, and `bot_specs/agents/*.json`.
+- **6-Bot Creative Team Handoffs + Concise Chat Economy:**
+  - Updated all 6 active video-team bot specs (`researcher`, `scriptwriter`, `vo_artist`, `storyboarder`, `creative_director`, `video_editor`) with explicit `handoff_contract` blocks (`max_chat_chars: 260`, voice lock, concrete visual_subject, 0 rejected leakage, 0 SFX / -36 dBFS clicks).
+  - Added `format_concise_handoff_message(from_bot, to_bot, artifact_summary, metrics)` in `apps/juju-lite/orchestrator_flow.py` capping every chat bubble to `<= 260` chars while storing full structured JSON in `card_json`.
+
+## Verification
+- `python3 -m pytest powers/voice/test_fish_drama3_takegate.py apps/juju-lite/test_6bot_handoff_126.py -q` -> **22 passed**.
 
 ## 96. fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation
 
@@ -654,159 +956,3 @@ Ships **Juju Lite v1.0.4** with the HyperFrames `0.10.21` + Rust hybrid motion e
 - `python3 apps/juju-lite/test_mental_models_qa.py`: **PASS** (`ok: true`, median tab switch `39.23ms`, `0` console/page/HTTP errors, `0px` overflow across 9 screens)
 - `./scripts/juju-lite doctor --port 4800 --json`: **PASS** (`ok: true`, `app_version: "1.0.4"`, `doc_drift: 0 issues`)
 - Live Chrome proof (`1440x900` + `390x844`): `0` console/page/HTTP errors, `0px` overflow.
-
-## 45. Juju Lite v1.0.3: S-Tier Visual Taste Director, Zero Dumb Circles, Semantic Plates, Steady Chapter Voice & YouTube-to-REAV
-
-## Summary — Juju Lite v1.0.3
-
-Ships the 4 verified units of Juju Lite v1.0.3 (strictly clean source/contract/test files, zero protected files, zero build artifacts):
-
-1. **Unit 1 — Rust Clean-Hold Gate & Semantic Plate Ledger (`crates/juju-potion-fast`, `db.py`, `plate_enricher.py`):**
-   - Eliminated unsolicited `#FF1E20` default circles on overlays (`resolved_overlay_rgb`), hardened `op_blur_spotlight` with the 4-part Isolated-Subject & Clean-Hold Gate (zero overlays on `isolated_single` or `high_reverence` plates), and added `clean_hold`/`none` static-hold support (`cargo test` 17/17 PASS).
-   - Migrated `plate_ledger` to `PRAGMA user_version = 103` with `FTS5` semantic search (`plate_fts`) and `$0.00` local Pillow/HSV/iconography enrichment across all 131 pre-1929 PD/CC0 plates, failing closed (`[]`) on unmatched queries with zero `seal_vault` leaks.
-2. **Unit 2 — S-Tier Visual Taste Director & Compiler (`contracts/juju.director.v1.schema.json`, `jstack/`, `director_engine.py`, `recipe_compiler.py`, `beat_contract.py`, `pipeline.py`):**
-   - Aligned `jstack/seats/direct.md`, `jstack/taste.json`, and `jstack/taste.py` (`T-008`, `T-013`, `T-017`) under the `4,800`-char cached prefix cap.
-   - Added strict `juju.director.v1` schema (`a_..h_` anti-cliché fields), multi-instrument visual routing (`juju_map_unified`, `timeline_bar`, `comparison_split`, `archival_plate_mount`, `typo_trinity`), literal-noun & overlay caps, and `V01..V14` beat meaning gates.
-3. **Unit 3 — Steady Chapter Voice, Dual Balances, YouTube-to-REAV & UI (`powers/voice/`, `reav_deconstructor.py`, `reav_bridge.py`, `server.py`, `web/`):**
-   - Persistent chapter-level WebSocket voice synthesis (`ws_sessions_opened == 1` per chapter) with clean mid-chapter 402 billing resume + Inworld fallback and live dual Google Voice & Inworld balance pills (`/api/voice/balances`).
-   - Added YouTube-to-REAV deconstructor & channel binding (`/api/reav/from-youtube`), scene re-director endpoint (`/api/videos/{video_id}/direct`), Director Taste Strip + metaphor badges in Videos -> Scenes, plain-English VO Artist bio, and 833x faster `/api/ketchup` cold latency (`16.4ms`).
-4. **Unit 4 — End-to-End 60s Single-Voice 1080p Proof (`test_v103_director_proof.py`):**
-   - Verified real 1920×1080 61.9s single-speaker (`JV-G4-15`) MP4 render (`av_drift_s: 0.0383`), `21.43%` literal noun ratio (`<= 35%`), `0.0%` overlays on `isolated_single` plates (0 bright red pixels), and 6-up keyframe contact sheet.
-
-## Verification (All 7 Gates 100% PASS)
-- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true`, `gate: open` (0 secrets, 0 protected files)
-- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml`: `17/17 PASS`
-- `python3 apps/juju-lite/test_v103_director_proof.py`: `ok: true`
-- `python3 apps/juju-lite/test_v102_real_video_and_voice.py` (Part A + Part B): `100% PASS`
-- `python3 apps/juju-lite/test_mental_models_qa.py`: `ok: true` (`overall_median_ms: 37.82ms`, 9/9 screens `0px` overflow)
-- Live `:4800` Chrome visual proofs (1440×900): 0 console/page/HTTP errors, 0 `DRAWING_PARAMS_MISMATCH`, 0 `ADR 0038`, dual voice pills & Director Taste Strip verified
-- `runs/meter/g4_pot.json` SHA-256 unchanged (`e1feebd0e5f298acc95b7ecad22db714ffea1a0adec06084df543f57f110d3b0`)
-
-## 44. feat(juju-lite): v1.0.2 VidRush recipe compiler, G4 voice picker & 4x render scale
-
-## Summary
-Ships verified **Juju Lite v1.0.2** (35 files, 0 protected files touched):
-
-- **VidRush Recipe Contract & Compiler (`contracts/juju.recipe.v1.schema.json`, `recipe_compiler.py`, `gazetteer.json`, `beat_contract.py`, `pipeline.py`, `rust_bridge.py`):** Formalized `juju.recipe.v1` JSON schema, deterministic recipe compiler with world gazetteer, hardened beat contract, and Rust bridge upgrades.
-- **G4 Voice Vault, Track Builder & Picker (`powers/voice/{g4_voice_pot.py,g4_voice_track.py,juju_g4_voice_vault.json}`, `web/js/voice_picker.js`):** Expanded G4 voice pot/vault, full track builder, and interactive voice picker UI with auditioning.
-- **4x Render Scale Queue & Backend (`render_queue.py`, `db.py`, `server.py`, `tools_engine.py`, `proactive.py`):** Concurrent render queue, updated database schema, API routes, tool dispatch, and proactive studio triggers.
-- **Web Cockpit & PWA (`web/sw.js`, `web/styles/app.css`, `web/js/{api,state,modals,app,guide}.js`, `web/js/views/{chat,settings,videos,approvals,ideas,computer,numbers}.js`):** v1.0.2 cockpit views, voice controls, video timeline/render UX, and cache bump.
-- **Packaging & Verification (`__init__.py`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`, `test_v102_real_video_and_voice.py`, `test_isolation_v101.py`, `test_mental_models_qa.py`):** Bumped app manifests to `1.0.2` and added real video/voice end-to-end verification tests.
-
-## Gate Checks
-- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (11,403 added lines, no key shapes, gate open).
-- Zero protected files modified; `runs/*` (`v102_verify_shots/`, `voices/g4_samples/`) untouched and gitignored.
-
-## 43. feat(juju-lite): v1.0.1 channel isolation, Seals 0.8.1, proactive engine, Win launcher & Ambi Sift
-
-## Summary
-Ships verified **Juju Lite v1.0.1** (38 files, 0 protected files touched):
-
-- **Strict Channel Isolation & Scoping (`scope.py`, `auth.py`, `db.py`, `server.py`):** Per-channel data isolation, scoped queries/routes, and studio locks (`powers_state.json`).
-- **Seals 0.8.1, Channel Context & YouTube Sync (`channel_context.py`, `youtube_sync.py`, `enforcers.py`, `channel_prompts.py`, `seed.py`):** Air-gapped Seals constitution wiring, channel-specific context/prompt injection, and live YouTube sync.
-- **Proactive Engine, Tools & LLM Bridge (`proactive.py`, `tools_engine.py`, `llm_bridge.py`, `pipeline.py`, `agents_roster.py`):** Proactive suggestions, upgraded tool dispatch, and hardened LLM bridge.
-- **Web UI & PWA (`web/sw.js`, `web/styles/app.css`, `web/js/**`):** Updated views (`chat`, `ideas`, `videos`, `approvals`, `numbers`, `settings`), state, API client, modals, and guide.
-- **Cross-Platform Packaging (`apps/juju-lite-win/*`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`):** Windows launcher (`Juju Lite.bat`, `launcher.ps1`, `offline.html`, `build_win.sh`) plus v1.0.1 version bump on macOS and Android manifests.
-- **Verification Suites (`test_isolation_v101.py`, `test_ambi_sift_v101.py`, `test_security_juju_lite.py`):** Automated isolation, Ambi Sift, and security regression coverage.
-
-## Gate Checks
-- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (11,789 added lines, no key shapes, gate open).
-- Zero protected files modified; `runs/*` untouched and gitignored.
-
-## 42. feat(juju-lite): v1.0.0 security hardening, interactive guide & plain-English naming
-
-## What it adds
-Ships **Juju Lite v1.0.0** (`apps/juju-lite/`, `scripts/juju-lite`, macOS & Android app manifests):
-
-- **Security Hardening (`auth.py`, `llm_bridge.py`, `server.py`, `db.py`, `scripts/juju-lite`)**: Local-first auth hardening, v2 authenticated encryption for local provider vault with automatic v1 migration, strict provider key egress protection (foreign `base_url` never receives secrets; remote key writes blocked), and Mac-only CLI `./scripts/juju-lite reset-password <user>`.
-- **Interactive Guide & Contextual Tips (`web/js/guide.js`, `web/js/tips.js`, `web/styles/app.css`, `web/js/app.js`, `web/js/state.js`)**: Built-in interactive tour, plain-English hover/tap tips, and guided onboarding across Studio views.
-- **Plain-English Naming & v1.0.0 Polish (`web/index.html`, `web/manifest.webmanifest`, `web/sw.js`, `web/js/modals.js`, `web/js/views/*.js`, `__init__.py`, `apps/juju-lite-mac/Info.plist`, `apps/juju-lite-android/AndroidManifest.xml`)**: Clean v1.0.0 version bump across backend, macOS, Android, and PWA surfaces with jargon-free labels.
-- **Tests (`apps/juju-lite/test_security_juju_lite.py`, `apps/juju-lite/test_guide_tour.py`)**: End-to-end security hardening and interactive guide verification suites.
-
-## How it was checked
-- `python3 -m unittest apps/juju-lite/test_security_juju_lite.py apps/juju-lite/test_guide_tour.py` -> 10/10 OK
-- `python3 .github/scripts/gate_checks.py diff --base main` -> `{"check": "secrets", "ok": true, "detail": "5099 added lines, no key shapes"}` / `{"gate": "open"}`
-- `./scripts/juju-lite doctor --port 4800 --json` -> `ok: true` (`app_version: "1.0.0"`)
-- Verified zero protected files modified and zero `runs/*` artifacts staged.
-
-## Not verified
-- Live external LLM provider API calls (network calls stubbed in security unit tests).
-
-## 41. feat(juju-lite): Wave 6 Graphite stack bar, Linear 9-key speed & Grokbot voice law
-
-## Summary
-Ships verified Wave 6 of Juju Lite (`apps/juju-lite/`):
-
-- **Graphite Contiguous Stack Bar & Unified Next-Action (`getNextAction` / `runNextAction`)**: Shared next-action resolution and execution across Board, List, Steps, Chat, and Approvals, with explicit upload/budget confirm safety lock.
-- **Linear 9-Key Speed**: Videos & Approvals keyboard triage shortcuts, `Shift+K` catch-up fix, and `Esc` exit from Video Detail.
-- **Grokbot Grade 8–9 Companion Voice Law**: Deterministic 5-check `voice_lint`, `/bro` & `/unslop` slash commands, and 1-tap `Plain words` rewrite.
-- **One Visible Mind & Honest Counts**: `Carrying into the next reply` context strip, honest counts, in-place `→ Rule` promotion, and fake-green data subtractions.
-- **Tests**: `apps/juju-lite/test_voice_lint.py` and updated `apps/juju-lite/test_mental_models_qa.py`.
-
-## Gate & Verification
-- `python3 .github/scripts/gate_checks.py diff --base main` -> `ok: true` (`3401 added lines, no key shapes`, `{"gate": "open"}`)
-- Zero protected files touched; zero `runs/*` artifacts staged.
-
-## 40. feat(juju-lite): Wave 5 Rust v0.4.0 parametric 8-archetype engine, scene-cache patching & phone pairing
-
-## Summary
-Ships the verified Wave-5 Juju Lite stack:
-
-- **Rust `juju-potion-fast v0.4.0`**: parametric 8-archetype JSON scene engine, held-scene buffer cache, and `--only-scene` `<1s` / `23× RT` surgical scene patching.
-- **Canonical `juju.recipe.v1` & Phone Canvas Parity**: `GET/PATCH /recipe` endpoints, Inline Scene-Part Inspector, and 8-archetype Phone Canvas rendering parity.
-- **LAN Phone Pairing & Streaming**: default `0.0.0.0:4800` LAN bind with non-loopback auth guard, 1-scan Camera Pairing (`/pair/{code}`), and `HEAD`/`206` Range video streaming.
-- **Android APK `v0.8.2`**: `jujulite://pair` deep-link handoff, persistent session cookies, and live connection status pill.
-
-## Verification
-- `python3 .github/scripts/gate_checks.py diff --base main` -> `{"check": "secrets", "ok": true}`, `{"gate": "open"}` (zero protected-file violations, zero secrets).
-- 24 source files changed across `crates/juju-potion-fast/`, `apps/juju-lite/`, `apps/juju-lite-android/`, and `scripts/juju-lite`.
-
-## 39. feat(juju-lite): Wave 4 — VidRush 8-Look Gallery, REAV Continuity, PWA/Phone Renderer & Native Mac/APK Builders
-
-## Summary
-
-Ships the verified Wave-4 Juju Lite release:
-
-- **VidRush-Inspired 8-Look Design System Gallery**: `apps/juju-lite/design_system_gallery.py` + live theme switcher & tokens across desktop and mobile views.
-- **Disk-Measured Donor REAV Scene Continuity & Anti-Slideshow Beat Compiler**: `reav_bridge.py`, `beat_contract.py`, and `pipeline.py` enforce true disk-measured donor REAV metrics and continuous motion without slideshow resets.
-- **Explicit Prim Unlock/Revert Protocol & 4-Layer Agent Mind Boundary**: `agents_roster.py`, `channel_prompts.py`, `tools_engine.py`, `llm_bridge.py`, and Approvals/Settings controls.
-- **New Slash Commands**: `/look`, `/unlock-prim`, and `/fix-beat` in `slash_commands.py`.
-- **Standalone On-Device Phone Canvas Renderer & Installable PWA**: `web/js/phone_renderer.js`, `web/manifest.webmanifest`, `web/sw.js`, brand icons (`180`/`192`/`512`), 7-tab mobile bottom nav, and Pure-JS ISO QR Pairing (`web/js/qr.js`).
-- **Native Builders**:
-  - arm64 macOS `.app`/`.dmg` builder (`apps/juju-lite-mac/{Main.swift,Info.plist,build_mac.sh}`)
-  - Offline Android SDK 34 `.apk` builder (`apps/juju-lite-android/{AndroidManifest.xml,res/**,src/**,build_apk.sh}`)
-
-## Verification
-- `python3 .github/scripts/gate_checks.py diff --base main` -> `{"check": "secrets", "ok": true, "detail": "12114 added lines, no key shapes"}` / `{"gate": "open"}`
-- Zero protected files, zero `runs/` binaries or keystores, zero `__pycache__` or `.DS_Store` staged.
-
-## 38. feat(juju-lite): Wave 3 REAV Bridge, Hex/Parakeet voice dictation, Videos cockpit & 12-tab Settings
-
-## Summary
-Ships verified Wave 3 product updates under `apps/juju-lite/` (20 modified + 2 new files):
-- **REAV Bridge (`reav_bridge.py`)**: selective 14-seat `#reav` / `/reav` tagging & self-learning mental models.
-- **Kreelux workflow gems**: folded into agent lessons, skills, and beat provenance.
-- **Voice Dictation (`voice_dictation.py`)**: `$0.00` local Hex/Parakeet voice dictation mic.
-- **Deep-Mind / Simple-Voice Law**: natural `/brew` Seal pulling and upgraded channel prompts.
-- **Videos Cockpit & Studio Gamification**: anti-slop overhaul + real-truth Studio Gamification.
-- **Autopilot, Vault & Search**: 3-Step Autopilot Ritual Wizard, Studio Vault Computer tab, unified `⌘K` Search.
-- **Settings (12 Tabs)**: all 12 Settings tabs with 3 Locked Seals + `Request New Seal Approval`.
-
-## Gate & Verification
-- `python3 .github/scripts/gate_checks.py diff --base main` -> `ok: true` (`11230 added lines, no key shapes`, `{"gate": "open"}`)
-- Zero protected files touched; zero `runs/*`, `__pycache__`, or secret/env files staged.
-
-## 37. feat(juju-lite): Wave 2 — JUJU SEALS 0.8.1 Rust v0.3.0, 36 slash commands, Model×Reasoning picker, Hermes/Grokbot UX & 30m LOT script engine
-
-## Summary
-Ships the verified Wave-2 changes for `juju-lite` and `juju-potion-fast`:
-
-- **JUJU SEALS 0.8.1 (Rust v0.3.0):** Fast Rust indexer & Pinterest harvester (`crates/juju-potion-fast/src/seals.rs`, `main.rs`, `seals_bridge.py`, `rust_bridge.py`).
-- **36 Department Slash Commands:** Full `/` and `$` slash command router and UI palette (`slash_commands.py`, `tools_engine.py`, `server.py`, `chat.js`).
-- **Model × Reasoning Picker & Quick Connect:** Expanded model × reasoning selector plus OpenRouter / DeepSeek Quick Connect (`llm_bridge.py`, `settings.js`, `state.js`).
-- **Hermes / Grokbot Operator UX:** Operator voice, clickable action pills, and highlight-to-act selection bar (`channel_prompts.py`, `agents_roster.py`, `chat.js`, `app.css`, `tokens.css`).
-- **30-Min Multi-Chapter LOT Script Engine & Relay UX:** Collapsible multi-chapter LOT script engine (`longform_script_engine.py`, `pipeline.py`), clutter purge, Relay board drag-and-drop, and `/proceed` handoffs (`approvals.js`, `ideas.js`, `videos.js`, `modals.js`, `seed.py`, `API_CONTRACT.md`).
-
-## Gate & Verification
-- `python3 .github/scripts/gate_checks.py diff --base main`: `ok: true` (13,105 added lines, 0 protected-file violations, 0 secret patterns).
-- 27 files changed strictly inside `apps/juju-lite/` and `crates/juju-potion-fast/`.

@@ -4,6 +4,128 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 19:25 EAT, Thu 10 Dec 2026
+
+## Changed since the last sheet
+
+- As of 19:25 EAT, Thu 10 Dec 2026. Last sheet: 17:24 EAT, same day.
+- Pull requests: 1 open (104), 59 merged, 0 closed. Last sheet: 0 open, 60 merged, 0 closed. Not reconciled: the count of merged PRs fell by one while the list now shows 105 as merged and 104 open.
+- New commits on main since 17:24: 1f894560 (17:03) is older; newer are 1415f61e (18:26) through bffdebaa (19:24). PRs 97 to 103 and 105 are merged. PR 104 is open.
+- Mac load (1, 5, 15 min): 3, 2, 2. Was 3, 6, 6.
+- Paid calls: 13,810, $39.9821. Unchanged since the last sheet.
+- Messages: the lead's 17:58 message (7-agent fleet mapping pictures drift; no fix yet). Worker frame reviews 16:53 to 17:20 (21 frames, coherence 8 to 72). Tehuti's 17:57 day-log entry on the same root causes.
+- Day log: TEHUTI 17:57 entry. No entry after it.
+- Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.
+- Unchanged: finish check, film runs, logged attempts, APK count, rooms, skills, decisions, Google balance.
+
+## What worked and what failed
+
+**Worked:** no test output in this window shows anything working.
+
+**Claimed, not tested** (PR titles and commits):
+- PRs 97 to 103, 105: Jonah voice ban; 1.2.6 storyboard and OS director; UX benchmark; coherence oracle and 3-fleet benchmark; subject-faithful harvester and two-stage reviewer; version parity; batched two-stage harvester.
+- PR 104 (open): Bygone x Three Pillars REAV wavelength, subtext briefs, ON/OFF cadence, 3-failure-mode oracle.
+- Commit bffdebaa: merge of the REAV wavelength branch.
+
+**Failed or weak:**
+- Every PR from 37 to 105 lists a FAILURE check. Not reconciled.
+- Lead, 17:58: the picture drift has five causes: storyboard notes copy the narration; search drops nouns and adds mood words; two Pinterest and Flickr sources ignore the query; rejected pictures still ship (orange: 6 approved, 10 used); the edit merges sentences and drops spoken text. No fix is in place yet.
+- Tehuti, 17:57 (same causes, file-level trace in fleet 1, not finished).
+- Worker frame reviews, 16:53 to 20:20 window (17:20 last): 21 frames, coherence 8 to 72. The film is not named. Flags: AI-looking noir portraits, search-query labels shown as title bars, wrong subjects (a matador, a child on a forest path, a pin-up, a bodiless still life), near-black frames with one word "Breathe...", a clock-less illusion film. These are the worker's judgments, not Ambi's.
+- Day log, 12:14 (MUNGURA): no A100 run receipt. End-to-end Colab render not evidenced.
+- Day log, 12:21 (MUNGURA): no pytest or harvester run receipt. Test file exists, never run.
+
+**Ambi's refusals and verdicts** (his sense, not softened):
+- 24 Nov, code-drawn storyboard frames: "garbage".
+- 24 Nov, script line "the sun gave nothing": "What kind of slop is that?"
+- 24 Nov, McDonald's dot strip: "the worst looking thing ive ever seen".
+- 24 Nov, sheet of 36 palettes: "Just like some slideshows. 2017".
+- 6 Dec, one-minute depiction: "is very weak".
+- 6 Dec, screen clutter and sound: "too much on the screen at once", "a mess".
+- 6 Dec, agent spend: "useless".
+- 8 Dec, Juju Lite films, via the lead: "such terrible slop".
+- 9 Dec, teacup film, via the worker: "worst video I've ever seen"; "none of this is the 4phy system".
+- Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in the facts.
+- 10 Dec, via the lead: the three 1-minute seal tests: orange has zero coherence, red drifts after 1:00 (0:52, 1:13, 1:25 wrong), yellow the same; ban the Inworld voice Jonah; name the release 1.2.6, not v2.
+
+## App engine and films
+
+- Finish check: 1 of 23 clauses true. Not done. The facts do not name the clause.
+- Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD. None since 25 Nov 11:25.
+- The one DONE run: strip-japan, 60 s, 0.008751 US, 25 Nov 08:34.
+- Newest HOLD: ottoman12f, stopped at Pictures and form. Newest FAILED: proof12c, stopped at Render and mix.
+- The lead's 9 Dec final renders are not in the run list. Not reconciled.
+- Three-seal 1-minute tests (orange, red, yellow) on 10 Dec: judged by Ambi as above. Not in the run list.
+- Logged attempts: 581 kept, 76 reverted, 52 inconclusive.
+- No voice in any real film. No sound check has a result.
+- Story Drama 2D: stopped on 9 Dec before its sound check.
+- Code: 90,002 lines in 18 crates; 60 skills; 35 decisions; 17 design-system libraries on disk.
+
+## Web app and rooms
+
+- 25 rooms drawn. No web suite run since 5 Dec. Browser checks of 6 and 7 Dec not re-run after v1.0.1.
+- Claimed, not tested: installer progress, Cancel, resume and direct launch (PRs 67 to 70); Juju Lite browser setup (PR 66); scroll and mobile fixes (76, 78, 81); instant Ideas swap (81); 1.2.6 UX benchmark (PR 100).
+- PR 71 and PR 82 name items that may overlap the lead's 11:03 setup plan. Not checked.
+- VPN: the plan names Windscribe; PR 82 names Proton Unlimited VPN. Which ships is not on record.
+- The approvals banner shows machinery counters at rest. A reviewer says this breaks Ambi's rule of no scores on the surface.
+- Not built, as far as on record: the Guide and Tips switch; the sign-in lockout.
+
+## Mac app and APK
+
+- One APK file built. No record of a shipped build. No Mac app build named.
+- PR 39 (7 Dec) claims native Mac and APK builders. Not verified.
+- The release lock stays closed until both suites pass on one build. No record that they pass.
+- The phone suite has not run since 5 Dec. Nothing has run on a real phone.
+
+## Agents running now
+
+- The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.
+- Lead: the latest message is 17:58: a 7-agent fleet is mapping the drift causes and building a new score. No fix shipped. He says the build fleet follows.
+- Tehuti (day log 17:57): fleet 1 workflow wf_5a698b41-319, seven lanes, status in progress.
+- Workers: frame reviews, the last at 17:20. Reports only.
+
+## Money spent on services
+
+Total: $39.9821 over 13,810 calls. Unchanged since the last sheet.
+- DeepSeek: $11.1336, 7,287 ok, 23 failed. Last ok 29 Nov.
+- OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.
+- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec 10:35.
+- Inworld: $4.3336, 669 ok, 2 failed. Last ok 10 Dec 16:34.
+- WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
+- Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
+- Fish Audio: no ledger line. Colab and A100 runs not on record.
+- Google account balance: −CA$4.67, read by the lead at 10:39 on 09 Dec. Not re-read. API voice and images blocked until above $0. No top-up on record.
+- No spend rule from Ambi since "useless" (6 Dec).
+
+## Broken, blocked or open
+
+- Picture drift: five causes named by the lead and Tehuti. No fix merged yet.
+- Google balance below $0. API voice and images blocked.
+- No voice in any real film.
+- Every PR from 37 to 105 lists a FAILURE check. Not reconciled.
+- PR 104 open; checks FAILURE. Not merged.
+- PR count moved from 60/0/0 to 59/1/0. Not reconciled.
+- Claims in PRs 63 to 105 and their commits: not tested. The 10 times vs 73.4 times conflict is open.
+- Colab: no end-to-end render on record. The "10x faster" claim is not measured.
+- Harvester: test file exists, never run.
+- Worker frame reviews: the film is not named. Their flags are open.
+- VPN: two names on record (Proton, Windscribe). Scope not settled.
+- Design bake-off iteration 1: no result on record.
+- Security: no review of the 6 Dec hardening work on record.
+- Python or Rust for the two servers: not decided. DeepSeek status: one source says retired, another says default. Not checked live.
+- Style conflict: sentence limit 13.8 words in one rule, 18.0 in code.
+- Windows first-launch warnings for the browser: no fix on record.
+- Setup plan and PRs 71 and 82 may overlap. Not on record.
+
+## Waiting on Ambi
+
+1. Which upload, which channel, how long, due in 3 hours. The worker's deadline passed 23:52, 09 Dec. No answer on record.
+2. The worker's five questions, no answer on record: keep 3D paused for this pilot; lift the 8 Dec ban on coded scenes, with conditions; use the silence-panic cold open as the pilot voice; hand-direct the pilot as the gold example; no bodies drawn in code.
+3. ABV v10 voice (PRs 83 and 93): no listen on record. Jonah voice ban (10 Dec) is a decision on record; the replacement voice is not.
+4. Story Drama 2D: direction on the season engine and the unfinished sound check.
+5. Google balance: no top-up or spend decision on record.
+6. The lead's 11:03 setup plan: no decision on record.
+
 # Sheet of 17:24 EAT, Thu 10 Dec 2026
 
 ## Changed since the last sheet
@@ -123,6 +245,7 @@ Total: $39.9821 over 13,810 calls.
 4. Story Drama 2D: direction on the season engine and the unfinished sound check.
 5. Google balance: no top-up or spend decision on record.
 6. The lead's 11:03 setup plan: no decision on record.
+
 
 # Sheet of 15:23 EAT, Thu 10 Dec 2026
 
@@ -247,6 +370,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 7. The lead's 11:03 setup plan: no decision on record.
 
 
+
 # Sheet of 13:22 EAT, Thu 10 Dec 2026
 
 ## Changed since the last sheet
@@ -368,6 +492,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 
 
 
+
 # Sheet of 11:19 EAT, Thu 10 Dec 2026
 
 ## Changed since the last sheet
@@ -480,6 +605,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 4. Story Drama 2D: direction on the season engine and the unfinished sound check.
 5. Google balance: no top-up or spend decision on record.
 6. The lead's 11:03 setup plan: no decision on record.
+
 
 
 
@@ -597,6 +723,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 
 
 
+
 # Sheet of 07:17 EAT, Thu 10 Dec 2026
 
 ## Changed since the last sheet
@@ -709,6 +836,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 
 
 
+
 # Sheet of 05:16 EAT, Thu 10 Dec 2026
 
 ## Changed since the last sheet
@@ -815,6 +943,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 3. **Spirit-body demo**: play the 8-second video and say whether the motion feels right (lead, 19:54, 09 Dec).
 4. **Story Drama 2D**: direction on the season engine and the unfinished sound check.
 5. **Google balance**: no top-up or spend decision on record.
+
 
 
 
@@ -935,6 +1064,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 
 
 
+
 # Sheet of 20:55 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -1041,6 +1171,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 3. **Spirit-body demo**: play the 8-second video and say whether the motion feels right (lead, 19:54).
 4. **Story Drama 2D**: direction on the season engine and the unfinished sound check.
 5. **Google balance**: no top-up or spend decision on record. Only Google can say whether images and voice bill from one credit (lead, 10:39).
+
 
 
 
@@ -1189,6 +1320,7 @@ Total: $39.8984 over 13,806 calls. Unchanged.
 
 
 
+
 # Sheet of 16:52 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -1322,6 +1454,7 @@ Total: $39.8984 over 13,806 calls.
 
 
 
+
 # Sheet of 14:51 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -1439,6 +1572,7 @@ Total: $39.8984 over 13,806 calls.
 - No top-up request or spend decision on record since the Google balance went negative. Only the Google account can say whether images and voice bill from one credit (lead, 10:39).
 - No spend rule from Ambi since "useless" (6 Dec). The lead's $0 rule is his own.
 - Story Drama 2D: the day log says Ambi ordered it. No direction on record since.
+
 
 
 
@@ -1580,6 +1714,7 @@ Total: $39.8758 over 13,795 calls. Unchanged since 10:48.
 
 
 
+
 # Sheet of 10:48 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -1703,6 +1838,7 @@ Total: $39.8758 over 13,795 calls.
 
 
 
+
 # Sheet of 08:47 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -1797,6 +1933,7 @@ The spend of the ten workers is not on record. No balance or spending cap is in 
 
 - No new question for Ambi is on record. His order for the second design system is a decision, not a question.
 - Questions from 8 Dec (the pilot verdict, the 15-minute film rebuild, Inworld against Google voice, the Gemini thread) are older than 18 hours and not repeated, so they are dropped.
+
 
 
 
@@ -1943,6 +2080,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 
 
 
+
 # Sheet of 04:45 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -2058,6 +2196,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 - Whether the full 15-minute film is rebuilt the same way. No decision on record.
 - The Inworld versus Google voice comparison is unjudged. The auditors did not listen. The lead leaves "Inworld was worse than Google" as Ambi's call (10:11).
 - Pasting the pilot brief into the Gemini thread (lead, 10:11). The thread's status is not on record.
+
 
 
 
@@ -2208,6 +2347,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 
 
 
+
 # Sheet of 00:43 EAT, Wed 09 Dec 2026
 
 ## Changed since the last sheet
@@ -2324,6 +2464,7 @@ The ledger has not moved since 10:35 on 8 Dec. The spend of the 11:01 pilot and 
 - Whether the full 15-minute film is rebuilt the same way. No decision on record.
 - The Inworld versus Google voice comparison is unjudged. The auditors did not listen. The lead leaves "Inworld was worse than Google" as Ambi's call (10:11).
 - Pasting the pilot brief into the Gemini thread (lead, 10:11). The thread's status is not on record.
+
 
 
 
@@ -2478,6 +2619,7 @@ The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04
 
 
 
+
 # Sheet of 20:41 EAT, Tue 08 Dec 2026
 
 ## Changed since the last sheet
@@ -2595,6 +2737,7 @@ The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04
 - Whether the full 15-minute film is rebuilt the same way. No decision on record.
 - The Inworld versus Google voice comparison is unjudged. The auditors did not listen. The lead leaves "Inworld was worse than Google" as Ambi's call (10:11).
 - Pasting the pilot brief into the Gemini thread (lead, 10:11). The thread's status is not on record.
+
 
 
 
@@ -2755,6 +2898,7 @@ The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04
 
 
 
+
 # Sheet of 16:39 EAT, Tue 08 Dec 2026
 
 ## Changed since the last sheet
@@ -2870,6 +3014,7 @@ The ledger has not moved since 10:35. The spend of the 11:01 pilot and the 12:04
 - Whether the full 15-minute film is rebuilt the same way. No decision on record.
 - The Inworld versus Google voice comparison is unjudged. The auditors did not listen. The lead leaves "Inworld was worse than Google" as Ambi's call (10:11).
 - Pasting the pilot brief into the Gemini thread (lead, 10:11). The 11:01 pilot answers part of it. The thread's own status is not on record.
+
 
 
 
@@ -3037,6 +3182,7 @@ The ledger did not move between 10:35 and 14:38. The spend of the 11:01 pilot an
 
 
 
+
 # Sheet of 12:37 EAT, Tue 08 Dec 2026
 
 ## Changed since the last sheet
@@ -3156,6 +3302,7 @@ The ledger did not move between 10:35 and 12:37. The spend of the 11:01 pilot an
 - The Inworld versus Google voice comparison is unjudged. The auditors did not listen. The lead leaves "Inworld was worse than Google" as Ambi's call (10:11).
 - The 10:11 ask to paste the pilot brief into the Gemini thread is answered in part by the 11:01 pilot. The Gemini thread's own status is not on record.
 - The asks from 6 and 7 Dec are older than 18 hours and not repeated, so they are dropped. No answer to them is on record.
+
 
 
 
@@ -3326,6 +3473,7 @@ No balance or spending cap is in the facts. Ambi called agent spend "useless" (6
 
 
 
+
 # Sheet of 08:34 EAT, Tue 08 Dec 2026
 
 ## Changed since the last sheet
@@ -3431,6 +3579,7 @@ No balance or spending cap is in the facts. Ambi called agent spend "useless" (6
 
 - No open ask is in the facts this round.
 - The asks from 6 and 7 Dec are older than 18 hours and not repeated, so they are dropped. No answer to them is on record.
+
 
 
 
@@ -3615,6 +3764,7 @@ No balance or spending cap is in the facts. The voice pot balance of $82.64 is o
 
 
 
+
 # Sheet of 04:31 EAT, Tue 08 Dec 2026
 
 ## Changed since the last sheet
@@ -3740,6 +3890,7 @@ No balance or spending cap is in the facts. The voice pot balance of $82.64 is o
 13. Decide the hold-cap conflict before a 480p test of the 5,500-word script.
 14. Decide literal versus non-literal cuts for Blacksite-style scenes.
 15. Confirm the merges of v1.0.1 to v1.0.6, given failing checks on PRs 37 to 46, if he wants them.
+
 
 
 
@@ -3938,6 +4089,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 
 
 
+
 # Sheet of 00:30 EAT, Tue 08 Dec 2026
 
 ## Changed since the last sheet
@@ -4092,6 +4244,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 13. Font rule: which wins, AGENTS.md (Switzer only) or the identity files. Needed before a cheap model picks fonts.
 14. Background rule: pure black (direct.md) or the cream worlds (sfe-king.json).
 15. Confirm the v1.0.1, v1.0.2 and v1.0.3 merges (PRs 43, 44, 45), with failing checks on PRs 37 to 45, if he wants them.
+
 
 
 
@@ -4313,6 +4466,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 
 
 
+
 # Sheet of 20:28 EAT, Mon 07 Dec 2026
 
 ## Changed since the last sheet
@@ -4489,6 +4643,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 
 
 
+
 # Sheet of 18:27 EAT, Mon 07 Dec 2026
 
 ## Changed since the last sheet
@@ -4614,6 +4769,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 10. Go-ahead for the map spec: one 10-second 360p render, then a motion check. None recorded.
 11. Go-ahead for the Juju Bench build. None recorded.
 12. Confirm Wave 3 to Wave 6 merges to main (PRs 37 to 41, merged 07 Dec) are what he wants, given failing checks on each.
+
 
 
 
@@ -4812,6 +4968,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 
 
 
+
 # Sheet of 14:26 EAT, Mon 07 Dec 2026
 
 ## Changed since the last sheet
@@ -4935,6 +5092,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 8. Go-ahead for the Juju Bench build. None recorded.
 9. Decide whether to commit the Wave 3 changes against HEAD e93ca500 (MUNGURA, 12:41).
 10. Say "send it" to post the face note to jj-potion. Not sent.
+
 
 
 
@@ -5133,6 +5291,7 @@ No balance or spending cap is in the facts. Neon runs and local transcription ar
 
 
 
+
 # Sheet of 08:11 EAT, Mon 07 Dec 2026
 
 ## Changed since the last sheet
@@ -5237,6 +5396,7 @@ Total: $36.5517 over 13,548 calls. No balance or spending cap is in the facts. N
 9. Pick the research document's first candidates, W2 and W3. Nothing decided.
 10. Run #11's 08:44 instruction on 6 Dec, "execute, dont wait for my confirmation": no reply recorded.
 11. Say "send it" to post the 6-line face note to the jj-potion thread. Not sent.
+
 
 
 
@@ -5426,6 +5586,7 @@ Total: $36.5517 over 13,548 calls. No balance or spending cap is in the facts. N
 
 
 
+
 # Sheet of 04:09 EAT, Mon 07 Dec 2026
 
 ## Changed since the last sheet
@@ -5539,6 +5700,7 @@ Total: $36.5517 over 13,548 calls. No balance or spending cap is in the facts. T
 8. Choose among TEHUTI's three fixes: pin a measured baseline, restore decision rows, wire the beliefs.
 9. Pick the research document's first candidates: W2 meaning gate and W3 capture bake-off. Nothing decided.
 10. Run #11's 08:44 instruction "execute, dont wait for my confirmation": no reply recorded.
+
 
 
 
@@ -5740,6 +5902,7 @@ Total: $39.3427 over 13,784 calls. No balance or spending cap is in the facts. T
 
 
 
+
 # Sheet of 00:06 EAT, Mon 07 Dec 2026
 
 ## Changed since the last sheet
@@ -5852,6 +6015,7 @@ Total: $39.3427 over 13,784 calls. No balance or spending cap is in the facts. T
 8. Run #11's 08:44 instruction "execute, dont wait for my confirmation": no reply recorded.
 9. Confirm or reject four locked calls; decide five lexicon calls; rule on small text over a big word; rights on the Nighthawks (1942) images.
 10. Say "send it" for the lead's six-line note to the jj-potion thread with the feeling-tag recommendation for the picture picker. The lead has not sent it.
+
 
 
 
@@ -6052,6 +6216,7 @@ Total: $39.3427 over 13,784 calls. No balance or spending cap is in the facts. N
 
 
 
+
 # Sheet of 20:03 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -6157,6 +6322,7 @@ Total: $38.4989 over 13,728 calls. No current balance or spending cap is in the 
 6. Go-ahead for the map spec: one 10-second 360p render, then a motion check. None recorded.
 7. Choose among TEHUTI's three fixes: pin a measured baseline, restore the missing decision rows, and wire the beliefs.
 8. Run #11's 08:44 instruction to "execute, dont wait for my confirmation": no reply or status recorded since.
+
 
 
 
@@ -6315,6 +6481,7 @@ The ledger is unchanged from the last sheet. No current balance or spending cap 
 4. Rights decision on the *Nighthawks* images in both bench B3 pieces.
 5. Standing instruction from Run #11 (08:44): keep sound effects minimal, cut on-screen load by 90%, and "execute, dont wait for my confirmation." No reply recorded since.
 6. Bench build: spec delivered 10:22. Waiting on a go-ahead.
+
 
 
 
@@ -6520,6 +6687,7 @@ The new per-service figures replace the older ones. The last sheet's Anthropic l
 
 
 
+
 # Sheet of 13:11 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -6630,6 +6798,7 @@ The new per-service figures replace the older ones. The last sheet's Anthropic l
 5. Rights decision on the *Nighthawks* images in both bench B3 pieces.
 6. Standing instruction from Run #11 (08:44): keep sound effects minimal, cut on-screen load by 90%, and "execute, dont wait for my confirmation." No reply recorded since.
 7. Bench build: spec delivered 10:22. Waiting on a go-ahead.
+
 
 
 
@@ -6826,6 +6995,7 @@ As of 11:10 EAT, Sun 06 Dec 2026. Covers 09:09 to 11:10 EAT.
 
 
 
+
 # Sheet of 09:09 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -6923,6 +7093,7 @@ As of 09:09 EAT, Sun 06 Dec 2026. Covers 07:08 to 09:09 EAT.
 2. Decide five lexicon calls the lead ranks highest: holds up to 16.5 s, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. Eleven lexicon calls in all break a standing law.
 3. Rule on small text stacked over a big word. King's canon bans it; the lab brief and the donor allow it. The lead left the guard as a warning and built A/B test 2 for this ruling.
 4. Should Neon medium be the default for every sub-agent fleet? Asked 19:40 Dec 5; no answer.
+
 
 
 
@@ -7070,6 +7241,7 @@ As of 07:08 EAT, Sun 06 Dec 2026. Covers 05:07 to 07:08 EAT.
 2. Decide the five lexicon calls the lead ranks highest: long quiet holds up to 16.5 s, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. Eleven lexicon calls in all break a standing law.
 3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40 on 5 Dec. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
+
 
 
 
@@ -7272,6 +7444,7 @@ As of 05:07 EAT, Sun 06 Dec 2026. Covers 03:06 to 05:07 EAT.
 
 
 
+
 # Sheet of 03:06 EAT, Sun 06 Dec 2026
 
 ## Changed since the last sheet
@@ -7373,6 +7546,7 @@ Covers 06 Dec 01:03 to 03:06 EAT.
 3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
 5. Confirm or reject the four locked calls the red-seal treatment attributes to him. No message from him records them.
+
 
 
 
@@ -7583,6 +7757,7 @@ Covers 05 Dec 23:02 to 06 Dec 01:03 EAT.
 
 
 
+
 # Sheet of 23:02 EAT, Sat 05 Dec 2026
 
 ## Changed since the last sheet
@@ -7686,6 +7861,7 @@ Covers 05 Dec 21:01 to 23:02 EAT.
 2. Eleven calls in the director lexicon where the reference breaks a standing law. The lead asks for a decision on the five that matter most: long quiet holds, flat colour filling half the frame, a blank screen on purpose, sound at sentence ends, and simple stick drawings. The lead reports a power freeze on these runs to 2 January.
 3. Should Neon medium be the default for every sub-agent fleet? The lead asked at 19:40. No answer appears.
 4. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
+
 
 
 
@@ -7894,6 +8070,7 @@ Covers 05 Dec 18:59 to 21:01 EAT.
 
 
 
+
 # Sheet of 18:59 EAT, Sat 05 Dec 2026
 
 ## Changed since the last sheet
@@ -7984,6 +8161,7 @@ Covers 05 Dec 16:57 to 18:59 EAT.
 
 1. Yes or no: start version 0.5.2, which adds voice and painted thumbnails to the app, at about $20 to $25 more. The lead asked at 10:11. No answer appears.
 2. The lead reads Ambi's messages in the Potion thread as input. No decision from him is recorded there.
+
 
 
 
@@ -8180,6 +8358,7 @@ No other decision from Ambi appears in the messages. The Kingdoms pause and the 
 
 
 
+
 # Sheet of 08:31 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -8275,6 +8454,7 @@ Covers 06:29 to 08:31 EAT, Mon 30 Nov 2026.
 9. Home screen: confirm the approved-sheet plan the code run is following.
 10. Spiral channels: "Spiral5D" and "spiral 5d" left as they are. Rename or keep.
 11. Pick the X bio.
+
 
 
 
@@ -8487,6 +8667,7 @@ Covers 04:29 to 06:29 EAT, Mon 30 Nov 2026.
 
 
 
+
 # Sheet of 04:29 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -8583,6 +8764,7 @@ Covers 02:28 to 04:29 EAT, Mon 30 Nov 2026.
 6. Delete the pasted credential and rotate it.
 7. Name the first proof channel. Decide whether to keep the phone test PIN in use.
 8. Pick the X bio.
+
 
 
 
@@ -8802,6 +8984,7 @@ Covers 00:27 to 02:28 EAT, Mon 30 Nov 2026.
 
 
 
+
 # Sheet of 00:27 EAT, Mon 30 Nov 2026
 
 ## Changed since the last sheet
@@ -8898,6 +9081,7 @@ Covers 22:26 to 00:27 EAT, Mon 30 Nov 2026.
 7. Delete the pasted credential and rotate it. Ambi's key was saved to the Mac keychain at 19:09; value not logged.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Pick the X bio.
+
 
 
 
@@ -9136,6 +9320,7 @@ Covers 20:24 EAT to 22:26 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 20:24 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -9237,6 +9422,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Delete the pasted credential and rotate it.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Pick the X bio.
+
 
 
 
@@ -9474,6 +9660,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 16:22 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -9569,6 +9756,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Name the first proof channel and the phone model. Plug in a real phone.
 9. Ship 0.5.0 now, or hold for the rebuilt screens (lead's run is the rebuild).
 10. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 
 
@@ -9732,6 +9920,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 8. Judge the three rewritten titles; the lead says one still reads awkward.
 9. Subtitles: word by word, or keep R0. No ruling yet.
 10. Listen to the sound set. Not done.
+
 
 
 
@@ -9964,6 +10153,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 10:18 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -10067,6 +10257,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Confirm three doors and the Door's per-person split.
 8. Five Lato font findings: waived to you as font owner.
 9. Judge the three rewritten titles; the lead says one still reads awkward.
+
 
 
 
@@ -10324,6 +10515,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 06:12 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -10435,6 +10627,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 9. Three doors (Altar, Cauldron, Shelf): not decided.
 10. Five Lato font findings: waived to him as font owner.
 11. Judge the lead's three rewritten titles. The lead says one still reads awkward.
+
 
 
 
@@ -10687,6 +10880,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 02:01 EAT, Sun 29 Nov 2026
 
 ## Changed since the last sheet
@@ -10776,6 +10970,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 5. Rule on the spend cap: $35 or 10 US.
 6. Rule on Neon as the planner without a side-by-side test.
 7. Remove the extra Spiral channel: tap its bin, type DELETE, tap Delete.
+
 
 
 
@@ -11015,6 +11210,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 20:47 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -11107,6 +11303,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Lead asks: may Neon become the planner without the side-by-side test?
 8. Play the wax-seal file approve_seal_sketch.ogg and say yes or no.
 9. Plug in a real phone so the Android build can be pressed.
+
 
 
 
@@ -11352,6 +11549,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 16:44 EAT, Sat 28 Nov 2026
 
 ## Changed since the last sheet
@@ -11438,6 +11636,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 6. Rule on the cap: $35, or the audit's 10 US.
 7. Rule on "forget Neon if expensive" against the learn route.
 8. Plug in a real phone. No real-device test is on record.
+
 
 
 
@@ -11604,6 +11803,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Say whether to build colours and films for the five High Juju looks now.
 8. Plug in a real Galaxy. Phone tests have run on an emulator only.
 9. Rule on night on two grounds: parked, no ruling.
+
 
 
 
@@ -11860,6 +12060,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 18:05 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -11956,6 +12157,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 7. Approve or change the outlier and flop cut-offs.
 8. Night on two grounds: parked, no ruling yet.
 9. The no-tell-frames subtitle call. 18 canon faults wait on it.
+
 
 
 
@@ -12230,6 +12432,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 09:00 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -12420,6 +12623,7 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 
 
 
+
 # Sheet of 04:46 EAT, Thu 26 Nov 2026
 
 ## Changed since the last sheet
@@ -12506,192 +12710,3 @@ Covers 18:23 to 20:24 EAT, Sun 29 Nov 2026.
 9. Plug in the Galaxy.
 10. Tehuti's five questions are unanswered (01:41): odds in counts, hatched own record, outside dating, banners, Night keeps the globe.
 11. Critique the 12-minute Africa film, the US states film and Night round two.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Sheet of 02:43 EAT, Thu 26 Nov 2026
-
-## Changed since the last sheet
-- Covers 00:41 to 02:43 EAT Thu 26 Nov 2026. Current time 02:43.
-- Spend rose from $29.91 to $32.34 over 9,048 to 9,839 paid calls. DeepSeek +$2.14, OpenRouter +$0.12, Google +$0.04, Inworld +$0.17. Lead's cap was $35. Worker reports test spend $32.40 of $35 (02:43 worker message, 01:34 Tehuti said $30.41 of $35; the later figures differ, the ledger is used here).
-- Finish check: 1 of 23 clauses true, unchanged.
-- Pull requests: 7 open, 19 merged, 1 closed, unchanged.
-- Main: newest commit still 11:13 on 25 Nov. Tehuti's time-map and Juju Roots work is uncommitted (Tehuti, 02:30 and 02:41). Nothing committed.
-- Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD, unchanged. No new `juju make` run in FACTS. Newest DONE is still strip-japan.
-- Rust: 35,232 lines in 15 crates, unchanged. Decisions: 27 (was 25). Skills 56, rooms 20, APK 0, unchanged.
-- Logged attempts: 328 kept (was 313), 50 reverted (was 45), 52 inconclusive (was 50).
-- Mac load 52, 57, 49 (was 42, 47, 58). Agent transcripts written in the last 10 minutes: 0.
-- Writer lane closed (Tehuti, 00:52; lead, 00:49). Short two-minute scripts: DeepSeek won 6 of 8 films, 18 of 24 votes, seven films reuse version 4 drafts. Long 19-minute script judged 3 of 10 (lead, fresh reader). Max thinking: 7 of 12 votes at twice the time and cost; low stays default. Hard read wired but off (0.023 US, over the 0.02 bar).
-- Juju Shots (picture-first films) started. First takes self-judged 4.5 to 6.5 (Tehuti, 01:39, 02:34). Round two: scar, bristol, khovd; no blind eye has judged them.
-- Juju Roots: source shelf of 80 open sources, 12 refused, Africa world book of 435 rows (10 readers of UNESCO GHA II to IV). check.py prints TRUE (Tehuti, 02:30, 02:41). Corrections: Mehrgarh disputed, Turin papyrus counts, Native Land refused by its licence.
-- Juju Roots: check.py now fails on a year that stands on no page (planted fault fired, 02:39).
-- Time maps: seven-minute Africa story (43 stops, 490 s) rebuilt from proved sources; tm-sahara roads by a stated rule; tm-asia new (14 stops, 210 s). Africa turn stops: 21 of 28 quoted, 7 title only, 7 marked argued. Lead's mark on Asia 7, South America 6, Europe 5, North America held back (Tehuti, 01:11).
-- Juju Kinds: seven story kinds in code; Istanbul and po3 gold unchanged to the byte (golden.py, 01:41).
-- Juju Dates crate (juju-maps/dates): builds; 19 law tests pass; render and camera framing not yet checked (Tehuti, 02:32).
-- Blind test on Juju Poly bodies lost: with 2, without 4, equal 2 (worker, 00:39). Models now shown only in views closer than about 250 km (Tehuti, 01:34).
-- Voice Harold banned (Tehuti, 00:51). Voices: 19 of 19 pass the hard-name check at 0.91 or better (machine listener). Wired as Àṣẹ Regular V 0.3.
-
-## What worked and what failed
-**Worked** (as reported)
-- DeepSeek two-minute scripts: 6 of 8 films, 18 of 24 votes (lead, 00:48; Tehuti, 00:49). Lost Istanbul 0 of 3 and Congo 1 of 3.
-- Africa time map: Ambi "absolutely beautiful ... almost perfect" (relayed 00:02, earlier). Seven-minute Africa redrawn at 1.6 cents, mark 7 (Tehuti, 01:34).
-- Juju Roots check.py TRUE; fires on planted faults (Tehuti, 02:30, 02:41).
-- Africa world book: before 1000 BC 25 events vs 2 in old film (worker, 02:40). Measured.
-- Turn stops: 36 of 36 turns on screen (worker, 02:44).
-- Time-type page: blind readers 5.4 and 5.1 against 4 for old films (Tehuti, 01:34). Nobody has seen it move.
-- Safety net: planted fault caught; ./ju doctor 10 of 10 (Tehuti, 00:42).
-- Tile cache moved; CPU 73 to about 41 (Tehuti, 00:43).
-- Stories: 5 of 6 pass check (worker, 02:43); tm-output fails one gap.
-
-**Failed or refused**
-- Juju Poly bodies: blind test lost (2 with, 4 without, 2 equal). Bar not met. Live set is the old one Ambi rated 8. Istanbul frozen.
-- Max thinking: 7 of 12 votes at 0.037 US against 0.017 for low; not the default (lead, 00:49).
-- Long 19-minute script: 3 of 10, fresh reader. Pockets planned one by one; no person carries the film (lead, 00:49).
-- Congo economics sheet: a railway company's paperwork; two listeners preferred the old headings (lead, 00:49).
-- Istanbul under the writer: lost 0 of 3 (lead, 00:48). Rule to catch pairs of towns not yet heard by a listener.
-- Juju Shots first takes: 4.5 to 6.5 by the builder's own eye; no blind judge yet (Tehuti, 01:39). Night round one: quakes "the ground moved" repeats, false "not broken since 1992" line (lead, 01:xx and 02:34).
-- Night round two: frame, figures from the sentence, dated shapes. Bristol, scar, khovd tested; bristol towns faint.
-- Africa turn stop dates: 7 wrong against sources, shown as argued (worker, 02:44).
-- Ambi's refusals still stand: stand-in drawings, "slop" line, dot strip, 36-palette sheet, parchment, Moko Day, Jenny ring (unjudged), glowing border and cheesy arrow of film 4.
-- Ambi's 8 on Istanbul gold: kept as the live set.
-- Ambi on Jakarta: "terribly bad", voice "AI-ish". Jakarta voice: banned Harold voice used (Tehuti, 01:34).
-
-## App engine and films
-- Juju make: newest DONE is still strip-japan (60 s, 08:34, 25 Nov).
-- Time maps, newest: tm-africa (43 stops, 490 s, rebuilt from proved sources); tm-africa-long (first ~7 min of 20-min film); tm-sahara; tm-musa; tm-output (fails one gap, 39 s, one stop); tm-asia (14 stops, 210 s, passes check).
-- Time-map frames: four films for critique (Asia, South America, North America, Europe, World) drawn; all decode to 125 s (Tehuti, 01:11). Asia best; North America held back (camera leaves to Siberia).
-- Juju Shots round two: scar (quakes, seen 7 of 8), bristol (Black Death, seen 4 of 13), khovd (Xiongnu, seen 6 of 9). Not blind-judged.
-- Juju Dates: crate builds, 19 tests pass; film render and camera framing not yet checked (Tehuti, 02:32).
-- Voices: 19 on the shelf; Àṣẹ Regular V 0.3 wired; dear Àṣẹ High V 0.3. Ambi still to choose.
-- Sound: nobody has listened to the Ear mix.
-
-## Web app and rooms
-- Not reported in this window. Last reported state (22:39 sheet): every path ends at the practice minute; census 573 controls, 112 real, 160 sample, 131 dead.
-- No new web app report since 22:39.
-
-## Mac app and APK
-- APK files built: 0. Nothing has run on a phone. Not tested.
-- Mac shell still bundles the old rooms (11:06 25 Nov). No release build. Not tested.
-- Juju Pots app at ~/Applications/Juju Pots.app (Tehuti, 23:45): live balances; login not loaded.
-- Juju Maps has its own git repository; a private GitHub save runs every half hour (Tehuti, 23:57).
-- Mac load 52, 57, 49 at 02:43.
-
-## Agents running now
-- The live agent page did not answer; running agents are unknown.
-- Worker (02:43): stories fix file in; rewriting reader to its real shape; the 132 dates and 95 holds from Roots pass law checks; the Africa draw predates fixes and was stopped.
-- Tehuti (02:44 last entry): Juju Roots, Juju Dates, Juju Shots, Juju Kinds, time-map story lane. Last reports: worker 02:44 (Persia–Egypt fix), Tehuti 02:43 (turn stops, titles, Asia pocket).
-- Lead (00:52 last): writer lane closed; no new lead message after 00:49.
-
-## Money spent on services
-- Ledger: 9,839 calls, $32.34 in all.
-- DeepSeek $8.08 (5,855 answered, 17 refused or failed; last 02:42). OpenRouter $12.21 (3,384, 45; last 01:43). Google $7.94 (104, 13; last 00:46). Inworld $3.69 (402, 1; last 02:10). WaveSpeed $0.288 (6, 2; last 25 Nov 11:24). Unsettled $0.14 (7 failed).
-- Cap: $35. Ledger shows about $2.66 left. Worker reports DeepSeek $0.673 for its lane, $0.216 unspent; Tehuti reports DeepSeek 0.589 of 0.60 spent in time-story lane (02:18).
-- Writer lane: DeepSeek about $0.72 of $0.70, GLM $0.03 of $0.05 (lead, 00:49).
-- Neon hard read: 0.023 to 0.024 per two-minute film; wired but off.
-
-## Broken, blocked or open
-- GitHub billing blocks merge of seven pull requests (lead, 08:16 25 Nov). No later report.
-- Main has no new public commit since 11:13 25 Nov. Juju Maps and Roots work is uncommitted.
-- Writer: long form 3 of 10; a sourced sheet per pocket and one carrying person still needed.
-- Istanbul under the writer: lost 0 of 3.
-- Juju Poly bodies: lost blind test; houses that flood and small day boats lost; four verbs lack a still.
-- Juju Shots: no blind judge yet; bristol towns faint; people, bars and years shots weak.
-- Night round one quake line "not broken since 1992" was false and was not caught.
-- Time-map: tm-output fails one gap (39 s, one stop); 7 Africa turn-stop dates argued; engine must draw new Roots rows (FINDS/ACCOUNT types not yet read).
-- Juju Dates: render and framing not verified.
-- Congo economics film wrong; redraw not done.
-- Sound: nobody has listened to the Ear mix.
-- Pots: at 60 films of 22.5 min, pots short about $71 (Estimated).
-- Not proven: a voiced film over 10 minutes; a 20- or 25-minute film; anything on a phone; the 95 of 100 taste bar; the depict card (8 of 12, under 10); Bernal's Black Athena not on the shelf yet.
-
-## Waiting on Ambi
-1. Choose a voice: A or B, C or D.
-2. Close the seven old pull requests, or fix GitHub billing so they merge.
-3. The money window at login: say yes or no.
-4. Name the two film systems or accept "kingdoms" and "wealth".
-5. Pick a name for the voice toggle.
-6. Listen to the Ear mix on gold6 or marmara2.
-7. Decide whether to lift the cap above $35. About $2.66 is left on the ledger.
-8. Plug in the Galaxy.
-9. Tehuti's five questions (odds in counts, hatched own record, outside dating, banners, Night keeps the globe) are unanswered (Tehuti, 01:41).
-10. Critique the new time-map films (Asia, South America, North America, Europe, World) and the Night round-two films.

@@ -1,6 +1,17 @@
 # Juju day log, newest first
 
-Rebuilt 17:24 EAT, Thu 10 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 19:25 EAT, Thu 10 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-10 17:57 EAT — TEHUTI — Juju 1.2.6: Claude took over the 3-seal coherence thread; root causes of word-picture drift found
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.2.6: Claude took over the 3-seal coherence thread; root causes of word-picture drift found
+- Harness: Claude Code (claude-opus-5-5)
+- What happened: Changed: Claude Code (Opus 5.5) took over thread 13fdbd46 after the Antigravity provider failed to open ("gemini-4-neon" not accepted). Ambi's verdict on the three 1-minute seal tests: orange has zero coherence, red drifts after 1:00 (0:52 tree, 1:13, 1:25 wrong), yellow is the same; ban the Inworld voice Jonah; name things 1.2.6, not v2. Why-verdict: the cause is the system, not the films. (1) The storyboard says nothing: visual_note is a verbatim copy of the narration. (2) The query builder drops the nouns and adds mood formulas ("picture afternoon film noir power silence monochrome" for a budget-meeting line). (3) Two "Pinterest-first" sources are query-blind: Mode B /ideas/ graph and the Flickr tag feed. Live probe: "office meeting conference room" returned witchy bedrooms; Flickr returned "Solitude in Smoke" for every query, which is why the same smoking-man plate is in red AND orange. Anonymous Pinterest search returns 0. Wikimedia Commons with the connector UA does return literal meeting rooms. (4) Rejected images ship via curation_fallback (orange: 6 kept, 10 filled). (5) The compiler merged 3 sentences into ~20 s stacks, left spoken empty, titled windows with board names, and used 0 folio quotes. Status-open: fleet 1 workflow wf_5a698b41-319 (7 lanes) is tracing file:line causes, building a sentence-level ruler calibrated to Ambi's verdicts (PR jlr-1.2.6-sentence-ruler), scouting real-search sources, and auditing the Juju Lite app plus the 6-bot chain. Outputs: runs/jlr_1.2.6/fleet1/. Related: runs/jlr_x3_seals/, apps/juju-lite/harvester/.
+- Status: in-progress — fleet 1 diagnosing; build fleet follows
 
 ---
 
