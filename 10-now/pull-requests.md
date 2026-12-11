@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 17:46 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 19:49 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 127 | merged | failure, skipped | feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish | +2158 -113 |
+| 126 | merged | failure, skipped | feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer | +7501 -13 |
 | 125 | merged | failure, skipped | perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets | +2394 -139 |
 | 124 | merged | failure, skipped | feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills | +5897 -0 |
 | 123 | merged | failure, skipped | feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI | +866 -5 |
@@ -63,8 +65,26 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 70 | merged | failure, skipped | fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button | +104 -69 |
 | 69 | merged | failure, skipped | feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI | +241 -86 |
 | 68 | merged | failure, skipped | feat(browser): live progress bar, ETA & Cancel button for Camoufox installer | +200 -30 |
-| 67 | merged | failure, skipped | fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS | +21 -26 |
-| 66 | merged | failure, skipped | feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite | +23792 -10359 |
+
+## 127. feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish
+
+## Summary
+- **Cross-city HTTPS tunnel (`scripts/juju_remote_tunnel.py`, `apps/juju-lite/server.py`):** manages both instant free TryCloudflare HTTPS links and permanent named tunnels (`JUJU_CLOUDFLARED_TOKEN` + `JUJU_REMOTE_HOSTNAME`), never writing tokens to disk or CLI args. Dynamically trusts ONLY the exact active HTTPS tunnel origin (`403` on foreign/HTTP origins, `401` when unauthenticated) and sets `Secure; HttpOnly; SameSite=Lax` cookies behind `X-Forwarded-Proto: https`.
+- **Individual multi-device pairing (`computer.js`, `phone_renderer.js`, `mobile_remote.css`):** Remote tab with 1-click Start/Stop, Copy Link, individual QR codes per person, signed-in devices list, tunnel-safe media URLs, and 390x844 phone polish (zero horizontal overflow, 44px touch targets).
+
+## Verification
+- Live Cloudflare tunnel proof: Ambi phone (390x844), partner laptop (1440x900), and partner phone each paired independently via QR, received Secure/HttpOnly/SameSite=Lax cookies, streamed `206` ranges, and jumped to 10:00 in a real 21m 1080p master in 0.3-4.4s.
+- 19/19 new tests PASS, timeline API PASS, `node --check` PASS, `juju_law_lint.py` 8/8 PASS.
+
+## 126. feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer
+
+## Summary
+- **Sanctioned `purse.py`/`meter.py` Inworld caller (`powers/voice/voice_engine.py`):** restores `_call_inworld_via_purse` strictly through `(local page) with `meter.reserve()`/`settle()`, respecting `runs/meter/cap.json`, `abv_v9` default, Jonah ban, LOT-only guard (opt-in `--allow-non-lot-inworld`), SHA-256 chunk cache, and 48kHz WORD timestamps.
+- **Real-voice shot retimer & deep-ducked quiet mixer (`scripts/pizza_voice_retime.py`):** synthesizes spoken shots, re-times every shot `t0..t1` and every cue (`open_t`, `show_t`, `hide_t`, crimson quote span, folio sweep, stillness, `holds.json`, chapter bounds) to exact real voice timestamps, rebuilds 7-chapter `AMBI-EAR` bed ducked to `-40.0 LUFS` under speech (`25.8 dB` below `-14.2 LUFS` voice) and `-30.0 LUFS` in pauses with pure digital silence on the final 2.5s blackout, and recompiles 1080p30 manifest with 100/100 readiness.
+
+## Verification
+- 27 new tests in `apps/juju-lite/test_voice_retime_and_mix_126.py`, 144 studio tests PASS, `juju_law_lint.py` 8/8 PASS.
+- Full-length 131-shot RedSeal rehearsal on copy: 0 compile errors, 100/100 readiness, exact LUFS verified.
 
 ## 125. perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets
 
@@ -837,19 +857,3 @@ Automatically patches `vllm_omni/patch.py` when latest `vllm` renames `cumem.unm
 ## 68. feat(browser): live progress bar, ETA & Cancel button for Camoufox installer
 
 Streams `pip` and `camoufox fetch` output in real time to expose live percent, MB/speed/ETA, elapsed timer, and a 1-click `POST /api/browser/camoufox/cancel` kill button in Settings -> Apps & Mobile -> Camoufox Multi-Browser.
-
-## 67. fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS
-
-Removes the confusing dead Standalone Browser App PWA card from Settings -> Apps & Mobile and switches `/static/js/*` and `/static/styles/*` to network-first in `sw.js` so UI updates like Camoufox Multi-Browser show up immediately on refresh.
-
-## 66. feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite
-
-## Summary
-- Added cross-platform (macOS + Windows Pro x64) `powers/browser/camoufox_bridge.py` with auto-detection, 1-click background install (`camoufox[geoip]` + `camoufox fetch`), isolated persistent per-channel profiles, optional SOCKS5/HTTP proxy with automatic `geoip=True` WebRTC/timezone/locale lock, and `bot_web_guard()`.
-- Added `/api/browser/camoufox/{status,install,profile,launch}` in `apps/juju-lite/server.py` + WebSocket `camoufox.updated` broadcast.
-- Added clean **Camoufox Multi-Browser** card in **Settings → Apps & Mobile** (`settings.js`) with 1-click Install, optional per-channel proxy slot, and 1-click **Open ↗** launch.
-
-## Verification
-- `python3 powers/browser/test_camoufox_bridge.py` (PASS)
-- `node --check` on `api.js`, `state.js`, `settings.js`, `sw.js` (PASS)
-- Live `GET /api/browser/camoufox/status` verified on port `4800`

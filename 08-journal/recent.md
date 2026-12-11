@@ -1,6 +1,47 @@
 # Juju day log, newest first
 
-Rebuilt 17:46 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 19:49 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 19:22 EAT — TEHUTI — Juju cross-city remote link + per-device pairing proven live (SW4)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (Opus 5.5), sub-agent SW4 for T3 thread 13fdbd46. Branch feat/jlr-126-cross-city-remote-and-mobile, commit 5af10adb, pushed; no PR (lead opens it).
+- Changed: new scripts/juju_remote_tunnel.py (one owner of cloudflared, receipt runs/juju-lite/remote_tunnel.json, quick + named modes, bounded auto-restart); server.py /api/remote/{status,start,stop,devices}, remote fields in /api/health, Host/Origin door now trusts ONLY the live tunnel host (was any *.trycloudflare.com); computer.js Remote tab with one QR per person; phone_renderer.js local media URLs -> same-origin; mobile_remote.css 44px targets.
+- Why/verdict: Ambi wants her (another city) and both phones on the studio separately. Live proof on a real trycloudflare link to a scratch server: 3 devices paired, Secure+Lax cookies, 206 + real 1080p seek to 10:00, laptop logout left the other two in, QR codes decoded to the pair URLs. 132 studio tests pass, law lint 8/8.
+- Status/open: a quick link restart = new address, every device scans again (only a named link with JUJU_CLOUDFLARED_TOKEN + JUJU_REMOTE_HOSTNAME stays put); sw.js precache/CACHE_VERSION bump handed off (not my file). The live :4800 server needs a restart to pick this up.
+- Related: apps/juju-lite/test_remote_mobile_126.py; proof shots in session scratchpad.
+
+---
+
+## 2026-12-11 19:16 EAT — TEHUTI — Remote Mac access and dual-phone pairing built for Juju-lite, final test run still open
+<!-- type: event -->
+**From:** TEHUTI
+
+Remote Mac access and dual-phone pairing built for Juju-lite, final test run still open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session cc0d790e)
+- Ambi asked for her computer in another city to be usable from his Mac, with both phones paired individually through one setup.
+- Added scripts/juju_remote_tunnel.py to manage a cloudflared quick tunnel. server.py now reports tunnel status and trusts only the tunnel hostname for Host/Origin checks.
+- Computer view has a Remote tab: start/stop, a copy link, one QR per person, and a device list. Phones get same-origin media paths and touch targets of 44px or more.
+- Verified: 18 tests in test_remote_mobile_126.py pass. A real Cloudflare link reached a scratch server, and three devices (Ambi's phone, her laptop, the phone) signed in together. Signing out one left the others in.
+- Still open: the final full test-suite run was still going when the session ended. The 45-passed result predates the last UI and probe changes.
+- Files changed: ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/scripts/juju_remote_tunnel.py; ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/apps/juju-lite/web/js/views/computer.js; ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/apps/juju-lite/web/js/phone_renderer.js; ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/apps/juju-lite/web/styles/mobile_remote.css; ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/apps/juju-lite/web/index.html; ~/.t3/worktrees/juju/t3-4aab3b02-25de5c4843f8b9b0/apps/juju-lite/test_remote_mobile_126.py
+- Status: in-progress — features built and verified in pieces; final full test suite was still running when the transcript ends.
+
+---
+
+## 2026-12-11 18:27 EAT — TEHUTI — Juju abv_v9 voice caller fixed; Pizza shots retimed to real voice with deep-ducked bed (V1)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (Opus 5.5), sub-agent V1. Branch feat/jlr-126-abv9-voice-retime-and-deep-duck, head 3694a1e0, pushed; no PR (lead opens it). Stacked on feat/jlr-126-under-2h-pipeline-and-memory + merge of main (#123).
+- Changed: powers/voice/voice_engine.py: new _call_inworld_via_purse (meter.reserve, then POST :4610/inworld/tts/v1/voice with X-Juju-Hold, then meter.settle; the purse is checked before the hold). It replaces the route_proof import that #108 broke. New scripts/pizza_voice_retime.py: voices each shot, times it to the real WORD clock, warps every cue, masters voice to -14.2 LUFS, ducks the bed -24/-14 dB, recompiles the manifest. New apps/juju-lite/test_voice_retime_and_mix_126.py, 27 tests.
+- Why/verdict: Ambi mandate. Every shot is timed to the real voice, the music sits far down, and the closing breath is silent.
+- Verified: 27 tests pass, law lint 8/8, 144 studio tests pass. A full-length RedSeal rehearsal on a copy (fake voice) gave 0 compile errors and readiness 100. Bed -40.0 LUFS under speech, -30.0 in pauses. Planted faults are caught. Dry run on the 3 films: $0.47 / $0.49 / $0.47.
+- Status/open: no paid call made. The main ledger reads $39.98 of the $40 cap, so a run needs the $45 cap. Run from the main checkout only. After a real run, the F3 mux (runs/pizza-20m/f3/render_resumable.py:154) must take audio_voiced_master.wav, and the films must be rendered again.
+- Related: juju, pizza-20m
 
 ---
 

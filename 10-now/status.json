@@ -1,8 +1,34 @@
 {
- "as_of": "17:46 EAT, Fri 11 Dec 2026",
+ "as_of": "19:49 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 127,
+   "title": "feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T16:43:09Z",
+   "merged": "2026-12-11T16:43:12Z",
+   "added": 2158,
+   "removed": 113
+  },
+  {
+   "number": 126,
+   "title": "feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T15:30:21Z",
+   "merged": "2026-12-11T15:30:24Z",
+   "added": 7501,
+   "removed": 13
+  },
   {
    "number": 125,
    "title": "perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets",
@@ -756,42 +782,16 @@
    "merged": "2026-12-10T06:17:24Z",
    "added": 200,
    "removed": 30
-  },
-  {
-   "number": 67,
-   "title": "fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T06:09:31Z",
-   "merged": "2026-12-10T06:09:35Z",
-   "added": 21,
-   "removed": 26
-  },
-  {
-   "number": 66,
-   "title": "feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T06:02:42Z",
-   "merged": "2026-12-10T06:02:47Z",
-   "added": 23792,
-   "removed": 10359
   }
  ],
  "ledger": {
-  "calls": 13810,
-  "usd_total": 39.9821,
+  "calls": 14197,
+  "usd_total": 41.4145,
   "usd_by_service": {
    "deepseek": 11.1336,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 4.3336,
+   "inworld": 5.7659,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 669,
+   "ok": 1056,
    "refused_or_failed": 2,
-   "last_ok": "10 Dec 16:34 EAT"
+   "last_ok": "11 Dec 19:46 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -853,8 +853,8 @@
    "lines": 0
   },
   "juju-potion-fast": {
-   "files": 12,
-   "lines": 22176
+   "files": 14,
+   "lines": 24244
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 38453,
+ "rust_lines": 40521,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -908,6 +908,10 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "dd8b2927 11 Dec 19:43 feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish (#127)",
+  "88100718 11 Dec 18:30 feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer (#126)",
+  "244e1488 11 Dec 17:36 perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets (#125)",
+  "8f0a2bfc 11 Dec 17:29 feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills (#124)",
   "a71dbbb0 11 Dec 16:50 fix(jlr-126): score direct_compile timeline.v2 readiness against the 6 direct templates; add studio cleanout CLI (#123)",
   "cee6299a 11 Dec 13:48 fix(jlr-126): longform ffmpeg stderr deadlock, pure-black blank_breath, --help guard, scaled render timeout (#122)",
   "a7658073 11 Dec 09:31 feat(jlr-126): local <5ms visual index, zero-CAPTCHA API upgrades, silent black breath, LAN --host (#121)",
@@ -915,11 +919,7 @@
   "32fe98d7 11 Dec 09:06 feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography (#119)",
   "8ffe46aa 11 Dec 08:55 feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer (#118)",
   "0e445505 11 Dec 07:58 fix(jlr-126): composite BiRefNet matte to true RGBA cutout PNG, wire Wave-2 frameless modes & persistent blur backdrop (#117)",
-  "437d96d4 11 Dec 07:32 feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish (#116)",
-  "7cf5c48b 11 Dec 07:20 feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director (#115)",
-  "8ad2fbe4 11 Dec 07:19 feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls (#114)",
-  "90f18d79 11 Dec 06:37 chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs (#113)",
-  "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)"
+  "437d96d4 11 Dec 07:32 feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish (#116)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -933,7 +933,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 2, uncommitted files outside runs/ 1"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 1"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now a71dbbb with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now dd8b292 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -993,7 +993,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "39.9821 spent and 0.0000 held of 10.00 US over 13810 rows (cap file 40.0, Ambi's ceiling 10.0)"
+   "detail": "41.4145 spent and 0.0000 held of 10.00 US over 14197 rows (cap file 45.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1044,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  28,
-  44,
-  49
+  21,
+  25,
+  27
  ],
  "sheet_written": true
 }
