@@ -1,10 +1,13 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:32 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 116 | merged | failure, skipped | feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish | +1207 -107 |
+| 115 | merged | failure, skipped | feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director | +2125 -275 |
+| 114 | merged | failure, skipped | feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls | +563 -11 |
 | 113 | merged | failure, skipped | chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs | +537 -0 |
 | 112 | merged | failure, skipped | feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish | +2035 -107 |
 | 111 | merged | failure, skipped | feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap | +3936 -24 |
@@ -62,9 +65,28 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 59 | merged | failure, success | fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board | +323 -70 |
 | 58 | merged | failure, success | feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing | +174 -167 |
 | 57 | merged | failure, success | feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack | +1187 -484 |
-| 56 | merged | failure, skipped, success | feat(voice): JF-21 ABV v9 (LOT Flagship) H100 LoRA Pipeline & Clean LOT-Enabled Voice UI | +629 -70 |
-| 55 | merged | failure, skipped, success | feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI | +3025 -8 |
-| 54 | merged | failure, skipped, success | feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane | +9640 -855 |
+
+## 116. feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish
+
+Completes Wave 1+2 integration:
+- `apps/juju-lite/seal_desk_engine.py`: `ensure_cutout_png()` (local `$0.00` MIT `BiRefNet_lite` ONNX + SHA-256 cache), `timeline.v2` 7-mode compiler forwarding all Wave-1 Rust primitives, `save/load_episode_skeleton()`, word-clock `0.0s` noun lock, `<=3.8s` thought cap + `>4.0s` `thesis_accumulate`, hard readiness gates (`unspoken_folio_quote`, `stacked_thought_cards`, `long_static_thought_card`, `low_vision_resonance`), and 1-call `run_contact_sheet_vision_critic()` inside `auto_polish_timeline()`.
+- `apps/juju-lite/server.py`: Wired exact keyword args + `anchors`/`locked_quotes`/`locked` aliases for `longform_script_engine.build_topdown_episode_skeleton()`.
+- Verified integrated across ALL Wave 1+2 suites: 43/43 PASS (`test_timeline_api_126.py` + `test_seal_desk_engine_126.py` + `test_os_director_wave8.py`), `juju_law_lint.py` 8/8 PASS.
+
+## 115. feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director
+
+Merges Wave-1 Pure-Rust graphics primitives and Wave-2 Top-Down 7-Act Script & Word-Clock Director:
+- `crates/juju-potion-fast/src/{canvas,seal_desk_os}.rs`: `blur_rgba_separable()`, persistent sharp→blur chapter stage with O(1) `OsStageCache`, RGBA `cutout_alpha` + silhouette drop-shadow + ease-in-out rail slide, 2D affine `angle_deg` rotation + clamped zoom/pan, `inactive_blur_px <= 18.0` rack-focus triptych, full-bleed dimmed live-highlighted `folio_lines`, `reveal_lines` thesis accumulation, crimson `#CC2222` emphasis, strengthened `CoolLunar` slate-indigo LUT + deterministic 35mm grain.
+- `apps/juju-lite/longform_script_engine.py`: `TOPDOWN_7ACT_BUDGETS`, `build_topdown_episode_skeleton()` (3 Seals with verbatim `powers/folio/quotes.json`), `validate_spoken_quote_lock()`, `render_topdown_prompt_contract()`.
+- `scripts/potion_flow/os_director.py`: Hard Spoken-Quote Lock (`>=60%`), Anti-Dead-Air Thought Card Law (zero back-to-back, `reveal_lines` on `>4s` cards), Wave-1 Rust passthrough, `sanitize_thematic_titlebar()`.
+- Verified: `cargo test` 74/74 PASS + release binary built, `test_os_director_wave8.py` 24/24 PASS, `juju_law_lint.py` 8/8 PASS.
+
+## 114. feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls
+
+Wave 2A (merging as we go):
+- `apps/juju-lite/server.py`: `timeline.v2` shot normalization, `GET /timeline` returns `episode_skeleton` + 7-mode `visual_modes` catalog, `POST /timeline/skeleton`, and instant metadata-only `POST /timeline/swap-shot` (0 crawl) with defensive `ensure_cutout_png` hook.
+- `apps/juju-lite/web/js/views/videos.js`: Compact Top-Down Bar (Readiness pill, 7-Act Skeleton status / `Lock 7-Act Skeleton`, `Vision Auto-Polish`, `Render 1080p`) + per-shot 7-mode dropdown, `Cutout PNG` toggle, `Tilt°`/`Zoom` micro-controls, and Bond/Cue/Vision badges.
+- Verified: `node --check videos.js` OK, `pytest` 20/20 PASS, `juju_law_lint.py` 8/8 PASS.
 
 ## 113. chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs
 
@@ -798,49 +820,3 @@ Fixed JSON `false`/`true` literals inside Cell 3 `TOP_21_VOICES` to valid Python
 - **Juju Ear Acoustic Voice Auditor (`powers/voice/juju_ear_voice_audit.py`):** Replaced hype/warm-storytelling/accented voices by measuring real waveform acoustics against `ABV v9 (LOT)`'s own benchmark (`93.0 Hz`, `117.5 WPM`, `0.15` pitch variance, `857 Hz` warm dark spectral centroid).
 - **21 Audited Philosophical / Spiritual / Meditative Voices:** 15 deep calm males (`Stillness`, `Stoic`, `Monolith`, `Vesper`, `Sovereign`, `Ashram`, `Solstice`, `Hermit`, `Cipher`, `Banyan`, `Obsidian`, `Loom`, `Zenith`, `Kestrel`, `Cairn`) + 5 grounded contemplative females (`Veda`, `Aurelia`, `Sera`, `Noor`, `Lyra`) + `JF-21 · ABV v9 (LOT)`.
 - **Synced Everywhere:** Updated `juju_fish_voice_vault.json`, permanent local audition clips (`powers/voice/samples/fish/JF-01..21.mp3`), `juju_fish_drama3_colab_h100.ipynb` Cell 3, and added `scripts/train-abv-v9` (auto-syncs to Google Drive or bundles 282 MB `abv_v9_colab_pack.zip`).
-
-## 56. feat(voice): JF-21 ABV v9 (LOT Flagship) H100 LoRA Pipeline & Clean LOT-Enabled Voice UI
-
-## Summary
-- **21st Fish Voice (`JF-21 · ABV v9 (LOT)`):** Prepared directly from `abv v9 Audio Trainingpart 2.wav` (55.74 min -> **298 clean breath-aligned 44.1 kHz clips** + 12.59s golden studio reference + exact Whisper transcript).
-- **Colab Ultra H100 Iterative LoRA Trainer:** Added [`systems/gpu_factory/juju_fish_drama3_train_abv_v9_h100.ipynb`](systems/gpu_factory/juju_fish_drama3_train_abv_v9_h100.ipynb) (faster-whisper large-v3 transcription in ~12s + 3-round progressive LoRA fine-tuning on H100 80GB).
-- **Cleaner, Simpler Juju Lite Voice UI:** Removed the `Locked off on LOT` dead-end badge; Library of Tehuti now picks cleanly from `ABV v9 (LOT)` (pinned #1 with `LOT Flagship (1)` filter pill) and all 21 Fish voices, collapsed the noisy Google Voice error banner when Fish Drama 3 is active, and tucked tunnel/LoRA controls into a clean collapsible disclosure.
-
-## Verification
-- `python3 powers/voice/test_fish_drama3_colab.py`: 4/4 PASS (21 voices: 16M / 5F + JF-21 LOT Flagship)
-- `python3 powers/voice/test_g4_voice_pot.py`: 11/11 PASS
-- Live Playwright Chrome snapshots verified for redesigned Settings card + 21-voice LOT picker modal.
-
-## 55. feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI
-
-## Summary
-- **Fish Audio Drama 3 (`fishaudio/drama-3`) Colab Ultra GPU Engine:** Zero local GPU TTS; runs remotely on Google Colab Ultra H100 80GB (FP8, 64× concurrency, ~8.3h / 1,000 × 20m videos) with A100 80GB (32×) and L4 24GB INT4 (8×) fallbacks.
-- **Top 20 Curated Fish Voices (15 Male, 5 Female):** Verified storytelling & serious narration voices (`JF-01`..`JF-20`) with mtime-cached vault (`powers/voice/juju_fish_voice_vault.json`), pooled `httpx.AsyncClient` fan-out, SHA-256 chunk caching, and `-14.2 LUFS` / 48 kHz mastering.
-- **Colab Batch Factory Notebook:** `systems/gpu_factory/juju_fish_drama3_colab_h100.ipynb` with auto-GPU detection, `sglang-omni` / `vllm-omni` serving, 10× parallel reference-voice sync, optional Cloudflare Quick Tunnel, and resume-safe Google Drive checkpointing.
-- **Native Juju Lite UI:** Dedicated `Fish Drama 3` checkbox, GPU chips (`H100 80GB` / `A100 80GB` / `L4 24GB`), simple voice picker sheet with `All (20) / Male (15) / Female (5)` filter + live `▶ Play` audition, and REST endpoints (`/api/voice/fish/{status,config,queue,verify}`).
-
-## Verification
-- `python3 powers/voice/test_fish_drama3_colab.py`: 4/4 PASS
-- `python3 powers/voice/test_g4_voice_pot.py`: 11/11 PASS
-- `node --check` on all 5 edited JS files: PASS
-- Live Playwright Chrome snapshots verified for Settings card + Top 20 Voice Picker modal.
-
-## 54. feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane
-
-## Summary
-- **Decoupled `Your Program` Film Engine (`scripts/juju_film_engine.py`, `scripts/juju-film`, `data/golden-scene-exemplars/`):** Exemplar-driven parallel scene coding (`1 scene = 1 Neon Low worker`) with 5–7 Macro-Acts, 4-Axis Anti-Loop Rotation, 15-Video Cross-Episode Resting Shelf, Frozen-Cut Lock (`scene_locks.json`), and compounding `graduate_approved_scene()` exemplar bank seeded with 5 proven `iter2_3min` winners.
-- **Single Active Design System (`JUJU VEVE`):** Collapsed all 14 legacy design systems into backward-compatible aliases (`design_system_gallery.py`, `seed.py`), unified all 26 bot specs + prompt compiler to `JUJU VEVE` + verbatim Seals `1.2.1` title/thumbnail lock.
-- **Relay-Clean Approvals, Chat & Ideas:** Non-blocking calm QC notes (`can_approve=True`), readable script/storyboard modal with clickable scene flagging, `v1/v2` version switching, collapsed `Technical details` drawer, `Request changes` -> persistent `agent_memory`, `Approve` -> `graduate_approved_scene()`, live chat history + `Clear all`, resilient Ideas image retries, and `GET /api/film-engine/status`.
-
-## Verification
-- `python3 scripts/test_juju_film_engine.py` — **10/10 PASS**
-- `python3 scripts/test_juju_low.py` — **10/10 PASS**
-- `python3 jstack/test_jstack.py` — **27/27 PASS**
-- `python3 apps/juju-lite/test_juju_veve_bots.py` — **5/5 PASS**
-- `python3 apps/juju-lite/test_seals_121_wiring.py` — **PASS**
-- `./scripts/juju-low doctor` — `clean_for_veve_ship: true`, `legacy_active_design_systems: 0`, `shorts_ui_leaks: 0`
-- Live Playwright (`(local page) `1440x900`) — 0 console/page errors, 5/5 LOT Ideas images loaded (`naturalWidth > 0`), 3-Seal New Channel modal, Approvals & Read Deliverable, Chat, Settings verified.
-- 60s 30fps coded-cinema proof (`20261209_veve_coded_cinema_60s_720p_30fps.mp4`) — `python3 scripts/motionqa.py` `ok: true` (`0` freezes, `0` faults).
-
-## Next Craft Focus (Ambi Taste Feedback)
-- Follow-up PR will upgrade **human forms** (no blobby vector silhouettes/hands; iconic editorial figure grammar / primary archival cutouts / clean silhouette discipline) and **deep subtext storyboarding** (tighter causal scene-to-scene escalation instead of disconnected vignette jumps).

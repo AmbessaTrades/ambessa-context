@@ -1,8 +1,47 @@
 {
- "as_of": "07:00 EAT, Fri 11 Dec 2026",
+ "as_of": "07:32 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 116,
+   "title": "feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T04:31:33Z",
+   "merged": null,
+   "added": 1207,
+   "removed": 107
+  },
+  {
+   "number": 115,
+   "title": "feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T04:20:17Z",
+   "merged": "2026-12-11T04:20:49Z",
+   "added": 2125,
+   "removed": 275
+  },
+  {
+   "number": 114,
+   "title": "feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T04:18:06Z",
+   "merged": "2026-12-11T04:19:00Z",
+   "added": 563,
+   "removed": 11
+  },
   {
    "number": 113,
    "title": "chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs",
@@ -745,48 +784,6 @@
    "merged": "2026-12-10T03:02:18Z",
    "added": 1187,
    "removed": 484
-  },
-  {
-   "number": 56,
-   "title": "feat(voice): JF-21 ABV v9 (LOT Flagship) H100 LoRA Pipeline & Clean LOT-Enabled Voice UI",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T02:52:32Z",
-   "merged": "2026-12-10T02:52:57Z",
-   "added": 629,
-   "removed": 70
-  },
-  {
-   "number": 55,
-   "title": "feat(voice): Fish Audio Drama 3 Colab Ultra H100/A100 + Top 20 Voices & Juju Lite UI",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T02:35:03Z",
-   "merged": "2026-12-10T02:35:21Z",
-   "added": 3025,
-   "removed": 8
-  },
-  {
-   "number": 54,
-   "title": "feat(juju-veve): decoupled Your-Program film engine + Relay-grade Juju Lite control plane",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-09T14:14:03Z",
-   "merged": "2026-12-09T14:14:28Z",
-   "added": 9640,
-   "removed": 855
   }
  ],
  "ledger": {
@@ -859,7 +856,7 @@
   },
   "juju-potion-fast": {
    "files": 11,
-   "lines": 19271
+   "lines": 20244
   },
   "juju-reliquary": {
    "files": 12,
@@ -882,7 +879,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 35548,
+ "rust_lines": 36521,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -913,6 +910,9 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "437d96d4 11 Dec 07:32 feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish (#116)",
+  "7cf5c48b 11 Dec 07:20 feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director (#115)",
+  "8ad2fbe4 11 Dec 07:19 feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls (#114)",
   "90f18d79 11 Dec 06:37 chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs (#113)",
   "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)",
   "74cc6fe5 10 Dec 21:36 feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap (#111)",
@@ -921,10 +921,7 @@
   "302574ac 10 Dec 20:18 chore(purge): delete 269,174 lines of dead scripts, systems, packaging, and Rust crates (#108)",
   "d358f2f9 10 Dec 20:18 JLR: Purge dead apps/juju-lite subsystems (~68.6k LOC) & bloated agent prose (99.75%) (#107)",
   "fbdda867 10 Dec 20:18 feat(jlr-126): prose inventory, executable law linter, ablation proof, and 4 pipeline bug fixes (#106)",
-  "db713235 10 Dec 19:25 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle (#104)",
-  "b493163c 10 Dec 19:23 fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer (#105)",
-  "3da5f751 10 Dec 18:40 juju-lite 1.2.6 version parity + auto live wire telemetry in master bench (#103)",
-  "1415f61e 10 Dec 18:26 feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer (#102)"
+  "db713235 10 Dec 19:25 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle (#104)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -983,7 +980,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 90f18d7 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 437d96d with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1049,9 +1046,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  5,
-  9,
-  7
+  3,
+  4,
+  5
  ],
- "sheet_written": false
+ "sheet_written": true
 }
