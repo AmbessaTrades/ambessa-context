@@ -1,6 +1,21 @@
 # Juju day log, newest first
 
-Rebuilt 11:37 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:42 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 12:25 EAT — TEHUTI — Juju pizza-20m orangeseal check render: stalled chunk recovered, QA sheets reviewed, two faces being re-rendered
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju pizza-20m orangeseal check render: stalled chunk recovered, QA sheets reviewed, two faces being re-rendered
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a42faefa)
+- Ran the 360p check render of the pizza-20m orangeseal chapters with chunks.py. Chunk 7 (chapter 4, shots 16-23) stalled, then re-rendered in 8 s and the full file joined; the stall was a one-off.
+- Rebuilt the qa_pod_34 contact sheets (qa_sheet_01 to 09 and extra_moments_sheet) and viewed each one to check the frames.
+- Brightened two dim faces in chapter 3 and started a one-chunk re-render (chapter 3, shots 21-27), which is waiting in the shared render queue.
+- Still open: the chapter 3 re-render has not landed, so the sheets are not rebuilt and the two brightened faces are not yet checked by eye.
+- Files changed: runs/pizza-20m/orangeseal/chapters/qa_pod_34/extra_moments_sheet.jpg; runs/pizza-20m/orangeseal/chapters/qa_pod_34/qa_sheet_01.jpg; runs/pizza-20m/orangeseal/chapters/qa_pod_34/qa_sheet_09.jpg
+- Status: in-progress — chapter 3 face re-render queued; sheets rebuild and eye-check still pending
 
 ---
 
