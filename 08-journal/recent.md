@@ -1,6 +1,67 @@
 # Juju day log, newest first
 
-Rebuilt 19:49 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 21:53 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 21:23 EAT — TEHUTI — Juju: temp long-form name retired for Formula; 5 Juju Lite server/PWA glue fixes (SW5)
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent SW5. Branch feat/jlr-126-formula-rename-and-server-glue, commit 8289572e, pushed; no PR.
+- Changed: scripts/formula_{harvest,stitch,voice_retime}.py + data formula_presets.json / formula_20261211_patches.json + test_formula_pipeline_126.py (git mv); ids vid_<seal>_20m, run dir runs/longform-20m; cleanout protects vid_<seal>_*, vid_*_20m*, and any 20+ min non-sample film with final.mp4/timeline on disk. Glue: sw.js precaches mobile_remote.css + new cache version; Catch-up/Numbers skip approvals on archived/sample/missing videos (enforcers.py); swarm_events on video endpoints + /api/videos/{id}/swarm-events + live socket rebroadcast (Ch 1..7 pills); Numbers render block (avg_realtime_x measured-or-null, visual_cache_count, still-QA sheets); chapter_swarm.enabled off -> 7-stage chain; make-videos keeps target_minutes.
+- Why/verdict: grep for the old name in apps/ scripts/ docs/ .agents/ data/seal_desk_* = 0 (Measured). Suite 226 passed, 5 skipped (Measured; 3 skips = real-film tests waiting on the runs/ id migration). Law lint 8/8. Planted faults: reverting each of 5 fixes fails its test. Live server :4877 on a DB copy: archived approval not counted (1 waiting, not 2), pod events served with chapters, cache 910 pictures, 69 QA sheets.
+- Status/open: coordinator must migrate after V2: runs/pizza-20m -> runs/longform-20m, DB ids vid_pizza20m_<seal> -> vid_<seal>_20m (+ run dirs), rename runs/.../stitch_and_register_pizza.py -> stitch_and_register_longform.py; patches JSON src paths point at runs/longform-20m. Still-QA toggle NOT wired (turning it off would mark films render-ready with no QA). Render speed shows "not measured" until an edit render records realtime_x.
+- Related: T3 thread 13fdbd46; PRs #129/#130.
+
+---
+
+## 2026-12-11 20:44 EAT — TEHUTI — Juju renderer 1.4-1.6x faster bit-exact; film-wide harvest ledger (SW1)
+
+- Harness: Claude Code (Opus 5.5), sub-agent SW1 rust-turbo for T3 thread 13fdbd46. Branch feat/jlr-126-rust-turbo-100x-speed, commits 3a2feb12 + 88a550dc, pushed; no PR.
+- Changed: crates/juju-potion-fast row-batched seal grade (seal_grade_row.rs), NEON grain + lamp rows (pixel_simd.rs, first unsafe in the crate), blit row stages in seal_desk_os.rs; scripts/pizza_fast_harvest.py ReservationLedger (threading.Lock, URL reserve + sha/dHash claim, script-order priority, concurrent refill) + 5 tests.
+- Why/verdict: every frame byte-identical (frame hashes SAME on 3 seals, 90-frame encode framemd5 identical). 90-frame 1080p30 encode 3.06 -> 2.18 s wall (x1.40), raster 30.2 -> 19.9 ms/frame (x1.52), CPU x1.73; frame-bench x1.6-2.4. 21-min projection ~12.5 min (Estimated), target 3-6 min NOT met. Harvest: zero cross-slot duplicates by construction, but real cold chapter wall unchanged (250.7 s new vs 238.1 s old) because harvest runs ~1 core (98% CPU, Judged GIL / full-res decode inside web_crawl_connector.py); 2-4 min target NOT met.
+- Status/open: next lever for harvest = processes or less Python image work in web_crawl_connector.py (outside SW1 scope); x86_64 build not compiled (scalar rows tested on aarch64). Receipt runs/sw1-rust-turbo/RECEIPT.json.
+- Related: decision.tsv rows 714-716 (lane rust-turbo).
+
+---
+
+## 2026-12-11 20:20 EAT — TEHUTI — Juju Lite cohesion final: 21m launch keeps its length, Calendar facts row, menu entries clicked (SW3)
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent SW3. Branch feat/jlr-126-jujulite-ux-cohesion, final head 940d4689, pushed; no PR.
+- Changed: Launch 21m on idea cards now posts through POST /api/videos (keeps 21; make-videos drops target_minutes — server.py make_videos_from_ideas). Calendar facts on their own row ("0/9" no longer cut).
+- Verified at 940d4689: done line 62 passed; law lint 8/8; node --check 8/8. Pixels: Calendar card at 1440 + 390 (Red 0/9 | 21m Ready QA, no overflow); agent menu Craft & Laws / Studio Memory / Agents & Skills each clicked -> drawer opens on Instructions / Memory / Skills.
+- Status-open (server lane): make-videos ignores target_minutes; no emitter for chapter_pod_* / still_qa_ready; engine ignores chapter_swarm; /api/numbers lacks render speed + cache hit; enforcers.py:1793 headline, bootstrap and the modals.js Catch-up panel still include approvals on archived videos; Pizza RedSeal master mp4 is not registered as a deliverable (Master stage shows implied).
+- Related: juju, juju-lite
+
+---
+
+## 2026-12-11 20:10 EAT — TEHUTI — Juju Lite cohesion round 3: Approvals headline recount, 21m launch on idea cards, Calendar facts (SW3)
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent SW3. Branch feat/jlr-126-jujulite-ux-cohesion, head 648fd091, pushed; no PR.
+- Changed: approvals.js Catch-up headline now recounted with the live approval rule (no more "2 decisions waiting" above an empty list); ideas.js "Launch 21m Swarm Film" on the ranked idea cards and unclaimed Seal rows (same make path, target 21 min); videos.js Calendar cards show 21m · Ready · QA.
+- Verified: done line 62 passed; law lint 8/8; 6bot/wire 26 passed; bench_master CLI 1 failed, 30 s timeout at load 26-44 from another lane render (not in the done line; diff is web-only). Pixels at 1440 and 390: Steps stepper (5 dashed implied, Still-QA ticked, 22 sheets), Calendar card + QA overlay (22 images), Ideas 9 launch buttons (not clicked), Approvals headline, agent menu with 3 hub names (1440 only; no agent row in view at 390).
+- Status-open (server lane): no emitter for chapter_pod_* / still_qa_ready; engine ignores chapter_swarm; /api/numbers lacks render speed + cache hit; enforcers.py:1793 headline + bootstrap still include approvals on archived videos.
+- Related: juju, juju-lite
+
+---
+
+## 2026-12-11 20:05 EAT — TEHUTI — Juju Lite swarm director: weak model picks 7 chapters, real Pizza script reaches 100/100 (SW2)
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent SW2 for T3 thread 13fdbd46. Branch feat/jlr-126-jujulite-subagent-deepseek-engine, head 34f276e2 (on 6eccbb61), pushed; no PR.
+- Changed: new apps/juju-lite/chapter_swarm_director.py (voice locked first, 7 parallel chapter pods with a 5-key pick schema, loose parse, code validation, bad-shot-only retries, loud fallback, pizza_stitch strict compile, still-qa, deep-ducked mix, film_events); llm_bridge call_structured_llm + chat intent; tools_engine run_chapter_swarm_director; orchestrator_flow routes 20-50 min requests to it; pipeline.record_film_event; test_chapter_swarm_deepseek_126.py (41 tests).
+- Why/verdict: a cheap model must not be able to break a film. Simulated messy DeepSeek (think blocks, fences, bad templates, out-of-range and duplicate picks, quote spam) -> 100/100. Real Pizza RedSeal script + real pictures ($0, dry voice) -> 137 shots, readiness 100, 0 compile errors, text-free 83.5%, Rust still-qa 148 frames, sheets looked at. That run found 6 faults (title plates, stacked black cards, unverified folio pages, reserved pictures in menus, stageless runs, anchor retries), all fixed with tests.
+- Status/open: DeepSeek, Inworld and Fish were NOT exercised live. Folio page pictures fail strict resolution (0 of 66 verified quotes): shown as verified words + citation. Dry clock 26:08 vs 21 min real voice. pins-check flags the pr-gauntlet pin (not this lane).
+- Related: apps/juju-lite/chapter_swarm_director.py, docs/UNDER-2H-PRODUCTION-PLAYBOOK.md
+
+---
+
+## 2026-12-11 19:52 EAT — TEHUTI — Juju Lite: 8 brain screens folded into 3 hubs, swarm stepper, archived approvals no longer counted (SW3)
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent SW3 for T3 thread 13fdbd46. Branch feat/jlr-126-jujulite-ux-cohesion, commits fc983253 + d51063d8, pushed; no PR (lead opens it).
+- Changed: state.js (hub map, live-approval rule, swarm pods/stepper reducers, scorecard), settings.js (3 Studio Brain hubs: Craft & Laws / Studio Memory / Agents & Skills incl. Model Routing + Chapter Swarm toggle), videos.js (21m pill, 100/100 Ready badge, QA Sheets overlay, 6-stage evidence-only stepper with Ch1-7 pods), ideas.js (Launch 21m Swarm Film on a held Seal row), numbers.js (scorecard), chat.js (live swarm card), app.js (agent menu uses hub names), app.css (jlx-*), new test_ux_cohesion_126.py (14 tests).
+- Why/verdict: Ambi asked for one coherent studio brain instead of 8 separate surfaces. Measured live on a DB copy at 1440 and 390: hubs, stepper, pods, QA overlay (22 sheets), scorecard, chat card; 2 planted archived approvals show 0 everywhere except the server headline.
+- Verified: done line 61 passed; law lint 8/8; 6bot/wire 26 passed; bench_master CLI timed out at 30 s under load 22-26 from another lane render (passed at fc983253; diff is web-only).
+- Status-open (server lane): no emitter for chapter_pod_* / still_qa_ready; engine ignores chapter_swarm setting; /api/numbers lacks render speed + cache hit; enforcers.py:1793 headline and bootstrap still count approvals on archived videos; Yellow film missing from bootstrap; Launch 21m not seen on screen (worktree has 0 Seal titles).
+- Related: juju, juju-lite
 
 ---
 

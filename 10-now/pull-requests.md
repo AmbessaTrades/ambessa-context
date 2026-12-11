@@ -1,10 +1,14 @@
 # Pull requests on the private Juju repo
 
-As of 19:49 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 21:53 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 131 | merged | failure, skipped | refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue | +718 -115 |
+| 130 | merged | failure, skipped | perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest | +1428 -273 |
+| 129 | merged | failure, skipped | feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views | +1535 -41 |
+| 128 | merged | failure, skipped | feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof) | +3024 -1 |
 | 127 | merged | failure, skipped | feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish | +2158 -113 |
 | 126 | merged | failure, skipped | feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer | +7501 -13 |
 | 125 | merged | failure, skipped | perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets | +2394 -139 |
@@ -61,10 +65,45 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 74 | merged | failure, skipped | fix(colab): use uv sync --extra fishaudio with protobuf override in notebook | +62 -44 |
 | 73 | merged | failure, skipped | fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile | +711 -51 |
 | 72 | merged | failure, skipped | fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4 | +19 -7 |
-| 71 | merged | failure, skipped | feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot | +359 -199 |
-| 70 | merged | failure, skipped | fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button | +104 -69 |
-| 69 | merged | failure, skipped | feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI | +241 -86 |
-| 68 | merged | failure, skipped | feat(browser): live progress bar, ETA & Cancel button for Camoufox installer | +200 -30 |
+
+## 131. refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue
+
+## Summary
+- **Clean 3-layer naming (`Seals` + `Formula` + `Potion`):** renames pipeline scripts (`formula_harvest.py`, `formula_stitch.py`, `formula_voice_retime.py`), presets (`formula_presets.json`), patches, tests (`test_formula_pipeline_126.py`), skills, playbook, and cleanout protection to `vid_<seal>_20m` / `runs/longform-20m/` with **0 remaining traces** of the old temporary label across `apps/`, `scripts/`, `docs/`, `.agents/`, and `data/seal_desk_*`.
+- **Final server & PWA glue:** `sw.js` precaches `mobile_remote.css` with bumped cache version; Catch-up & Numbers exclude approvals on archived/sample/missing videos (`enforcers.py`); Ch 1-7 swarm pills light live and across reloads; Numbers shows live visual cache count & QA sheet count; Chapter Swarm toggle switches production chains cleanly; Ideas preserves 21m target duration.
+
+## Verification
+- Zero matches grep confirmed; 226 passed, 5 skipped; 4/4 `node --check`; `juju_law_lint.py` 8/8 PASS; live check on :4877 verified all 5 glue items.
+
+## 130. perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest
+
+## Summary
+- **Byte-identical Rust speed push (`crates/juju-potion-fast/src/{seal_grade_row.rs, pixel_simd.rs, seal_desk_os.rs, render.rs}`):** 1.40x wall-time, 1.52x draw-time (`30.2ms -> 19.9ms/frame`), 1.73x CPU reduction on 90-frame 1080p30 VideoToolbox encodes (projected 21m film `~19m -> ~12.5m`, stacked on PR #125 -> ~3x faster than baseline) with identical frame hashes across all 3 Seals.
+- **Lock-safe concurrent harvest (`scripts/formula_harvest.py`):** shared URL + dHash reservation ledger eliminates cross-slot duplicates (`2 -> 0`) and slow refills (`1 -> 0`) on real cold runs.
+
+## Verification
+- Identical frame hashes & decoded frames across all 3 Seals; Cargo 97 passed, pipeline tests 40 passed, `juju_law_lint.py` 8/8 PASS.
+
+## 129. feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views
+
+## Summary
+- **Studio Brain Consolidation (`settings.js`, `app.js`):** unifies 8 overlapping brain panels into 3 clear hubs — **Craft & Laws** (Style Guide, Instructions, Voice & Mix, 6 Templates), **Studio Memory** (Memory, Lessons, Knowledge, My Scripts), and **Agents & Skills** (Skills, Model Routing, Chapter Swarm).
+- **Video / Steps / Board / Calendar / List (`videos.js`):** 6-stage Voice-First Swarm stepper with Ch 1-7 pills, Seal color dots, `21m` runtime, `100/100 Ready` badge, and direct QA gallery button (verified at 1440px and 390px).
+- **Approvals / Ideas / Numbers / Chat (`approvals.js`, `ideas.js`, `numbers.js`, `chat.js`):** archived videos excluded from waiting counts, 1-click 21m Swarm Film launch from Ideas, scannable Numbers scorecard, and live Chapter Swarm cards in Chat.
+
+## Verification
+- 62 tests PASS (`test_ux_cohesion_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_timeline_api_126.py`, `test_v2_readiness_and_cleanout_126.py`), 8/8 `node --check`, `juju_law_lint.py` 8/8 PASS, screenshots verified at 1440px and 390px.
+
+## 128. feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof)
+
+## Summary
+- **Voice-first 7-chapter subagent engine (`apps/juju-lite/chapter_swarm_director.py`):** runs voice synthesis + real word clock + deep-ducked quiet mix first, fans out 7 narrow per-chapter subagent calls (~18 shots + 1..6 candidate menu + strict blueprint schema), repairs/retries only bad shots (max 2 retries), verifies via Rust `still-qa`, stitches with `scripts/formula_stitch.py`, and streams live `film_events` into Juju Lite.
+- **Orchestrator wiring (`orchestrator_flow.py`, `tools_engine.py`, `llm_bridge.py`, `pipeline.py`):** registers `run_chapter_swarm_director` and routes 20-50m video requests on DeepSeek, Claude, or Gemini cleanly into the 7-chapter swarm (`JUJU_ORCH_ENGINE=legacy` opt-out).
+
+## Verification
+- Simulated messy DeepSeek 4.1 (think blocks, fences, dupes, bad templates, foreign font, quote spam) -> `100/100` ready, 0 compile errors, >75% text-free.
+- Real 137-shot Longform RedSeal rehearsal -> `100/100` ready, 0 compile errors, 83.5% text-free, 148 Rust `still-qa` frames inspected by eye.
+- 106 passed (2 skipped) + 87 AGENTS studio tests PASS + `juju_law_lint.py` 8/8 PASS.
 
 ## 127. feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish
 
@@ -80,7 +119,7 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 
 ## Summary
 - **Sanctioned `purse.py`/`meter.py` Inworld caller (`powers/voice/voice_engine.py`):** restores `_call_inworld_via_purse` strictly through `(local page) with `meter.reserve()`/`settle()`, respecting `runs/meter/cap.json`, `abv_v9` default, Jonah ban, LOT-only guard (opt-in `--allow-non-lot-inworld`), SHA-256 chunk cache, and 48kHz WORD timestamps.
-- **Real-voice shot retimer & deep-ducked quiet mixer (`scripts/pizza_voice_retime.py`):** synthesizes spoken shots, re-times every shot `t0..t1` and every cue (`open_t`, `show_t`, `hide_t`, crimson quote span, folio sweep, stillness, `holds.json`, chapter bounds) to exact real voice timestamps, rebuilds 7-chapter `AMBI-EAR` bed ducked to `-40.0 LUFS` under speech (`25.8 dB` below `-14.2 LUFS` voice) and `-30.0 LUFS` in pauses with pure digital silence on the final 2.5s blackout, and recompiles 1080p30 manifest with 100/100 readiness.
+- **Real-voice shot retimer & deep-ducked quiet mixer (`scripts/formula_voice_retime.py`):** synthesizes spoken shots, re-times every shot `t0..t1` and every cue (`open_t`, `show_t`, `hide_t`, crimson quote span, folio sweep, stillness, `holds.json`, chapter bounds) to exact real voice timestamps, rebuilds 7-chapter `AMBI-EAR` bed ducked to `-40.0 LUFS` under speech (`25.8 dB` below `-14.2 LUFS` voice) and `-30.0 LUFS` in pauses with pure digital silence on the final 2.5s blackout, and recompiles 1080p30 manifest with 100/100 readiness.
 
 ## Verification
 - 27 new tests in `apps/juju-lite/test_voice_retime_and_mix_126.py`, 144 studio tests PASS, `juju_law_lint.py` 8/8 PASS.
@@ -101,13 +140,13 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 
 ## Summary
 Permanently codifies our proven 3-Seal 20-50m production factory into tracked repo code, blueprints, playbooks, and skills:
-- **`scripts/pizza_fast_harvest.py`:** cache-first parallel batch visual harvester with zero cross-slot image collisions and labeled 2x3 contact sheets.
-- **`scripts/pizza_stitch.py`:** generalized 7-chapter stitcher with ORB crop-invariant duplicate check, Switzer font lock, `font_vh >= 0.044` quote guard, baked title dimming, `AMBI-EAR` 7-chapter hypnotic audio bed mixer (byte-identical to Day 1 proof), direct_v2 manifest compiler, and Juju Lite DB registrar.
+- **`scripts/formula_harvest.py`:** cache-first parallel batch visual harvester with zero cross-slot image collisions and labeled 2x3 contact sheets.
+- **`scripts/formula_stitch.py`:** generalized 7-chapter stitcher with ORB crop-invariant duplicate check, Switzer font lock, `font_vh >= 0.044` quote guard, baked title dimming, `AMBI-EAR` 7-chapter hypnotic audio bed mixer (byte-identical to Day 1 proof), direct_v2 manifest compiler, and Juju Lite DB registrar.
 - **Permanent Institutional Memory:** 6 JSON blueprints (`data/seal_desk_blueprints/`), 4 harvest playbooks (`docs/harvest_intel/`), `docs/UNDER-2H-PRODUCTION-PLAYBOOK.md`, and updated `.agents/skills/{juju-subtext-storyboarding,juju-potion}/SKILL.md`.
 
 ## Verification
 - `--check-only` matches all 3 live 21-minute films; RedSeal full stitch produces byte-identical audio bed & beat-for-beat manifest.
-- `35 passed` in `test_pizza_pipeline_126.py`, `122 passed` full studio suite, `juju_law_lint.py` 8/8 PASS.
+- `35 passed` in `test_formula_pipeline_126.py`, `122 passed` full studio suite, `juju_law_lint.py` 8/8 PASS.
 
 ## 123. feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI
 
@@ -822,38 +861,3 @@ Fixes `descript-audiotools` `protobuf<3.20` conflict during `uv pip install` by 
 ## 72. fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4
 
 Automatically patches `vllm_omni/patch.py` when latest `vllm` renames `cumem.unmap_and_release` to `python_unmap_and_release` on Colab Python 3.13.
-
-## 71. feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot
-
-## Summary
-- **Colab A100 SM80 fix (`systems/gpu_factory/juju_fish_drama3_colab_h100.ipynb`)**: Routes A100 (Ampere SM80, 40/80GB) to `fishaudio/drama-3-int4` (GPTQ-Marlin built for SM80+) with safe memory-fraction fallback + `FISH_DRAMA3_CUDA_GRAPH=0`, H100/H200 (Hopper SM90) to `fishaudio/drama-3` FP8, and L4 24GB to `fishaudio/s2-pro`.
-- **4-Step Beginner Setup Playbook (`apps/juju-lite/web/js/views/settings.js`)**: Minimal 4-row checklist at top of Settings -> Apps & Mobile (1. Free VPN · 2. Colab GPU inline link + 60s live health probe · 3. Channel browsers / Camoufox · 4. One message -> Open Chat) with expandable `!` gotcha notes (Windscribe Split Tunnel + Firewall Manual + Stealth 443, Brave/Chrome Colab app pinning, Windows SmartScreen/Firewall).
-- **Zero-Version Interactive Guide (`apps/juju-lite/web/js/guide.js`)**: Remade all 6 stops (One-message chat -> Three-Seal ideas -> Seal Desk videos -> Approve & swap -> Four-step setup -> Tips & tour) with zero version numbers; removed `v1.2` labels across `app.js` and `settings.js` (keeping Seals versions in Ideas).
-- **Quiet Status Indicator (`apps/juju-lite/web/js/app.js`)**: Permanently removed the overlapping bottom-right `Motion · HyperFrames ...` and `Connected to Mac · Rust 1080p Ready` floating pills; replaced with a quiet 6px `Online` / `Offline` indicator in the left rail footer above the avatar.
-
-## Verification
-- `node --check` on `app.js`, `guide.js`, `settings.js`, `sw.js` (PASS)
-- `python3 powers/voice/test_fish_drama3_colab.py` & `test_camoufox_bridge.py` (PASS)
-- Zero-version-number & floating-pill removal guard (PASS)
-
-## 70. fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button
-
-## Summary
-- Fixed `launch_channel_browser()` in `powers/browser/camoufox_bridge.py` to launch Camoufox's native binary directly via `launch_options()` env + `user.js` prefs (zero Playwright version lock on Mac/Windows).
-- Hardened `_detect_camoufox_binary()` to verify `launch_path()` executable exists on disk, added automatic HTTP Range retry loops so partial downloads never extract, and symlinked `/Applications/Camoufox.app` on macOS so Spotlight finds it.
-- Added a prominent top-right **Open Camoufox ↗** button right next to green **Camoufox Ready** in Settings -> Apps & Mobile.
-
-## Verification
-- Verified real native Camoufox launch alive on macOS arm64 (`Camoufox.app/Contents/MacOS/camoufox`).
-- `python3 powers/browser/test_camoufox_bridge.py` (PASS) & `node --check` (PASS).
-
-## 69. feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI
-
-## Summary
-- **Free Open-Source VPN card** at the top of Settings -> Apps & Mobile:
-- **Resumable Camoufox downloader (`powers/browser/camoufox_bridge.py`)**: Replaces the 600s-timeout CLI call with an HTTP `Range` resumable chunked downloader showing exact `MB / MB · MB/s · ETA` + instant Cancel (never loses progress on 1.24 GB download).
-- **Cleaned up Apps & Mobile UI (`settings.js`)**: Stripped bloated eyebrows and filler paragraphs across the page.
-
-## 68. feat(browser): live progress bar, ETA & Cancel button for Camoufox installer
-
-Streams `pip` and `camoufox fetch` output in real time to expose live percent, MB/speed/ETA, elapsed timer, and a 1-click `POST /api/browser/camoufox/cancel` kill button in Settings -> Apps & Mobile -> Camoufox Multi-Browser.

@@ -1,8 +1,60 @@
 {
- "as_of": "19:49 EAT, Fri 11 Dec 2026",
+ "as_of": "21:53 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 131,
+   "title": "refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T18:24:29Z",
+   "merged": "2026-12-11T18:24:32Z",
+   "added": 718,
+   "removed": 115
+  },
+  {
+   "number": 130,
+   "title": "perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T17:46:02Z",
+   "merged": "2026-12-11T17:46:05Z",
+   "added": 1428,
+   "removed": 273
+  },
+  {
+   "number": 129,
+   "title": "feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T17:26:45Z",
+   "merged": "2026-12-11T17:26:48Z",
+   "added": 1535,
+   "removed": 41
+  },
+  {
+   "number": 128,
+   "title": "feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T17:06:57Z",
+   "merged": "2026-12-11T17:07:00Z",
+   "added": 3024,
+   "removed": 1
+  },
   {
    "number": 127,
    "title": "feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish",
@@ -730,58 +782,6 @@
    "merged": "2026-12-10T08:15:46Z",
    "added": 19,
    "removed": 7
-  },
-  {
-   "number": 71,
-   "title": "feat(studio): Colab A100 INT4 fix, 4-Step Beginner Playbook, zero-version Guide & quiet rail Online dot",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T08:09:38Z",
-   "merged": "2026-12-10T08:09:43Z",
-   "added": 359,
-   "removed": 199
-  },
-  {
-   "number": 70,
-   "title": "fix(browser): direct native Camoufox launch, Spotlight /Applications link & top Open button",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T07:01:37Z",
-   "merged": "2026-12-10T07:01:41Z",
-   "added": 104,
-   "removed": 69
-  },
-  {
-   "number": 69,
-   "title": "feat(apps): Free Open-Source VPN card, resumable Camoufox downloader & cleaner Apps UI",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T06:30:16Z",
-   "merged": "2026-12-10T06:30:20Z",
-   "added": 241,
-   "removed": 86
-  },
-  {
-   "number": 68,
-   "title": "feat(browser): live progress bar, ETA & Cancel button for Camoufox installer",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T06:17:20Z",
-   "merged": "2026-12-10T06:17:24Z",
-   "added": 200,
-   "removed": 30
   }
  ],
  "ledger": {
@@ -853,8 +853,8 @@
    "lines": 0
   },
   "juju-potion-fast": {
-   "files": 14,
-   "lines": 24244
+   "files": 16,
+   "lines": 25071
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 40521,
+ "rust_lines": 41348,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -908,6 +908,10 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "17251f6c 11 Dec 21:24 feat(jlr-126): Formula rename (temp name retired) + 5 Juju Lite server/PWA glue fixes (#131)",
+  "f59aa964 11 Dec 20:46 perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest (#130)",
+  "ffcc3589 11 Dec 20:26 feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views (#129)",
+  "6d42915c 11 Dec 20:07 feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof) (#128)",
   "dd8b2927 11 Dec 19:43 feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish (#127)",
   "88100718 11 Dec 18:30 feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer (#126)",
   "244e1488 11 Dec 17:36 perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets (#125)",
@@ -915,15 +919,11 @@
   "a71dbbb0 11 Dec 16:50 fix(jlr-126): score direct_compile timeline.v2 readiness against the 6 direct templates; add studio cleanout CLI (#123)",
   "cee6299a 11 Dec 13:48 fix(jlr-126): longform ffmpeg stderr deadlock, pure-black blank_breath, --help guard, scaled render timeout (#122)",
   "a7658073 11 Dec 09:31 feat(jlr-126): local <5ms visual index, zero-CAPTCHA API upgrades, silent black breath, LAN --host (#121)",
-  "1655f7c7 11 Dec 09:06 feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips (#120)",
-  "32fe98d7 11 Dec 09:06 feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography (#119)",
-  "8ffe46aa 11 Dec 08:55 feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer (#118)",
-  "0e445505 11 Dec 07:58 fix(jlr-126): composite BiRefNet matte to true RGBA cutout PNG, wire Wave-2 frameless modes & persistent blur backdrop (#117)",
-  "437d96d4 11 Dec 07:32 feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish (#116)"
+  "1655f7c7 11 Dec 09:06 feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips (#120)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "582 kept, 77 reverted, 52 inconclusive",
+ "attempts": "586 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now dd8b292 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 17251f6 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1044,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  21,
-  25,
-  27
+  41,
+  39,
+  34
  ],
  "sheet_written": true
 }
