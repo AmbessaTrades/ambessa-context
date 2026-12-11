@@ -1,29 +1,35 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 15:44 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 17:46 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 15:44 EAT, Fri 11 Dec 2026. Last sheet: 13:42 EAT, 11 Dec.</p>
+<p>As of 17:46 EAT, Fri 11 Dec 2026. Last sheet: 15:44 EAT.</p>
 <ul>
-<li><b>Three 21-minute timelines:</b> Red 131 shots, 21:08.61. Orange 133 shots, 21:00.56. Yellow 142 shots, 20:54.69. Each compiles at 1080p30 with zero errors (worker, 15:09).</li>
-<li><b>Correction:</b> the worker's "zero duplicates" on Red (13:37) was wrong. A crop-proof scan found 16 repeated pictures across chapters. All 16 were swapped and checked by eye (worker, 15:09).</li>
-<li><b>Audio beds:</b> built for each seal. Measured at -16.0 LUFS, peaks -1.9 to -2.1 dBTP, exact length. A 2.75 s gap was cut. Nobody has listened. The worker's ear tool scores them 90. The worker says the -16 is 2 LU off its -14 film target, by design.</li>
-<li><b>RedSeal 1080p render: hung.</b> Started 15:12 on the build from PR 122. The file stopped at 119 MB at 15:17. The renderer used 0% CPU for 26 minutes (worker, 15:43). The worker is inspecting it.</li>
-<li><b>Bench video overwritten by accident.</b> A <code>--help</code> run wrote a 24-second bench render over a benchmark file (worker, 15:08). Not restored on record.</li>
-<li><b>Juju Lite merges:</b> PRs 118 to 122 merged 08:55 to 13:48 EAT. They cover Range streaming, LAN host, the 6-candidate picker, the direct compiler and a long-render stderr deadlock fix (PR 122).</li>
-<li><b>Mac load</b> (1, 5, 15 min): 2, 3, 5. Was 9, 9, 8.</li>
-<li><b>Unchanged:</b> 0 PRs open, 60 merged. Finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD. Rooms drawn 0. Decisions 0. APK files 1. 13,810 paid calls, $39.9821.</li>
+<li><b>Orange master rendered.</b> The worker reports a 53.3-minute render with one stall recovered (17:25). A lock hang at shot ch3_s25 at 16:59 killed a run; the watchdog dropped the half-written segment and resumed. Motion check and contact sheets were starting at 17:25. No result on record.</li>
+<li><b>Yellow render started</b> at 17:27, 5 of 142 shots done (worker). No result yet.</li>
+<li><b>RedSeal:</b> a motion check was still running at 16:33 (worker). The 15:17 hang is not reported as cleared.</li>
+<li><b>Readiness:</b> the worker's 16:49 scorer change moves Red, Orange and Yellow from 61, 69 and 74 to 100, "ready" (worker). The earlier "not ready" flag is superseded. Whether any render step reads this score is not on record.</li>
+<li><b>Cleanout tool added</b> (worker, 16:49). On a copy of the database: 8 clutter rows archived, 3 films kept. The live database was not written. Running it live is the coordinator's call after the renders.</li>
+<li><b>Three branches pushed, no pull request on record:</b> cleanout and readiness (16:49); under-2-hour harvest and stitch (17:28); renderer speed and still QA (17:34). Each branch's worker reports its own tests passing. None has run its full live path.</li>
+<li><b>Renderer speed:</b> 2.19 times faster on raster, 1.69 times end to end (17:34, sub-agent S1). The 5 times target is not met.</li>
+<li><b>Pull requests:</b> PRs 123 to 125 merged 13:50 to 14:36. PR 125 is the newest merged PR. PR list shows 0 open, 60 merged.</li>
+<li><b>Mac load</b> (1, 5, 15 min): 28, 44, 49. Was 2, 3, 5.</li>
+<li><b>Logged attempts:</b> 582 kept, 77 reverted, 52 inconclusive. Was 581, 76, 52.</li>
+<li><b>Unchanged:</b> finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD. Rooms drawn 0. Decisions 0. APK files 1. 13,810 paid calls, $39.9821.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked (measured by the writer named):</b></p>
 <ul>
-<li>Shots with no words: Red 87.2%, Orange 83.8%, Yellow 85.0% (worker). Small credit lines may count as text, so these may be low.</li>
-<li>8 deliberate repeats are kept and marked for review (worker; corrected from 9).</li>
-<li>Juju Lite, Tehuti, 08:47 to 09:28: a 236 MB 1080p film seeks in 8.5 ms. A warm harvest rerun serves 6 of 6 from cache in 0.69 ms. The breath frame goes from 18,037 bright pixels to 2.</li>
+<li>Three Pizza masters compile at 1080p30 with 0 errors: Red 131 shots, 21:08.61; Orange 133 shots, 21:00.56; Yellow 142 shots, 20:54.69 (worker, 15:09).</li>
+<li>Text-free shots: Red 87.2%, Orange 83.8%, Yellow 85.0%. Small credit lines may count as text, so these may be low (worker).</li>
+<li>16 repeated pictures across chapters were swapped and each was checked as a 16:9 frame. 8 deliberate repeats are kept and marked for review (worker, 15:09; corrected from 9).</li>
+<li>Juju Lite, Tehuti, 08:47 to 09:28: a 236 MB 1080p film seeks in 8.5 ms. A warm harvest rerun serves 6 of 6 from cache in 0.69 ms.</li>
+<li>Orange master finished rendering (17:25). Its quality is not judged on record.</li>
 </ul>
 <p><b>Failed or open:</b></p>
 <ul>
-<li>RedSeal 1080p render hung (above). Earlier stalls: one-piece render stalled twice (worker, 13:21); an Orange chunk stalled and recovered in 8 s (Tehuti, 12:25).</li>
-<li>Readiness scores 61, 69 and 74 read "not ready". The worker says an old check counts shots as missing, and the render does not check the score. Whether it blocks render is not confirmed.</li>
+<li>RedSeal 1080p render hung at 119 MB from 15:17. Motion check started by 16:33. No clearance recorded.</li>
+<li>Orange render hit the lock hang at 16:59. The sub-agent S1 lock fix was logged at 17:34, after that hang. The fix is not proven by a clean run.</li>
+<li>Renderer speed target not met (above).</li>
 <li>Quote placement was checked by position only. No frame has been looked at.</li>
 </ul>
 <p><b>Ambi's refusals and verdicts (his sense, not softened):</b></p>
@@ -32,24 +38,23 @@
 <li>6 Dec: one-minute depiction "very weak". Screen clutter "a mess". Agent spend "useless".</li>
 <li>8 Dec, via the lead: Juju Lite films "such terrible slop".</li>
 <li>9 Dec, via the worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".</li>
-<li>Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in FACTS.</li>
+<li>Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in the facts.</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
-<li><b>Finish check:</b> 1 of 23 clauses true, so not done. FACTS do not name the clause.</li>
+<li><b>Finish check:</b> 1 of 23 clauses true, so not done. The facts do not name the clause.</li>
 <li><b>Whole-film runs, unchanged:</b> newest HOLD is ottoman12f (11:25, stopped at Pictures and form). Newest FAILED is proof12c (09:47, stopped at Render and mix). strip-japan is DONE (60 s, 0.008751 US, 08:34).</li>
-<li><b>Pizza films:</b> three timelines exist. No MP4 of any seal is on record. Orange and Yellow renders have not started on record.</li>
-<li><b>Earlier RedSeal work (lead, 12:00):</b> chapters 5 to 7 are 35 beats over 415.5 s. Judged from two 720p samples. 19 of the 35 beats were never rendered. No later render covers them.</li>
-<li><b>OrangeSeal chapters 1 and 2:</b> three 720p preview parts, 0 motion faults. Judged by eye by the worker (13:20). Three replaced sources are still marked used.</li>
+<li><b>Pizza films:</b> three masters exist. Orange has a 1080p render (17:25). Red's render status is unclear (above). Yellow is rendering (17:27).</li>
 <li><b>Voice:</b> none in any render. Timing is a 178 wpm dry run.</li>
-<li><b>Stand-ins:</b> an Egyptian ostracon for the stone; a Met scroll, not the Tao Te Ching; a painted portrait for Castiglione; a Tuscan farmhouse. Several web scans have no proven licence.</li>
-<li><b>Reviews:</b> frames judged only by their writers. No outside review on record.</li>
+<li><b>Stand-ins:</b> an Egyptian ostracon for the stone; a Met scroll, not the Tao Te Ching; a painted portrait for Castiglione; a Tuscan farmhouse. Several web scans have no proven licence. Three replaced Orange sources are still marked used.</li>
+<li><b>Pipeline:</b> the under-2-hour harvest and stitch were checked on the Pizza films only in check mode. Never run live: anchor and cutout slots, a whole-film harvest, real BiRefNet mattes (sub-agent S2, 17:28). Cold harvest is about 15 minutes a film (estimate). Under 2 hours for three films is not shown.</li>
+<li><b>Reviews:</b> frames are judged only by their writers. No outside review on record.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li><b>Rooms drawn:</b> 0. No web suite run since 5 Dec. Studio tests 64 of 65 (08:52). Full run not on record.</li>
+<li><b>Rooms drawn:</b> 0. No web suite run since 5 Dec. Studio tests 64 of 65 (08:52).</li>
 <li><b>Juju Lite:</b> LAN video with seeking, six-candidate picker, QA sheets and a host option. The Mac side was checked. A second laptop has not been tested.</li>
-<li><b>Ambi's stated goal:</b> watch on two laptops. The worker wrote a LAN check at 15:14. It has not been run on record.</li>
+<li><b>Ambi's stated goal:</b> watch on two laptops. The LAN check was written at 15:14 and is not run on record.</li>
 <li><b>Approvals banner:</b> shows machinery counters at rest. A reviewer says this breaks Ambi's rule of no scores on the surface. Not fixed on record.</li>
 </ul>
 <h2>Mac app and APK</h2>
@@ -58,17 +63,17 @@
 <li>PR 39 (7 Dec) claims native Mac and APK builders. Not verified.</li>
 <li>The release lock stays closed until both suites pass on one build. No record that they pass.</li>
 <li>Every listed PR shows FAILURE and SKIPPED checks. Cause not on record.</li>
-<li>Claims in PRs 62 to 122 and their commits: not tested.</li>
+<li>Claims in PRs 62 to 125 and their commits: not tested.</li>
 <li>Nothing has run on a real phone.</li>
-<li>Rust: 38,453 lines in 10 crates. Skills: 60.</li>
+<li>Rust: 38,453 lines in 10 crates. Skills: 60. The still-QA speed work is not in the main binary yet; pods must rebuild after the render.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
 <li>The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.</li>
-<li>Worker: last message 15:43 EAT. Inspecting the hung RedSeal render.</li>
-<li>Tehuti: last day-log entry 15:15 EAT. RedSeal render started; LAN and verify scripts written.</li>
+<li>Worker (Tehuti): last message 17:27, Yellow render running. Orange motion check running.</li>
+<li>Sub-agents S1, S2 and S3: last logs 16:49, 17:28 and 17:34. Each reports pushed work and stopped. Not running on record.</li>
 <li>Lead: last message 12:00 EAT.</li>
-<li>Zero agent transcripts written in the last 10 minutes.</li>
+<li>The fact count shows zero agent transcripts written in the last 10 minutes. The messages show work to 17:27. The two do not agree.</li>
 </ul>
 <h2>Money spent on services</h2>
 <p>Total $39.9821 over 13,810 calls. Unchanged.</p>
@@ -79,32 +84,30 @@
 <li>Inworld: $4.3336, 669 ok, 2 failed. Last ok 10 Dec.</li>
 <li>WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.</li>
 <li>Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.</li>
-<li>Google balance: −CA$4.67, read 09 Dec 10:39, not re-read. API voice and images are blocked until it is above $0. No top-up on record.</li>
+<li>Google balance: −CA$4.67, read 09 Dec, not re-read. API voice and images are blocked until it is above $0. No top-up on record.</li>
 <li>No paid call is on record for the Pizza masters or beds.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>RedSeal 1080p render hung at 119 MB since 15:17. No recovery on record.</li>
-<li>No 1080p MP4 exists for any seal.</li>
-<li>Live server: the worker says it must restart before any render. The timeline route returned Not Found at 14:32. A 14:33 entry says it serves the rows. No restart on record.</li>
-<li>No voice in any film. The Google balance below $0 blocks API voice and images.</li>
-<li>Renderer stalls and time caps. The stall recurred on the patched build.</li>
-<li>Duplicates: 16 swapped after the scan. No re-scan on record. The Haremhab and Scribe clash from the 13:23 hash check is not named in the swap list and is not on record as settled.</li>
-<li>Unlicensed or unproven picture sources (above).</li>
+<li>RedSeal 1080p render: hang at 119 MB since 15:17. No recovery on record.</li>
+<li>No 1080p MP4 is confirmed for any seal. Orange is the only finished master render on record.</li>
+<li>Live server: the worker says it must restart before the timeline route works. No restart on record.</li>
+<li>No voice in any film.</li>
+<li>Renderer stalls: the lock hang recurred at 16:59.</li>
+<li>Bench video overwritten at 15:08 by a <code>--help</code> run. Not restored on record.</li>
+<li>Repeats: 16 swapped; no re-scan on record. A Haremhab and Scribe clash from the 13:23 hash check is not named as settled.</li>
 <li>Quotes: no frame check.</li>
-<li>Bench video overwritten and not restored.</li>
-<li>Rust draws faint dust on empty beats (Tehuti, 09:28). Open.</li>
+<li>Readiness 100: worker's claim. Not checked against a render.</li>
+<li>Stage column shows a raw "edit" for the Pizza rows (sub-agent S3).</li>
+<li>Pull requests for the three 16:49 to 17:34 branches: none on record.</li>
+<li>Rust draws faint dust on empty beats (09:28). Open.</li>
 <li>Not checked live: DeepSeek status (one source says retired). VPN provider (plan and PR 82 name different ones).</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Which upload, which channel, how long. The worker's deadline passed 23:52, 09 Dec. No answer on record.</li>
-<li>The worker's five questions, no answer on record: keep 3D paused; lift the 8 Dec ban on coded scenes, with conditions; use the silence-panic cold open as pilot voice; hand-direct the pilot as the gold example; no bodies drawn in code.</li>
-<li>A replacement voice for the banned Inworld voice. No listen on record.</li>
-<li>Google balance: no top-up or spend decision on record.</li>
-<li>The lead's 10 Dec setup plan: no decision on record.</li>
-<li>Pissarro: Yellow keeps two different Pissarro paintings of one Paris boulevard. The worker left it as Ambi's call.</li>
-<li>The Pizza audio beds: nobody has heard them.</li>
+<li><b>Pissarro:</b> Yellow keeps two different Pissarro paintings of one Paris boulevard (ch2_p32 and ch5_s04). The worker kept both and left it as Ambi's call (15:09).</li>
+<li><b>Audio beds:</b> nobody has heard them. Measured only, and the ear tool scores them 90 with a note on the -16 LUFS target (worker, 15:09).</li>
+<li><b>Google balance:</b> no top-up or spend decision on record.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
@@ -117,8 +120,8 @@
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
-<li>Logged attempts: 581 kept, 76 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [2, 3, 5]</li>
+<li>Logged attempts: 582 kept, 77 reverted, 52 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [28, 44, 49]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

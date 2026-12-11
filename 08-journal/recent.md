@@ -1,6 +1,41 @@
 # Juju day log, newest first
 
-Rebuilt 15:44 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 17:46 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 17:34 EAT — TEHUTI — Juju renderer 2.2x faster bit-exact; still-qa makes 131-beat QA sheets in 9 s
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (Opus 5.5), sub-agent S1. Branch feat/jlr-126-rust-10x-speed-and-still-qa, commits 644b7410 + 727bce6a, pushed; no PR (coordinator opens it).
+- Changed: seal_desk_os fast axis-aligned blit, grain row walk, stage-cache lock fix (the hang F3 hit), decode-once pool; new still-qa (+ Rust captioned sheets) and frame-bench subcommands; seal_desk_engine.render_instant_still_qa_sheets().
+- Verified: frame hashes identical to base on all 8 templates; RedSeal 131 beats -> 138 frames + 23 sheets in 9.2 s, 0 ffmpeg (looked at sheets 01 and 12); 90-frame 1080p render 12.1 -> 7.2 s; cargo 94 pass + 2 asset-missing env fails; pytest 26 pass 1 skip; law lint 8/8.
+- Status/open: speed target 5x NOT met (2.19x raster, 1.69x end to end; 21-min film est. 14-18 min vs 31). Row-batched grade tried, no gain, reverted. Pods must rebuild the main binary after F3 finishes to get still-qa.
+- Related: runs/s1-rust-speed/RECEIPT.json, runs/decision.tsv lane s1-rust-speed.
+
+---
+
+## 2026-12-11 17:28 EAT — TEHUTI — Juju under-2h pipeline: fast harvest + generalised stitch proven on Day 1 films (S2)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (Opus 5.5), sub-agent S2. Branch feat/jlr-126-under-2h-pipeline-and-memory, head 5a0f9afa, pushed; no PR (the coordinator opens it).
+- Changed: scripts/pizza_fast_harvest.py (10-thread whole-film harvest, cache first, cross-slot dedupe + serial refill, 2x3 sheets, 2-process mattes); scripts/pizza_stitch.py (generalised F2 stitch: contiguity, Switzer, quote floor 0.044, title dims, dHash+ORB, strict compile, 7-chapter bed, DB upsert, --check-only, --chapter N pod checks); 6 blueprints + 4 harvest-intel docs tracked; docs/UNDER-2H-PRODUCTION-PLAYBOOK.md.
+- Why-verdict: Red/Orange/Yellow --check-only match F2 (131/133/142 shots); full RedSeal path rebuilt a byte-identical bed and the same manifest. Cold harvest is ~15 min a film (Estimated), not 3-6; under 2 h for 3 films is NOT shown yet: it waits on S1 still-qa + renderer speed-up.
+- Status-open: never run live: anchor/cutout slots, a whole-film harvest, real BiRefNet mattes. pins-check exits 1 (16 old diffs, ghost-onions + pr-gauntlet only). 122 tests pass.
+- Related: juju, pizza-20m, F2, F3, S1.
+
+---
+
+## 2026-12-11 16:49 EAT — TEHUTI — Juju Lite: direct timeline readiness fixed (100/ready on the 3 Pizza films) and cleanout tool added
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (Opus 5.5), sub-agent S3. Branch feat/jlr-126-jujulite-cleanout-and-v2-readiness, commit 648da03c, pushed; no PR opened (the coordinator opens it).
+- Changed: seal_desk_engine.evaluate_direct_v2_readiness scores direct_compile timelines against the 6 direct templates. Real Red/Orange/Yellow went from 61/69/74 to 100/ready, under 0.25 s each. Added scripts/juju_lite_cleanout.py (dry run by default, backup first, archives 8 clutter rows, protects vid_pizza20m_*).
+- Verified: 72 tests pass, 1 skipped; law lint 8/8; node --check OK. Cleanout run on a copy of the DB: 8 archived, 3 films kept. The live DB was never written.
+- Open: --apply on the live DB is the coordinator's call, after F3 renders. The stage column shows a raw "edit" for the Pizza rows.
 
 ---
 

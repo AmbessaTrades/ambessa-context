@@ -1,10 +1,13 @@
 # Pull requests on the private Juju repo
 
-As of 15:44 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 17:46 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 125 | merged | failure, skipped | perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets | +2394 -139 |
+| 124 | merged | failure, skipped | feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills | +5897 -0 |
+| 123 | merged | failure, skipped | feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI | +866 -5 |
 | 122 | merged | failure, skipped | fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout | +486 -21 |
 | 121 | merged | failure, skipped | feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher | +1063 -126 |
 | 120 | merged | failure, skipped | feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips | +2303 -0 |
@@ -62,9 +65,38 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 68 | merged | failure, skipped | feat(browser): live progress bar, ETA & Cancel button for Camoufox installer | +200 -30 |
 | 67 | merged | failure, skipped | fix(ui): remove confusing Standalone Browser App card & network-first SW for JS/CSS | +21 -26 |
 | 66 | merged | failure, skipped | feat(browser): wire Camoufox multi-browser auto-installer & per-channel profiles into Juju Lite | +23792 -10359 |
-| 65 | merged | failure, skipped | fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3 | +23 -16 |
-| 64 | merged | failure, skipped | fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard | +972 -59 |
-| 63 | merged | failure, skipped | fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook | +21 -21 |
+
+## 125. perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets
+
+## Summary
+- **Instant `still-qa --sheets` (`juju-potion-fast` + `seal_desk_engine.render_instant_still_qa_sheets`):** renders all 138 frames and 23 captioned QA sheets for a full 21-minute 131-beat film in **9.2 seconds** with zero ffmpeg (100x-300x faster than 15-45 min MP4 QA).
+- **2.2x faster 1080p frame rendering:** weighted frame cost dropped `754ms -> 344ms` (estimated 21m render `31 min -> ~14-18 min`), static-beat buffer reuse, decode-once caching, and `frame-bench` subcommand. Zero pixel drift across all 8 templates.
+- **Rayon blur-cache lock fix:** prevents deadlock where the blurred-background cache held its mutex across an inner parallel blur.
+
+## Verification
+- Bit-exact frame fingerprints across all 8 templates; RedSeal 131-beat 23-sheet `still-qa` measured in `9.2s`.
+- Cargo 94+ pass; Python 26 passed, 1 skipped; `juju_law_lint.py` 8/8 PASS.
+
+## 124. feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills
+
+## Summary
+Permanently codifies our proven 3-Seal 20-50m production factory into tracked repo code, blueprints, playbooks, and skills:
+- **`scripts/pizza_fast_harvest.py`:** cache-first parallel batch visual harvester with zero cross-slot image collisions and labeled 2x3 contact sheets.
+- **`scripts/pizza_stitch.py`:** generalized 7-chapter stitcher with ORB crop-invariant duplicate check, Switzer font lock, `font_vh >= 0.044` quote guard, baked title dimming, `AMBI-EAR` 7-chapter hypnotic audio bed mixer (byte-identical to Day 1 proof), direct_v2 manifest compiler, and Juju Lite DB registrar.
+- **Permanent Institutional Memory:** 6 JSON blueprints (`data/seal_desk_blueprints/`), 4 harvest playbooks (`docs/harvest_intel/`), `docs/UNDER-2H-PRODUCTION-PLAYBOOK.md`, and updated `.agents/skills/{juju-subtext-storyboarding,juju-potion}/SKILL.md`.
+
+## Verification
+- `--check-only` matches all 3 live 21-minute films; RedSeal full stitch produces byte-identical audio bed & beat-for-beat manifest.
+- `35 passed` in `test_pizza_pipeline_126.py`, `122 passed` full studio suite, `juju_law_lint.py` 8/8 PASS.
+
+## 123. feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI
+
+## Summary
+- **Direct v2 readiness (`apps/juju-lite/seal_desk_engine.py`, `server.py`, `videos.js`):** adds `evaluate_direct_v2_readiness()` checking actual requirements per 6 direct templates (`full_bleed_cinema`, `blur_stage_composite`, `os_window_over_stage`, `triptych_spotlight`, `folio_page_live`, `thesis_black`). All three 21-minute films now score `100/100` ready in `<0.25s` instead of false `61/69/74`; channel seals display cleanly.
+- **Studio cleanout (`scripts/juju_lite_cleanout.py`):** dry-run default; `--apply` backs up `juju_lite.db` first, archives old e2e/sample clutter + dismisses their stale pending approvals in one transaction, and `--prune-scratch-dbs` safely removes only the 5 named scratch test DBs.
+
+## Verification
+- 9 new tests in `apps/juju-lite/test_v2_readiness_and_cleanout_126.py`; 71 passed, 1 skipped; `node --check` PASS; `juju_law_lint.py` 8/8 PASS.
 
 ## 122. fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout
 
@@ -821,26 +853,3 @@ Removes the confusing dead Standalone Browser App PWA card from Settings -> Apps
 - `python3 powers/browser/test_camoufox_bridge.py` (PASS)
 - `node --check` on `api.js`, `state.js`, `settings.js`, `sw.js` (PASS)
 - Live `GET /api/browser/camoufox/status` verified on port `4800`
-
-## 65. fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3
-
-Automatically selects `fishaudio/drama-3` on H100/A100 80GB, `akhaliq/drama-3-int4` on A100 40GB, and `fishaudio/s2-pro` (5B BF16, same `sgl-omni` API & 21 voices) on L4 24GB so Colab runs cleanly whenever H100/A100 is temporarily out of regional capacity.
-
-## 64. fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard
-
-## Summary
-- **Colab GPU VRAM guard (`systems/gpu_factory/juju_fish_drama3_colab_h100.ipynb`)**: Detects exact GPU VRAM in Cell 1 & Cell 4; auto-selects `fishaudio/drama-3` FP8 on H100/A100 80GB, `akhaliq/drama-3-int4` on 40GB A100, and fails fast with a clear instructions error on 24GB L4 (since Drama 3 35B MoE + DAC vocoder requires >=40 GB VRAM). Also persists the self-healing `sgl-omni`/`vllm` installer & early-exit log dump.
-- **Dead-tunnel resilience for bots (`powers/voice/fish_drama3_colab.py`)**: Added 2s pre-flight health check so expired 24h Colab tunnels automatically fall back to Google Drive batch queue instead of crashing bots/pipelines (while `Test live` sets `require_live=True` to report offline cleanly).
-  - Self-healing on-demand sample cache for `JF-01..20` + bundled `powers/voice/samples/fish/JF-21.mp3` so ABV v9 works immediately on fresh clones.
-  - Inline `Content-Disposition` + `HEAD`/`GET` Range support on `/api/voice/fish/sample/*` and `/api/voice/fish/live-sample/*` for iOS Safari audio playback.
-  - Live WebSocket `fish.updated` broadcast across all connected Macs & phones + `credentials: 'same-origin'` on `/voice-audition` + `sw.js` cache bump.
-
-## Verification
-- `python3 powers/voice/test_fish_drama3_colab.py` (PASS — including dead-tunnel fallback & `require_live=True`)
-- `python3 powers/voice/test_g4_voice_pot.py` (11/11 OK)
-- `node --check` on all edited JS files (PASS)
-- Live `HEAD 200` & `GET Range 206 audio/mpeg` verified on `(local page)
-
-## 63. fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook
-
-Fixed JSON `false`/`true` literals inside Cell 3 `TOP_21_VOICES` to valid Python `False`/`True`, and AST-verified every code cell in both Colab notebooks.

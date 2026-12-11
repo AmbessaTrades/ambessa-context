@@ -1,8 +1,47 @@
 {
- "as_of": "15:44 EAT, Fri 11 Dec 2026",
+ "as_of": "17:46 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 125,
+   "title": "perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T14:36:01Z",
+   "merged": "2026-12-11T14:36:04Z",
+   "added": 2394,
+   "removed": 139
+  },
+  {
+   "number": 124,
+   "title": "feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T14:29:56Z",
+   "merged": "2026-12-11T14:30:00Z",
+   "added": 5897,
+   "removed": 0
+  },
+  {
+   "number": 123,
+   "title": "feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T13:50:44Z",
+   "merged": "2026-12-11T13:50:47Z",
+   "added": 866,
+   "removed": 5
+  },
   {
    "number": 122,
    "title": "fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout",
@@ -743,45 +782,6 @@
    "merged": "2026-12-10T06:02:47Z",
    "added": 23792,
    "removed": 10359
-  },
-  {
-   "number": 65,
-   "title": "fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T05:24:45Z",
-   "merged": "2026-12-10T05:24:48Z",
-   "added": 23,
-   "removed": 16
-  },
-  {
-   "number": 64,
-   "title": "fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T04:44:33Z",
-   "merged": "2026-12-10T04:44:36Z",
-   "added": 972,
-   "removed": 59
-  },
-  {
-   "number": 63,
-   "title": "fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T04:06:44Z",
-   "merged": "2026-12-10T04:06:48Z",
-   "added": 21,
-   "removed": 21
   }
  ],
  "ledger": {
@@ -908,6 +908,7 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "a71dbbb0 11 Dec 16:50 fix(jlr-126): score direct_compile timeline.v2 readiness against the 6 direct templates; add studio cleanout CLI (#123)",
   "cee6299a 11 Dec 13:48 fix(jlr-126): longform ffmpeg stderr deadlock, pure-black blank_breath, --help guard, scaled render timeout (#122)",
   "a7658073 11 Dec 09:31 feat(jlr-126): local <5ms visual index, zero-CAPTCHA API upgrades, silent black breath, LAN --host (#121)",
   "1655f7c7 11 Dec 09:06 feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips (#120)",
@@ -918,12 +919,11 @@
   "7cf5c48b 11 Dec 07:20 feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director (#115)",
   "8ad2fbe4 11 Dec 07:19 feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls (#114)",
   "90f18d79 11 Dec 06:37 chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs (#113)",
-  "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)",
-  "74cc6fe5 10 Dec 21:36 feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap (#111)"
+  "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "581 kept, 76 reverted, 52 inconclusive",
+ "attempts": "582 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -933,7 +933,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 1"
+   "detail": "branch main, ahead 0, behind 2, uncommitted files outside runs/ 1"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now cee6299 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now a71dbbb with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1044,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  2,
-  3,
-  5
+  28,
+  44,
+  49
  ],
  "sheet_written": true
 }
