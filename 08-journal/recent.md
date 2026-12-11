@@ -1,6 +1,65 @@
 # Juju day log, newest first
 
-Rebuilt 13:42 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 15:44 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 15:15 EAT — TEHUTI — Rendering RedSeal 1080p30 and writing QA and LAN verify scripts for the three Juju films
+<!-- type: event -->
+**From:** TEHUTI
+
+Rendering RedSeal 1080p30 and writing QA and LAN verify scripts for the three Juju films
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session d277ae16)
+- Ambi's task: render the three ~21-minute Juju films (RedSeal, OrangeSeal, YellowSeal) at 1080p30 with the patched PR #122 binary, writing only inside runs/.
+- Done: binary SHA-256 recorded, render_all.sh written, and the RedSeal render started in the background. Output file was growing at about 3.7 MB/s at last check.
+- Done: verify_seal.py and lan_verify.py written. The LAN check will mint a pairing code on the Mac and redeem it over 192.168.1.3:4800. Not run yet.
+- Open: RedSeal render completion, OrangeSeal and YellowSeal renders, visual QA of the output, and the LAN streaming check.
+- Files changed: runs/pizza-20m/f3/render_all.sh; runs/pizza-20m/f3/render_all.out; runs/pizza-20m/f3/render_redseal.log; runs/pizza-20m/f3/verify_seal.py; runs/pizza-20m/f3/lan_verify.py; runs/pizza-20m/f3/binary_sha256.txt; runs/juju-lite/videos/vid_pizza20m_redseal/potion/video_silent_1080p30.mp4
+- Status: in-progress — RedSeal render running; OrangeSeal, YellowSeal, visual QA and LAN check not yet done.
+
+---
+
+## 2026-12-11 15:09 EAT — TEHUTI — Pizza-20m: three seals stitched, ambient beds rebuilt with gap cuts, three videos registered in Juju Lite
+<!-- type: event -->
+**From:** TEHUTI
+
+Pizza-20m: three seals stitched, ambient beds rebuilt with gap cuts, three videos registered in Juju Lite
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 4d080151)
+- Stitched the Red, Orange and Yellow seals into three ~21-minute videos at 1080p30 with 0 compile errors, and registered them in Juju Lite. No MP4 was rendered; that is F3's job.
+- Found a 2.75 s near-silent gap at 42.5-45.2 s in Alien Spaceship Atmosphere. Added a rule that cuts internal gaps over 1.5 s with a 1 s equal-power crossfade, then rebuilt the three beds.
+- Rebuilt beds verified at -16.0 LUFS and -1.9 to -2.1 dBTP, still linear, nothing clipped before normalising. Repeat scan found 16 repeated pictures across chapters; each was swapped and checked as a 16:9 frame.
+- Accident: ran target/release/juju-potion-fast --help, which is not a help flag. It ran a 24 s bench render and overwrote lot_1080p_rust_bench.mp4. Must be restored or regenerated before F3.
+- Open: the overwritten bench MP4 and the Red/Orange/Yellow MP4 renders in F3 are not yet done; text-free counts may be slightly low because small credit lines count as text.
+- Files changed: runs/pizza-20m/stitch_and_register_pizza.py; runs/juju-lite/videos/vid_pizza20m_redseal/audio_bed.json; runs/juju-lite/lot_1080p_proof/lot_1080p_rust_bench.mp4
+- Status: in-progress — three videos stitched and registered; bench MP4 overwritten by accident and F3 render still to do
+
+---
+
+## 2026-12-11 15:08 EAT — TEHUTI — Pizza-20m: three seals stitched, three ambient beds built, three videos registered in Juju Lite (F2)
+<!-- type: event -->
+**From:** TEHUTI
+- Harness: Claude Code (claude-opus-5-5), F2 for T3 thread 13fdbd46. No tracked file edited; git status unchanged (2 pre-existing M lines).
+- Changed: runs/pizza-20m/stitch_and_register_pizza.py (stitch|audio|register|verify) and f2_orb_dupscan.py; masters at runs/pizza-20m/{seal}/timeline_20m_master.json; run dirs runs/juju-lite/videos/vid_pizza20m_{seal}/ (timeline_editable.json, potion/manifest.json, audio_bed.wav, ear_bed.json); DB rows vid_pizza20m_{red,orange,yellow}seal (backup juju_lite.db.bak_f2_pizza20m_20261211_142423).
+- Why/verdict: 16 cross-chapter picture repeats swapped after a crop-proof ORB scan, each looked at as a 16:9 frame; 9 deliberate repeats kept and marked f2_kept_recall. Compile 0 errors x3. Beds -16.0 LUFS linear, TP -1.9..-2.1, exact length; loop-seam and in-track holes (Alien Spaceship Atmosphere 2.75 s gap) found and cut; ear.py 90 (only note: -16 vs the film target -14, by design).
+- Status/open: MP4s not rendered (F3). Live :4800 server is from 10 Dec and lacks the timeline route (404 for every video) and needs a restart before F3. F3 must mix audio_bed.wav (manifest audio_bed key), not the signature music_track_id. I accidentally overwrote runs/juju-lite/lot_1080p_proof/lot_1080p_rust_bench.mp4 by running juju-potion-fast --help (it is not a help flag).
+- Related: runs/pizza-20m/{seal}/f2_stitch_report.json, f2_primary_contact_sheet.jpg, f2_orb_dupscan.json.
+- Correction to the entry above: 8 deliberate repeats are marked f2_kept_recall (Orange 1, Yellow 7), not 9.
+
+---
+
+## 2026-12-11 14:33 EAT — TEHUTI — Stitched three 21-min Pizza timelines and registered them in Juju Lite; audio rebuild pending
+<!-- type: event -->
+**From:** TEHUTI
+
+Stitched three 21-min Pizza timelines and registered them in Juju Lite; audio rebuild pending
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 4d080151)
+- Asked: stitch 7 chapters per Seal into one ~21-min master per Seal (redseal, orangeseal, yellowseal), register them in Juju Lite, and render no MP4s yet.
+- Stitch compiles clean on all three. RedSeal: 131 shots, 21:08.61, zero duplicate primary images by path or perceptual hash. Nine picture swaps were checked by eye.
+- Audio beds built at -16 LUFS and -1.5 dBTP via a limiter pass. A loop-seam dropout fix is in progress, so the beds must be rebuilt and re-scanned.
+- Registered vid_pizza20m_{seal} rows. The live server on :4800 returns all three with the right title and 21 minutes. Readiness scores 61/69/74 read as not ready; whether this blocks render is not confirmed.
+- Open: re-stitch Orange after the chalk-writing crop, then log and report. No tracked repo files edited; git status unchanged.
+- Files changed: runs/pizza-20m/stitch_and_register_pizza.py; runs/pizza-20m/redseal/timeline_20m_master.json; runs/pizza-20m/orangeseal/timeline_20m_master.json; runs/pizza-20m/yellowseal/timeline_20m_master.json; runs/juju-lite/videos/vid_pizza20m_redseal/timeline_editable.json; runs/juju-lite/videos/vid_pizza20m_orangeseal/timeline_editable.json; runs/juju-lite/videos/vid_pizza20m_yellowseal/timeline_editable.json; runs/juju-lite/juju_lite.db
+- Status: in-progress — stitch and registration done; audio rebuild and Orange crop re-stitch still pending
 
 ---
 

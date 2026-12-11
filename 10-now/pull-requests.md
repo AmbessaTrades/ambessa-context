@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 13:42 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 15:44 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 122 | merged | failure, skipped | fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout | +486 -21 |
 | 121 | merged | failure, skipped | feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher | +1063 -126 |
 | 120 | merged | failure, skipped | feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips | +2303 -0 |
 | 119 | merged | failure, skipped | feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography | +1641 -48 |
@@ -64,7 +65,19 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 65 | merged | failure, skipped | fix(colab): auto-route L4 24GB to fishaudio/s2-pro and A100/H100 to fishaudio/drama-3 | +23 -16 |
 | 64 | merged | failure, skipped | fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard | +972 -59 |
 | 63 | merged | failure, skipped | fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook | +21 -21 |
-| 62 | merged | failure, skipped | feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test | +189 -35 |
+
+## 122. fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout
+
+## Summary
+- **Longform ffmpeg pipe deadlock (`render.rs`):** drain `child.stderr` continuously on a dedicated thread during RGBA frame writes (retaining last 256 KB for diagnostics) so 20-50 minute 1080p30 renders never freeze at 0% CPU after 64 KB of ffmpeg stderr.
+- **True-black `blank_breath` (`seal_desk_os.rs`, `render.rs`):** skip ambient dust, film grain, and cinema lamp-breath lift on empty blackout beats (`max_pixel == 0`).
+- **CLI `--help` safety (`main.rs`):** print usage and exit 0 on `--help`/`-h`/`help` instead of falling through into the legacy bench.
+- **Scaled render timeouts (`rust_bridge.py`, `render_potion.py`):** `max(900, ceil(film_s * 5.0))` + `<film>_holds.json` planned blackout spans.
+
+## Verification
+- Empirical fake-ffmpeg 300 KB stderr flood: old binary deadlocked at 90s; fixed binary completed cleanly in 54s.
+- Real blank_breath decode: 36/37 frames max_pixel=0; motionqa PASS with holds.
+- Cargo tests + Python tests + `juju_law_lint.py` 8/8 PASS.
 
 ## 121. feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher
 
@@ -831,7 +844,3 @@ Automatically selects `fishaudio/drama-3` on H100/A100 80GB, `akhaliq/drama-3-in
 ## 63. fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook
 
 Fixed JSON `false`/`true` literals inside Cell 3 `TOP_21_VOICES` to valid Python `False`/`True`, and AST-verified every code cell in both Colab notebooks.
-
-## 62. feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test
-
-## Summary
