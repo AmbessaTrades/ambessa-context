@@ -1,8 +1,21 @@
 {
- "as_of": "05:31 EAT, Fri 11 Dec 2026",
+ "as_of": "07:00 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 113,
+   "title": "chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T03:37:30Z",
+   "merged": "2026-12-11T03:37:53Z",
+   "added": 537,
+   "removed": 0
+  },
   {
    "number": 112,
    "title": "feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish",
@@ -774,20 +787,6 @@
    "merged": "2026-12-09T14:14:28Z",
    "added": 9640,
    "removed": 855
-  },
-  {
-   "number": 53,
-   "title": "feat(juju-lite): v1.2 JUJU VEVE audit, live chat history, verbatim Seals 1.2.1 lock & Complete Video Taste Bible",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-09T13:02:03Z",
-   "merged": "2026-12-09T13:05:53Z",
-   "added": 9212,
-   "removed": 535
   }
  ],
  "ledger": {
@@ -914,6 +913,7 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "90f18d79 11 Dec 06:37 chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs (#113)",
   "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)",
   "74cc6fe5 10 Dec 21:36 feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap (#111)",
   "11b050d2 10 Dec 20:30 fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool, self-contained takegate helper, strict folio assertion (#110)",
@@ -924,8 +924,7 @@
   "db713235 10 Dec 19:25 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle (#104)",
   "b493163c 10 Dec 19:23 fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer (#105)",
   "3da5f751 10 Dec 18:40 juju-lite 1.2.6 version parity + auto live wire telemetry in master bench (#103)",
-  "1415f61e 10 Dec 18:26 feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer (#102)",
-  "9ca2762e 10 Dec 18:23 feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark (#101)"
+  "1415f61e 10 Dec 18:26 feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer (#102)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -939,7 +938,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 43"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 1"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -984,7 +983,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 1b90674 with 43, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 90f18d7 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1050,9 +1049,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  1,
-  1,
-  1
+  5,
+  9,
+  7
  ],
- "sheet_written": true
+ "sheet_written": false
 }
