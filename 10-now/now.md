@@ -1,44 +1,43 @@
 # Juju now
 
-As of 09:33 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 11:37 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 09:33 EAT, Fri 11 Dec 2026. Last sheet: 07:32 EAT.
+As of 11:37 EAT, Fri 11 Dec 2026. Last sheet: 09:33 EAT, 11 Dec.
 
-- **Pull requests:** 0 open, 60 merged, 0 closed. Last sheet: 1 open (116), 59 merged. PR 116 now reads MERGED at 07:32. The earlier OPEN reading is corrected. Merged since 07:32: 117 (07:58), 118 (08:55), 119 and 120 (09:06), 121 (09:31). Every listed PR, 62 to 121, shows FAILURE and SKIPPED checks. No reason is on record.
-- **Code:** 38,114 lines in 10 crates, up from 36,521. Skills 60, unchanged.
-- **Unchanged:** 13,810 paid calls, $39.9821. Finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD, none since 25 Nov 11:25. Rooms drawn 0. Decisions 0. APK files 1. Logged attempts 581 kept, 76 reverted, 52 inconclusive.
-- **New:** three 20-minute scripts were written, RedSeal, YellowSeal and OrangeSeal (lead and worker, 08:45 to 08:53). They are not rendered and not in the run list.
-- **New:** Juju Lite gained LAN streaming, a six-candidate picker, QA sheets and a LAN host option (Tehuti, 08:47 to 09:28). Claimed. No one else has tested it.
-- **Mac load** (1, 5, 15 min): 2, 2, 3, was 3, 4, 5. Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.
+- **Pull requests:** 0 open, 60 merged, 0 closed. Unchanged in FACTS. The last sheet named PRs 117 to 121 as merged. FACTS list them as merged at 04:58, 05:55, 06:05, 06:06 and 06:31 UTC on 11 Dec. The last sheet's clock times for those merges are not in FACTS.
+- **Code:** 38,114 lines in 10 crates. Skills 60. Unchanged.
+- **Unchanged:** 13,810 paid calls, $39.9821. Finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD, none since 25 Nov 11:25. Rooms drawn 0. Decisions 0. APK files 1.
+- **Logged attempts:** 581 kept, 76 reverted, 52 inconclusive. Unchanged.
+- **Mac load** (1, 5, 15 min): 47, 37, 30. Was 2, 2, 3. Agent transcripts written in the last 10 minutes: 0.
+- **Live agent page:** did not answer.
+- **Pizza films (lead and worker, 10:34 to 11:38):** Three 20-minute pizza films are being built, RedSeal, YellowSeal and OrangeSeal. Timelines and chapter renders are in progress. Not in the whole-film run list. Lead's compile of 53 shots passes with zero errors (10:44). The worker reports two timelines compiling with zero errors (51 shots, 474.1 s) and a final render finished at 11:38. It also reports the preview render split into three parts after the renderer's 5-minute limit.
+- **Lead's 11:09 status:** the full 53-shot render was still in the queue. Lead's 11:16 and 11:30 messages record a time-limited partial pass and a 480p mistake, re-queued at 360p.
+- **Worker's 11:31 claim** (Acts 5 to 7 "done", predicate TRUE): claimed, judged by the worker. The worker later reports three more fixes (11:34 to 11:36) and a final render that hit a limit (11:38). Its earlier "done" claim is superseded.
+- **Renderer limits (worker):** no 480p mode; 300 s chapter limit at 360p; 5-minute limit under load. No voice in any render.
 
 ## What worked and what failed
 
 **Worked (measured):** 4 whole-film runs are DONE on disk. Newest: strip-japan, 60 s, 0.008751 US, 25 Nov 08:34.
 
-**Worked (reported by Tehuti, no other check on record):** a 236 MB 1080p film seeks in 8.5 ms with correct partial-content replies. A warm harvest rerun serves 6 of 6 from cache in 0.69 ms. The blank-breath frame drops from 18,037 bright pixels to 2. Tests reported: 101 passed, 1 skipped (09:28).
+**Worked (reported by Tehuti, no other check on record):**
+- A 236 MB 1080p film seeks in 8.5 ms with correct partial-content replies.
+- A warm harvest rerun serves 6 of 6 from cache in 0.69 ms.
+- The blank-breath frame drops from 18,037 bright pixels to 2.
+- Tests reported: 101 passed, 1 skipped (09:28).
+- Juju Lite LAN host option checked live, reachable at 0.0.0.0 (09:28). Its own message said the launcher was outside its files.
 
-**Claimed, not tested:** Rust full-frame cinema, 85 of 86 pass in its worktree, and the one failure passes in the real checkout (09:00). A seven-beat real-picture proof rendered (08:57). Six-candidate live harvest, 6 of 6 on-topic (09:25). PRs 62 to 121 and their commits, except the measured items above.
+**Claimed, not tested:** Rust full-frame cinema, 85 of 86 pass in its worktree; the one failure passes in the real checkout (09:00). A seven-beat real-picture proof was rendered (08:57). The pizza timelines pass the compiler (lead and worker, judged by them).
 
 **Failed or open:**
 - Rust still draws faint ambient dust on empty beats (Tehuti, 09:28).
-- Harvest at 08:57 returned museum dishes and coins. The 09:25 run reports on-topic results. The newer result stands.
-- None of the book-page plates in the three new scripts shows its quote. The worker lists the wrong pages for five of six RedSeal plates. The lead lists five wrong plates for YellowSeal and all six for OrangeSeal, which it marks unverified. The lead still marks YellowSeal's exit check TRUE in the same message.
-- One line in the YellowSeal opening has no source (lead).
-
-**Picture drift** (lead 17:58 and Tehuti 17:57, 10 Dec). Five causes:
-1. Storyboard notes copy the narration.
-2. Search drops nouns and adds mood words.
-3. Two of three sources ignore the query.
-4. Rejected pictures still ship (Orange: 6 approved, 10 used).
-5. The edit merges three sentences into one stack and uses no book quotes.
-
-No fix for causes 1, 4 or 5 is on record. The harvester PRs claim on-topic results. Not tested against causes 2 and 3.
-
-**Frame reviews** (reviewers' own judgments, not Ambi's), 10 Dec: one stock picture carries many frames in two films. Centre cards fire early or sit over the clock. The street and dinner film has no dinner table and a blank black beat.
-
-**Seal tests** (lead, 10 Dec): orange has zero coherence. Red and yellow drift after 1:00. No re-test on record since PR 116.
+- Harvest picture drift, five causes (lead 17:58 and Tehuti 17:57, 10 Dec). Fix recorded for none of them.
+- Plate pages on the three 20-minute scripts were reported wrong (see below).
+- Worker's 11:36 review: three fixes found (Chapter 3 overlaps, a reused print, a signature). The 11:38 render hit its limit.
+- Lead's Castiglione cut-out measured 65.5 brightness against a 75 floor, lifted to 82.9. The worker says Castiglione is 54, under the 65 floor. Two readings; not reconciled.
+- The worker's Act 6 interrupt renders black-and-white.
+- The worker's 2.5 s blackout measured near-black (mean 1.8 of 255).
 
 **Ambi's refusals and verdicts** (his sense, not softened):
 - 24 Nov: code-drawn storyboard frames "garbage". Script line "the sun gave nothing": "What kind of slop is that?" McDonald's dot strip: "the worst looking thing ive ever seen". Sheet of 36 palettes: "Just like some slideshows. 2017".
@@ -47,41 +46,42 @@ No fix for causes 1, 4 or 5 is on record. The harvester PRs claim on-topic resul
 - 9 Dec, via the worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".
 - Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in the facts.
 
+**Frame reviews** (reviewers' own judgments, not Ambi's): the pizza chapters were judged by the lead and worker only. No outside review on record.
+
 ## App engine and films
 
 - **Finish check:** 1 of 23 clauses true, so not done. The facts do not name the clause.
 - **Whole-film runs:** 4 DONE, 4 FAILED, 24 HOLD. Newest HOLD: ottoman12f, 25 Nov 11:25, stopped at Pictures and form. Newest FAILED: proof12c, 25 Nov 09:47, stopped at Render and mix.
-- **Seven-beat proof** (Tehuti, 08:57) is not in the run list.
-- **Direct compile:** one shot per beat, claimed by Tehuti. Not tested beyond the proof above.
-- **Scripts** (hand-written reference files, no voice, none rendered):
-  - RedSeal (worker): 137 shots, 3,571 words, average sentence 14.6 words, about 20:25 estimated.
-  - YellowSeal (lead): 137 shots, 3,531 words, 12.01 words per sentence.
-  - OrangeSeal (lead): 138 shots, 3,556 words, 13.78 words per sentence, 20:50 estimated.
-- **Voice:** no voice in any real film. No sound check result on record.
+- **Pizza 20-minute films** (not in the run list, not rendered to a final file):
+  - RedSeal: two timelines, 39 source pictures; the worker reports the preview at 720p and 15 fps in parts.
+  - YellowSeal and OrangeSeal: timelines and chapter renders at 360p; a full 720p or 1080p pass is not on record.
+- **Scripts** (hand-written reference, no voice, none rendered):
+  - RedSeal (worker): 137 shots, 3,571 words.
+  - YellowSeal (lead): 137 shots, 3,531 words.
+  - OrangeSeal (lead): 138 shots, 3,556 words.
+- **Voice:** no voice in any real film. No voice file exists.
 
 ## Web app and rooms
 
-- **Rooms drawn:** 0. The mockups were purged. No web suite run since 5 Dec.
-- **Juju Lite** (Tehuti, 08:47 to 09:28): LAN streaming for other laptops on the same Wi-Fi, a six-candidate picker, QA sheets, and a LAN host option. The default is local only. Ambi's stated goal is to watch on two laptops. Nothing on record shows a second laptop connected. A 390 px phone layout check is reported (08:52).
-- **Studio tests:** 64 of 65 (08:52). One guard passes after commit. The full run result is not on record.
+- **Rooms drawn:** 0. No web suite run since 5 Dec.
+- **Juju Lite** (Tehuti, 08:47 to 09:28): LAN streaming, six-candidate picker, QA sheets, LAN host option. Ambi's stated goal is to watch on two laptops. Nothing on record shows a second laptop connected.
+- **Studio tests:** 64 of 65 (08:52). The full run result is not on record.
 - **Approvals banner** shows machinery counters at rest. A reviewer says this breaks Ambi's rule of no scores on the surface. Not fixed on record.
-- **Not built, as far as on record:** the Guide and Tips switch, and the sign-in lockout.
 
 ## Mac app and APK
 
 - One APK file built. No record of a shipped build. No Mac app build named.
 - PR 39 (7 Dec) claims native Mac and APK builders. Not verified.
 - The release lock stays closed until both suites pass on one build. No record that they pass.
-- The phone suite has not run since 5 Dec. Nothing has run on a real phone.
+- Nothing has run on a real phone.
 
 ## Agents running now
 
 - The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.
-- Lead: last message 08:52, 11 Dec (scripts).
-- Worker: last message 08:53, 11 Dec (RedSeal script).
-- Tehuti: last day-log entry 09:28, 11 Dec. Delegates named in the log: A1, A2, A3, E1. E1 is in progress, with the Rust dust open. Which commit belongs to which delegate is not on record.
-- Commits from 06:37 to 09:31, 11 Dec (PRs 113 to 121) are on main. The day log claims them for Tehuti's delegates.
-- Who made the 21:36 and 22:40 commits on 10 Dec is not on record.
+- Lead: last message 11:30 EAT, 11 Dec (RedSeal and OrangeSeal renders, 360p re-queue).
+- Worker: last message 11:38 EAT, 11 Dec (final render finished, preview being cut in parts).
+- Tehuti: last day-log entry 09:28 EAT, 11 Dec. Named delegates in the log: A1, A2, A3, E1. E1 is in progress with the Rust dust open. Which commit belongs to which delegate is not on record.
+- Commits from 06:37 to 09:31 UTC on 11 Dec (PRs 113 to 121) are on main.
 
 ## Money spent on services
 
@@ -93,7 +93,6 @@ Total $39.9821 over 13,810 calls. Unchanged.
 - Inworld: $4.3336, 669 ok, 2 failed. Last ok 10 Dec 16:34.
 - WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
 - Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
-- Fish Audio: no ledger line.
 - Google account balance: −CA$4.67, read 09 Dec 10:39, not re-read. API voice and images blocked until above $0. No top-up on record.
 - No spend rule from Ambi since "useless" (6 Dec).
 
@@ -101,25 +100,22 @@ Total $39.9821 over 13,810 calls. Unchanged.
 
 - Google balance below $0: API voice and images blocked.
 - No voice in any real film.
-- Three 20-minute scripts: plate pages wrong, not rendered.
-- Picture drift: no fix for causes 1, 4 and 5.
-- Seal tests of 10 Dec: PR 116 claims auto-polish. Not tested.
+- Three 20-minute scripts: plate pages wrong on the last sheet; not rendered in full.
+- Pizza films: full-length render not finished; the last full attempt hit a time limit.
+- Picture drift: no fix on record for causes 1, 4 and 5.
 - Every listed PR shows FAILURE and SKIPPED. Cause not on record.
 - Full studio test result: not on record.
-- Claims in PRs 62 to 121 and their commits: not tested. "10x faster" not measured.
-- Design bake-off iteration 1: no result on record.
+- Claims in PRs 62 to 121 and their commits: not tested.
 - DeepSeek status: one source says retired, another says default. Not checked live.
-- Sentence limit: 13.8 words in one rule, 18.0 in code.
-- VPN: the plan and PR 82 name different providers. Which one ships is not on record.
+- VPN: the plan and PR 82 name different providers. Not on record which ships.
 
 ## Waiting on Ambi
 
 1. Which upload, which channel, how long. The worker's deadline passed 23:52, 09 Dec. No answer on record.
 2. The worker's five questions, no answer on record: keep 3D paused; lift the 8 Dec ban on coded scenes, with conditions; use the silence-panic cold open as pilot voice; hand-direct the pilot as the gold example; no bodies drawn in code.
-3. A replacement voice for the banned Inworld voice. ABV v10 (PRs 83, 93): no listen on record.
-4. Story Drama 2D: direction on the season engine and the unfinished sound check.
-5. Google balance: no top-up or spend decision on record.
-6. The lead's 10 Dec 11:03 setup plan: no decision on record.
+3. A replacement voice for the banned Inworld voice. No listen on record.
+4. Google balance: no top-up or spend decision on record.
+5. The lead's 10 Dec 11:03 setup plan: no decision on record.
 
 ## Counted by code
 
@@ -133,5 +129,5 @@ Total $39.9821 over 13,810 calls. Unchanged.
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 581 kept, 76 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [2, 2, 3]
+- Mac load (1, 5, 15 min): [47, 37, 30]
 - The live agent page did not answer, so running agents are unknown
