@@ -1,135 +1,121 @@
 # Juju now
 
-As of 21:53 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 23:57 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 21:53 EAT, Fri 11 Dec 2026. Last sheet: 19:49 EAT.
+As of 23:57 EAT, Fri 11 Dec 2026. Last sheet: 21:53 EAT.
 
-- **Pizza masters re-rendered.** RedSeal's 1080p render was restarted at 21:30 after a crop fault on ch6_s09 (the wide scroll covered the lamp cut-out). The lead says RedSeal is re-rendering (about 27 minutes). No finish on record. The lead also reports ch5_s05 had the same fault, already fixed.
-- **OrangeSeal and YellowSeal are rendered and verified by the lead.** Sync checked by eye (lead, 20:54 and 21:21). OrangeSeal's blackout tail was flagged at 20:30 for a grey cast; the lead reports that this check was on RedSeal only.
-- **Grey tail on RedSeal.** The lead found the last second of the blackout at luma about 5, not 0. The re-render at 21:30 may or may not address it. Not on record as fixed.
-- **Voice spend.** Lead reports $1.43 for all three films (RedSeal $0.47, OrangeSeal $0.49, YellowSeal $0.00 rerun from cache plus the original $0.47). The main ledger is at $41.41 of a $45 cap (lead, 20:00).
-- **YellowSeal parade.** The lead reports all five figures now stand upright (20:12). At 21:22 the lead reports four figures at mid-shot, with the fifth opening later.
-- **Motion QA and listening check.** Queued at 21:25. Not on record as done.
-- **Pull requests:** 60 merged at last sheet; now 72 PRs in the list, 60 to 131 merged after that. 0 open, 0 closed. Every PR still shows FAILURE and SKIPPED checks. Cause not on record.
-- **Money:** $41.4145 over 14,197 calls (unchanged since last sheet). Inworld unchanged at $5.7659, last ok 11 Dec 19:46.
-- **Rust:** 41,348 lines in 10 crates (was 40,521).
-- **Mac load** (1, 5, 15 min): 41, 39, 34 (was 21, 25, 27).
-- **Logged attempts:** 586 kept, 77 reverted, 52 inconclusive (was 582 kept).
-- **Unchanged:** finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD. Rooms drawn 0. Decisions 0. APK files 1.
-- **Correction to the last sheet:** the last sheet said Pizza films use the 1080p render with "a 31-min attempt that hung". That is from the worker's report and stands.
+- **Pizza masters finished.** The lead reports the RedSeal re-render with the ch6_s09 fix is done and holds (22:09). All three films are voiced with the real abv_v9 voice and timed to the words (22:16). Lengths: RedSeal 22:23, OrangeSeal 22:49, YellowSeal 22:36. Loudness is −14.2 LUFS (lead, 22:16). This corrects the worker's −16.0 (18:24).
+- **Motion QA done** (lead, 22:05): no real freezes, two flags at planned blackouts. The lead reports the listening and sync checks done (22:16).
+- **Voice spend** for the three films: $1.43 (lead).
+- **Stage prober** reads the real masters 7 of 7 verified (M4, 23:19), up from 6 of 7 (23:05).
+- **Seal packaging:** a bare "new <seal> video" opens three title and thumbnail cards first (M4).
+- **Notion archive:** 462 rows and 379 thumbnails exported and verified (worker, 23:14).
+- **Seal art:** cut-outs for the new Seals are done. A worker is writing the compositor (23:54). Not finished.
+- **Pull requests:** 60 merged, 0 open, 0 closed. Newest merged is PR 133 at 23:21. Every PR still shows FAILURE and SKIPPED checks. Cause not on record.
+- **Mac load** (1, 5, 15 min): 6, 4, 4 (was 41, 39, 34).
+- **Money:** ledger $41.4358 over 14,250 calls (was $41.4145 over 14,197).
+- **Unchanged:** finish check 1 of 23. Rooms drawn 0. Decisions 0. APK files 1.
 
 ## What worked and what failed
 
-**Worked (measured or judged by the named writer):**
-- Pizza masters rendered at 1080p30 by the worker (18:24). Probe checks and range requests passed then.
-- Voice and retime for all three Pizza films (lead, 19:45 to 20:12). Voice caller dry run cost $0.47 / $0.49 / $0.47 (V1, 18:27). Real voice cost is on record for RedSeal and OrangeSeal only.
-- Sync held on OrangeSeal and YellowSeal by eye (lead, 20:54 and 21:21).
-- Renderer hang fix claimed by S1 (17:34); the lead's render ran in a background job and did not stall (not stated as proven).
-- Still QA: 131 beats to 23 sheets in 9.2 s (S1, 17:34).
-- Cross-city remote link: 3 devices paired on a real Cloudflare address; logging one out left the others in (SW4, 19:22).
-- Juju Lite readiness: Pizza films score 100 on the scorer (S3, 16:49; worker reports the old 61/69/74 were a counting fault).
+**Worked** (judge named):
+- Pizza audio sits within 23–50 ms of the timing file; speech-to-text hears 98.2–98.7% of the script (lead, 22:16).
+- Final renders: 0 stalls (lead), on a pinned binary copy.
+- Cross-city remote link: three devices paired live; signing one out left the others in (SW4, 19:22).
+- Renderer frames are byte-identical to base (S1, SW1). Speed 1.4–1.6x (SW1), 1.69x end to end (S1).
+- Still-QA: 131 beats to 23 sheets in 9.2 s (S1).
+- Tests: 226 pass, 5 skipped (SW5, 21:23).
 
 **Failed or open:**
-- PR #122 renderer deadlock: still reported by the worker (18:24). The lead's RedSeal and YellowSeal renders ran past a 30-minute background limit, which stopped RedSeal at 94% (20:00). Restarted with a 2-hour limit.
-- Renderer speed target 5 times not met: 2.19 times raster, 1.69 times end to end (S1). Another lane (SW1) reports 1.4 to 1.6 times, bit-exact, with the harvest not faster (20:44).
-- Cold harvest about 15 minutes a film (estimate, S2). Under 2 hours for three films not shown.
-- Blackout tail on RedSeal not black: luma about 5 (lead, 20:29). Not on record as fixed.
-- RedSeal ch6_s09 wide scroll covering the lamp cut-out (lead, 21:28). Re-render in progress.
+- 5x speed target not met. Cold harvest about 15 min a film (estimate). Harvest did not get faster (SW1). Under 2 hours for three films is not shown.
+- Renderer deadlock hung the PR 122 binary (worker, 18:24). The fix is in PR 125 (S1). No later re-check on record.
+- Folio pictures fail strict checks: 0 of 66 verified quotes (SW2).
+- Swarm director was tested on simulated messy DeepSeek output only (SW2).
 
-**Ambi's refusals and verdicts (his sense, not softened):**
-- 24 Nov: code-drawn storyboard frames "garbage". Script line "the sun gave nothing": "What kind of slop is that?" McDonald's dot strip: "the worst looking thing ive ever seen". 36-palette sheet: "Just like some slideshows. 2017".
-- 6 Dec: one-minute depiction "very weak". Screen clutter "a mess". Agent spend "useless".
-- 8 Dec, via the lead: Juju Lite films "such terrible slop".
-- 9 Dec, via the worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".
-- Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in the facts.
+**Ambi's refusals (his sense, not softened):**
+- 24 Nov: code-drawn frames "garbage"; "What kind of slop is that?"; the dot strip "the worst looking thing ive ever seen"; the palette sheet "Just like some slideshows. 2017".
+- 6 Dec: one-minute depiction "very weak"; screen "a mess"; agent spend "useless".
+- 8 Dec, via lead: Juju Lite films "such terrible slop".
+- 9 Dec, via worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".
+- Undated, via lead: "Understood: no more image generation".
 
 ## App engine and films
 
-- **Finish check:** 1 of 23 clauses true, so not done. The facts do not name the clause.
-- **Whole-film runs, unchanged:** newest HOLD is ottoman12f (11:25). Newest FAILED is proof12c (09:47). strip-japan is DONE (60 s, 0.008751 US, 08:34).
-- **Pizza films (21 minutes, 1080p30):**
-  - RedSeal: re-render started 21:30, about 27 minutes. Not finished on record. Grey tail and ch6_s09 fix pending in it.
-  - OrangeSeal: rendered 20:53, sync checked by eye 20:54.
-  - YellowSeal: rendered by 21:21, sync checked by eye 21:21. Parade shows four figures at mid-shot (lead, 21:22).
-- **Voice:** all three voiced and retimed (lead, 20:12). Quote fixes checked by eye on OrangeSeal only (19:45).
-- **Stand-ins:** an Egyptian ostracon for the stone; a Met scroll, not the Tao Te Ching; a painted portrait for Castiglione; a Tuscan farmhouse; a Roberts Abu Simbel lithograph for the parade hero; a Hiroshige rain print replaced for the umbrella. Several web scans have no proven licence.
-- **Pissarro:** Yellow keeps two different Pissarro paintings of one boulevard. Ambi's call.
-- **Reviews:** frames are judged only by their writers. No outside review on record.
+- Finish check: 1 of 23 clauses true. The record does not name the clause.
+- Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD. Newest HOLD ottoman12f (25 Nov 11:25). Newest FAILED proof12c (25 Nov 09:47). DONE strip-japan (60 s, 0.008751 US).
+- Pizza masters: 1080p30, H.264, AAC 48 kHz. Known flaws: blackout tails not pure black; mild overlaps in RedSeal ch6_s03, OrangeSeal ch4_s08 and YellowSeal ch4_s22; chapter headers drift off the top edge (lead).
+- Stand-ins for Pizza include an ostracon, a Met scroll, a painted portrait, a Tuscan farmhouse, a lithograph and a Hiroshige print. Several web scans have no proven licence.
+- Formula ids follow vid_<seal>_20m in code. Run folder and database ids are not migrated (SW5).
+- Notion data: 33 rows have no LOT number; #0001 appears on two entries; 12 titles say "LOM VID".
+- No outside viewer has judged a full master. Frames were judged only by their writers.
 
 ## Web app and rooms
 
-- **Rooms drawn:** 0. Studio tests: 144 pass (V1, 18:27); 132 pass (SW4, 19:22). SW5 reports 226 passed, 5 skipped (20:44 entry, 21:23).
-- **Juju Lite:** LAN video with seeking; cross-city link with per-device QR pairing (SW4). Calendar, Steps, Ideas launch buttons and agent menu checked at two widths by SW3 (20:20). The final full test run was not on record at the last sheet; SW5 reports 226 passed.
-- **Launch 21m** on idea cards posts through the API and keeps its length (SW3, 20:20). Make-videos path was fixed by SW5 (21:23).
-- **Live server (port 4800):** started 10 Dec. Lacks the timeline route until restarted. Worker and SW4 both said it must restart. No restart on record.
-- **Still QA toggle:** not wired. Turning it off would mark films render-ready with no QA (SW5, 21:23).
-- **Stage column:** raw "edit" on the Pizza rows (S3). Set to "Final QC" by the worker at 18:12.
-- **Formula rename:** the temporary long-form name was retired by SW5 (21:23). Ids are `vid_<seal>_20m`; the run folder is to be migrated by the coordinator. Not on record as migrated.
+- Rooms drawn: 0.
+- Juju Lite: eight brain screens folded into three hubs (SW3, 19:52). Checked at 1440 and 390 pixel widths only.
+- One 7-stage Formula bar in Steps (M3, 23:01). Launch 21m keeps 21 minutes (SW3, 20:20; SW5 says make-videos keeps target_minutes).
+- Web cards for Seal packaging are not wired (M4).
+- Still-QA toggle not wired. Turning it off would mark films render-ready with no QA (SW5).
+- Live server needs a restart for the timeline route and the remote link. No restart on record.
 
 ## Mac app and APK
 
-- One APK file built. No shipped build on record. No Mac app build named.
-- PR 39 (7 Dec) claims native Mac and APK builders. Not verified.
+- One APK file built. Nothing has run on a real phone.
+- No Mac app build is named or shipped.
+- PR 39 claims native Mac and APK builders. Not verified.
 - The release lock stays closed until both suites pass on one build. No record that they pass.
-- Every listed PR shows FAILURE and SKIPPED checks. Cause not on record.
-- Claims in PRs 62 to 131 and their commits: not tested.
-- Nothing has run on a real phone.
+- Remote quick link changes address on every restart. A named link keeps its address only with a token. Not set on record.
 - Rust: 41,348 lines in 10 crates. Skills: 60.
 
 ## Agents running now
 
 - The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.
-- Lead: last message 21:30 EAT. RedSeal re-render running (about 27 minutes from 21:30). Motion QA running on all three films (21:30).
-- Worker (Tehuti): last message 18:24 in the messages on record.
-- Sub-agents S1, S2, S3, V1, SW1, SW2, SW3, SW4, SW5: each reports pushed work and stopped. Not running on record.
-- The fact count shows zero agent transcripts written in the last 10 minutes. The lead's messages show work to 21:30. The two do not agree.
+- Transcripts written in the last 10 minutes: 0.
+- Lead: last message 22:16. Worker: last message 23:54.
+- Sub-agents S1–S3, V1, SW1–SW5, M3, M4, N1 and F3 each reported pushed work and stopped. Not running on record.
+- Gemini is not signed in on this Mac, so chapter pods fall back to Claude Code (M4).
 
 ## Money spent on services
 
-Total $41.4145 over 14,197 calls (unchanged since last sheet).
+Total $41.4358 over 14,250 calls.
 
-- DeepSeek: $11.1336, 7,287 ok, 23 failed. Last ok 29 Nov.
+- DeepSeek: $11.1549, 7,340 ok, 23 failed. Last ok 11 Dec 23:50.
 - OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.
-- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec.
-- Inworld: $5.7659, 1,056 ok, 2 failed. Last ok 11 Dec 19:46. Voice for RedSeal $0.47, OrangeSeal $0.49. YellowSeal voice $0.47, rerun from cache $0.00 (lead).
+- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec. Balance −CA$4.67, read 09 Dec, not re-read. API voice and images blocked until above $0. No top-up on record.
+- Inworld: $5.7659, 1,056 ok, 2 failed. Last ok 11 Dec 19:46. Pizza voice $1.43.
 - WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
 - Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
-- Google balance: −CA$4.67, read 09 Dec, not re-read. API voice and images blocked until above $0. No top-up on record.
-- Main ledger: $41.41 of a $45 cap (lead, 20:00). Voice spend for all three films $1.43 (lead, 20:00).
 
 ## Broken, blocked or open
 
-- Renderer deadlock: PR #122 binary hangs on a lock (worker, 18:24). Lead reports 30-minute background limit stopped RedSeal at 94% (20:00).
-- RedSeal blackout tail not pure black: luma about 5 in the last second (lead, 20:29). Not on record as fixed.
-- RedSeal ch6_s09 wide-scroll fault: re-render in progress (lead, 21:30).
-- Live server: restart needed for the timeline route and the remote link.
+- Live server restart needed (timeline route, remote link).
+- Blackout tails: the last second is not pure black. Encoder rounds up; RedSeal mean is 1.2 of 255 (lead). Fixing it means re-encoding, which the brief ruled out.
+- Yellow parade shows one figure twice (lead).
+- Renderer: 5x target not met. Harvest not faster.
+- Formula migration not done.
+- A third RedSeal hardlink not located. Nothing deleted (lead).
 - Bench video overwritten at 15:08 by a `--help` run. Not restored on record.
-- Repeats: 16 swapped; 8 kept on purpose. Haremhab and Scribe clash from the 13:23 hash check is not named as settled.
-- Quotes: checked by eye on OrangeSeal only (19:45). Red and Yellow quotes not on record as looked at in a still.
-- End-of-film motion flag on each master: the worker reads it as a rounding edge, not fixed.
-- Audio beds were not heard by anyone; measured and ear-checked only (ear score 90).
-- Render sizes: masters at -16 LUFS; YouTube plays at -14.
-- Remote link: quick mode changes address on restart. Final full test run not on record as passed.
-- Lead reports motion QA and a listening check queued (21:25). Not on record as done.
-- Pizza RedSeal master file not registered as a deliverable (SW3, 20:20).
-- Not checked live: DeepSeek status (one source says retired). VPN provider (plan and PR 82 name different ones).
+- Repeats: 16 swapped, 8 kept on purpose. Haremhab and Scribe clash not named settled.
+- DeepSeek answers (23:50). One older source said it was retired; the fact wins.
 
 ## Waiting on Ambi
 
-1. **Restart the live server (port 4800).** Needed for the app to open the timelines and for the remote link.
-2. **Google balance:** no top-up or spend decision on record.
-3. **Voice cap:** main ledger at $41.41 of $45. Raise it further before any new voice run.
-4. **Pissarro:** Yellow keeps two different Pissarro paintings of one boulevard. Left as his call.
-5. **Watch the Pizza masters.** No viewer on record has judged a full master by eye outside the writers.
-6. **Formula migration:** the coordinator needs a go-ahead to move `runs/pizza-20m` to `runs/longform-20m` and change the DB ids (SW5, 21:23).
+1. Yellow parade: keep or replace the second William James figure (lead).
+2. Blackout tail: approve a separate re-encode job, or accept the grey tail.
+3. Restart the live server.
+4. Pissarro: Yellow keeps two different Pissarro paintings of one boulevard. Ambi's call.
+5. Google balance: no top-up or spend decision on record.
+6. Voice cap: ledger at $41.44 of $45. Raise before any new voice run.
+7. Formula migration: go-ahead to move the run folder and change database ids (SW5).
+8. Watch one Pizza master in full. No outside viewer on record has.
 
 ## Counted by code
 
 - Pull requests: 0 open, 60 merged, 0 closed
-- Paid calls in the test ledger: 14197, $41.4145 in all {deepseek: 11.1336, openrouter: 12.368, google: 11.7224, inworld: 5.7659, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
-- Paid services answering: deepseek 7287 ok, 23 refused or failed, last ok 29 Nov 02:25 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1056 ok, 2 refused or failed, last ok 11 Dec 19:46 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
+- Paid calls in the test ledger: 14250, $41.4358 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 5.7659, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
+- Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1056 ok, 2 refused or failed, last ok 11 Dec 19:46 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
 - Rust: 41,348 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
@@ -137,5 +123,5 @@ Total $41.4145 over 14,197 calls (unchanged since last sheet).
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 586 kept, 77 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [41, 39, 34]
+- Mac load (1, 5, 15 min): [6, 4, 4]
 - The live agent page did not answer, so running agents are unknown

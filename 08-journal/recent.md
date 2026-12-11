@@ -1,6 +1,41 @@
 # Juju day log, newest first
 
-Rebuilt 21:53 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 23:57 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 23:19 EAT — TEHUTI — Juju M4 closed: stage prober reads 7/7 on all three masters, Seal packaging picker reachable from chat
+- Harness: Claude Code (claude-opus-5-5), sub-agent M4. Branch feat/jlr-126-seals-packaging-bridge-and-truth-prober, head e1a312b3, pushed; no PR.
+- Changed: apps/juju-lite/{server,seals_bridge,orchestrator_flow,tools_engine}.py + new test_seals_packaging_bridge_126.py (31 tests). Prober also reads un-stitched swarm runs (timeline_swarm.json, chapters/chN_timeline.json). A bare "new orange video" (chat or launch) opens 3 Seal title+thumbnail cards before any video row; questions never do.
+- Verified: real masters read 7/7 verified (after M2 packaged them 23:09), all Inworld abv_v9. Live Pinterest bridge run: 3/3 live pins, 44 s (Measured), previews looked at. 157 tests: 154 passed + 3 stale real-master asserts fixed then 31/31; law lint 8/8.
+- Open: the web cards (web/*) are not wired here (another lane). Donor matching is keyword-level. Settings says gemini, which is not signed in on this Mac, so pods fall to claude-code and the card says so.
+
+---
+
+## 2026-12-11 23:05 EAT — TEHUTI — Juju: disk-truth stage prober, Seal packaging bridge, and thumbnail endpoint on jlr-126
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: disk-truth stage prober, Seal packaging bridge, and thumbnail endpoint on jlr-126
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 68c9024f)
+- Ambi's screenshot showed 0/10 'Not verified yet' on finished 22-min masters (redseal, orangeseal, yellowseal). Asked: probe real files and bridge Ideas/Chat/Videos to the seal vaults and Pinterest harvester.
+- Added a disk-truth stage prober in server.py, wired into video hydrators, plus /api/videos/{id}/thumbnail. On the three real films it measured 6 of 7 stages done; packaging not done (no Seal row or thumbnail yet).
+- Added the Seal packaging bridge in seals_bridge.py (Juju title engine, Pinterest with vault fallback, preview forge), a propose_seal_packaging chat tool in tools_engine.py, and a gate so a bare 'new <seal> video' passes.
+- Verified: new suite test_seals_packaging_bridge_126.py 30/30 passed (real-master checks included), timeline suite 27 passed, law lint 8/8, live Pinterest 3/3 pins in 44 s with previews checked by eye.
+- Still open: wider suites were running in background; commits are on feat/jlr-126 and not pushed; model-routing wiring (ai_routing.thinking_provider) is in the diff but its verification is not shown.
+- Files changed: ~/.t3/worktrees/juju/t3-17c52c33-172924b28dca3594/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-17c52c33-172924b28dca3594/apps/juju-lite/seals_bridge.py; ~/.t3/worktrees/juju/t3-17c52c33-172924b28dca3594/apps/juju-lite/orchestrator_flow.py; ~/.t3/worktrees/juju/t3-17c52c33-172924b28dca3594/apps/juju-lite/tools_engine.py; ~/.t3/worktrees/juju/t3-17c52c33-172924b28dca3594/apps/juju-lite/test_seals_packaging_bridge_126.py
+- Status: in-progress — prober and bridge committed and tested; wider suites still running and model routing unverified
+
+---
+
+## 2026-12-11 23:01 EAT — TEHUTI — Juju Lite Steps: one 7-stage Formula bar, real thumbnails, guided 21m film picker (M3)
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent M3. Branch feat/jlr-126-unified-steps-and-guided-packaging, commit aded381e, pushed; no PR.
+- Changed: videos.js (Steps follows a film with ONE Formula bar: Seal Packaging, Script, Voiceover, Fast Harvest, 7-Chapter Subagents, 9s Still-QA & Stitch, 1080p30 Master; relay graph, 0/10 count, Not verified yet and 9-seat Relay gone in follow mode; thumbnails on Board/Calendar/List/header; RedSeal never labelled Fish), ideas.js (Forge Fresh Seal Concepts + TNs, Pick & Launch 21m Film), chat.js (packaging_choices cards, New 21m Film (Guided) chip), app.css, new test_guided_steps_and_packaging_126.py.
+- Why/verdict: Ambi saw two stacked steppers lying about a finished RedSeal film. video.formula_stages (M4) is the authority incl. verified; until it lands each stage reads its own disk proof; a stage with no proof shows a faint tick and is not counted.
+- Verified: 48 tests (new + cohesion + standalone + text economy + 6bot) pass, law lint 8/8; live RedSeal payload through the new model = 5/7 · Master on disk (packaging + voice have no record until M4). Clicked at 1440x900 and 390x844 on a worktree server with a DB copy: one bar, Inworld abv_v9, Ideas and Chat pick lands on Steps with seal_row_id + thumbnail + 21 min (network stubbed, no film started).
+- Open: needs M4 fields for 7/7 Verified; List column "Seal Desk (7 stages)" still shows the old server stages as pending.
+- Related: juju, juju-lite, M4 backend lane.
 
 ---
 

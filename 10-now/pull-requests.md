@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 21:53 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 23:57 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 133 | merged | failure, skipped | feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge | +1985 -3 |
+| 132 | merged | failure, skipped | feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow | +1046 -40 |
 | 131 | merged | failure, skipped | refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue | +718 -115 |
 | 130 | merged | failure, skipped | perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest | +1428 -273 |
 | 129 | merged | failure, skipped | feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views | +1535 -41 |
@@ -63,8 +65,25 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 76 | merged | failure, skipped | fix(ui): preserve exact scroll position on Ideas C1/C2/C3 and Settings re-renders | +121 -1 |
 | 75 | merged | failure, skipped | fix(colab): pass --clear to uv venv & print full install logs | +56 -46 |
 | 74 | merged | failure, skipped | fix(colab): use uv sync --extra fishaudio with protobuf override in notebook | +62 -44 |
-| 73 | merged | failure, skipped | fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile | +711 -51 |
-| 72 | merged | failure, skipped | fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4 | +19 -7 |
+
+## 133. feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge
+
+## Summary
+- **Authoritative disk-truth 7-stage prober (`server.py`):** `_probe_formula_stages` inspects real on-disk artifacts (`thumbnail.jpg` + `seal_row_id`, script, voiced WAV + deep-duck mix, unique harvested images, 7 chapters/events, QA sheets + `100/100` readiness, `final.mp4`). All three live 22-minute masters read `7/7 · Verified` with `Inworld abv_v9`; adds auth-gated `GET /api/videos/{id}/thumbnail`.
+- **Perpetual Seals + Pinterest packaging bridge (`seals_bridge.py`, `server.py`, `tools_engine.py`, `orchestrator_flow.py`):** `POST /api/seals/{seal}/generate-packaging` + `propose_seal_packaging` generate 3 non-repeating Seal-native Title+TN concepts via live Pinterest harvest (measured 3/3 in 44s, air-gapped from video beats) with clean Seal-vault fallback. Bare chat requests like "new orange video" emit 3 interactive `packaging_choices` cards before launching the 7-chapter swarm on the configured model (DeepSeek, OpenRouter, Claude, or Gemini).
+
+## Verification
+- 31/31 new tests PASS (`test_seals_packaging_bridge_126.py`), 6 required suites PASS, live Pinterest 3/3 in 44s, 7/7 verified on all 3 live masters, `juju_law_lint.py` 8/8 PASS.
+
+## 132. feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow
+
+## Summary
+- **Unified 7-stage Formula bar (`videos.js`, `app.css`):** replaces the conflicting `0/10` duplicate Steps layout on followed films with one truth-grounded bar (`Seal Packaging -> Script -> Voiceover -> Fast Harvest -> 7-Chapter Subagents -> 9s Still-QA & Stitch -> 1080p30 Master`). RedSeal strictly displays `Inworld abv_v9` (never Fish Drama 3).
+- **Thumbnails everywhere:** Board, Calendar, List, and Video header display 16:9 thumbnails cleanly.
+- **Guided packaging flow (`ideas.js`, `chat.js`):** adds `Forge Fresh Seal Concepts + TNs` with 1-click `Pick & Launch 21m Film` in Ideas, plus interactive `packaging_choices` cards and `New 21m Film (Guided)` chip (44px touch targets) in Chat.
+
+## Verification
+- 48/48 tests PASS (`test_guided_steps_and_packaging_126.py`, `test_ux_cohesion_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_6bot_handoff_126.py`), `juju_law_lint.py` 8/8 PASS, click-through verified at 1440x900 and 390x844.
 
 ## 131. refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue
 
@@ -847,17 +866,3 @@ Fixes `uv venv` exit code 2 when `.venv` already exists, uses `--clear` + `--ove
 ## 74. fix(colab): use uv sync --extra fishaudio with protobuf override in notebook
 
 Fixes `descript-audiotools` `protobuf<3.20` conflict during `uv pip install` by using `uv sync --python 3.12 --extra fishaudio --prerelease=allow` (which honors `[tool.uv] override-dependencies` in `sglang-omni/pyproject.toml`).
-
-## 73. fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile
-
-## Summary
-- Fixed Colab Python 3.13 / `vllm-omni` version mismatch permanently by installing Fish Audio's official `sglang-omni[fishaudio]` inside an isolated **Python 3.12 `uv venv`** (`/opt/sgl-omni-env`) in Cell 2 & Cell 4 of `juju_fish_drama3_colab_h100.ipynb`.
-
-## Verification
-- AST-verified all cells of `juju_fish_drama3_colab_h100.ipynb`.
-- Verified live `HTTP 200` download at `(local page)
-- `node --check apps/juju-lite/web/js/views/settings.js` (PASS).
-
-## 72. fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4
-
-Automatically patches `vllm_omni/patch.py` when latest `vllm` renames `cumem.unmap_and_release` to `python_unmap_and_release` on Colab Python 3.13.

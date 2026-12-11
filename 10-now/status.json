@@ -1,8 +1,34 @@
 {
- "as_of": "21:53 EAT, Fri 11 Dec 2026",
+ "as_of": "23:57 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 133,
+   "title": "feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T20:21:17Z",
+   "merged": "2026-12-11T20:21:21Z",
+   "added": 1985,
+   "removed": 3
+  },
+  {
+   "number": 132,
+   "title": "feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T20:03:28Z",
+   "merged": "2026-12-11T20:03:31Z",
+   "added": 1046,
+   "removed": 40
+  },
   {
    "number": 131,
    "title": "refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue",
@@ -756,39 +782,13 @@
    "merged": "2026-12-10T08:25:30Z",
    "added": 62,
    "removed": 44
-  },
-  {
-   "number": 73,
-   "title": "fix(colab): Python 3.12 isolated sglang-omni venv & 1-click Download .ipynb in Apps & Mobile",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T08:21:18Z",
-   "merged": "2026-12-10T08:21:23Z",
-   "added": 711,
-   "removed": 51
-  },
-  {
-   "number": 72,
-   "title": "fix(colab): hot-patch vllm_omni cumem.unmap_and_release compatibility in Cell 4",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T08:15:42Z",
-   "merged": "2026-12-10T08:15:46Z",
-   "added": 19,
-   "removed": 7
   }
  ],
  "ledger": {
-  "calls": 14197,
-  "usd_total": 41.4145,
+  "calls": 14250,
+  "usd_total": 41.4358,
   "usd_by_service": {
-   "deepseek": 11.1336,
+   "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
    "inworld": 5.7659,
@@ -799,9 +799,9 @@
  },
  "service_calls": {
   "deepseek": {
-   "ok": 7287,
+   "ok": 7340,
    "refused_or_failed": 23,
-   "last_ok": "29 Nov 02:25 EAT"
+   "last_ok": "11 Dec 23:50 EAT"
   },
   "openrouter": {
    "ok": 5574,
@@ -908,6 +908,8 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "40a4eb1d 11 Dec 23:21 feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge (#133)",
+  "5c425fe4 11 Dec 23:03 feat(jlr-126): one 7-stage Formula bar in Steps, real thumbnails, guided packaging in Ideas + Chat (#132)",
   "17251f6c 11 Dec 21:24 feat(jlr-126): Formula rename (temp name retired) + 5 Juju Lite server/PWA glue fixes (#131)",
   "f59aa964 11 Dec 20:46 perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest (#130)",
   "ffcc3589 11 Dec 20:26 feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views (#129)",
@@ -917,9 +919,7 @@
   "244e1488 11 Dec 17:36 perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets (#125)",
   "8f0a2bfc 11 Dec 17:29 feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills (#124)",
   "a71dbbb0 11 Dec 16:50 fix(jlr-126): score direct_compile timeline.v2 readiness against the 6 direct templates; add studio cleanout CLI (#123)",
-  "cee6299a 11 Dec 13:48 fix(jlr-126): longform ffmpeg stderr deadlock, pure-black blank_breath, --help guard, scaled render timeout (#122)",
-  "a7658073 11 Dec 09:31 feat(jlr-126): local <5ms visual index, zero-CAPTCHA API upgrades, silent black breath, LAN --host (#121)",
-  "1655f7c7 11 Dec 09:06 feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips (#120)"
+  "cee6299a 11 Dec 13:48 fix(jlr-126): longform ffmpeg stderr deadlock, pure-black blank_breath, --help guard, scaled render timeout (#122)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 17251f6 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 40a4eb1 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -993,7 +993,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "41.4145 spent and 0.0000 held of 10.00 US over 14197 rows (cap file 45.0, Ambi's ceiling 10.0)"
+   "detail": "41.4358 spent and 0.0000 held of 10.00 US over 14250 rows (cap file 45.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1044,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  41,
-  39,
-  34
+  6,
+  4,
+  4
  ],
  "sheet_written": true
 }
