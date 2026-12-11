@@ -1,115 +1,111 @@
 # Juju now
 
-As of 23:57 EAT, Fri 11 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 01:59 EAT, Sat 12 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 23:57 EAT, Fri 11 Dec 2026. Last sheet: 21:53 EAT.
+As of 01:59 EAT, Sat 12 Dec 2026. Last sheet: 23:57 EAT, Fri 11 Dec.
 
-- **Pizza masters finished.** The lead reports the RedSeal re-render with the ch6_s09 fix is done and holds (22:09). All three films are voiced with the real abv_v9 voice and timed to the words (22:16). Lengths: RedSeal 22:23, OrangeSeal 22:49, YellowSeal 22:36. Loudness is −14.2 LUFS (lead, 22:16). This corrects the worker's −16.0 (18:24).
-- **Motion QA done** (lead, 22:05): no real freezes, two flags at planned blackouts. The lead reports the listening and sync checks done (22:16).
-- **Voice spend** for the three films: $1.43 (lead).
-- **Stage prober** reads the real masters 7 of 7 verified (M4, 23:19), up from 6 of 7 (23:05).
-- **Seal packaging:** a bare "new <seal> video" opens three title and thumbnail cards first (M4).
-- **Notion archive:** 462 rows and 379 thumbnails exported and verified (worker, 23:14).
-- **Seal art:** cut-outs for the new Seals are done. A worker is writing the compositor (23:54). Not finished.
-- **Pull requests:** 60 merged, 0 open, 0 closed. Newest merged is PR 133 at 23:21. Every PR still shows FAILURE and SKIPPED checks. Cause not on record.
-- **Mac load** (1, 5, 15 min): 6, 4, 4 (was 41, 39, 34).
-- **Money:** ledger $41.4358 over 14,250 calls (was $41.4145 over 14,197).
-- **Unchanged:** finish check 1 of 23. Rooms drawn 0. Decisions 0. APK files 1.
+- **Juju Lite merges:** PRs 134 to 143 are merged. Newest is PR 143, merged 01:54 EAT. Included: the 462-row Notion archive in List (PR 135), the real Formula 1.2.6 brain (PR 138), past LOT videos on Calendar and Board (PR 139), monthly budget removed (PR 140), and the gold pass on Ideas, Approvals and Computer Remote (PRs 141, 142). Day-log entries from 00:08 to 01:18 said "pushed, no PR". The PR list supersedes them.
+- **Pizza packaging** (worker, 00:21): three upload packs, nine thumbnails, three title strips. All 15 stored picture links return OK on the running app. The worker says RedSeal is ready for the Library of Tehuti tonight. Whether to upload is Ambi's call.
+- **Dogfood audit** (worker, 01:37, read-only): 35 defects, 8 P0, 12 P1, 15 P2. Measured on a scratch copy at an earlier commit. Main has moved since, so line numbers need a re-check.
+- **Mistake:** a sweep click on the 60-second pilot overwrote four preview files in the RedSeal pilot folder at 01:09. The originals are not recovered. Disclosed by the worker.
+- **UX blueprint** written (worker, 01:00). No unit from it is built on record.
+- **Unchanged:** finish check 1 of 23. Money $41.4358 over 14,250 calls. Rooms drawn 0. Decisions 0. APK files 1. Every listed PR still shows FAILURE and SKIPPED checks. Cause not on record.
 
 ## What worked and what failed
 
 **Worked** (judge named):
-- Pizza audio sits within 23–50 ms of the timing file; speech-to-text hears 98.2–98.7% of the script (lead, 22:16).
-- Final renders: 0 stalls (lead), on a pinned binary copy.
-- Cross-city remote link: three devices paired live; signing one out left the others in (SW4, 19:22).
-- Renderer frames are byte-identical to base (S1, SW1). Speed 1.4–1.6x (SW1), 1.69x end to end (S1).
-- Still-QA: 131 beats to 23 sheets in 9.2 s (S1).
-- Tests: 226 pass, 5 skipped (SW5, 21:23).
+- None of the nine Pizza thumbnails matches any of 5,250 pictures used or gathered (worker, checked by file and near-identical match). The two closest were looked at by the worker and are clearly different.
+- Notion archive: 462 rows in List on a scratch copy, at 1440 and 390 widths. 116 tests pass on seven suites, 58 on others (TEHUTI, 00:08). Not tested against real youtube.com; mocked.
+- Past LOT videos: May 2024 shows past videos on a scratch copy. 76 tests pass (TEHUTI, 01:13).
+- Gold pass: 71 gates pass, law lint 8 of 8 (TEHUTI, 01:18). Escape closes the Ideas lightbox. The earlier audit had found it did not.
+- Strict mobile overflow on the four main tabs: 0 (worker, 01:34).
 
-**Failed or open:**
-- 5x speed target not met. Cold harvest about 15 min a film (estimate). Harvest did not get faster (SW1). Under 2 hours for three films is not shown.
-- Renderer deadlock hung the PR 122 binary (worker, 18:24). The fix is in PR 125 (S1). No later re-check on record.
-- Folio pictures fail strict checks: 0 of 66 verified quotes (SW2).
-- Swarm director was tested on simulated messy DeepSeek output only (SW2).
+**Failed:**
+- Numbers redraws about 225 times a second while idle. Pairing requests loop: 382 failed in 5 seconds (worker, scratch copy).
+- Computer Files 500. Video Steps Scenes 500. Vault 500. Skill discovery 400, because one bad skill file breaks the list. About 90 SVG links in Ideas refused (403). Ideas image retries cause 309 console errors per open.
+- RedSeal: 5 of 6 on-screen quotes do not match the wording of the book edition named (worker).
+- Feed shows only settings changes. Search's "Memory" filter silently searches everything.
 
-**Ambi's refusals (his sense, not softened):**
-- 24 Nov: code-drawn frames "garbage"; "What kind of slop is that?"; the dot strip "the worst looking thing ive ever seen"; the palette sheet "Just like some slideshows. 2017".
-- 6 Dec: one-minute depiction "very weak"; screen "a mess"; agent spend "useless".
+**Ambi's refusals** (his sense, not softened):
+- 24 Nov: code-drawn frames "garbage"; "What kind of slop is that?"; the dot strip "the worst looking thing ive ever seen".
+- 6 Dec: a one-minute depiction "very weak"; a screen "a mess"; agent spend "useless".
 - 8 Dec, via lead: Juju Lite films "such terrible slop".
-- 9 Dec, via worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".
+- 9 Dec, via worker: teacup film "worst video I've ever seen".
 - Undated, via lead: "Understood: no more image generation".
 
 ## App engine and films
 
-- Finish check: 1 of 23 clauses true. The record does not name the clause.
-- Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD. Newest HOLD ottoman12f (25 Nov 11:25). Newest FAILED proof12c (25 Nov 09:47). DONE strip-japan (60 s, 0.008751 US).
-- Pizza masters: 1080p30, H.264, AAC 48 kHz. Known flaws: blackout tails not pure black; mild overlaps in RedSeal ch6_s03, OrangeSeal ch4_s08 and YellowSeal ch4_s22; chapter headers drift off the top edge (lead).
-- Stand-ins for Pizza include an ostracon, a Met scroll, a painted portrait, a Tuscan farmhouse, a lithograph and a Hiroshige print. Several web scans have no proven licence.
-- Formula ids follow vid_<seal>_20m in code. Run folder and database ids are not migrated (SW5).
-- Notion data: 33 rows have no LOT number; #0001 appears on two entries; 12 titles say "LOM VID".
-- No outside viewer has judged a full master. Frames were judged only by their writers.
+- Finish check: 1 of 23 clauses true. Not done.
+- Whole-film runs: 4 DONE, 4 FAILED, 24 HOLD. Newest HOLD: ottoman12f, 25 Nov 11:25. DONE: strip-japan (60 s, 0.008751 US).
+- Pizza masters (lead, 11 Dec): 1080p30, H.264, AAC 48 kHz. RedSeal 22:23, OrangeSeal 22:49, YellowSeal 22:36. Loudness −14.2 LUFS. Voiced with abv_v9, timed to words.
+- Known flaws (lead): blackout tails not pure black; slight overlaps in RedSeal ch6_s03, OrangeSeal ch4_s08 and YellowSeal ch4_s22; chapter headers drift off the top edge; YellowSeal's parade shows William James twice.
+- No outside viewer has watched a full master. Several web-scanned stand-ins have no proven licence.
+- Pipeline still pauses at the $50 workspace and $25 channel caps, with no setting to change them (TEHUTI, 01:08).
+- Renderer: 1.4 to 1.6 times faster, byte-identical output. Target 5 times not met. Harvest not faster (TEHUTI, 20:44 11 Dec).
+- Formula id migration not done. The coordinator must move the run folder and database ids after V2.
 
 ## Web app and rooms
 
-- Rooms drawn: 0.
-- Juju Lite: eight brain screens folded into three hubs (SW3, 19:52). Checked at 1440 and 390 pixel widths only.
-- One 7-stage Formula bar in Steps (M3, 23:01). Launch 21m keeps 21 minutes (SW3, 20:20; SW5 says make-videos keeps target_minutes).
-- Web cards for Seal packaging are not wired (M4).
-- Still-QA toggle not wired. Turning it off would mark films render-ready with no QA (SW5).
-- Live server needs a restart for the timeline route and the remote link. No restart on record.
+- Juju Lite now has: the 462 LOT archive in List, Calendar, Board and Steps (read-only); a three-hub studio with a Studio Director front door; one 7-stage Formula bar in Steps; a guided 21-minute film picker; the cross-city remote page with per-device pairing.
+- Still wrong: the Numbers loop; Computer Files and Steps Scenes 500s; monthly-budget wording still live (audit, earlier commit); a hard-coded "16GB guard" line on Computer with no real reading; phone tap targets under 36 px; "Run next step" offered on a finished film with no step rows.
+- Blueprint proposes cutting Settings from 15 items to 8. Not built.
+- Still-QA toggle not wired. Turning it off would mark films render-ready with no QA.
+- Live server restart needed for the timeline route and remote link. No restart on record.
+- Worker could not see the three packaging options in the app; sign-in needed.
 
 ## Mac app and APK
 
 - One APK file built. Nothing has run on a real phone.
-- No Mac app build is named or shipped.
-- PR 39 claims native Mac and APK builders. Not verified.
-- The release lock stays closed until both suites pass on one build. No record that they pass.
-- Remote quick link changes address on every restart. A named link keeps its address only with a token. Not set on record.
-- Rust: 41,348 lines in 10 crates. Skills: 60.
+- Cross-city link: three devices paired live (SW4, 11 Dec 19:22). A quick link changes address on every restart. A named link keeps it only when set. Not set on record.
+- No Mac app build named or shipped. PR 39's claim is not verified.
+- Release lock stays closed until both suites pass on one build. No record that they pass.
 
 ## Agents running now
 
 - The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.
 - Transcripts written in the last 10 minutes: 0.
-- Lead: last message 22:16. Worker: last message 23:54.
-- Sub-agents S1–S3, V1, SW1–SW5, M3, M4, N1 and F3 each reported pushed work and stopped. Not running on record.
-- Gemini is not signed in on this Mac, so chapter pods fall back to Claude Code (M4).
+- Last messages: lead 22:16 11 Dec. Worker 01:36 12 Dec.
+- Auto-logs for the 00:03 and 01:06 lanes said work was still pending. No later entry closes them.
+- Gemini is not signed in on this Mac, so chapter pods fall back to Claude Code.
 
 ## Money spent on services
 
-Total $41.4358 over 14,250 calls.
+Total $41.4358 over 14,250 calls. Unchanged since the last sheet.
 
 - DeepSeek: $11.1549, 7,340 ok, 23 failed. Last ok 11 Dec 23:50.
 - OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.
-- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec. Balance −CA$4.67, read 09 Dec, not re-read. API voice and images blocked until above $0. No top-up on record.
+- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec. Balance −CA$4.67, read 09 Dec, not re-read. No top-up on record.
 - Inworld: $5.7659, 1,056 ok, 2 failed. Last ok 11 Dec 19:46. Pizza voice $1.43.
 - WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
 - Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
 
 ## Broken, blocked or open
 
-- Live server restart needed (timeline route, remote link).
-- Blackout tails: the last second is not pure black. Encoder rounds up; RedSeal mean is 1.2 of 255 (lead). Fixing it means re-encoding, which the brief ruled out.
-- Yellow parade shows one figure twice (lead).
-- Renderer: 5x target not met. Harvest not faster.
+- Eight P0 defects from the audit: nothing fixed. Numbers and pairing loops first, per the worker's order.
+- Four pilot preview files overwritten; not recovered.
+- RedSeal quote wording mismatched in 5 of 6.
+- Pinterest picture rights: licence proven only for the Gérôme painting.
+- Live server restart needed.
+- Blackout tails: encoder rounds the last second up. Fixing it means re-encoding, which the brief ruled out.
 - Formula migration not done.
-- A third RedSeal hardlink not located. Nothing deleted (lead).
-- Bench video overwritten at 15:08 by a `--help` run. Not restored on record.
-- Repeats: 16 swapped, 8 kept on purpose. Haremhab and Scribe clash not named settled.
-- DeepSeek answers (23:50). One older source said it was retired; the fact wins.
+- Still-QA toggle not wired.
+- Bench video overwritten 15:08 on 11 Dec. Not restored on record.
+- Third RedSeal hardlink not located. Nothing deleted.
 
 ## Waiting on Ambi
 
-1. Yellow parade: keep or replace the second William James figure (lead).
-2. Blackout tail: approve a separate re-encode job, or accept the grey tail.
-3. Restart the live server.
-4. Pissarro: Yellow keeps two different Pissarro paintings of one boulevard. Ambi's call.
-5. Google balance: no top-up or spend decision on record.
-6. Voice cap: ledger at $41.44 of $45. Raise before any new voice run.
-7. Formula migration: go-ahead to move the run folder and change database ids (SW5).
-8. Watch one Pizza master in full. No outside viewer on record has.
+1. Upload RedSeal to the Library of Tehuti tonight: go or no-go. The worker reports the scripts were hand-written by an agent, not made by Juju.
+2. Confirm the OrangeSeal and YellowSeal channel links.
+3. Decide on Pinterest picture rights for the Pizza thumbnails.
+4. Yellow parade: keep or replace the second William James figure.
+5. Blackout tail: approve a re-encode job, or accept the grey tail.
+6. Restart the live server.
+7. Google balance: no top-up or spend decision on record. Voice cap: $41.44 of $45.
+8. Formula migration: go-ahead to move run folders and change database ids.
+9. Wave 2 go-ahead on the dogfood fixes.
+10. Watch one Pizza master in full. No outside viewer has.
 
 ## Counted by code
 
@@ -122,6 +118,6 @@ Total $41.4358 over 14,250 calls.
 - Whole-film runs of `juju make` on disk: 4 DONE, 4 FAILED, 24 HOLD
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
-- Logged attempts: 586 kept, 77 reverted, 52 inconclusive
+- Logged attempts: 594 kept, 77 reverted, 52 inconclusive
 - Mac load (1, 5, 15 min): [6, 4, 4]
 - The live agent page did not answer, so running agents are unknown

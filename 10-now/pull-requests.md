@@ -1,10 +1,20 @@
 # Pull requests on the private Juju repo
 
-As of 23:57 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 01:59 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 143 | merged | failure, skipped | feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog | +173 -31 |
+| 142 | merged | failure, skipped | feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5) | +846 -22 |
+| 141 | merged | failure, skipped | feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4) | +883 -169 |
+| 140 | merged | failure, skipped | feat(juju-lite): remove monthly budget countdowns, add calm count-up spend & Craft/Visual Look cohesion (R3) | +687 -189 |
+| 139 | merged | failure, skipped | feat(juju-lite): surface 462 LOT archive videos ('Not made here') & mini-calendar across all Videos views (R2) | +954 -13 |
+| 138 | merged | failure, skipped | feat(juju-lite): wire real Formula 1.2.6 brain, auto-loaded skills & live 7-act script/swarm context (R1) | +1415 -42 |
+| 137 | merged | failure, skipped | feat(seals-1.3): restore 8-composition $0.00 SVG/JPG engine, Law 6 YOU-first title gate & wire Juju Lite 1.3 packaging | +4568 -188 |
+| 136 | merged | failure, skipped | feat(jlr-126): pass 3-up Seals 1.2.6 thumbnail fields through packaging API and orchestrator | +53 -3 |
+| 135 | merged | failure, skipped | feat(jlr-126): Notion 462-row archive in List, 3-tab lean modal, and single Studio Director chat | +1389 -385 |
+| 134 | merged | failure, skipped | feat(jlr-126): live DeepSeek 100/100 formula proof and Seals 1.2.6 3-up packaging | +2759 -123 |
 | 133 | merged | failure, skipped | feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge | +1985 -3 |
 | 132 | merged | failure, skipped | feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow | +1046 -40 |
 | 131 | merged | failure, skipped | refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue | +718 -115 |
@@ -55,16 +65,73 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 86 | merged | failure, skipped | JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts | +546 -258 |
 | 85 | merged | failure, skipped | JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction | +531 -4 |
 | 84 | merged | failure, skipped | JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock | +840 -130 |
-| 83 | merged | failure, skipped | feat(voice): ABV v10 flagship voice + hiss-free pause wedges | +799 -88 |
-| 82 | merged | failure, skipped | fix(voice+setup): live Colab green status + sglang-omni voice upload, http2 .ipynb, Proton Unlimited VPN guide & Setup & Apps | +402 -112 |
-| 81 | merged | failure, skipped |  | +1121 -136 |
-| 80 | merged | failure, skipped | fix(colab): set max_new_tokens=1024 for A100 40GB vocoder budget | +4 -0 |
-| 79 | merged | failure, skipped | fix(colab): single-process sgl-omni launch with stale GPU kill & live status lines | +98 -84 |
-| 78 | merged | failure, skipped | fix(ideas): preserve .jl-stage-scroll scrollTop on C1/C2/C3 click | +4 -0 |
-| 77 | merged | failure, skipped | fix(colab): link /usr/local/cuda/lib64 for sglang JIT -lcudart | +30 -10 |
-| 76 | merged | failure, skipped | fix(ui): preserve exact scroll position on Ideas C1/C2/C3 and Settings re-renders | +121 -1 |
-| 75 | merged | failure, skipped | fix(colab): pass --clear to uv venv & print full install logs | +56 -46 |
-| 74 | merged | failure, skipped | fix(colab): use uv sync --extra fishaudio with protobuf override in notebook | +62 -44 |
+
+## 143. feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog
+
+### Summary
+Polishes JUJU SEALS 1.3 local cutout/composition engine and Juju Lite 1.3 catalog indexing after visual verification of the 9-thumbnail 3x3 launch boards:
+
+- **Exterior border-connected floodfill cutout (`packaging/nb3_seal_engine.py`):** Uses fast `scipy.ndimage.label` connected components (with RGB floodfill fallback) seeded only from top/left/right borders + bottom corners so enclosed interior bone-white face/hand highlights and collars stay 100% opaque while outer white backgrounds lift cleanly with zero halo. Widens slender standing-figure guard (`>= w // 16`).
+- **Signal Terracotta bone-white ink (`#F4F1EA`):** Aligns default OrangeSeal Signal Terracotta typography with proven bone-white Anton contrast.
+- **Full-bleed asymmetric + customizable torn-paper strip (`packaging/nb3_seal_engine.py`):** Allows `asymmetric_right_type` / `asymmetric_left_type` to composite seamless 16:9 OAuth plates (`full_bleed_bg=True`) and `torn_paper_relic` to accept `strip_ground` (e.g., `crimson_velvet` on warm bone-cream prints).
+- **Deduped 1.3 pack indexing (`apps/juju-lite/seals_bridge.py`):** Deduplicates `(row_id, slot)` across `TNs Juju-seal/05_SEALS_1.3_*` and `runs/longform-20m/*/packaging/` and skips loose mirror scans when a manifest already indexed a directory.
+- **Tests (`packaging/test_seals_13_engine.py`):** Adds unit tests for interior bone-white highlight preservation during cutout, full-bleed asymmetric composition, and Signal Terracotta bone-white ink.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` — 8/8 PASS
+- `python3 -m pytest packaging/test_seals_13_engine.py apps/juju-lite/test_seals_packaging_bridge_126.py apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_ui_text_economy_126.py apps/juju-lite/test_6bot_handoff_126.py apps/juju-lite/test_bench_coherence.py apps/juju-lite/test_jlr_wire_bench.py -q` — 88/88 PASS
+- Zero Protected Files touched; zero paid `GEMINI_API_KEY` calls (`$0.00` local/OAuth).
+
+## 142. feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5)
+
+Refines tokens.css elevation/motion/tabular numerals, responsive.css phone bottom sheets & safe-area, removes budget cap from state.js, adds 13 palette destinations & plain-English API errors, bumps sw.js to juju-lite-v126-gold-1.
+
+## 141. feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4)
+
+Fixes dropped C1/C2/C3 variants & [object Object] donor display in Ideas, adds Start From Your Own Idea bar + thumbnail lightbox, adds Needs Fix -> Studio Memory + keyboard nav in Approvals, and refines Cross-City Online/Wi-Fi/Offline status + Her Laptop/Ambi's Phone/the Phone cards in Computer. Tests: 71 passed, law lint 8/8, desktop+mobile verified.
+
+## 140. feat(juju-lite): remove monthly budget countdowns, add calm count-up spend & Craft/Visual Look cohesion (R3)
+
+Removes Monthly budget/cap inputs & headroom countdowns across modals, settings, numbers, voice picker, channel_context & llm_bridge; adds calm count-up spend/tokens; clarifies Visual Look vs Style Guide; surfaces Live Formula Sources in Craft & Laws; preserves all Uploading future settings & paused bots. Tests: 29/29 + 50/50 passed, law lint 8/8.
+
+## 139. feat(juju-lite): surface 462 LOT archive videos ('Not made here') & mini-calendar across all Videos views (R2)
+
+Adds Calendar 2023-2026 mini-calendar year/month jumper, LOT-only 'Not made here' archive chips across Calendar, Board (toggle), List (year pills), and Steps (read-only archive card), plus fixes History table squeeze bug. Tests: 76 passed, law lint 8/8, desktop+mobile verified.
+
+## 138. feat(juju-lite): wire real Formula 1.2.6 brain, auto-loaded skills & live 7-act script/swarm context (R1)
+
+Upgrades active agent instructions, Formula 1.2.6 knowledge_items, core auto-loaded skills, live style_guide + agent_memory injection into 7-Act longform scriptwriter & 7-chapter swarm pods, and idempotent DB migration while keeping all 27 bots intact. Tests: 105 passed, law lint 8/8.
+
+## 137. feat(seals-1.3): restore 8-composition $0.00 SVG/JPG engine, Law 6 YOU-first title gate & wire Juju Lite 1.3 packaging
+
+## Summary
+Restores and upgrades the full **JUJU SEALS `1.3`** packaging engine (`$0.00` local default, zero paid `GEMINI_API_KEY` calls) and wires it cleanly into Juju Lite across `Ideas`, `Approvals`, `Chat`, `Settings`, `server.py`, and `orchestrator_flow.py`.
+
+- **Core Engine (`packaging/nb3_seal_engine.py`, `packaging/seal_coherence_gate.py`, `packaging/redseal_ideator.py`, `packaging/test_seals_13_engine.py`):**
+  - Restored from `302574ac^` and upgraded to `SEALS_VERSION = "1.3"`, `DEFAULT_NO_API_KEY = True`.
+  - Added `$0.00` `forge_seal_13_local(...)` entrypoint (real alpha matting + ink cleanup, 8 museum-grade spatial compositions, tactile paper-grain Seal grounds, `<= 14%` total / `<= 28%` letter-band auto-occlusion guard, Hard Yellow Physics `ValueError`, 5-layer editable `.svg` + `1280x720` `<= 307,200B` `.jpg`) and `build_oauth_pinterest_remix_brief(...)`.
+  - Added **Law 6 — "Tell YOU About YOU" Present-Tense Title Gate (`check_you_first_title`)** penalizing history-documentary framing in YouTube titles while rewarding present-tense second-person viewer tension, plus >2-word Anton stacking guard.
+- **Juju Lite `1.3` Wiring (`apps/juju-lite/seals_bridge.py`, `server.py`, `orchestrator_flow.py`, `tools_engine.py`, `web/js/views/{ideas,approvals,chat,settings}.js`, `web/js/modals.js`):**
+  - Replaced crude `ImageOps.colorize` / 58-42 split / 10px bottom-stripe preview fallback with real `$0.00` `forge_seal_13_local(...)` + editable `.svg` previews served at `/api/seals/{seal}/preview/{file}`.
+  - Mapped `three_up_variants()` to 3 genuinely distinct `1.3` outlier compositions (`C1: occluded_monument`, `C2: torn_paper_relic / asymmetric_right_type`, `C3: zero_word_full_bleed`).
+  - Wired Law 6 YOU-first title gate into `generate_seal_packaging_concepts()`, indexed `1.3` packs at Priority 0, and unified Seals UI labels onto `1.3`.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
+- Combined pytest suite (`test_seals_13_engine.py`, `test_seals_packaging_bridge_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_6bot_handoff_126.py`, `test_bench_coherence.py`, `test_jlr_wire_bench.py`): **86/86 PASS**
+- Zero paid API calls, zero Protected Files edited.
+
+## 136. feat(jlr-126): pass 3-up Seals 1.2.6 thumbnail fields through packaging API and orchestrator
+
+Passes c1_url, c2_url, c3_url, strip_url, plate_variants, and seals_version through POST /api/seals/{seal}/generate-packaging and orchestrator_flow.build_packaging_choices, upgrades the fresh-DB Thumbnail Designer seed line in seed.py to Seals 1.2.6, and adds API assertions covering all 6 fields.
+
+## 135. feat(jlr-126): Notion 462-row archive in List, 3-tab lean modal, and single Studio Director chat
+
+Folds the 462-row Notion @LOT VID CALENDAR archive + 379 local thumbnails into Juju Lite List view (/api/archive/notion + /api/archive/notion/thumb/{name}), replaces the dev WAV field in the + modal with 3 snappy tabs (Schedule Ready, New From Seal + 2-sec New Channel + 3-up C1/C2/C3 covers, YouTube Link oEmbed with pipeline lock), collapses specialist chats under a single Studio Director front door, adds 20s cross-device live refresh, and fixes the List 7/7 Formula stage column.
+
+## 134. feat(jlr-126): live DeepSeek 100/100 formula proof and Seals 1.2.6 3-up packaging
+
+Completes the live DeepSeek 100/100 Formula proof ($0.0042, 137 shots, 0 compile errors, 0 duplicates, 79.2% text-free screen time, Switzer-only) and upgrades Juju Lite Seals packaging from 0.8.1 to 1.2.6 with full 3-up C1/C2/C3 + 1x3 contact strip generation across all 192 indexed pack thumbnails.
 
 ## 133. feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge
 
@@ -811,58 +878,3 @@ Measured on real 1026.5s pilot_20m_voice_abv10.wav (non-destructive): stalls 2.3
 Wire (60s slice, 16-bit 48k mono WAV 93.8 KB/s): opus 24k 3.24 KB/s = 28.9x; mp3 48k 5.87 KB/s = 16.0x.
 Live Colab was offline (no FISH_DRAMA3_ENDPOINT): no synthesis faked; synthesize_banyan_proof.py ran the offline benchmark.
 Tests: pytest test_fish_drama3_takegate.py test_pause_wedge.py -> 21 passed. Note: pre-existing test_fish_drama3_colab.py::test_vault_and_gpu_routing fails identically on main (env: no endpoint).
-
-## 83. feat(voice): ABV v10 flagship voice + hiss-free pause wedges
-
-Upgrades JF-21 from ABV v9 to ABV v10 via 4-wave live A100 optimization (110.2 dB SNR, -4.36 dB clarity, 0.998 timbre match, content-hashed Colab registration, early-EOS/dead-tail retry guard, internal dead-air clamp) and replaces granular 40ms trough splicing in pause_wedge.py with phase-randomized stationary warm booth air (HF >=2.5kHz hiss dropped from 35-86% to 0.005%).
-
-## 82. fix(voice+setup): live Colab green status + sglang-omni voice upload, http2 .ipynb, Proton Unlimited VPN guide & Setup & Apps
-
-## Summary
-- **Fixed false red `Colab restarted` status:** `settings.js` now checks `fish.endpoint?.reachable === true` (and `fish_drama3_colab.fish_status()` also returns `endpoint_live` / `live_reachable`, with 5s timeout for Cloudflare tunnels over VPN).
-- **Fixed live Fish Drama 3 synthesis (`Test live` + all VO bots):** `powers/voice/fish_drama3_colab.py` now auto-detects the live `sglang-omni` model ID via `/v1/models` and auto-registers each requested voice (`JF-01..21`, including `JF-21 · ABV v9 (LOT)`) via `POST /v1/audio/voices` before calling `/v1/audio/speech`. Verified live on Ambi's A100 (`5.82s` mastered WAV in `4.97s`, `ok: true`).
-
-## Verification
-- Live `GET /api/voice/fish/status?check_live=true` → `endpoint_live: True, reachable: True`.
-- Live `POST /api/voice/fish/test-line` (`JF-21`) → `ok: True, duration_s: 5.819, elapsed_s: 4.974`.
-- All 6 Colab notebook cells pass `ast.parse`; JS files pass `node --check`.
-
-## 81. 
-
-## Summary
-- **Zero-Jump Ideas `C1 / C2 / C3` Swap & Spacing:** Converted `[data-pick-thumb-idea]` to an instant in-place DOM update (no full `root.innerHTML` rebuild → 0px scroll jump on desktop & mobile), extended scroll preservation across `.jl-ideas-workspace`, `.jl-stage-scroll`, `.jl-ideas-rail`, and `window`, and fixed the `<=1020px` CSS Grid overlap where `.jl-ideas-stage` spilled onto `.jl-ideas-rail`.
-- **Full Mobile & Narrow-Viewport Responsiveness Across Every Page:** Added high-specificity `apps/juju-lite/web/styles/responsive.css` (wired into `index.html` + `sw.js`) + targeted wrapping cleanups covering App Shell/Bottom Nav/Scrim, Chat, Ideas, Videos (pure-CSS overrides), Approvals, Numbers, Computer, Settings (including 4-Step Beginner Setup Playbook), Guide, Modals, and `/voice-audition`.
-
-## Verification
-- Verified all 6 Colab notebook cells pass `ast.parse`, live HTTP `200` on `/static/downloads/juju_fish_drama3_colab_h100.ipynb?dl=a100-ready` and `/static/styles/responsive.css`.
-- Verified `node --check` on all modified JS files.
-- Verified headless Brave at `390x844`, `600x844`, `768x1024`, and `1440x900`: `docOverflow=0px`, `Ideas` stacked cleanly with `overlap=False` (`stageBottom === railTop`), desktop untouched.
-- Passed `python3 powers/browser/test_camoufox_bridge.py`.
-
-## 80. fix(colab): set max_new_tokens=1024 for A100 40GB vocoder budget
-
-Fixes `ValueError: leaves room for 1434 padded frames per decode, fewer than one request of max_new_tokens=2048` on Colab A100-SXM4-40GB by passing `--tts_engine.factory.max_new_tokens 1024` (~47s/chunk).
-
-## 79. fix(colab): single-process sgl-omni launch with stale GPU kill & live status lines
-
-Prevents Attempt 1 & Attempt 2 from deadlocking on the same A100 GPU by killing stale `sgl-omni` processes first, launching a single clean process with `SGLANG_OMNI_STARTUP_TIMEOUT=900`, checking both `/health` and `/v1/models`, and streaming live log status lines.
-
-## 78. fix(ideas): preserve .jl-stage-scroll scrollTop on C1/C2/C3 click
-
-Snapshots and restores `.jl-stage-scroll` (the actual scrollable container in Ideas) across `root.innerHTML` re-renders so clicking C1/C2/C3 never jumps to the top.
-
-## 77. fix(colab): link /usr/local/cuda/lib64 for sglang JIT -lcudart
-
-Symlinks `/usr/local/cuda/lib64` to `/opt/sgl-omni-env/lib64` and exports `CUDA_HOME`/`LIBRARY_PATH` so `sgl_kernel_jit_gptq_marlin_repack` links `-lcudart` cleanly on Colab A100.
-
-## 76. fix(ui): preserve exact scroll position on Ideas C1/C2/C3 and Settings re-renders
-
-Snapshots and restores `scrollTop` across `root.innerHTML` re-renders in `ideas.js` and `settings.js` so clicking C1/C2/C3 concepts, filters, or Settings toggles never jumps back to the top of the page.
-
-## 75. fix(colab): pass --clear to uv venv & print full install logs
-
-Fixes `uv venv` exit code 2 when `.venv` already exists, uses `--clear` + `--override protobuf>=6.33.5,<7.0.0`, and prints full stderr on any failure.
-
-## 74. fix(colab): use uv sync --extra fishaudio with protobuf override in notebook
-
-Fixes `descript-audiotools` `protobuf<3.20` conflict during `uv pip install` by using `uv sync --python 3.12 --extra fishaudio --prerelease=allow` (which honors `[tool.uv] override-dependencies` in `sglang-omni/pyproject.toml`).

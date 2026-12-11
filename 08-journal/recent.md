@@ -1,6 +1,113 @@
 # Juju day log, newest first
 
-Rebuilt 23:57 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 01:59 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 01:37 EAT — TEHUTI — Juju Lite overnight dogfood audit: read-only report with 35 defects (8 P0, 12 P1, 15 P2)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite overnight dogfood audit: read-only report with 35 defects (8 P0, 12 P1, 15 P2)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 1f8e463b)
+- Lane R6 asked for a read-only QA sweep of Juju Lite, with no tracked source edits and no new branch. Checked the wiring, ran a scratch DB copy on :4899, and walked desktop plus 390x844 mobile.
+- Report written to runs/juju-lite/overnight_dogfood_report.md with file:line anchors at HEAD f4f6158e. Top findings: Numbers re-renders about 225 times a second while idle, and the pairing request loops (382 failed requests in 5 seconds).
+- Confirmed 500s on Computer vault, Computer Files and Video Steps Scenes. Skill discovery returns 400 on one bad skill file. About 90 SVG links in Ideas return 403. Strict mobile overflow check on the 4 main tabs found none.
+- Mistake: a sweep click on 60s Pilot overwrote 4 preview files and storyboard/receipt JSON in runs/juju-lite/videos/vid_redseal_20m/pilot_60s. The run was offline with no model call, but the originals were not recovered. Writes were blocked afterwards.
+- Scratch server stopped; live :4800 and the tunnels were not touched. Still open: the defects are reported only, nothing fixed.
+- Files changed: runs/juju-lite/overnight_dogfood_report.md; runs/juju-lite/videos/vid_redseal_20m/pilot_60s/voice_60s.wav; runs/juju-lite/videos/vid_redseal_20m/pilot_60s/audio_60s.wav; runs/juju-lite/videos/vid_redseal_20m/pilot_60s/storyboard.json; runs/juju-lite/videos/vid_redseal_20m/pilot_60s/pilot_receipt.json
+- Status: complete — report written and checked against HEAD f4f6158e; 4 pilot preview files were overwritten and not restored.
+
+---
+
+## 2026-12-12 01:27 EAT — TEHUTI — Juju Lite overnight dogfood report: 8 P0, 13 P1, 12 P2 (Lane R6, read-only)
+
+- Harness: Claude Code (claude-opus-5-5), Lane R6 read-only critic.
+- Changed: runs/juju-lite/overnight_dogfood_report.md + runs/juju-lite/dogfood_shots/ (99 PNG). No tracked file edited. Disclosed: sweep run 1 clicked "60s Pilot" on the scratch server and overwrote 4 preview files in runs/juju-lite/videos/vid_redseal_20m/pilot_60s/ (offline, no model call); after that every write was blocked in-browser.
+- Status/open: dead-click sweep not trustworthy until the two loops are fixed; response-key audit and parametrised GETs not done. Live :4800, tunnels and meter files unchanged (Measured).
+- Related: Juju Lite 1.2.6, Wave 2 polish.
+
+---
+
+## 2026-12-12 01:18 EAT — TEHUTI — Juju Lite R4: gold pass on Ideas, Approvals and Computer Remote
+
+- Harness: Claude Code (claude-opus-5-5), lane R4 worker.
+- Changed: ideas.js (Start From Your Own Idea bar -> 21m film on channel Seal, 3-up C1/C2/C3 concept cards with Seals version + measured echo, in-place lightbox + Escape, channel-switch reset, 0.8.1 labels gone), approvals.js (inline Needs Fix + F key + footer hint, spend wording), computer.js (Cross-City state pill, Copy Cross-City Link with Copied, Her Laptop / Ambi's Phone / the Phone cards), new test_gold_ideas_approvals_computer_126.py.
+- Why/verdict: Ambi's 100x gold refinement; fixed real bugs: 3-up fields dropped, donor shown as [object Object].
+- Status/open: branch feat/jlr-126-gold-ideas-approvals-computer @ 34b83f20 pushed, no PR. Gates 71 passed, law lint 8/8. Open: a second learning toast stacks beside the Needs Fix line (not in R4 files).
+- Related: runs/pr/r4-gold-ideas-approvals-computer/RECEIPT.md
+
+---
+
+## 2026-12-12 01:13 EAT — TEHUTI — Juju Lite: past LOT videos on Calendar, Board, List and Steps with a month jumper (R2)
+
+- Harness: Claude Code (claude-opus-5-5), lane R2.
+- Changed: branch feat/jlr-126-lot-archive-calendar-and-views @ b554eafd (pushed, no PR). /api/archive/notion?enrich=1 adds calendar_date/year/month/origin/board_col + calendar_index + years; videos.js shows the 462 Notion LOT rows as "Not made here" on Calendar (month jumper, max 3 per day), Board (off by default, 12 per column), List (year pills), Steps (read-only record). LOT only. Also fixed: an open History squeezed the List table to 2px.
+- Why/verdict: Ambi asked to see past LOT videos across the Videos views and jump back by month/year.
+- Verified: 76 pytest passed (5 files), law lint 8/8, node --check; clicked on a scratch copy (:4812) at 1440x900 and 390x844: May 2024 shows past videos, record opens, Ardhi shows none.
+- Status/open: plain endpoint shape kept (an older test pins it), so the new fields need enrich=1. By due date the years are 18/141/114/189; by created date they are 20/141/112/189.
+- Related: apps/juju-lite/test_lot_archive_views_126.py
+
+---
+
+## 2026-12-12 01:08 EAT — TEHUTI — Juju Lite R3: budget countdowns removed, count-up spend live on branch (corrects heading of entry above)
+
+- Harness: Claude Code (claude-opus-5-5), lane R3. The entry above has a broken heading (literal %Y); this one replaces it.
+- Changed: feat/jlr-126-remove-monthly-budget-and-brain-ux, 2 commits (633375af + df091a61), pushed, no PR.
+- Verified: node --check 5/5; law lint 8/8; pytest 29/29 + 50/50 neighbours; edited Settings/Numbers renderers executed in node with no error and count-up figures.
+- Open: live screen unseen (sign-in); pipeline.py still pauses at $50 workspace / $25 channel caps with no knob; 2 Formula files missing.
+- Related: juju, jlr-126
+
+---
+
+## 2026-12-12 01:06 EAT — TEHUTI — Wired the real Formula 1.2.6 brain into Juju Lite seats, scripts and chapter pods
+<!-- type: event -->
+**From:** TEHUTI
+
+Wired the real Formula 1.2.6 brain into Juju Lite seats, scripts and chapter pods
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 2299021d)
+- Ambi's ask: fix the stale Dec 9 seat instructions (storyboarder, video_editor, qc_checker, packaging) and link the real sorcery docs and JSONs to the seats that own them.
+- Done: a Formula migration in db.py, re-seed made stable (zero writes on restart in a fresh-DB test), the 20m longform arc moved to the 7-act blueprint, and the style guide now always loads in the script engine.
+- Done: chapter pod prompts get Formula craft lines, and the topic cleaner handles casual lead-ins like "hey let's make a video about...".
+- Verified: 16/16 new tests in test_real_brain_wiring_126.py pass, and a planted fault in longform_script_engine.py was caught by 2 tests before restore. Baseline on origin/main was 88 passing.
+- Open: the full apps/juju-lite suite was still running at commit dbc85af3 when the transcript ends, and the push to origin is not confirmed. No PR, no merge, per the brief.
+- Files changed: ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/db.py; ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/seed.py; ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/longform_script_engine.py; ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/chapter_swarm_director.py; ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/orchestrator_flow.py; ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/pipeline.py; ~/.t3/worktrees/juju/t3-bed5ec06-8512ff9fd972c09e/apps/juju-lite/test_real_brain_wiring_126.py
+- Status: in-progress — code committed at dbc85af3; full suite run and push to origin still pending
+
+---
+
+## 2026-12-12 00:21 EAT — TEHUTI — P1 Seals 1.2.6: candidate links now live on the running Juju Lite (:4800)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), sub-agent P1. Supersedes the "404 until restart" line in the entry above.
+- Changed: del_p1126_{red,orange,yellow} candidates/best_url/strip_url now use /api/media/file?path=runs/juju-lite/videos/<vid>/thumbnails/*.jpg (preview_url kept beside); manifests carry the new #1 title_gate and the measured plate/title word overlap (only yellow C1 shares "you").
+- Verified: 15/15 stored links 200 on live :4800; 3 strips and yellow C1 eyed; law lint 8/8; git status = start baseline.
+- Status/open: app screen behind Ambi's sign-in not seen; orange/yellow channel links are M2's (confirm); Pinterest licence risk; red quote plates 5/6 mismatched.
+- Related: juju, seals. Start file: runs/longform-20m/redseal/packaging/upload_pack.md
+
+---
+
+## 2026-12-12 00:08 EAT — TEHUTI — Juju Lite: 462-row Notion History in List, 3-tab + modal, one Studio Director chat door (P3)
+- Harness: Claude Code (claude-opus-5-5), sub-agent P3. Branch feat/jlr-126-notion-archive-and-lean-studio, head 4546260f, pushed; no PR.
+- Changed: apps/juju-lite/{server.py, web/js/modals.js, web/js/views/videos.js, web/js/views/chat.js, web/styles/app.css} + new test_notion_archive_and_lean_studio_126.py (32 tests). /api/archive/notion(+thumb), /api/youtube/oembed, /api/videos/from-youtube; PATCH keeps scheduled_publish_at; WAV field gone from +.
+- Verified: 116 passed on the 7 named suites + 58 on seals-bridge/6bot/bench; law lint 8/8; live server copy at 1440x900 + 390x844: History shows 462 rows (375 with covers), Calendar + scheduled the OrangeSeal film to 2026-12-16T19:30, + New Channel created one with no YouTube sign-in.
+- Open: seal title list empty on the worktree server only (vault check fails there; live :4800 passes). YouTube link not tried against real youtube.com (mocked in tests).
+
+---
+
+## 2026-12-12 00:03 EAT — TEHUTI — Notion 462-row archive folded into Juju Lite List view; 3-tab + modal and Studio Director chat door built
+<!-- type: event -->
+**From:** TEHUTI
+
+Notion 462-row archive folded into Juju Lite List view; 3-tab + modal and Studio Director chat door built
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session dd5542e5)
+- Ambi asked for the 462 Notion LOT rows and 379 local thumbnails to fold into Juju Lite's List view, a crisp Title + 16:9 TN + Status, with no bloat.
+- Done: archive, thumbnail, oEmbed and from-YouTube endpoints in server.py; PATCH now accepts scheduled_publish_at; 3-tab + modal rewritten; History grid and Formula column added in videos.js; Studio Director front door with collapsed Specialists in chat.js; CSS appended.
+- Verified: new test suite (27 pass, run in pytest and real node exports). Live server on a scratch copy of the Notion export showed 462 rows and screenshots were checked. Fixed a hidden button, empty cover placeholder and 'Supervisor' label.
+- Open: the seven-suite run was still going, and the seals-bridge suite, AGENTS.md studio gates and the git push had not run yet. Seal title list is empty only on this worktree server (env issue, per agent).
+- Files changed: ~/.t3/worktrees/juju/t3-81b681c5-deca3dd95575d00e/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-81b681c5-deca3dd95575d00e/apps/juju-lite/web/js/modals.js; ~/.t3/worktrees/juju/t3-81b681c5-deca3dd95575d00e/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-81b681c5-deca3dd95575d00e/apps/juju-lite/web/js/views/chat.js; ~/.t3/worktrees/juju/t3-81b681c5-deca3dd95575d00e/apps/juju-lite/web/styles/app.css; ~/.t3/worktrees/juju/t3-81b681c5-deca3dd95575d00e/apps/juju-lite/test_notion_archive_and_lean_studio_126.py
+- Status: in-progress — code and 27 new tests done; full seven-suite run, seals-bridge suite, AGENTS.md gates and push still pending
 
 ---
 
