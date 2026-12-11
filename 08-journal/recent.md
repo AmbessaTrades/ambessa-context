@@ -1,6 +1,83 @@
 # Juju day log, newest first
 
-Rebuilt 07:32 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 09:33 EAT, Fri 11 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-11 09:28 EAT — TEHUTI — Juju Lite E1: local <5ms picture cache, fixed Pick 6, silent black breath, LAN host
+
+- Harness: Claude Code (claude-opus-5-5), delegate E1 of thread 13fdbd46. Branch feat/jlr-126-fast-harvest-index-lan @ 34ed4c08 (pushed, no PR).
+- Changed: new harvester/local_ms_index.py; web_crawl_connector (Met v1.1, Cleveland print, Wikimedia bitmap, Flickr tagmode=all, Openverse fallback, DDGS site:/quote strip, ranking); seal_desk_engine (server-form harvest, blank_breath os_window, mark_used on pick); server.py __main__ --host.
+- Why-verdict: Pick 6 Candidates raised TypeError (signature mismatch); blank_breath rendered "Breathe..." text (render-proven); Pinterest DDGS source failed on site:.
+- Verified: 101 passed / 1 skipped (base 93/1), law lint 8/8; live harvest 6/6 on-topic, warm rerun 6/6 from cache in 0.69 ms; LAN 0.0.0.0 -> lan.reachable True, LAN fetch 200; breath frame 2 px >40 luma vs 18,037 before.
+- Status-open: Rust still draws faint ambient dust on empty os_window beats (not literal 0,0,0); needs a Rust change. PR by coordinator.
+- Related: runs/pizza-20m/harvest_intel D1/D2/D3.
+
+---
+
+## 2026-12-11 09:25 EAT — TEHUTI — Juju Lite: local visual index, harvester upgrades, black-breath fix, LAN host
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite: local visual index, harvester upgrades, black-breath fix, LAN host
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 50438879)
+- Ambi asked for the fast harvest index and LAN launch wired in with 'ZERO bloat' (delegate E1, branch feat/jlr-126-fast-harvest-index-lan).
+- Added harvester/local_ms_index.py (SQLite FTS5 visual index with pHash, aspect bucket, mean luma). Warm rerun served 6/6 candidates from cache in 0.69 ms.
+- Connector: Met v1.1, Cleveland print, Wikimedia, Flickr and Openverse fetchers plus DDGS hygiene. Live harbor run returned 6/6 on-topic pictures, no dishes or coins.
+- Engine: the silent 'Breathe...' text on beat 7 is replaced with a pure-black fix. Render proof: before 18,037 bright text px, after 2 faint dust specks.
+- server.py --host / JUJU_LITE_HOST LAN binding verified live: lan.reachable True and LAN fetch 200. Loopback default checked. Baseline before changes was 93 passed, 1 skipped.
+- Still open: the full pytest suite was running when this part ended; its result is not in the transcript.
+- Files changed: ~/.t3/worktrees/juju/t3-9158a207-073bd8252362e08f/apps/juju-lite/harvester/local_ms_index.py; ~/.t3/worktrees/juju/t3-9158a207-073bd8252362e08f/apps/juju-lite/harvester/web_crawl_connector.py; ~/.t3/worktrees/juju/t3-9158a207-073bd8252362e08f/apps/juju-lite/seal_desk_engine.py; ~/.t3/worktrees/juju/t3-9158a207-073bd8252362e08f/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-9158a207-073bd8252362e08f/apps/juju-lite/test_seal_desk_engine_126.py
+- Status: in-progress — code, targeted tests and live checks done; full suite result still pending
+
+---
+
+## 2026-12-11 09:00 EAT — TEHUTI — Juju 1.2.6: Rust full-frame cinema (portrait cover fix, cinema, triptych, stage text, 6-layer parade)
+
+- Harness: Claude Code (claude-opus-5-5), delegate A1 of thread 13fdbd46
+- Changed: crates/juju-potion-fast/src/seal_desk_os.rs + canvas.rs on branch feat/jlr-126-rust-fullframe-cinema (161454e7, 33723381). Portrait plates now cover-fill blurred chapter stages edge to edge (no pillarboxes); new full_bleed_cinema, triptych_spotlight, stage_text, up to 6 layers on parade stages, cutout rim lift, smooth close fades.
+- Why-verdict: two 1080p bugs (black side bars behind portraits, white borders on full-bleed layers) plus missing Three Pillars primitives. 12 new tests, each critical fix proven by a planted fault; 1080p frames looked at.
+- Status-open: 85/86 pass in the worktree; the 1 failure (seal-index live data counts) passes in the real checkout. No PR opened (coordinator opens it).
+- Related: juju, thread 13fdbd46
+
+---
+
+## 2026-12-11 08:57 EAT — TEHUTI — Juju 1.2.6: direct timeline.v2 compiler, multi-candidate harvester, beat QA strips (A2)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), delegate A2 of thread 13fdbd46.
+- Changed: apps/juju-lite/seal_desk_engine.py (compile_direct_v2_manifest, assert_direct_v2_invariants, render_chapter_preview, build_beat_qa_strips, harvest_candidates_for_shot export), harvester/web_crawl_connector.py (8-source landscape-enforced candidate harvest + contact sheet), test_seal_desk_engine_126.py.
+- Why-verdict: legacy os_director re-planned films (invented subjects, maps, recycled plates). The direct route is 1 shot = 1 beat and fails loud.
+- Verified: 17 passed / 1 skipped (baseline 10/1), law lint 8/8, harvester suite 49 passed. A real-picture 7-beat proof was rendered by Rust juju-potion-fast (bin sha 59aeba64) and its QA sheets were looked at. The app-path render_potion.py muxed 27.5s of audio. One live harvest gave 6/6 landscape from 4 sources.
+- Status-open: the Rust side does not yet draw cover_fullbleed (s01 letterboxed with an outline), stage_text, edge-to-edge triptych, folio_lines on the folio lane, or pure-black blank breath (empty line becomes "Breathe..."). Live harvest relevance is weak (museum dishes and coins).
+- Related: branch feat/jlr-126-direct-v2-compiler-harvester @ da90ae7e (pushed, no PR).
+
+---
+
+## 2026-12-11 08:52 EAT — TEHUTI — Juju Lite LAN cockpit (A3): ranged video, LAN health, QA sheets, 6-candidate picker
+
+- Harness: Claude Code (claude-opus-5-5), delegate A3 of thread 13fdbd46.
+- Changed: apps/juju-lite/server.py, web/js/views/videos.js, test_timeline_api_126.py on branch feat/jlr-126-jujulite-lan-cockpit (64e499d4, 483f4113). New routes /api/videos/{id}/media, /edit/{file}, /timeline/qa-sheets(+file), /timeline/candidates; /api/health gives lan_ip, lan_url, lan.reachable; swap-shot takes 6 full-frame templates + direct_compile.
+- Why-verdict: Ambi wants to watch Juju Lite on two laptops; a 236 MB 1080p film seeks in 8-26 ms with 206 over 192.168.1.3; picker swap proven by click at 1440 and 390 with a fixture harvester.
+- Status-open: live app binds (local page), so her laptop cannot connect until the launcher binds 0.0.0.0 (outside A3 files). seal_desk_engine.harvest_candidates_for_shot not shipped yet (A2); route degrades to ok:false. Engine still collapses the 6 new template names to os_window_stack at compile until A2 adds them.
+- Related: tests 27+34 timeline/text-economy passed, studio set 64/65 (1 = uncommitted-diff guard, passes after commit); no PR opened (coordinator owns).
+
+---
+
+## 2026-12-11 08:47 EAT — TEHUTI — Juju Lite LAN cockpit: Range streaming, candidate picker, QA sheets, LAN health info
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite LAN cockpit: Range streaming, candidate picker, QA sheets, LAN health info
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session d60bff7f)
+- Ambi's goal: watch Juju Lite from her laptop and his over Wi-Fi, with Range streaming for 20-min 1080p MP4s, a 6-candidate picker, and QA sheets wired to Direct 1:1 templates.
+- Added the missing /api/videos/{id}/media Range route. Live probe: a 236 MB 1080p MP4 seeked at the 200 MB mark in 8.5 ms with a correct 206; ffprobe read a 52 s film through it.
+- Over the Wi-Fi address 192.168.1.3: unsigned requests got 401; signed-in seek at 150 MB returned 206 in 26 ms. In the browser, the 6-picture grid click swapped the shot on disk, and the phone layout showed a 2x3 grid with no sideways scroll.
+- test_timeline_api_126.py passed (27 tests). Fixed engine 500 errors and accepted the engine's own mode names after review. The full 6-file studio test run was still pending when the transcript ended.
+- Open: the first commit went to feat/jlr-126-jujulite-lan-cockpit; push not confirmed in the transcript; a follow-up commit waits on the full test run.
+- Files changed: ~/.t3/worktrees/juju/t3-0a001b22-fcbb33531ee02d5b/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-0a001b22-fcbb33531ee02d5b/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-0a001b22-fcbb33531ee02d5b/apps/juju-lite/test_timeline_api_126.py
+- Status: in-progress — picker, Range streaming and LAN access verified live; full studio test run and follow-up commit still pending
 
 ---
 

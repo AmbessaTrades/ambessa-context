@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 07:32 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 09:33 EAT, Fri 11 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 121 | merged | failure, skipped | feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher | +1063 -126 |
+| 120 | merged | failure, skipped | feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips | +2303 -0 |
+| 119 | merged | failure, skipped | feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography | +1641 -48 |
+| 118 | merged | failure, skipped | feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer | +791 -29 |
+| 117 | merged | failure, skipped | fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop | +316 -30 |
 | 116 | merged | failure, skipped | feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish | +1207 -107 |
 | 115 | merged | failure, skipped | feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director | +2125 -275 |
 | 114 | merged | failure, skipped | feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls | +563 -11 |
@@ -60,11 +65,60 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 64 | merged | failure, skipped | fix(voice): cross-device Mac/phone Fish sync, dead-tunnel Drive fallback & Colab VRAM guard | +972 -59 |
 | 63 | merged | failure, skipped | fix(colab): Fix Python False/True Booleans in Cell 3 of Fish Drama 3 Notebook | +21 -21 |
 | 62 | merged | failure, skipped | feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test | +189 -35 |
-| 61 | merged | failure, skipped, success | feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API | +101 -4 |
-| 60 | merged | failure, skipped, success | fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh | +91 -12 |
-| 59 | merged | failure, success | fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board | +323 -70 |
-| 58 | merged | failure, success | feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing | +174 -167 |
-| 57 | merged | failure, success | feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack | +1187 -484 |
+
+## 121. feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher
+
+## What Changed
+- **Live zero-CAPTCHA API upgrades (`apps/juju-lite/harvester/web_crawl_connector.py`):** Met Museum `/v1.1/search`, Cleveland Museum `3400px` `images.print.url`, Wikimedia `filetype:bitmap >=1200px`, Flickr `tagmode=all`, Openverse wide/large + 2-word fallback, DDGS operator fix (restored Pinterest 0 -> 10 hits) + `ftcdn.net` / `stockcake.com` stock ban, and painting-over-coin relevance ranking.
+- **`<5ms` Local SQLite FTS5 Visual Index (`apps/juju-lite/harvester/local_ms_index.py`):** Content-addressed WAL SQLite + FTS5 + pHash + orientation/luma filter stored strictly in `.gitignore`d `runs/juju-lite/visual_cache/` (measured `0.69 ms` warm cache hits; `max_uses=1` enforced across videos).
+- **Pick 6 Candidates + Pure-Black `blank_breath` + LAN `0.0.0.0` (`seal_desk_engine.py`, `server.py`):** Fixed server-to-engine signature for `/timeline/candidates`, removed `"Breathe..."` text from silent black breaths, and added `--host 0.0.0.0` / `JUJU_LITE_HOST` LAN startup (verified HTTP 200 over Wi-Fi `192.168.1.3`).
+
+## Verification
+- `test_seal_desk_engine_126.py` + `test_timeline_api_126.py` + `test_deep_harvester.py`: **101 passed, 1 skipped**
+- `juju_law_lint.py`: **8/8 passed**
+
+## 120. feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips
+
+## What Changed
+- **Direct 1:1 Compiler (`apps/juju-lite/seal_desk_engine.py`):** `compile_direct_v2_manifest()` compiles `direct_compile: true` / 6-template `timeline.v2` shots 1:1 straight to Pure-Rust JSON — completely bypassing legacy `os_director` (zero surprise maps, zero forced 6-structure quotas, zero silent image recycling).
+- **Landscape Multi-Candidate Harvester (`apps/juju-lite/harvester/web_crawl_connector.py`, `seal_desk_engine.py`):** `harvest_candidates_for_shot()` enforces `width/height >= 1.25` for landscape slots, reports per-source `source_status`, and renders labeled 2x3/2x4 candidate contact sheets.
+- **Beat-by-Beat QA Strips + Chapter Preview:** `build_beat_qa_strips()` extracts full-width `960x540` frames stamped with exact timestamp, template, and spoken words; `render_chapter_preview()` renders individual chapters cleanly.
+
+## Verification
+- `test_seal_desk_engine_126.py`: **17 passed** · harvester suite: **49 passed** · `juju_law_lint.py`: **8/8 passed**.
+
+## 119. feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography
+
+## What Changed
+- **Fixed portrait cover-crop bug (`crates/juju-potion-fast/src/seal_desk_os.rs`):** Added `cover_fullbleed` as first branch in `compute_safe_source_crop()` and wired `OsStageCache::get_or_build()` to use it so blurred chapter stages always fill 100% of 1920x1080 edge-to-edge with zero black pillarboxes.
+- **Full-Bleed Cinema + Edge-to-Edge Triptych Spotlight (`S106`):** Zero border/keyline/melt shrink, deep optical zoom-pan up to 2.5x, edge-to-edge 3-panel triptych with per-panel Gaussian blur (`<=24px`).
+- **Three Pillars Stage Typography (`stage_text`):** Top centered header, centered title/subtitle, bottom-left micro-credit, and wrapped right/center quote blocks with `#FFFFFF -> #CC2222` crimson phrase emphasis, soft shadow, zero background box.
+- **6-Layer Callback Parades + Cutout Contrast:** Supports up to 6 layers on cinema/blur-stage/triptych/parade modes, automatic subtle rim-lift on dark RGBA cutouts, and `0.55s` `close_t` fade-out.
+
+## Verification
+- 12 new unit tests + 73/74 existing in worktree (86/86 in main checkout) + clean `cargo build --release`.
+
+## 118. feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer
+
+## What Changed
+- **Multi-laptop LAN streaming (`apps/juju-lite/server.py`):** HTTP `Range` (`206 Partial Content`) streaming on `/api/videos/{id}/media`, `/api/videos/{id}/edit/{filename}`, and `/api/media/file` (verified 26 ms Wi-Fi seek on 236 MB 1080p MP4); LAN IP/URL discovery on `/api/health` with safe private-LAN origin handling.
+- **Direct 1:1 Cockpit & QA Viewer (`apps/juju-lite/server.py`, `web/js/views/videos.js`):** `GET /api/videos/{id}/timeline/qa-sheets` (strict path-traversal guard), `POST /api/videos/{id}/timeline/candidates`, 6 full-frame direct templates in the Visual Mode selector, Direct 1:1 badge, inline 6-candidate visual picker, and full-width QA gallery.
+
+## Local Gates
+- `python3 -m pytest apps/juju-lite/test_timeline_api_126.py -q` -> **27/27 passed**
+- `node --check apps/juju-lite/web/js/views/videos.js` -> **PASS**
+- `python3 scripts/juju_law_lint.py` -> **8/8 passed**
+
+## 117. fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop
+
+## What Changed
+- **True 4-channel RGBA BiRefNet cutouts (`apps/juju-lite/seal_desk_engine.py`):** `ensure_cutout_png()` now runs `powers/cut/cut.py matte` to a temp alpha mask and composites `RGB + L -> RGBA` PNG into the SHA-256 cache (transparently upgrading any legacy 1-channel `L` mask cache hits) so cutouts render with real color + transparent background + soft silhouette shadow instead of grayscale blobs.
+- **Wave-2 frameless & persistent blur-stage wiring (`apps/juju-lite/seal_desk_engine.py`):** `compile_potion_from_timeline()` clears `pure_window_mode` on explicit Wave-2 modes (`full_bleed_push`, `blur_stage_anchor`, `scroll_explorer`, `triptych_blur_spotlight`, `folio_book_highlight`), computes aspect-locked full-bleed / rail rects, wires persistent Gaussian-blurred chapter backdrops (`blur_to_px=22.0`, `blur_ramp_s=0.75`), auto-populates `thought_spec.reveal_lines`, and resyncs `mouse_click_times` so frameless plates emit zero fake OS clicks.
+- **Invariant & coherence alignment (`scripts/potion_flow/os_director.py`, tests):** Authorizes explicit Wave-2 selective frameless modes in `assert_seal_desk_invariants()` while preserving the Wave-7 ban on legacy floating ovals (`fullbleed_chiaroscuro`, `fullbleed_wide_canvas`) and accidental frameless `os_window_stack` beats; updates `_WAVELENGTH_LINES` in `test_os_director_wave8.py` to speak the Ptah-Hotep quote verbatim.
+
+## Local Gates
+- `python3 -m pytest apps/juju-lite/test_seal_desk_engine_126.py apps/juju-lite/test_timeline_api_126.py scripts/potion_flow/test_os_director_wave8.py apps/juju-lite/test_bench_coherence.py -q` -> **60 passed**
+- `python3 scripts/juju_law_lint.py` -> **8/8 passed**
 
 ## 116. feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish
 
@@ -781,42 +835,3 @@ Fixed JSON `false`/`true` literals inside Cell 3 `TOP_21_VOICES` to valid Python
 ## 62. feat(voice): Update VO Skill & Channel Prompts + 1-Click Cross-Login Live Fish Drama 3 Test
 
 ## Summary
-
-## 61. feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API
-
-## Summary
-- **Studio De-Static & Mastering (`powers/voice/refine_fish_samples.py`):** Cleaned all 21 local Fish reference clips (`JF-01..JF-21`) with `highpass=65,lowpass=13500,afftdn=nf=-26:tn=1,loudnorm=-16 LUFS` and applied the same de-static filter to Colab Cell 3 so zero-shot Drama 3 clones stay static-free.
-- **4-Round 1,800-Step Deep Generalization LoRA (`juju_fish_drama3_train_abv_v9_h100.ipynb`):** Expanded ABV v9 LoRA curriculum to 4 progressive rounds (`timbre_warmup -> cadence_lock -> generalization_fit -> micro_nuance_polish`) and repacked `abv_v9_colab_pack.zip` (282 MB).
-- **Bulk Queue Endpoint (`POST /api/voice/fish/queue-bulk`):** Added `pack_colab_voice_queue_bulk()` for 1-to-1,000 video overnight H100 batch queuing across all bots & channels. Verified live on port `4800`.
-
-## 60. fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh
-
-## Root Causes Fixed
-1. **"Browser blocked audio playback" on Play:** `mediaFileUrl()` in `apps/juju-lite/web/js/api.js` did not pass through `/api/*` URLs, mangling `/api/voice/fish/sample/JF-XX` into `/api/media/file?path=...` (404). Fixed regex to allow `/api/` and bumped `sw.js` cache to `juju-lite-shell-v1.2.1-fish21`.
-2. **Refresh jumping to Chat / top of page:** Persisted active `tab`, `settingsTab`, subtabs, and every scrolled container's `scrollTop` in `sessionStorage` (`state.js` + `app.js`). Verified live on `(local page)`: `jlv-set-pane` restored pixel-exact (`1025px -> 1025px`) on `settings / ai` across `page.reload()`, and `/api/voice/fish/sample/JF-01` streamed `206 audio/mpeg`.
-
-## 59. fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board
-
-## Root Causes Fixed
-1. **Play button 403:** `/media/powers/voice/samples/fish/*.mp3` was blocked by `/media/` allowlist -> added dedicated `GET /api/voice/fish/sample/{voice_code}` returning `200 audio/mpeg`.
-2. **All (0) empty picker:** Restarted live server on port `4800` AND added automatic `apiGetFishVoiceStatus()` fallback fetch inside `voice_picker.js` & `settings.js` so pickers never show `All (0)`.
-3. **Unwired Google Voice Expired Banner:** Removed Google Voice expired/credit error cards and Google Voice chip from Voice controls.
-4. **Stripped Channel Subtitle Clutter:** Removed all `Policy:` / `Flagship · ...` subtitles under channel names.
-5. **Standalone Audition Board (`/voice-audition`):** Added clean dark HTML page (`(local page) with native HTML5 audio players for all 21 voices (incl. `ABV v9 (LOT)`) + checkboxes + 1-click `Save Selected` to Juju.
-
-## 58. feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing
-
-## Summary
-- **Updated Voice Samples List:** Replaced old Google Voice samples with all **21 Juju-Ear-audited philosophical/spiritual/meditative Fish voices** (`ABV v9 (LOT)` pinned #1), each with instant `▶ Play` audition + 1-click `Use` selection inside a clean scrollable list.
-- **Tighter Native UI:** Merged the duplicate Fish card & Inworld sync bar into a single compact 2-column top header (~40% less vertical sprawl while preserving 100% of controls & nuance).
-- **Ironclad Bot, Pipeline & Multi-Login Routing:**
-  - Wired `fish_colab` directly into `apps/juju-lite/pipeline.py` so automated bot/pipeline runs route to Fish Drama 3 + the channel's chosen voice (`JF-21` or `JF-01..20`) instead of falling back to preview.
-  - Preserved `voice_code` in `_write_autopilot_voice_mode()` in `server.py`.
-  - Updated `apps/juju-lite/bot_specs/agents/vo_artist.json` so `@vo_artist` knows about Fish Drama 3 Colab Ultra across all logins & channels.
-
-## 57. feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack
-
-## Summary
-- **Juju Ear Acoustic Voice Auditor (`powers/voice/juju_ear_voice_audit.py`):** Replaced hype/warm-storytelling/accented voices by measuring real waveform acoustics against `ABV v9 (LOT)`'s own benchmark (`93.0 Hz`, `117.5 WPM`, `0.15` pitch variance, `857 Hz` warm dark spectral centroid).
-- **21 Audited Philosophical / Spiritual / Meditative Voices:** 15 deep calm males (`Stillness`, `Stoic`, `Monolith`, `Vesper`, `Sovereign`, `Ashram`, `Solstice`, `Hermit`, `Cipher`, `Banyan`, `Obsidian`, `Loom`, `Zenith`, `Kestrel`, `Cairn`) + 5 grounded contemplative females (`Veda`, `Aurelia`, `Sera`, `Noor`, `Lyra`) + `JF-21 · ABV v9 (LOT)`.
-- **Synced Everywhere:** Updated `juju_fish_voice_vault.json`, permanent local audition clips (`powers/voice/samples/fish/JF-01..21.mp3`), `juju_fish_drama3_colab_h100.ipynb` Cell 3, and added `scripts/train-abv-v9` (auto-syncs to Google Drive or bundles 282 MB `abv_v9_colab_pack.zip`).

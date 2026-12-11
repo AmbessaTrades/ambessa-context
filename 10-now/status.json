@@ -1,18 +1,83 @@
 {
- "as_of": "07:32 EAT, Fri 11 Dec 2026",
+ "as_of": "09:33 EAT, Fri 11 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
   {
+   "number": 121,
+   "title": "feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T06:30:23Z",
+   "merged": "2026-12-11T06:31:10Z",
+   "added": 1063,
+   "removed": 126
+  },
+  {
+   "number": 120,
+   "title": "feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T06:05:16Z",
+   "merged": "2026-12-11T06:06:04Z",
+   "added": 2303,
+   "removed": 0
+  },
+  {
+   "number": 119,
+   "title": "feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T06:05:12Z",
+   "merged": "2026-12-11T06:06:01Z",
+   "added": 1641,
+   "removed": 48
+  },
+  {
+   "number": 118,
+   "title": "feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T05:54:58Z",
+   "merged": "2026-12-11T05:55:50Z",
+   "added": 791,
+   "removed": 29
+  },
+  {
+   "number": 117,
+   "title": "fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T04:57:36Z",
+   "merged": "2026-12-11T04:58:32Z",
+   "added": 316,
+   "removed": 30
+  },
+  {
    "number": 116,
    "title": "feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
    "opened": "2026-12-11T04:31:33Z",
-   "merged": null,
+   "merged": "2026-12-11T04:32:20Z",
    "added": 1207,
    "removed": 107
   },
@@ -717,73 +782,6 @@
    "merged": "2026-12-10T03:43:59Z",
    "added": 189,
    "removed": 35
-  },
-  {
-   "number": 61,
-   "title": "feat(voice): Studio De-Static 21 Clips, 4-Round 1800-Step ABV v9 LoRA & Bulk Queue API",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T03:33:48Z",
-   "merged": "2026-12-10T03:33:52Z",
-   "added": 101,
-   "removed": 4
-  },
-  {
-   "number": 60,
-   "title": "fix(ui): Fix Live Voice Audio Playback & Pixel-Exact Route/Scroll Restore on Refresh",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T03:25:30Z",
-   "merged": "2026-12-10T03:25:34Z",
-   "added": 91,
-   "removed": 12
-  },
-  {
-   "number": 59,
-   "title": "fix(voice): Live Audio Playback Endpoint, Unwire Google Voice Banner, Strip Channel Subtitles & /voice-audition Board",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T03:21:54Z",
-   "merged": "2026-12-10T03:21:58Z",
-   "added": 323,
-   "removed": 70
-  },
-  {
-   "number": 58,
-   "title": "feat(voice): Tightened Voice UI, 21 Audited Voice Samples (incl. ABV v9) & Ironclad Bot/Multi-Login Routing",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T03:13:41Z",
-   "merged": "2026-12-10T03:13:46Z",
-   "added": 174,
-   "removed": 167
-  },
-  {
-   "number": 57,
-   "title": "feat(voice): Juju Ear Audited 21 Philosophical, Spiritual & Meditative Fish Voices + ABV v9 Pack",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SUCCESS"
-   ],
-   "opened": "2026-12-10T03:02:13Z",
-   "merged": "2026-12-10T03:02:18Z",
-   "added": 1187,
-   "removed": 484
   }
  ],
  "ledger": {
@@ -856,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 11,
-   "lines": 20244
+   "lines": 21837
   },
   "juju-reliquary": {
    "files": 12,
@@ -879,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 36521,
+ "rust_lines": 38114,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -910,18 +908,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
+  "a7658073 11 Dec 09:31 feat(jlr-126): local <5ms visual index, zero-CAPTCHA API upgrades, silent black breath, LAN --host (#121)",
+  "1655f7c7 11 Dec 09:06 feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips (#120)",
+  "32fe98d7 11 Dec 09:06 feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography (#119)",
+  "8ffe46aa 11 Dec 08:55 feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer (#118)",
+  "0e445505 11 Dec 07:58 fix(jlr-126): composite BiRefNet matte to true RGBA cutout PNG, wire Wave-2 frameless modes & persistent blur backdrop (#117)",
   "437d96d4 11 Dec 07:32 feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish (#116)",
   "7cf5c48b 11 Dec 07:20 feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director (#115)",
   "8ad2fbe4 11 Dec 07:19 feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls (#114)",
   "90f18d79 11 Dec 06:37 chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs (#113)",
   "1b906745 10 Dec 22:40 feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish (#112)",
   "74cc6fe5 10 Dec 21:36 feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap (#111)",
-  "11b050d2 10 Dec 20:30 fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool, self-contained takegate helper, strict folio assertion (#110)",
-  "8248235b 10 Dec 20:18 chore(purge): delete 839,818 lines (142.78 MB) of dead powers, mockups, bakeoff, and throwaway dirs (#109)",
-  "302574ac 10 Dec 20:18 chore(purge): delete 269,174 lines of dead scripts, systems, packaging, and Rust crates (#108)",
-  "d358f2f9 10 Dec 20:18 JLR: Purge dead apps/juju-lite subsystems (~68.6k LOC) & bloated agent prose (99.75%) (#107)",
-  "fbdda867 10 Dec 20:18 feat(jlr-126): prose inventory, executable law linter, ablation proof, and 4 pipeline bug fixes (#106)",
-  "db713235 10 Dec 19:25 feat(jlr): Bygone x Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle (#104)"
+  "11b050d2 10 Dec 20:30 fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool, self-contained takegate helper, strict folio assertion (#110)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -980,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 437d96d with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now a765807 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1046,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  3,
-  4,
-  5
+  2,
+  2,
+  3
  ],
  "sheet_written": true
 }
