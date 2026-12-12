@@ -1,6 +1,55 @@
 # Juju day log, newest first
 
-Rebuilt 14:09 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:10 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 15:54 EAT — TEHUTI — Juju Lite 1.4.0 lane V140: stage-scoped craft cards + lean supervisor prompt (pushed, no PR)
+
+- Harness: Claude Code (claude-fable-5-2), lane V140-POTETO-JSTACK-LAYERED-PROMPTS of lead thread 13fdbd46.
+- Changed: branch feat/jlr-140-poteto-linear-jstack-layered-prompts head 9e15cdda (2 commits on 9ec5d1b4). Files: apps/juju-lite/craft_polisher.py (load_stage_craft_card: packaging, script, storyboard/chapter_swarm, qc/director), prompt_compiler.py (opt-in stage_card kwarg, suffix only; supervisor gets a one-line Seals law index), channel_prompts.py (supervisor seat line trimmed), jstack/PRINCIPLES.md rule 9, new test_v140_poteto_layered_prompts.py (36 tests, 3 planted faults).
+- Why/verdict: supervisor P5 bundle was 5893 B on main against a 3330 cap (already red); now 3329 B. With stage_card unset every other bundle is byte-identical. Law lint 8/8. Planted faults in the real source turn 6 tests red.
+- Status/open: no live caller passes stage_card yet (longform_script_engine.py:4260, chapter_swarm_director.py:1070 and server compile calls are other lanes), so no prompt loads a card today. Still red on main and untouched: audit score 94 (<95) and 3 P5 tests from the three seal SKILL.md sizes, jstack ep_forget90 fixture, p4 thumbnails_titles .py hit, bench_master timeout. No repo source for the name Seals 1.3.8 Four Golden Laws: label from the kickoff, numbers from the 1.3.6 compositor.
+- Related: PR 171 (Seals 1.3.5 contract), P5 1.3.7 caps. Topic: juju.
+
+---
+
+## 2026-12-12 15:49 EAT — TEHUTI — Juju Lite 1.4.0: live OpenRouter + DeepSeek model list and any-model routing (pushed, no PR)
+
+- Harness: Claude Code (claude-fable-5-2), lane V140-LIVE-OPENROUTER-MODELS of lead thread 13fdbd46.
+- Changed: branch feat/jlr-140-live-openrouter-and-universal-models head a9a06719 (2 commits on 9ec5d1b4). New apps/juju-lite/live_models.py and test_v140_live_models.py; llm_bridge.py routes openrouter:<vendor/model> and deepseek:<model> unchanged.
+- Why/verdict: Ambi asked for every OpenRouter model, read live, selectable even when never configured. Real public OpenRouter list read: 378 chat models in 0.55 s, cached call 0.3 ms, offline gives the last snapshot. 65 tests pass, 2 strict xfails, 3 planted faults caught, law lint 8/8.
+- Status/open: no picker or server route yet (server.py and JS out of this lane). orchestrator_flow.resolve_active_llm still swaps deepseek:<id> and DeepSeek ids not starting deepseek- for deepseek-v4.1. DeepSeek live list tested with a mock only. Settings Neon on OpenRouter is sent as google/gemini-4-neon-medium, which is not on the live list.
+- Related: juju, juju-lite, llm_bridge, 1.4.0 launch.
+
+---
+
+- Harness: Claude Code (claude-opus-5-5), lane FD5 of lead thread 13fdbd46.
+- Status/open: full suite 8 failed before fixes; 3 fixed (my probe test, empty stub DB). 5 remain, all fail the same on clean main 8011d75d: bench_master 30 s limit (main itself takes 216 s, branch 192 s) and 4 P5 size/word checks broken by PR #171 Seals doctrine (SKILL.md 4042-4460 > 3600, "Baroque", supervisor bundle 5893 > 3330). Needs lead decision: move SKILL detail to references/*.md or THRESHOLD CHANGE PR. orchestrator_flow.py:2206 still falls back to the shared Colab row for everyone (FC4B, not edited).
+- Related: juju-lite, FD1-FD4, FC6 (9df35994).
+
+---
+
+## 2026-12-12 14:28 EAT — TEHUTI — Wired packaging route and ?v= thumbnail busting into juju-lite; Ideas bend/refresh contracts fixed (committed, unpushed)
+<!-- type: event -->
+**From:** TEHUTI
+
+Wired packaging route and ?v= thumbnail busting into juju-lite; Ideas bend/refresh contracts fixed (committed, unpushed)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session f4aeac22)
+- Ambi asked for FD4's POST /api/videos/{id}/packaging and ?v=<mtime> thumbnail busting so thumbnails never look stale, plus six cross-lane seams closed on feat/jlr-138-final-glue-and-zero-fail.
+- Done: packaging route added to server.py; thumbnail links carry ?v=<file mtime>; bend-outlier returns angles and concepts; refresh returns run, findings and thumbnail fields; standalone check returns rows; a bend no longer jumps to a one-row run.
+- Verified: scratch server on port 4877 with a temp DB showed save 200, a new ?v= after the second upload, and 404 for a non-owner. 7 new tests in test_fd5_glue_138.py pass; polish bench scored 100/100 with the real binary.
+- Committed locally as b11b0ec3, not pushed. The full apps/juju-lite suite was still running, so zero failures is not yet proven.
+- Files changed: ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/pipeline.py; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/web/js/views/settings.js; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/web/js/voice_picker.js; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/test_fd5_glue_138.py; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/bot_specs/teams/thumbnails_titles.json; ~/.t3/worktrees/juju/t3-3ecdb2d9-1ba34e322d4653e9/apps/juju-lite/VERSION
+- Status: in-progress — six seams built and committed (b11b0ec3); full test suite still running and branch not pushed
+
+---
+
+## 2026-12-12 14:17 EAT — TEHUTI — Correction: Juju Lite FC6 gauntlet, third commit 9df35994 and every brief item walked
+
+- Harness: Claude Code (claude-opus-5-5), lane FC6.
+- Why/verdict: re-walked with idle mutations rerun (0 in all 4 sessions), Autopilot Step 3, Ideas lightbox, Numbers Details, Feature Map, Tools sub-tab, picker sheets. 8 of 9 brief items PASS; Approvals Quick Preview not verifiable on the copy.
+- Related: runs/juju-lite/v137_gauntlet_shots/GAUNTLET_137_REPORT.md (supersedes the 75eb00e2 entry above)
 
 ---
 

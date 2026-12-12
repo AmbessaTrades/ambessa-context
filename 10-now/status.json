@@ -1,15 +1,66 @@
 {
- "as_of": "14:09 EAT, Sat 12 Dec 2026",
+ "as_of": "16:10 EAT, Sat 12 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 176,
+   "title": "feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T11:16:26Z",
+   "merged": "2026-12-12T11:16:30Z",
+   "added": 1628,
+   "removed": 0
+  },
+  {
+   "number": 175,
+   "title": "feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T11:09:26Z",
+   "merged": "2026-12-12T11:09:30Z",
+   "added": 1931,
+   "removed": 10
+  },
+  {
+   "number": 174,
+   "title": "feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T11:09:20Z",
+   "merged": "2026-12-12T11:09:23Z",
+   "added": 982,
+   "removed": 25
+  },
+  {
+   "number": 173,
+   "title": "feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T11:09:14Z",
+   "merged": "2026-12-12T11:09:18Z",
+   "added": 973,
+   "removed": 60
+  },
   {
    "number": 172,
    "title": "feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload",
    "state": "MERGED",
    "checks": [
     "FAILURE",
-    "QUEUED",
     "SKIPPED"
    ],
    "opened": "2026-12-12T11:09:07Z",
@@ -731,58 +782,6 @@
    "merged": "2026-12-11T04:58:32Z",
    "added": 316,
    "removed": 30
-  },
-  {
-   "number": 116,
-   "title": "feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T04:31:33Z",
-   "merged": "2026-12-11T04:32:20Z",
-   "added": 1207,
-   "removed": 107
-  },
-  {
-   "number": 115,
-   "title": "feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T04:20:17Z",
-   "merged": "2026-12-11T04:20:49Z",
-   "added": 2125,
-   "removed": 275
-  },
-  {
-   "number": 114,
-   "title": "feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T04:18:06Z",
-   "merged": "2026-12-11T04:19:00Z",
-   "added": 563,
-   "removed": 11
-  },
-  {
-   "number": 113,
-   "title": "chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T03:37:30Z",
-   "merged": "2026-12-11T03:37:53Z",
-   "added": 537,
-   "removed": 0
   }
  ],
  "ledger": {
@@ -909,17 +908,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "4f7ffb05 12 Dec 12:54 feat(seals-1.3.5): de-slop director/thumbnail brain, lock Zero-From-Scratch & Global 90-format catalog (#171)",
-  "f60ea9db 12 Dec 12:50 Merge pull request #170 from AmbessaTrades/feat/jlr-137-fc5-panoptics-39-52-inject",
-  "21e4460d 12 Dec 12:49 Merge pull request #169 from AmbessaTrades/feat/jlr-137-fc4b-server-wiring-and-bench",
-  "618db26d 12 Dec 12:47 fix(juju-lite numbers): month view keeps per-day header tiles; All rolls up only past 120 days of data; phone layout",
-  "15c918d5 12 Dec 12:44 fix(juju-lite 1.3.7): skip malformed local SKILL.md after recording warning in /api/skills/discover",
-  "7d1cc64f 12 Dec 12:42 fix(juju-lite numbers): calendar scales profit and loss days separately; ranking tag stays on its row",
-  "ab280612 12 Dec 12:41 feat(juju-lite numbers): dotted month break-even line, profit calendar, first-day ranking list, 7-day average, monthly rollup, per-film ROI",
-  "ae97e9b1 12 Dec 12:34 fix(juju-lite numbers): break-even line is month cost / days in month; first-day ranking, alerts, calendar, ROI data",
-  "c213818e 12 Dec 12:26 feat(juju-lite 1.3.7): wire Panoptics numbers, P0 security guards, autopilot, scenes frame_url & 1.3.7 bump (FC4B)",
-  "46334f28 12 Dec 12:08 Merge pull request #168 from AmbessaTrades/feat/jlr-137-fc2-panoptics-numbers-ui",
-  "3a312b22 12 Dec 12:07 Merge pull request #167 from AmbessaTrades/feat/jlr-137-fc4a-unified-formula-colab-seals"
+  "9ec5d1b4 12 Dec 14:16 feat(seals-1.3.6): add smart deliberate-placement & BiRefNet L2 layer-separation compositor (#176)",
+  "8011d75d 12 Dec 14:09 Merge pull request #175 from AmbessaTrades/feat/jlr-137-fd4-quick-edit-packaging-and-clean-comments",
+  "2dbae68e 12 Dec 14:09 Merge pull request #174 from AmbessaTrades/feat/jlr-137-fd3-autosense-colab-dynamic-seals-ui",
+  "13ec40a4 12 Dec 14:09 Merge pull request #173 from AmbessaTrades/feat/jlr-137-fd2-breakouts-bend-and-calm-sidebar",
+  "2e8a03f3 12 Dec 14:09 Merge pull request #172 from AmbessaTrades/feat/jlr-137-fd1-standalone-colab-bend-reload",
+  "0e005818 12 Dec 13:56 fix(fd1-1.3.7): every Colab reader per owner, keychain off the request, honest refresh row, varied bends",
+  "b6e7e167 12 Dec 13:49 fix(juju-lite FD4): title/date edits work on shared run folders, no stub upload pack, repeat revisions kept, phone row pencil hidden",
+  "32b8e35c 12 Dec 13:42 feat(fd1-1.3.7): standalone autonomy — curtain truth, outlier bend + weekly refresh, Colab auto-register, live Seals reload, standalone check",
+  "166c9f7d 12 Dec 13:41 fix(juju-lite 1.3.7 FD2): weekly auto refresh never forges, plain lines stay plain, concept keeps its donor",
+  "02b708a6 12 Dec 13:38 fix(juju-lite FD4): load Edit button styles on every Videos render",
+  "9b0010b3 12 Dec 13:33 feat(juju-lite 1.3.7 FD2): breakouts bend for the channel, calm Studio Brain sidebar, film titles in Niche tests",
+  "9a51529e 12 Dec 13:29 feat(juju-lite 1.3.7 FD4): quick edit title/thumbnail/date, attach-packaging CLI, hide seeded comments"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -928,12 +928,12 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "6 open pull requests"
+   "detail": "5 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 1"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 2"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 4f7ffb0 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9ec5d1b with 2, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1042,11 +1042,11 @@
   }
  ],
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
- "live_agents": 0,
+ "live_agents": 3,
  "load": [
-  3,
-  4,
-  4
+  10,
+  7,
+  8
  ],
  "sheet_written": true
 }

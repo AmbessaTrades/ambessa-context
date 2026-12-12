@@ -1,11 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 14:09 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 16:10 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 175 | open | queued | feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments | +1931 -10 |
+| 176 | merged | failure, skipped | feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper | +1628 -0 |
+| 175 | merged | failure, skipped | feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments | +1931 -10 |
 | 174 | merged | failure, skipped | feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card | +982 -25 |
 | 173 | merged | failure, skipped | feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles | +973 -60 |
 | 172 | merged | failure, skipped | feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload | +1754 -55 |
@@ -64,7 +65,16 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 119 | merged | failure, skipped | feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography | +1641 -48 |
 | 118 | merged | failure, skipped | feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer | +791 -29 |
 | 117 | merged | failure, skipped | fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop | +316 -30 |
-| 116 | merged | failure, skipped | feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish | +1207 -107 |
+
+## 176. feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper
+
+Adds `packaging/smart_seal_compositor.py` and `packaging/test_smart_seal_compositor.py` for 100x faster local $0.00 Seals packaging with zero accidental face collisions.
+
+### Summary
+- `strip_manuscript_frame()`: trims parchment margins, gilt borders, and calligraphy text boxes from Pahari/Persian/Ottoman/Ukiyo-e museum miniatures.
+- `isolate_artwork_to_seal_ground()`: isolates real museum artworks onto Blinding Signal Red/Orange/Yellow with museum canvas grain + organic edges while preserving pre-isolated Seal masters and extracting crisp BiRefNet L2 foreground masks.
+- `deliberate_place_and_compose()`: computes foreground + upper-head alpha masks and picks between `top_left_open`, `top_right_open`, `top_occluded_3plane` (head/sword cleanly in front of text), `asymmetric_left_clear`, `asymmetric_right_clear`, and `zero_word_full_bleed` — eliminating accidental face collisions (verified 0.0% overlap on Kashmir Shaivism `STOP FIGHTING`).
+- Gates: `python3 scripts/juju_law_lint.py` **8/8 PASS**, `pytest packaging/test_smart_seal_compositor.py packaging/test_seals_13_engine.py` **32/32 PASS**.
 
 ## 175. feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments
 
@@ -476,10 +486,3 @@ Permanently codifies our proven 3-Seal 20-50m production factory into tracked re
 ## Local Gates
 - `python3 -m pytest apps/juju-lite/test_seal_desk_engine_126.py apps/juju-lite/test_timeline_api_126.py scripts/potion_flow/test_os_director_wave8.py apps/juju-lite/test_bench_coherence.py -q` -> **60 passed**
 - `python3 scripts/juju_law_lint.py` -> **8/8 passed**
-
-## 116. feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish
-
-Completes Wave 1+2 integration:
-- `apps/juju-lite/seal_desk_engine.py`: `ensure_cutout_png()` (local `$0.00` MIT `BiRefNet_lite` ONNX + SHA-256 cache), `timeline.v2` 7-mode compiler forwarding all Wave-1 Rust primitives, `save/load_episode_skeleton()`, word-clock `0.0s` noun lock, `<=3.8s` thought cap + `>4.0s` `thesis_accumulate`, hard readiness gates (`unspoken_folio_quote`, `stacked_thought_cards`, `long_static_thought_card`, `low_vision_resonance`), and 1-call `run_contact_sheet_vision_critic()` inside `auto_polish_timeline()`.
-- `apps/juju-lite/server.py`: Wired exact keyword args + `anchors`/`locked_quotes`/`locked` aliases for `longform_script_engine.build_topdown_episode_skeleton()`.
-- Verified integrated across ALL Wave 1+2 suites: 43/43 PASS (`test_timeline_api_126.py` + `test_seal_desk_engine_126.py` + `test_os_director_wave8.py`), `juju_law_lint.py` 8/8 PASS.
