@@ -1,6 +1,151 @@
 # Juju day log, newest first
 
-Rebuilt 10:05 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:07 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 12:06 EAT — TEHUTI — Juju Lite Numbers: board now reads the server lane's real numbers shape, honest 7/28/90-day windows (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane FC2 of Fleet C (lead thread 13fdbd46).
+- Changed: feat/jlr-137-fc2-panoptics-numbers-ui @ ba1da867 (4 commits on main 3aaca11e; files: numbers.js, numbers_charts.js, test_numbers_charts_137.py). Board reads FC1 yt_numbers.py @ fb12e790 shape (columnar series, named flow columns, from/to links, latest_video, top_videos, videos). Server totals and deltas show only when the window equals the server period; cost tile sums its own window; phone money chart readable; 0/1-point bar rule; copy fixes.
+- Why/verdict: the board would have shown 28-day totals under a 7-day label and stacked the server flow in one column. Fixed and tested (3 planted faults caught).
+- Verified: law lint 8/8; numbers + guard suites 83 + 79 passed after commit; full apps/juju-lite suite 780 passed, 7 skipped at 7e28a5d9; live probe on scratch :4897 (DB copy) 87/91, the 4 misses are the shell health ping outside Numbers; 0 mutations inside Numbers in every 10 s idle window. Evidence: runs/juju-lite/fc2-numbers-evidence-2026-12-12/.
+- Status/open: web/sw.js (not FC2 files) must precache numbers_charts.js and bump CACHE_VERSION; /api/numbers is not wired to FC1 builder yet (period_days param to add); Studio health drawer placement is a lead design call.
+- Related: FC1 branch feat/jlr-137-fc1-yt-numbers-data-engine.
+
+---
+
+## 2026-12-12 11:36 EAT — TEHUTI — Juju Lite FC4A correction: chip now shows in orchestrator mode, real render branch tested, scratch click walk 21/21
+
+- Harness: Claude Code (claude-opus-5-5), lane FC4A. Corrects the 11:5x FC4A entry above.
+- Status/open: FinishedMasterError is a ValueError, so the server answers 400 until FC4B reads its status_code 409. brew formula defaults off; FC4B decides who passes formula:true. P5 scriptwriter bundle cap fails 4520>4112 on origin/main 9d73984a too (not this lane). Red and orange masters fail the direct_v2 gate on a Dossier card. No PR, no merge.
+- Related: https://github.com/AmbessaTrades/juju/tree/feat/jlr-137-fc4a-unified-formula-colab-seals
+
+---
+
+## 2026-12-12 11:30 EAT — TEHUTI — Juju Lite Numbers: smooth money board replaces the 4 bar charts (branch pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane FC2 of Fleet C (lead thread 13fdbd46).
+- Changed: feat/jlr-137-fc2-panoptics-numbers-ui @ 515e8aeb (2 commits on main 3aaca11e). New apps/juju-lite/web/js/views/numbers_charts.js (pure SVG: monotone lines, sparklines, money flow + donut in 3 states, money over time with a Not-in-yet band, area lines, share bars, 0/1/2-6/7+ point rule). numbers.js Money tab rebuilt: 9 tiles, flow + latest film, money over time, views/audience/RPM, where viewers come from, 4 director questions, Studio pipeline + Studio health drawers; new Details tab; freshness bar with Sync now and Bring numbers in (CSV/ZIP to /api/numbers/import, honest line while that route is not built). New test_numbers_charts_137.py (8 tests, a planted overshoot fault is caught).
+- Why/verdict: Ambi screenshotted 4 bar charts of zeros. Before YouTube numbers arrive the board shows only real spend, exact uploads and public views; revenue, RPM and profit say Not in yet and are never made up.
+- Status/open: needs server lanes C1/C2 for payload.youtube, money_flow and /api/numbers/import; the shell Online button repaints every 25 s (app.js health probe, not this lane).
+- Related: runs/juju-lite/panoptics_relay_reav_spec.md sections 3, 5, 6.
+
+---
+
+
+- Harness: Claude Code (claude-opus-5-5), Fleet C lane FC4A for lead thread 13fdbd46.
+- Changed: feat/jlr-137-fc4a-unified-formula-colab-seals @ c741c2b4 (4 commits on 9d73984a, 9 files only). pipeline.make_formula_film/finish_formula_film = swarm -> Seal Desk render -> QC -> steps + ONE pending qc_video approval (dry run / JUJU_PIPELINE_OFFLINE = $0). direct_v2 masters load read-only with qa_frames joined by beat_id; scene edits refuse a finished master (409). Seal hint only from red/orange/yellow seal; 21 min stays 21. Saved Colab URL + JF code + channel voice policy + uploaded WAV reach the swarm. Channel rules split by line in script engine, pods, llm_bridge. Seals version auto-discovered (1.4 pack accepted with no code). chat.js: Colab card (Test & Save / Use for this channel) and Make a 21-minute film about this? chip.
+- Why/verdict: law lint 8/8; node check OK; new suite 39 passed, 5 planted faults all caught (runs/fc4a/planted_faults.txt); 13 related suites 325 passed, 1 failed = P5 scriptwriter bundle cap 4520>4112, fails the same on untouched origin/main (pre-existing, prompt_compiler not in lane); UI text economy 7/7.
+- Status/open: NOT clicked in a live browser (lane forbade :4800; no scratch server run). FC4B must wire server.py to make_formula_film. Red and orange real masters fail the direct_v2 gate on a leftover Dossier vanity card. Per-user fish config write is a server change. No PR, no merge.
+- Related: https://github.com/AmbessaTrades/juju/tree/feat/jlr-137-fc4a-unified-formula-colab-seals
+
+---
+
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), lane FC3 of Fleet C (lead thread 13fdbd46).
+- Status-open: no PR, no merge. Backend frame_url on timeline shots still missing (W2-1): 75 of 131 RedSeal tiles are named placeholders, 56 get the source picture on the main checkout. Autopilot tick still runs the old step pipeline (W2-0/W2-3). Server swaps a new channel's Inworld pick to Colab. computer.js still says "-36 dBFS Linux" (other lane). Old Claim / date-picker handlers in ideas.js are now dead no-ops.
+- Related: runs/juju-lite/mumu_today_audit_spec.md; walk shots in the session scratchpad fc3/shots.
+
+---
+
+## 2026-12-12 10:55 EAT — TEHUTI — Juju Lite P5 branch now merges cleanly with main: Seals 1.3.5 doctrine and P5 polish both kept
+
+- Harness: Claude Code (claude-opus-5-5), neutral merge reconciler for PR #164.
+- Changed: merged origin/main 3aaca11e into feat/jlr-137-p5-mds-prompts-skills-autopolish, now at 4cc59347. Seal skills keep main 1.3.5 Vexian body plus P5 scope, RedSeal Kemetic voice line, vanity-card bans, Done when, Proof; descriptions cut to 160 chars or less. channel_prompts takes main seal/staple fields plus P5 scriptwriter seat. Dropped one duplicate precedence sentence so creative_director stays under its no-growth cap (2486 B, cap 2511).
+- Why/verdict: law lint 8/8; skill linter 8/8; corpus audit 97 (bar 95); 6 suites 163 passed. No cap raised.
+- Status/open: PR #164 not merged (lead only). Worktree t3-85eb5584 still holds the old local branch at 3069f365.
+- Related: PR #159, PR #164.
+
+---
+
+## 2026-12-12 10:51 EAT — TEHUTI — Juju Lite PR #163 reconciled with main (Seals 1.3.5 + P4 bot voice kept)
+
+- Harness: Claude Code (claude-opus-5-5), merge reconciler for Fleet B lead thread 13fdbd46.
+- Changed: merged origin/main 3aaca11e into feat/jlr-137-p4-bot-voice-chat-and-wording, head 2bc10c3a. 5 packaging seat specs: plain P4 seat lines and greetings kept; 1.3.5 version, Vexian system prompts and the Clean Framing rule came from main.
+- Why/verdict: law lint 8/8, chat.js node check OK, 124 targeted tests passed (incl. Seals 1.3.5 alignment), UI text economy 7/7 after commit.
+- Status/open: pushed, no PR merge done; lead merges PR #163.
+- Related: https://github.com/AmbessaTrades/juju/pull/163
+
+---
+
+## 2026-12-12 10:44 EAT — TEHUTI — Juju Lite P3: tappable stage previews, Upload Pack, approval quick previews, Feature Map (branch pushed, no PR)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), lane P3 of the 1.3.7 polish swarm.
+- Why: live probe on scratch :4897 (DB copy merged with P1) found and fixed 6 flaws: voice wav absolute path, Feature Map jump to the wrong channel, phone film pane squeezed to 40 px, craft checks shown as bare dots, not-run shown as look again, missing mix-rules label.
+- Open: curtain and upload-pack endpoints come from P1 (lazy, once per film, falls back without them); window.JujuPolish absent (local copy fallback).
+- Related: juju-lite, P1 branch feat/jlr-137-p1-curtain-api-and-polish-bench
+
+---
+
+## 2026-12-12 10:37 EAT — TEHUTI — Juju Lite P3: stage previews, curtain peek, 1-tap upload and phone layout built on feat/jlr-137-p3 branch
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite P3: stage previews, curtain peek, 1-tap upload and phone layout built on feat/jlr-137-p3 branch
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6b436cf7)
+- Ambi's lane asked for interactive 7-stage previews, a Behind the Curtain peek and 1-tap upload across the views. Work was done on feat/jlr-137-p3-views-previews-curtain-polish from origin/main.
+- Edited videos.js, ideas.js, approvals.js, numbers.js, computer.js, settings.js, voice_picker.js and added test_p3_views_previews_polish_137.py. Fixed the W5 Settings Voice & Mix privacy text and the lightbox.
+- Live probe on a scratch copy of the DB (port 4897) reported 142 pass, 0 fail, 0 console errors, 0 HTTP 400+ at an earlier head. The planted-fault checks caught 7 of 7 faults.
+- Phone layout fix: the film pane under the 7 stage rows was squeezed to 40px and hid the stage card. It now scrolls with the page. Final Final-1080p and craft-check wording now read in plain words.
+- Open: full pytest suite was restarted at head 5e7a40c1 and was still running when the transcript ends. Branch not yet pushed; no PR opened.
+- Files changed: ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/views/approvals.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/views/computer.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/views/numbers.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/views/settings.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/web/js/voice_picker.js; ~/.t3/worktrees/juju/t3-ebf93389-5c988de137e285e4/apps/juju-lite/test_p3_views_previews_polish_137.py
+- Status: in-progress — code and targeted tests done at head 5e7a40c1; full suite still running, not pushed
+
+---
+
+<!-- type: event -->
+**From:** MUNGURA
+
+- Harness: Claude Code (claude-opus-5-5), Lane B2 read-only audit for Fleet B lead thread 13fdbd46.
+- Changed: wrote runs/juju-lite/mumu_today_audit_spec.md (gitignored). No tracked file, live :4800 or live DB touched; DB facts from a scratch copy.
+- Why/verdict: the 3 Formula masters (131/133/142 shots, direct_v2) were stitched outside the app, so they have 0 step rows and 0 approvals. Scenes reads manifest_1080p.json while Formula writes manifest.json, which gives EMPTY_BEAT_PLAN. Autopilot and Ideas run the old step pipeline; Chat runs the swarm but stops before rendering. The swarm Fish voice reads only an env var, so the URL saved in Settings is ignored. Chat seal_hint regex matches "a lot" and forces RedSeal plus abv_v9 on any channel (measured). Clear Test Videos dismisses approvals across users.
+- Status/open: units W2-0..W2-7 in the spec. W2-0 (one film door plus back-filling the 3 masters) needs Ambi yes because it writes to the DB. Open: live click-walk, title burned into the masters, llm_bridge Seal hits.
+- Related: juju-lite, seals, voice. Start file: runs/juju-lite/mumu_today_audit_spec.md section 0.
+
+---
+
+## 2026-12-12 10:24 EAT — MUNGURA — Juju Lite Numbers: dashboard and Relay docs study written (read-only lane B1)
+
+- Harness: Claude Code (claude-opus-5-5), research sub-agent; no tracked files edited; live :4800 and DB untouched.
+- Changed: wrote runs/juju-lite/panoptics_relay_reav_spec.md (gitignored): chart spec, data freshness plan, Relay docs lessons, Fleet C file map.
+- Why/verdict: X post holds only 3:11 + 0:30 Relay V2 clips, so minutes 39-55 were never watched; the 6 screenshots are the only Panoptics source. Meter ledger $41.44 all time, 3.5% tied to a film, 0% to a channel. YouTube public feed returned 503 three times at 10:50.
+- Status/open: needs one real YouTube Studio export from Ambi as importer fixture; spend_ledger vs meter double-count unprobed; live per-channel spend unread.
+- Related: juju, juju-lite numbers
+
+---
+
+## 2026-12-12 10:20 EAT — TEHUTI — Juju Lite P2 1.3.7 closed: full suite 681 passed, one stale lane guard open
+
+- Harness: Claude Code (claude-opus-5-5), lane P2 Emil craft shell + Behind the Curtain.
+- Changed: feat/jlr-137-p2-emil-design-eng-shell-and-curtain @ 1de4f885 on 48246462, 12 scope files only. Pushed, no PR.
+- Why/verdict: full suite on branch 681 passed, 7 skipped, 1 failed (baseline main 642/7/0). The one failure is test_ux_cohesion_126.py::test_mobile_remote_css_untouched_by_this_lane, an older lane's guard that fails any branch diffing mobile_remote.css; the P2 kickoff mandates that file (reduced motion in all 4 stylesheets). It reads empty after merge. Not edited: outside P2 scope.
+- Status/open: lead decides on that guard before merge; palette curtain row lives in PALETTE_ACTION_COMMANDS (nav list pinned at 13/14); 140 colour-only hovers in app.css ungated; slash_commands.py still says 0.8.1 (P4 lane); /api/curtain + scorecard come from P1.
+- Related: juju-lite, P1 branch feat/jlr-137-p1-curtain-api-and-polish-bench.
+
+---
+
+## 2026-12-12 10:14 EAT — TEHUTI — Juju Lite P5: craft auto-polish engine, sharper script and storyboard prompts, polished skills and docs (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane P5 of the 1.3.7 heavy polish swarm.
+- Changed: branch feat/jlr-137-p5-mds-prompts-skills-autopolish @ 3069f365 on 48246462. New apps/juju-lite/craft_polisher.py ($0, stdlib): repo audit, prompt polish that never grows, script craft score, beat-plan auto-polish. Wired into prompt_compiler, chapter_swarm_director, longform_script_engine, storyboard_director, vision_art_director, orchestrator_flow (advisory). Script laws: concrete scene in 8s, named anchor by 20s, anchor every 90-120 words, Act 1 image returns. Earned-subtext ladder for pictures. 8 skills, 6 J-Stack seats, CANON, UNDER-2H and UX docs polished. skill_linter: lenient parser plus craft warnings.
+- Why/verdict: Ambi asked to polish every MD, system prompt and skill and auto-polish beyond yesterday. Measured: markdown audit 20 to 100 (Judged: negation guard skips ban lines); 7-pod wire 40,656 to 40,620 B; pod system 756 to 752 B; long-form system Red 9215 to 9174 B; every compiled bundle at or below main. Kemetic voice on RedSeal only.
+- Status/open: law lint 8/8; 30 new tests plus 239 passed / 2 skipped on the wire suites; 144 passed on studio suites. Open: pins-check exit 1 and the jstack ep_forget90 fixture failure were already on main; server.py still uses the strict skill parser (lenient one unwired, out of scope); the 4.6 min render claim has no receipt; Curtain drawer and Upload Pack are not on main.
+- Related: apps/juju-lite/test_p5_autopolish_prompts_skills_137.py, docs/UNDER-2H-PRODUCTION-PLAYBOOK.md
+
+---
+
+## 2026-12-12 10:08 EAT — TEHUTI — Juju Lite P4 1.3.7: bots speak one studio voice, Studio Director brings it together, curtain peek in chat (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane P4 bot voice + chat wording.
+- Changed: feat/jlr-137-p4-bot-voice-chat-and-wording @ 684e7282 on 48246462. 27 seat specs + 9 teams get plain seat lines, a greeting each, and an answer-first voice. The Studio Director briefing covers packaging, script/voice, storyboard, render and approvals in one picture. 0.8.1 is gone from slash commands, Seal labels and tool copy, and spend counts up. db.migrate_polish_bot_voice_137 is the new startup migration. chat.js adds a collapsed Behind the curtain peek, Next Move chips and a CLASSIC pill.
+- Why-verdict: Ambi asked for polish on how the bots speak and present. Verified: full juju-lite suite 652 passed (the only failure was a mid-run edit race, and the file passes 11/11 at head); 8 named files 118 passed; law lint 8/8; 5 planted faults caught. On a live-DB copy only label fields changed; user messages, memories and lessons stayed byte-identical. Headless Chrome on scratch :4937 at 1440x900 and 390x844 showed 0 console errors and no sideways scroll.
+- Status-open: no PR (lead merges). The CSS/sw.js cache bump is out of scope. The server does not send greeting, so chat.js keeps a copy pinned by the test.
+- Related: apps/juju-lite/test_p4_bot_voice_and_chat_137.py
 
 ---
 

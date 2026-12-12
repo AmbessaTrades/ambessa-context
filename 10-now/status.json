@@ -1,8 +1,86 @@
 {
- "as_of": "10:05 EAT, Sat 12 Dec 2026",
+ "as_of": "12:07 EAT, Sat 12 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 164,
+   "title": "feat(juju-lite 1.3.7 P5): Deterministic craft_polisher auto-polish engine & sharpen all system prompts, skills and studio MDs",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T07:46:15Z",
+   "merged": "2026-12-12T07:57:03Z",
+   "added": 1495,
+   "removed": 124
+  },
+  {
+   "number": 163,
+   "title": "feat(juju-lite 1.3.7 P4): Polish all 27 bots' speech, slash commands, Chat curtain peek & eradicate user-facing 0.8.1",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T07:45:24Z",
+   "merged": "2026-12-12T07:56:59Z",
+   "added": 1076,
+   "removed": 267
+  },
+  {
+   "number": 162,
+   "title": "feat(juju-lite 1.3.7 P3): Interactive 7-stage previews, 1-tap upload pack, keyboard 3-up lightbox & clean W5 views",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T07:45:18Z",
+   "merged": "2026-12-12T07:45:21Z",
+   "added": 1976,
+   "removed": 52
+  },
+  {
+   "number": 161,
+   "title": "feat(juju-lite 1.3.7 P2): Emil Kowalski motion/CSS polish, ambient Behind-the-Curtain drawer & keyboard ergonomics",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T07:45:11Z",
+   "merged": "2026-12-12T07:45:15Z",
+   "added": 1888,
+   "removed": 91
+  },
+  {
+   "number": 160,
+   "title": "feat(juju-lite 1.3.7 P1): Behind-the-Curtain telemetry API, upload pack, QA sheets & 6-pillar polish benchmark",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T07:45:05Z",
+   "merged": "2026-12-12T07:45:08Z",
+   "added": 2238,
+   "removed": 19
+  },
+  {
+   "number": 159,
+   "title": "feat(seals-1.3.5): align Juju Lite Thumbnail Manager brain + skills with Vexian doctrine & shock-taste packaging",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T07:43:17Z",
+   "merged": "2026-12-12T07:43:20Z",
+   "added": 580,
+   "removed": 129
+  },
   {
    "number": 158,
    "title": "",
@@ -704,84 +782,6 @@
    "merged": "2026-12-10T16:23:55Z",
    "added": 1665,
    "removed": 369
-  },
-  {
-   "number": 104,
-   "title": "feat(jlr): Bygone × Three Pillars REAV wavelength — subtext visual briefs, ON/OFF cadence, 3-failure-mode oracle",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T16:04:59Z",
-   "merged": "2026-12-10T16:25:53Z",
-   "added": 1451,
-   "removed": 38
-  },
-  {
-   "number": 103,
-   "title": "JLR: 1.2.6 version parity + master bench live wire",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T15:39:14Z",
-   "merged": "2026-12-10T15:40:34Z",
-   "added": 17,
-   "removed": 2
-  },
-  {
-   "number": 102,
-   "title": "feat(jlr): 1.26 lightning subject-faithful harvester + two-stage visual reviewer",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T15:25:19Z",
-   "merged": "2026-12-10T15:26:35Z",
-   "added": 1281,
-   "removed": 418
-  },
-  {
-   "number": 101,
-   "title": "feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T15:22:47Z",
-   "merged": "2026-12-10T15:23:49Z",
-   "added": 1665,
-   "removed": 72
-  },
-  {
-   "number": 100,
-   "title": "feat(jlr): standalone 1.2.6 UX benchmark & approvals hygiene",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T15:19:46Z",
-   "merged": "2026-12-10T15:21:16Z",
-   "added": 751,
-   "removed": 9
-  },
-  {
-   "number": 99,
-   "title": "feat(jlr-126): 6-structure storyboard & OS director + creative Linux filenames + zero dropped spoken",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T15:19:00Z",
-   "merged": "2026-12-10T15:20:12Z",
-   "added": 581,
-   "removed": 14
   }
  ],
  "ledger": {
@@ -908,15 +908,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "48246462 12 Dec 06:34 Merge pull request #158 from AmbessaTrades/feat/jlr-126-w6-final-zero-fail-and-privacy",
-  "0b7c2f0c 12 Dec 05:53 Merge pull request #157 from AmbessaTrades/feat/jlr-126-w5-grill-ux-final-polish",
-  "1c02d56f 12 Dec 05:13 Merge pull request #156 from AmbessaTrades/feat/jlr-126-w5-grill-tech-perf-and-bytes",
-  "533dc5bc 12 Dec 05:09 perf(w5-grill-tech): slim /api/bootstrap -61.5%, in-memory JS/CSS minify+Brotli, NEON8/folio/still-qa speedup & 3.8x formula_stitch",
-  "92788a2f 12 Dec 04:32 Merge pull request #155 from AmbessaTrades/feat/jlr-126-w4-half-wire-bytes",
-  "16bfc740 12 Dec 04:29 Merge pull request #154 from AmbessaTrades/feat/jlr-126-w4-rust-potion-60pct-speedup",
-  "a588f745 12 Dec 04:27 Merge pull request #153 from AmbessaTrades/feat/jlr-126-w4-version-136-and-3ch-morning-proof",
-  "5a204a1c 12 Dec 04:27 perf(juju-potion-fast): 68-74% faster 1080p30 renders via NEON YUV420p ring pipeline + VideoToolbox auto-accel",
-  "1d428c72 12 Dec 04:26 feat(w4-half-bytes): cut Juju Lite HTTP wire bytes >=50% with GZip, SHA-256 ETag/304, api.js dedupe & dynamic VERSION"
+  "9d73984a 12 Dec 10:57 Merge pull request #164 from AmbessaTrades/feat/jlr-137-p5-mds-prompts-skills-autopolish",
+  "c7fd3857 12 Dec 10:56 Merge pull request #163 from AmbessaTrades/feat/jlr-137-p4-bot-voice-chat-and-wording",
+  "4cc59347 12 Dec 10:55 fix(p5-137): keep creative_director under its no-growth cap after Seals 1.3.5 merge",
+  "2bc10c3a 12 Dec 10:51 merge origin/main (PR #159 Seals 1.3.5) into P4 bot voice: keep both",
+  "205483e4 12 Dec 10:49 Merge origin/main (3aaca11e) into P5: keep Seals 1.3.5 Vexian doctrine and P5 autopolish",
+  "3aaca11e 12 Dec 10:45 Merge pull request #162 from AmbessaTrades/feat/jlr-137-p3-views-previews-curtain-polish",
+  "1d61ccfc 12 Dec 10:45 Merge pull request #161 from AmbessaTrades/feat/jlr-137-p2-emil-design-eng-shell-and-curtain",
+  "ea402cc3 12 Dec 10:45 Merge pull request #160 from AmbessaTrades/feat/jlr-137-p1-curtain-api-and-polish-bench",
+  "0e960b08 12 Dec 10:43 feat(seals-1.3.5): align Juju Lite thumbnail manager brain & skills with Vexian color-block doctrine (#159)",
+  "5e7a40c1 12 Dec 10:31 fix(juju-lite p3): Final 1080p preview says 'not run yet' instead of 'look again' when the picture check has not run",
+  "135244f9 12 Dec 10:26 fix(juju-lite p3): approval craft checks read in words; Script & Voice preview plays the stage wav and reads the chapter opening",
+  "cf6e489b 12 Dec 10:20 fix(juju-lite p3): phone film pane scrolls with the page so an opened stage card is seen; lightbox keys keep the pinned Escape guard"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -975,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 4824646 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9d73984 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1041,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  10,
-  10,
-  9
+  14,
+  8,
+  5
  ],
  "sheet_written": true
 }
