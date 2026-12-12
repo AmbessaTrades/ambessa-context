@@ -1,6 +1,107 @@
 # Juju day log, newest first
 
-Rebuilt 16:10 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 18:11 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 18:04 EAT — TEHUTI — Juju batch 2: re-queried empty picture slots on Red, Yellow, Orange; Red reached chapter pods
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju batch 2: re-queried empty picture slots on Red, Yellow, Orange; Red reached chapter pods
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
+- Ambi asked: check red/yellow/orange swarm milestones and continue to still-QA and renders.
+- Red, Yellow and Orange harvests finished. Empty slots were re-queried: Red 4, Yellow 3, Orange 3 (rerun on warm cache).
+- patch_harvest.py was changed so the picture cache skips pictures the film already uses. Red's ch7_s14 was filled with 6 new pictures in about 4 minutes.
+- Red is in the Opus chapter pods on the patched harvest. Yellow and Orange reruns were still running at the last check.
+- Open: pods, stitch, still-QA and renders for all three films are not done yet.
+- Files changed: runs/longform-20m-batch2/tools/patch_harvest.py; runs/longform-20m-batch2/redseal/script_20m_v2.json; runs/longform-20m-batch2/yellowseal/script_20m_v2.json; runs/longform-20m-batch2/orangeseal/script_20m_v2.json
+- Status: in-progress — Red in chapter pods; Yellow and Orange reruns running; pods, stitch, still-QA and renders still to do
+
+---
+
+## 2026-12-12 17:57 EAT — TEHUTI — Juju Lite 1.4.0: welcome tour and ? tips rewritten to the real flow, five old test pins aligned (pushed, no PR)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-fable-5-2), lane V140-GUIDE-AND-TESTS-UPDATE of lead thread 13fdbd46.
+- Changed: branch feat/jlr-140-guide-onboarding-and-test-pins head 3ef1cffb (3 commits on main ef12a7c2), 7 files only. guide.js: tour is 7 stops (channel and Seal, Ideas, Formula films, Approvals, Numbers, Phones & Setup, hints and curtain) with the live button names. tips.js: Ideas, Videos, Numbers tips and two team cards updated; Thumbnail Designer removed from the packaging team. Tests: the 0 attention fault is planted in a copy of approvals.js; three Seals tests assert each pack shows its own version plus the 1.3.8 archive rule; cache pin accepts gold-9 and up.
+- Why/verdict: Ambi asked that the first sign-in tour and the guide match how 1.4.0 works. Verification: law lint 8/8; 165 passed across 10 test files; tour walked as a creator on a private copy (port 4897, temp DB) at 1440x900 and 390x844, 7 of 7 stops in view, 0px overflow, no channel name leak; 3 changed tips opened at 390 wide.
+- Status/open: no PR opened, not merged. Left out of the copy because the screens never show them: abv_v9, 143fps, 500-char limit. Not my files, for the lead: Settings button still says Open 4-Step Setup (the card has 2 steps) and the Settings header says Formula 1.3. Users who already finished the old tour only see the new one through Replay Welcome Tour.
+- Related: juju, juju-lite. Start from: git diff ef12a7c2..3ef1cffb -- apps/juju-lite
+
+---
+
+## 2026-12-12 17:32 EAT — TEHUTI — Juju Lite 1.4.0 launch backend closer pushed (no PR)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-fable-5-2), lane V140-CLOSER-BACKEND of lead thread 13fdbd46.
+- Changed: branch feat/jlr-140-launch-backend-closer head ee446530 (5 commits on main 6d342b59). Live OpenRouter + DeepSeek model list route; any DeepSeek id passes through; three effort tiers per seat; plain-sentence crash fix; a creator never borrows the owner Colab voice link; one-click C1/C2/C3 cover switch; 15-20 SEO tags inside 500 chars in the upload pack and seo_pack.json; chosen title and cover words handed down to script and storyboard; Seals fixes (short number plates like 24 HOURS allowed, source credit kept, legacy switch on the catalog, honest approved flag, 3 or 30 forge route); VERSION 1.4.0.
+- Why/verdict: Verification. Law lint 8/8, polish bench exit 0 at 97.5, 367 tests pass over 14 files (48 new, with planted faults). Zero paid calls.
+- Status/open: no PR, not merged. Open for the lead: plate-echo rule relaxed for digit plates (THRESHOLD CHANGE); a saved medium effort is re-tiered once; the packaging reply still carries the film folder inside its video field (same on main); test_fc4b version pin edited outside the named scope; no Seal has an approved flag on disk yet so all read False.
+- Related: juju, juju-lite, seals. Next: review apps/juju-lite/test_v140_launch_backend.py on that branch.
+
+---
+
+## 2026-12-12 17:07 EAT — TEHUTI — Juju Lite 1.4.0 launch UI closer: honest Seals labels, in-app cover switch, SEO tags, live model picker (pushed, no PR)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.4.0 launch UI closer: honest Seals labels, in-app cover switch, SEO tags, live model picker (pushed, no PR)
+- Harness: Claude Code (claude-fable-5-2)
+- What happened: Harness: Claude Code, lane V140-CLOSER-UI of lead thread 13fdbd46.
+Changed: branch feat/jlr-140-launch-ui-closer head 859b6b67 (6 commits from origin/main 6d342b59), 9 files only. Ideas: a pack shows its own Seals version (the 1.2.x alias is removed), packs below 1.3.8 leave the lists behind a "Show archived" tick (reserved packs stay), "Reviewed candidate" label, zoom box gets Link to Existing Video + Replace title too, and Switch cover to C<N> on a pack already on a film, 30-Batch forge as rounds of 3 with a real progress bar ($0 local mode only). Videos: C1/C2/C3 in Seal Packaging open in the app, one tap makes a slot the cover, SEO tags box with the 500-character meter and Copy All Tags. Settings: searchable live model picker for the Studio Default and each seat, High/Medium/Low effort per seat. FC6 fixes folded in; cache gold-9.
+Why/verdict: the lead's 1.4.0 launch list. Built against routes the backend lane has not shipped yet, so each door falls back honestly.
+Status/open: 5 older tests now fail because they pin the behaviour the brief ordered changed (the lead must update them): test_v140_link_video_and_seat_cleanup (expects the '0' flag fault alive in approvals.js), test_fc3_mumu_today_ux_137 + test_gold_ideas_approvals_computer_126 + test_w2_views_polish_126 (expect 1.2.x shown as the current version), test_fc4b_server_integration_137 (pins gold-8). Backend gaps: no /api/models/live-catalog route; agent PATCH refuses non-catalog models; catalog route ignores include_legacy; packaging route ignores chosen_slot (covers trade places as bytes today); catalog rows carry no verified_approved/ambi_approved yet. Not walked in a browser.
+Related: PRs #178-#181; sibling lane V140-CLOSER-BACKEND.
+- Files changed: apps/juju-lite/web/js/views/ideas.js; apps/juju-lite/web/js/views/videos.js; apps/juju-lite/web/js/views/settings.js; apps/juju-lite/web/js/views/numbers.js; apps/juju-lite/web/js/views/approvals.js; apps/juju-lite/web/js/modals.js; apps/juju-lite/web/js/state.js; apps/juju-lite/web/sw.js; apps/juju-lite/test_v140_launch_ui.py
+- Verification: node --check on all 8 JS files; law lint 8/8; test_v140_launch_ui.py 25 passed with 9 planted faults caught; 20-file regression list: 384 passed, 5 failed (all pin old behaviour), baseline on main was 364 passed; git ls-remote shows 859b6b67 on the branch.
+- Status: complete — pushed, no PR, 5 pinned older tests need the lead's update
+
+---
+
+## 2026-12-12 16:59 EAT — TEHUTI — Juju batch 2: Yellow, Red and Orange scripts pass gate; voice done, picture swarm running
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju batch 2: Yellow, Red and Orange scripts pass gate; voice done, picture swarm running
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
+- Ambi asked to check the Red, Yellow and Orange swarm milestones, then continue to still-QA review and renders.
+- All three scripts pass the gate at craft 100: Yellow 3,291 words / 143 shots, Red 3,350 / 140, Orange 3,345 / 140.
+- Voice finished for all three: Red 20:35, Yellow 20:44, Orange 20:47. Inworld spend is $1.32 of the $2.00 cap.
+- Fixed a run failure: the Homebrew Python lacked scipy/PIL, so reruns moved to /usr/local/bin/python3. Killed stale processes and restarted Yellow and Orange outside the heavy pool.
+- Picture gathering is about halfway (around 80 of 157 slots per film). Still open: stitch, still-QA sheets, renders, and fact and quote checks on Orange.
+- Files changed: runs/longform-20m-batch2/tools/run_swarm_film.py; runs/longform-20m-batch2/tools/build_seo_pack.py; runs/longform-20m-batch2/yellowseal/script_20m_v2.json; runs/longform-20m-batch2/redseal/script_20m_v2.json
+- Status: in-progress — all three films are in the chapter swarm; stitch, still-QA and renders have not started
+
+---
+
+## 2026-12-12 16:20 EAT — TEHUTI — Juju 3-film benchmark: titles locked, script tooling built, three Opus writers running
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 3-film benchmark: titles locked, script tooling built, three Opus writers running
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
+- Ambi asked for a live 3-film Juju 1.4 benchmark (RedSeal LOT, OrangeSeal, YellowSeal, about 21 min each), timed against yesterday's 12-hour run. T0 recorded 16:09:47 EAT.
+- Stage 1 done: three title packs locked (RED "Worst Enemy… Alone", ORANGE "Size You Up…", YELLOW "Never Seen Your Own Face"). Candidate thumbnails were checked by eye.
+- Built a $0 script gate (tools/script_gate.py) and a stage clock (tools/clock.sh). Found the spend cap file raised from $40 to $45 with no recorded reason; checked the meter before any paid voice call.
+- Three Opus scriptwriters launched in parallel at 16:17, one per seal. Still open: script gate pass, voice-first, chapter swarm, render and stitch. No film is finished yet.
+- Files changed: runs/longform-20m-batch2/WRITER_BRIEF.md; runs/longform-20m-batch2/tools/script_gate.py; runs/longform-20m-batch2/tools/clock.sh; runs/longform-20m-batch2/tools/run_swarm_film.py; runs/longform-20m-batch2/packs/candidate_thumbs.jpg
+- Status: in-progress — three scripts are being written; gate, voice, chapter swarm, render and stitch have not run.
+
+---
+
+## 2026-12-12 16:15 EAT — TEHUTI — Juju Lite 1.4.0 V140: pick a video for a Seal pack, Thumbnail Designer folded into Packaging Strategist, FC6 visual fixes (pushed, no PR)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-fable-5-2), lane V140 of lead thread 13fdbd46.
+- Changed: branch feat/jlr-140-link-video-and-seat-cleanup head 69b6672b (3 commits on 9ec5d1b4). Files: apps/juju-lite/web/js/views/videos.js, views/chat.js, app.js, web/styles/app.css, new test_v140_link_video_and_seat_cleanup.py (21 tests).
+- Why/verdict: window.JujuStartLinkPackagingMode(pack) opens Videos in a pick mode (banner, glow and pointing pill on films made here, never on Past LOT rows); a click posts the pack thumbnails as image bytes plus pack_row_id and c1/c2/c3 paths to POST /api/videos/{id}/packaging. Esc, Cancel or leaving the tab drops it. The old thumbnail_designer thread no longer shows as a paused duplicate; it reads under Packaging Strategist. Curtain rows are plain words, the rail pill wraps, a 0 attention flag opens no gate.
+- Verification: 21 new tests plus FD4, FD2, P2 Emil and text-economy suites pass (114); law lint 8/8; click walk on scratch port 4871 with a fresh seeded DB at 1440x900 and 390x844, screenshots looked at. Measured.
+- Status/open: the success path is stub-proven only, because main has no packaging route (it lives on feat/jlr-138-final-glue-and-zero-fail and reads only thumbnail/c2/c3 files and title). The real Ideas zoom box was not driven (no pack with a thumbnail in the scratch data). test_bench_coherence times out at its 30 s limit here (38 s alone); it does not read these files. approvals.js and state.js still read the raw attention flag; a later FC6 merge will collide with the local attentionText in chat.js.
+- Related: juju, juju-lite; S138 packaging route; FC6 gauntlet 9df35994.
 
 ---
 

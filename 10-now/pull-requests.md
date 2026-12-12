@@ -1,10 +1,18 @@
 # Pull requests on the private Juju repo
 
-As of 16:10 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 18:11 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 184 | merged | failure, skipped | feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins | +124 -50 |
+| 183 | merged | failure, skipped | feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump | +2190 -74 |
+| 182 | merged | failure, skipped | feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker | +1525 -42 |
+| 181 | merged | failure, skipped | feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish | +1250 -32 |
+| 180 | merged | failure, skipped | feat(juju-lite 1.4.0): Poteto/Linear/J-Stack stage-scoped craft cards (full nuance, zero prose bloat) & supervisor cap fix | +431 -6 |
+| 179 | merged | failure, skipped | feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing | +1317 -6 |
+| 178 | merged | failure, skipped | feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills | +1963 -124 |
+| 177 | merged | failure, skipped |  | +737 -96 |
 | 176 | merged | failure, skipped | feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper | +1628 -0 |
 | 175 | merged | failure, skipped | feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments | +1931 -10 |
 | 174 | merged | failure, skipped | feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card | +982 -25 |
@@ -57,14 +65,38 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 127 | merged | failure, skipped | feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish | +2158 -113 |
 | 126 | merged | failure, skipped | feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer | +7501 -13 |
 | 125 | merged | failure, skipped | perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets | +2394 -139 |
-| 124 | merged | failure, skipped | feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills | +5897 -0 |
-| 123 | merged | failure, skipped | feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI | +866 -5 |
-| 122 | merged | failure, skipped | fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout | +486 -21 |
-| 121 | merged | failure, skipped | feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher | +1063 -126 |
-| 120 | merged | failure, skipped | feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips | +2303 -0 |
-| 119 | merged | failure, skipped | feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography | +1641 -48 |
-| 118 | merged | failure, skipped | feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer | +791 -29 |
-| 117 | merged | failure, skipped | fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop | +316 -30 |
+
+## 184. feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins
+
+
+
+## 183. feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump
+
+V140-CLOSER-BACKEND (Fable 5.2 Med): Adds GET /api/models/live-catalog, DeepSeek arbitrary pass-through, 3-tier High/Med/Low reasoning_effort defaults, FC6 plain-sentence 500 fix & per-user Colab isolation, chosen_slot C1/C2/C3 cover switcher, 15-20 SEO Tags (<=500 chars) + top-down packaging-first prompts, Seals 1.3.8 include_legacy/ambi_approved/forge-batch + Masterwork 2-step primary recipe, THRESHOLD CHANGE allowing <=2-word digit plate anchors ('24 HOURS'), VERSION 1.4.0. Verified: 48/48 new tests, 8/8 law lint, Polish Bench 97.5/100 worktree (100/100 main).
+
+## 182. feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker
+
+V140-CLOSER-UI (Fable 5.2 Med): Removes aliasSealsVersion lie, adds >=1.3.8 default floor + archive toggle + 1-option pack grace + Reviewed candidate badge + Lightbox Link to Existing Video & locked-row cover switch; replaces blank-tab clicks with in-app C1/C2/C3 cover switching in Videos -> Steps -> Seal Packaging + SEO Tags Box (Copy All Tags + /500 meter); adds Live OpenRouter & DeepSeek searchable model picker + High/Med/Low effort toggles in Settings; folds remaining FC6 fixes + sw.js gold-9. Verified: 25/25 new tests, 9/9 planted faults, 8/8 law lint.
+
+## 181. feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish
+
+V140 Link & Cleanup (Fable 5.2 Med): Adds window.JujuStartLinkPackagingMode across Videos (excluding Past LOT), retires paused Thumbnail Designer sidebar noise into Packaging Strategist, strips Curtain markdown, fixes rail pill & Ideas button CSS. Verified: 21/21 new + 114 suite tests, 8/8 law lint.
+
+## 180. feat(juju-lite 1.4.0): Poteto/Linear/J-Stack stage-scoped craft cards (full nuance, zero prose bloat) & supervisor cap fix
+
+V140 Poteto/J-Stack (Fable 5.2 Med): Adds load_stage_craft_card(stage, seal) (600-1300B per stage, zero Kemetic leaks off RedSeal), brings supervisor back under cap (5893->3329B), updates jstack/PRINCIPLES.md. Verified: 36/36 new tests, 8/8 law lint.
+
+## 179. feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing
+
+V140 Live Models (Fable 5.2 Med): Adds live_models.py (378 live OpenRouter models in 0.55s, 0.3ms cache, offline snapshot) and removes 3 hardcoded swap bugs in llm_bridge.py so any future OpenRouter vendor/model or DeepSeek ID routes unchanged. Verified: 65/65 new tests, 8/8 law lint.
+
+## 178. feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills
+
+S138 (Opus 5.5): Manifest-first seals_version beats folder regex; >=1.3.8 visibility floor hides <1.3.8 while keeping live Reserves visible; adds packaging/fresh_seal_harvester.py (Cleveland Museum/Wikimedia/Pinterest), evaluate_seal_138_candidate, forge_seal_batch, and lean 8/8-passing Seal skills (craft 100/100). Verified: 32/32 new tests, 8/8 law lint.
+
+## 177. 
+
+
 
 ## 176. feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper
 
@@ -398,91 +430,3 @@ Completes the live DeepSeek 100/100 Formula proof ($0.0042, 137 shots, 0 compile
 ## Verification
 - Bit-exact frame fingerprints across all 8 templates; RedSeal 131-beat 23-sheet `still-qa` measured in `9.2s`.
 - Cargo 94+ pass; Python 26 passed, 1 skipped; `juju_law_lint.py` 8/8 PASS.
-
-## 124. feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills
-
-## Summary
-Permanently codifies our proven 3-Seal 20-50m production factory into tracked repo code, blueprints, playbooks, and skills:
-- **`scripts/formula_harvest.py`:** cache-first parallel batch visual harvester with zero cross-slot image collisions and labeled 2x3 contact sheets.
-- **`scripts/formula_stitch.py`:** generalized 7-chapter stitcher with ORB crop-invariant duplicate check, Switzer font lock, `font_vh >= 0.044` quote guard, baked title dimming, `AMBI-EAR` 7-chapter hypnotic audio bed mixer (byte-identical to Day 1 proof), direct_v2 manifest compiler, and Juju Lite DB registrar.
-- **Permanent Institutional Memory:** 6 JSON blueprints (`data/seal_desk_blueprints/`), 4 harvest playbooks (`docs/harvest_intel/`), `docs/UNDER-2H-PRODUCTION-PLAYBOOK.md`, and updated `.agents/skills/{juju-subtext-storyboarding,juju-potion}/SKILL.md`.
-
-## Verification
-- `--check-only` matches all 3 live 21-minute films; RedSeal full stitch produces byte-identical audio bed & beat-for-beat manifest.
-- `35 passed` in `test_formula_pipeline_126.py`, `122 passed` full studio suite, `juju_law_lint.py` 8/8 PASS.
-
-## 123. feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI
-
-## Summary
-- **Direct v2 readiness (`apps/juju-lite/seal_desk_engine.py`, `server.py`, `videos.js`):** adds `evaluate_direct_v2_readiness()` checking actual requirements per 6 direct templates (`full_bleed_cinema`, `blur_stage_composite`, `os_window_over_stage`, `triptych_spotlight`, `folio_page_live`, `thesis_black`). All three 21-minute films now score `100/100` ready in `<0.25s` instead of false `61/69/74`; channel seals display cleanly.
-- **Studio cleanout (`scripts/juju_lite_cleanout.py`):** dry-run default; `--apply` backs up `juju_lite.db` first, archives old e2e/sample clutter + dismisses their stale pending approvals in one transaction, and `--prune-scratch-dbs` safely removes only the 5 named scratch test DBs.
-
-## Verification
-- 9 new tests in `apps/juju-lite/test_v2_readiness_and_cleanout_126.py`; 71 passed, 1 skipped; `node --check` PASS; `juju_law_lint.py` 8/8 PASS.
-
-## 122. fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout
-
-## Summary
-- **Longform ffmpeg pipe deadlock (`render.rs`):** drain `child.stderr` continuously on a dedicated thread during RGBA frame writes (retaining last 256 KB for diagnostics) so 20-50 minute 1080p30 renders never freeze at 0% CPU after 64 KB of ffmpeg stderr.
-- **True-black `blank_breath` (`seal_desk_os.rs`, `render.rs`):** skip ambient dust, film grain, and cinema lamp-breath lift on empty blackout beats (`max_pixel == 0`).
-- **CLI `--help` safety (`main.rs`):** print usage and exit 0 on `--help`/`-h`/`help` instead of falling through into the legacy bench.
-- **Scaled render timeouts (`rust_bridge.py`, `render_potion.py`):** `max(900, ceil(film_s * 5.0))` + `<film>_holds.json` planned blackout spans.
-
-## Verification
-- Empirical fake-ffmpeg 300 KB stderr flood: old binary deadlocked at 90s; fixed binary completed cleanly in 54s.
-- Real blank_breath decode: 36/37 frames max_pixel=0; motionqa PASS with holds.
-- Cargo tests + Python tests + `juju_law_lint.py` 8/8 PASS.
-
-## 121. feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher
-
-## What Changed
-- **Live zero-CAPTCHA API upgrades (`apps/juju-lite/harvester/web_crawl_connector.py`):** Met Museum `/v1.1/search`, Cleveland Museum `3400px` `images.print.url`, Wikimedia `filetype:bitmap >=1200px`, Flickr `tagmode=all`, Openverse wide/large + 2-word fallback, DDGS operator fix (restored Pinterest 0 -> 10 hits) + `ftcdn.net` / `stockcake.com` stock ban, and painting-over-coin relevance ranking.
-- **`<5ms` Local SQLite FTS5 Visual Index (`apps/juju-lite/harvester/local_ms_index.py`):** Content-addressed WAL SQLite + FTS5 + pHash + orientation/luma filter stored strictly in `.gitignore`d `runs/juju-lite/visual_cache/` (measured `0.69 ms` warm cache hits; `max_uses=1` enforced across videos).
-- **Pick 6 Candidates + Pure-Black `blank_breath` + LAN `0.0.0.0` (`seal_desk_engine.py`, `server.py`):** Fixed server-to-engine signature for `/timeline/candidates`, removed `"Breathe..."` text from silent black breaths, and added `--host 0.0.0.0` / `JUJU_LITE_HOST` LAN startup (verified HTTP 200 over Wi-Fi `192.168.1.3`).
-
-## Verification
-- `test_seal_desk_engine_126.py` + `test_timeline_api_126.py` + `test_deep_harvester.py`: **101 passed, 1 skipped**
-- `juju_law_lint.py`: **8/8 passed**
-
-## 120. feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips
-
-## What Changed
-- **Direct 1:1 Compiler (`apps/juju-lite/seal_desk_engine.py`):** `compile_direct_v2_manifest()` compiles `direct_compile: true` / 6-template `timeline.v2` shots 1:1 straight to Pure-Rust JSON — completely bypassing legacy `os_director` (zero surprise maps, zero forced 6-structure quotas, zero silent image recycling).
-- **Landscape Multi-Candidate Harvester (`apps/juju-lite/harvester/web_crawl_connector.py`, `seal_desk_engine.py`):** `harvest_candidates_for_shot()` enforces `width/height >= 1.25` for landscape slots, reports per-source `source_status`, and renders labeled 2x3/2x4 candidate contact sheets.
-- **Beat-by-Beat QA Strips + Chapter Preview:** `build_beat_qa_strips()` extracts full-width `960x540` frames stamped with exact timestamp, template, and spoken words; `render_chapter_preview()` renders individual chapters cleanly.
-
-## Verification
-- `test_seal_desk_engine_126.py`: **17 passed** · harvester suite: **49 passed** · `juju_law_lint.py`: **8/8 passed**.
-
-## 119. feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography
-
-## What Changed
-- **Fixed portrait cover-crop bug (`crates/juju-potion-fast/src/seal_desk_os.rs`):** Added `cover_fullbleed` as first branch in `compute_safe_source_crop()` and wired `OsStageCache::get_or_build()` to use it so blurred chapter stages always fill 100% of 1920x1080 edge-to-edge with zero black pillarboxes.
-- **Full-Bleed Cinema + Edge-to-Edge Triptych Spotlight (`S106`):** Zero border/keyline/melt shrink, deep optical zoom-pan up to 2.5x, edge-to-edge 3-panel triptych with per-panel Gaussian blur (`<=24px`).
-- **Three Pillars Stage Typography (`stage_text`):** Top centered header, centered title/subtitle, bottom-left micro-credit, and wrapped right/center quote blocks with `#FFFFFF -> #CC2222` crimson phrase emphasis, soft shadow, zero background box.
-- **6-Layer Callback Parades + Cutout Contrast:** Supports up to 6 layers on cinema/blur-stage/triptych/parade modes, automatic subtle rim-lift on dark RGBA cutouts, and `0.55s` `close_t` fade-out.
-
-## Verification
-- 12 new unit tests + 73/74 existing in worktree (86/86 in main checkout) + clean `cargo build --release`.
-
-## 118. feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer
-
-## What Changed
-- **Multi-laptop LAN streaming (`apps/juju-lite/server.py`):** HTTP `Range` (`206 Partial Content`) streaming on `/api/videos/{id}/media`, `/api/videos/{id}/edit/{filename}`, and `/api/media/file` (verified 26 ms Wi-Fi seek on 236 MB 1080p MP4); LAN IP/URL discovery on `/api/health` with safe private-LAN origin handling.
-- **Direct 1:1 Cockpit & QA Viewer (`apps/juju-lite/server.py`, `web/js/views/videos.js`):** `GET /api/videos/{id}/timeline/qa-sheets` (strict path-traversal guard), `POST /api/videos/{id}/timeline/candidates`, 6 full-frame direct templates in the Visual Mode selector, Direct 1:1 badge, inline 6-candidate visual picker, and full-width QA gallery.
-
-## Local Gates
-- `python3 -m pytest apps/juju-lite/test_timeline_api_126.py -q` -> **27/27 passed**
-- `node --check apps/juju-lite/web/js/views/videos.js` -> **PASS**
-- `python3 scripts/juju_law_lint.py` -> **8/8 passed**
-
-## 117. fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop
-
-## What Changed
-- **True 4-channel RGBA BiRefNet cutouts (`apps/juju-lite/seal_desk_engine.py`):** `ensure_cutout_png()` now runs `powers/cut/cut.py matte` to a temp alpha mask and composites `RGB + L -> RGBA` PNG into the SHA-256 cache (transparently upgrading any legacy 1-channel `L` mask cache hits) so cutouts render with real color + transparent background + soft silhouette shadow instead of grayscale blobs.
-- **Wave-2 frameless & persistent blur-stage wiring (`apps/juju-lite/seal_desk_engine.py`):** `compile_potion_from_timeline()` clears `pure_window_mode` on explicit Wave-2 modes (`full_bleed_push`, `blur_stage_anchor`, `scroll_explorer`, `triptych_blur_spotlight`, `folio_book_highlight`), computes aspect-locked full-bleed / rail rects, wires persistent Gaussian-blurred chapter backdrops (`blur_to_px=22.0`, `blur_ramp_s=0.75`), auto-populates `thought_spec.reveal_lines`, and resyncs `mouse_click_times` so frameless plates emit zero fake OS clicks.
-- **Invariant & coherence alignment (`scripts/potion_flow/os_director.py`, tests):** Authorizes explicit Wave-2 selective frameless modes in `assert_seal_desk_invariants()` while preserving the Wave-7 ban on legacy floating ovals (`fullbleed_chiaroscuro`, `fullbleed_wide_canvas`) and accidental frameless `os_window_stack` beats; updates `_WAVELENGTH_LINES` in `test_os_director_wave8.py` to speak the Ptah-Hotep quote verbatim.
-
-## Local Gates
-- `python3 -m pytest apps/juju-lite/test_seal_desk_engine_126.py apps/juju-lite/test_timeline_api_126.py scripts/potion_flow/test_os_director_wave8.py apps/juju-lite/test_bench_coherence.py -q` -> **60 passed**
-- `python3 scripts/juju_law_lint.py` -> **8/8 passed**

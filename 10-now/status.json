@@ -1,8 +1,112 @@
 {
- "as_of": "16:10 EAT, Sat 12 Dec 2026",
+ "as_of": "18:11 EAT, Sat 12 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 184,
+   "title": "feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T14:59:13Z",
+   "merged": "2026-12-12T14:59:17Z",
+   "added": 124,
+   "removed": 50
+  },
+  {
+   "number": 183,
+   "title": "feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T14:34:25Z",
+   "merged": "2026-12-12T14:34:29Z",
+   "added": 2190,
+   "removed": 74
+  },
+  {
+   "number": 182,
+   "title": "feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T14:32:39Z",
+   "merged": "2026-12-12T14:32:42Z",
+   "added": 1525,
+   "removed": 42
+  },
+  {
+   "number": 181,
+   "title": "feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T13:37:32Z",
+   "merged": "2026-12-12T13:37:36Z",
+   "added": 1250,
+   "removed": 32
+  },
+  {
+   "number": 180,
+   "title": "feat(juju-lite 1.4.0): Poteto/Linear/J-Stack stage-scoped craft cards (full nuance, zero prose bloat) & supervisor cap fix",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T13:37:25Z",
+   "merged": "2026-12-12T13:37:29Z",
+   "added": 431,
+   "removed": 6
+  },
+  {
+   "number": 179,
+   "title": "feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T13:37:18Z",
+   "merged": "2026-12-12T13:37:21Z",
+   "added": 1317,
+   "removed": 6
+  },
+  {
+   "number": 178,
+   "title": "feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T13:37:10Z",
+   "merged": "2026-12-12T13:37:14Z",
+   "added": 1963,
+   "removed": 124
+  },
+  {
+   "number": 177,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T13:37:02Z",
+   "merged": "2026-12-12T13:37:06Z",
+   "added": 737,
+   "removed": 96
+  },
   {
    "number": 176,
    "title": "feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper",
@@ -678,120 +782,16 @@
    "merged": "2026-12-11T14:36:04Z",
    "added": 2394,
    "removed": 139
-  },
-  {
-   "number": 124,
-   "title": "feat(jlr-126): codify under-2h 3-Seal production pipeline, fast harvester, stitcher, blueprints & skills",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T14:29:56Z",
-   "merged": "2026-12-11T14:30:00Z",
-   "added": 5897,
-   "removed": 0
-  },
-  {
-   "number": 123,
-   "title": "feat(jlr-126): Juju Lite direct_v2 100/100 readiness scorer & studio cleanout CLI",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T13:50:44Z",
-   "merged": "2026-12-11T13:50:47Z",
-   "added": 866,
-   "removed": 5
-  },
-  {
-   "number": 122,
-   "title": "fix(jlr-126): longform ffmpeg stderr pipe deadlock, pure-black blank_breath, --help guard & scaled timeout",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T10:48:31Z",
-   "merged": "2026-12-11T10:48:34Z",
-   "added": 486,
-   "removed": 21
-  },
-  {
-   "number": 121,
-   "title": "feat(jlr-126): millisecond zero-CAPTCHA harvester APIs, <5ms SQLite FTS5 visual index, pure-black blank_breath & LAN 0.0.0.0 launcher",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T06:30:23Z",
-   "merged": "2026-12-11T06:31:10Z",
-   "added": 1063,
-   "removed": 126
-  },
-  {
-   "number": 120,
-   "title": "feat(jlr-126): Direct 1:1 timeline.v2 compiler (bypassing os_director), landscape multi-candidate harvester & beat QA strips",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T06:05:16Z",
-   "merged": "2026-12-11T06:06:04Z",
-   "added": 2303,
-   "removed": 0
-  },
-  {
-   "number": 119,
-   "title": "feat(jlr-126): Pure-Rust full-frame cinema, cover_fullbleed backdrop fix, triptych spotlight & stage typography",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T06:05:12Z",
-   "merged": "2026-12-11T06:06:01Z",
-   "added": 1641,
-   "removed": 48
-  },
-  {
-   "number": 118,
-   "title": "feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T05:54:58Z",
-   "merged": "2026-12-11T05:55:50Z",
-   "added": 791,
-   "removed": 29
-  },
-  {
-   "number": 117,
-   "title": "fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T04:57:36Z",
-   "merged": "2026-12-11T04:58:32Z",
-   "added": 316,
-   "removed": 30
   }
  ],
  "ledger": {
-  "calls": 14250,
-  "usd_total": 41.4358,
+  "calls": 14659,
+  "usd_total": 42.7546,
   "usd_by_service": {
    "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 5.7659,
+   "inworld": 7.0847,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 1056,
-   "refused_or_failed": 2,
-   "last_ok": "11 Dec 19:46 EAT"
+   "ok": 1461,
+   "refused_or_failed": 6,
+   "last_ok": "12 Dec 16:39 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -908,18 +908,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "9ec5d1b4 12 Dec 14:16 feat(seals-1.3.6): add smart deliberate-placement & BiRefNet L2 layer-separation compositor (#176)",
-  "8011d75d 12 Dec 14:09 Merge pull request #175 from AmbessaTrades/feat/jlr-137-fd4-quick-edit-packaging-and-clean-comments",
-  "2dbae68e 12 Dec 14:09 Merge pull request #174 from AmbessaTrades/feat/jlr-137-fd3-autosense-colab-dynamic-seals-ui",
-  "13ec40a4 12 Dec 14:09 Merge pull request #173 from AmbessaTrades/feat/jlr-137-fd2-breakouts-bend-and-calm-sidebar",
-  "2e8a03f3 12 Dec 14:09 Merge pull request #172 from AmbessaTrades/feat/jlr-137-fd1-standalone-colab-bend-reload",
-  "0e005818 12 Dec 13:56 fix(fd1-1.3.7): every Colab reader per owner, keychain off the request, honest refresh row, varied bends",
-  "b6e7e167 12 Dec 13:49 fix(juju-lite FD4): title/date edits work on shared run folders, no stub upload pack, repeat revisions kept, phone row pencil hidden",
-  "32b8e35c 12 Dec 13:42 feat(fd1-1.3.7): standalone autonomy — curtain truth, outlier bend + weekly refresh, Colab auto-register, live Seals reload, standalone check",
-  "166c9f7d 12 Dec 13:41 fix(juju-lite 1.3.7 FD2): weekly auto refresh never forges, plain lines stay plain, concept keeps its donor",
-  "02b708a6 12 Dec 13:38 fix(juju-lite FD4): load Edit button styles on every Videos render",
-  "9b0010b3 12 Dec 13:33 feat(juju-lite 1.3.7 FD2): breakouts bend for the channel, calm Studio Brain sidebar, film titles in Niche tests",
-  "9a51529e 12 Dec 13:29 feat(juju-lite 1.3.7 FD4): quick edit title/thumbnail/date, attach-packaging CLI, hide seeded comments"
+  "1f8c6881 12 Dec 17:59 Merge pull request #184 from AmbessaTrades/feat/jlr-140-guide-onboarding-and-test-pins",
+  "3ef1cffb 12 Dec 17:55 fix(juju-lite 1.4.0): three tips stop overclaiming (archive rule as the code applies it, no fixed step or chapter counts); two long tour cards trimmed",
+  "04156371 12 Dec 17:46 fix(juju-lite 1.4.0): tour names the real buttons seen in a live walk (Sync now, Bring numbers in, Models & Tools, the Calm status word)",
+  "a82a33e5 12 Dec 17:42 feat(juju-lite 1.4.0): welcome tour and ? tips follow the real 1.4.0 flow; five old test pins match the upgraded behaviour",
+  "ef12a7c2 12 Dec 17:34 Merge pull request #183 from AmbessaTrades/feat/jlr-140-launch-backend-closer",
+  "b2c29416 12 Dec 17:32 Merge pull request #182 from AmbessaTrades/feat/jlr-140-launch-ui-closer",
+  "ee446530 12 Dec 17:32 test(juju-lite 1.4.0 closer): planted faults assert outright, scratch database for every test, effort clamp on a low-only model",
+  "9122d00a 12 Dec 17:09 feat(juju-lite 1.4.0 closer): VERSION 1.4.0, launch backend tests with planted faults, forge-batch refuses count 0",
+  "859b6b67 12 Dec 17:03 fix(juju-lite 1.4.0): reserved older packs stay on the lists (server's rule); 30-batch runs only at $0.00 local",
+  "68c99e5c 12 Dec 16:56 feat(juju-lite 1.4.0 closer): 1-click C1/C2/C3 cover switcher, SEO tags (<=500 chars) in upload pack + seo_pack.json, top-down packaging into script and pods, stage cards wired",
+  "f76da086 12 Dec 16:53 test(juju-lite 1.4.0): launch UI suite with nine planted faults",
+  "e5af8ce0 12 Dec 16:50 feat(juju-lite 1.4.0 closer): Seals 1.3.8 contract fixes - recipe card, numeric anchor, provenance, legacy lookups, catalog links + ambi_approved, forge-batch route"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9ec5d1b with 2, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 1f8c688 with 2, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -993,7 +993,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "41.4358 spent and 0.0000 held of 10.00 US over 14250 rows (cap file 45.0, Ambi's ceiling 10.0)"
+   "detail": "42.7546 spent and 0.0000 held of 10.00 US over 14659 rows (cap file 45.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1042,11 +1042,11 @@
   }
  ],
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
- "live_agents": 3,
+ "live_agents": 0,
  "load": [
-  10,
-  7,
-  8
+  9,
+  8,
+  7
  ],
  "sheet_written": true
 }

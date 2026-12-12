@@ -1,33 +1,38 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 16:10 EAT, Sat 12 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 18:11 EAT, Sat 12 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 16:10 EAT, Sat 12 Dec 2026. Last sheet: 14:09 EAT, same day.</p>
+<p>As of 18:11 EAT, Sat 12 Dec 2026. Last sheet: 16:10 EAT, same day.</p>
 <ul>
-<li><b>Main has 3 more merges since the last sheet: PRs 176, and the 14:09 merges 172 to 175 were already on the last sheet.</b> PR 176 (feat seals-1.3.6, smart placement and BiRefNet layer separation) merged at 11:16 UTC (14:16 EAT). Its checks show FAILURE. The PR list and FACTS say 60 merged, 0 open, so the count is not reconciled with the PR list.</li>
-<li><b>New branch, not on main:</b> feat/jlr-140-live-openrouter-and-universal-models, head a9a06719, pushed (TEHUTI, 15:49). Adds live OpenRouter and DeepSeek model list. No picker or server route yet.</li>
-<li><b>New branch, not on main:</b> feat/jlr-140-poteto-linear-jstack-layered-prompts, head 9e15cdda, pushed (TEHUTI, 15:54). Stage-scoped craft cards. No live caller passes them yet.</li>
-<li><b>Mac load</b> 10, 7, 8 at 16:10. It was 3, 4, 4 at 14:09.</li>
-<li><b>Agent transcripts written in the last 10 minutes:</b> 3 at 16:10. The live agent page did not answer.</li>
-<li><b>Unchanged:</b> finish check (1 of 23), spend totals, film run counts.</li>
+<li><b>Main has 60 merged PRs, 0 open, 0 closed.</b> The count now matches the PR list. PRs 177 to 184 merged since 16:10. Every merged PR shows checks FAILURE and SKIPPED. Cause not on record. PR 177 has no title in the list.</li>
+<li><b>V140 branches are now on main</b> as PRs 179 to 184: live model list, layered prompts, pick-a-video packaging, launch UI, launch backend, tour and tips. Commit 9122d00a says VERSION 1.4.0 on main.</li>
+<li><b>Not on main:</b> commit b11b0ec3 (FD5 glue: packaging route, thumbnail cache busting, bend and refresh). It is local and not pushed.</li>
+<li><b>New: batch 2 film benchmark.</b> Three films (RedSeal, OrangeSeal, YellowSeal) are in Juju's chapter swarm. Scripts passed the gate. Voice is done. At 18:04 the lead reports Red in the chapter pods, with Yellow and Orange still rerunning harvests. Nothing is stitched or rendered.</li>
+<li><b>New: thumbnail rebuild by worker.</b> 12 test cut-outs done. 78 more running across nine workers at 18:07. 11 of 90 cut at 18:02.</li>
+<li><b>Mac load</b> 9, 8, 7 at 18:11. It was 10, 7, 8 at 16:10.</li>
+<li><b>Agent transcripts written in the last 10 minutes:</b> 0 at 18:11. It was 3 at 16:10.</li>
+<li><b>Unchanged:</b> finish check (1 of 23), film run counts.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked</b> (judge named):</p>
 <ul>
-<li>Live model list (TEHUTI, 15:49, claude-fable-5-2 lane): real OpenRouter list read, 378 chat models in 0.55 s. 65 tests pass, 3 planted faults caught, law lint 8 of 8. Not on main.</li>
-<li>Layered prompts (TEHUTI, 15:54): supervisor bundle now 3329 B against a 3330 cap, down from 5893. 36 tests pass, 3 planted faults caught. Not on main.</li>
-<li>Packaging route and thumbnail cache busting (TEHUTI, 14:28, committed locally as b11b0ec3, pushed later per FACTS? not on record): a scratch server showed save 200 and new thumbnail link after re-upload. Full suite zero-failure not proven.</li>
+<li>Live OpenRouter and DeepSeek model list (TEHUTI, 15:49): 378 chat models read in 0.55 s. 65 tests, 3 planted faults caught. Merged as PR 179. The DeepSeek list was tested with a mock only.</li>
+<li>Layered prompts (TEHUTI, 15:54): supervisor bundle 3329 B against a 3330 cap, down from 5893. Merged as PR 180.</li>
+<li>Launch backend (TEHUTI, 17:32): 367 tests pass over 14 files. Polish bench 97.5. Zero paid calls. Merged as PR 183.</li>
+<li>Welcome tour (TEHUTI, 17:57): 7 of 7 stops in view at 1440 and 390 wide on a private copy, 0 px overflow. Merged as PR 184.</li>
+<li>Five old test pins: commit a82a33e5 (17:42) says they now match the new behaviour.</li>
 </ul>
-<p><b>Failed or not met:</b></p>
+<p><b>Failed or open:</b></p>
 <ul>
-<li>Five tests fail on clean main 8011d75d (TEHUTI, 14:28): bench_master 30 s limit, and four P5 size and word checks after PR 171.</li>
-<li>Supervisor prompt on main was 5893 B against a 3330 cap (TEHUTI, 15:54). Fixed on branch only.</li>
-<li>Audit score 94, below bar 95 (TEHUTI, 15:54). Still red on main.</li>
+<li>Five tests fail on clean main 8011d75d (TEHUTI, 14:28): bench_master 30 s limit, and four P5 size and word checks. Not reported fixed.</li>
+<li>Audit score 94, below the bar of 95 (TEHUTI, 15:54). Still red on main as last reported.</li>
+<li>Lead's thumbnail batch of three was rejected at 15:50. The worker is now rebuilding the whole set.</li>
+<li>Worker (18:07): test tiles held after code placement. Worker's own judgement: 7 of 10 at Ambi's approved level. "you lost." and THERE'S MORE need a new cut. The Creation of Adam tile shows nudity. All go to a fix round.</li>
+<li>Batch 2 harvests: the picture cache kept returning pictures other slots already used. Patch tool fixed one slot (lead, 18:04).</li>
 <li>Chat seal regex forces RedSeal on any channel (MUNGURA, 10:24). Not on record as fixed.</li>
 <li>Formula masters 131, 133, 142: 0 step rows, 0 approvals (MUNGURA, 10:24). Not on record as fixed.</li>
 <li>Red and orange Formula masters fail the direct_v2 gate on a leftover Dossier card (TEHUTI, 11:36). Not on record as fixed.</li>
 <li>YouTube public feed returned 503 three times (MUNGURA, 10:50).</li>
-<li>Lead (15:38 to 15:55): the 1.3.5 thumbnail batch was rejected. The new batch of three tiles (STOP IT, WEIGHED, SELF-TRAP) was rejected by the lead. Lead says the cause was a local cutter with automatic word placement. Lead reports the fix is Nano Banana cutting with hand-picked layout. Nano Banana test running, no result yet (lead, 15:47). This is a lead report, not checked here.</li>
 </ul>
 <p><b>Ambi's refusals</b> (his sense, not softened):</p>
 <ul>
@@ -35,103 +40,105 @@
 <li>6 Dec: a one-minute depiction "very weak". A screen "a mess". Agent spend "useless".</li>
 <li>8 Dec, via lead: Juju Lite films "such terrible slop".</li>
 <li>9 Dec, via worker: teacup film "worst video I've ever seen".</li>
-<li>Undated, via lead: "Understood: no more image generation".</li>
+<li>Undated, via lead: "Understood: no more image generation". The worker's 90 cut-outs use Nano Banana. No record that Ambi allowed it.</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
 <li>Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Newest HOLD: ottoman12f, 25 Nov 11:25, stopped at Pictures and form. DONE: strip-japan, 60 s, 0.008751 US.</li>
-<li>Lead (15:38 to 15:55): three launch films are attached with thumbnails and titles in Juju Lite. Red film: "Why Talking Too Much Quietly Ruins Your Life", pick STAY QUIET. Orange and yellow films have thumbnails too. Lead reports these are on the film in Juju Lite. Not checked here.</li>
-<li>Pizza masters (lead, 00:21, 12 Dec): RedSeal, OrangeSeal, YellowSeal. Motion check: RedSeal pass; OrangeSeal and YellowSeal one flag each. No outside viewer has watched a full master.</li>
-<li>Known flaws (lead): blackout tails not pure black; slight overlaps; chapter headers drift; YellowSeal parade shows William James twice.</li>
+<li>Batch 2 (lead 16:19; TEHUTI 16:59 and 18:04): title packs locked as RED "Worst Enemy… Alone", ORANGE "Size You Up…", YELLOW "Never Seen Your Own Face". Scripts 3,291 to 3,350 words, 140 to 143 shots, gate craft 100. Voice done: Red 20:35, Yellow 20:44, Orange 20:47. Cold harvest took 62 to 72 minutes per film. Red is in pods. No stitch, render, or still check yet.</li>
+<li>Earlier pizza masters (lead, 00:21, 12 Dec): RedSeal, OrangeSeal, YellowSeal. Motion check: RedSeal pass; OrangeSeal and YellowSeal one flag each. No outside viewer has watched a full master.</li>
+<li>Known flaws (lead): blackout tails not pure black; slight overlaps; chapter headers drift; YellowSeal parade shows one figure twice.</li>
 <li>Pipeline pauses at the $50 workspace and $25 channel caps. No setting changes them (worker, 01:08).</li>
 <li>Formula id migration not done (worker, 23:01 on 11 Dec).</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>On main: PRs 158 to 176. PR 172 to 175 merged at 11:09 UTC (14:09 EAT). PR 176 merged 11:16 UTC (14:16 EAT).</li>
-<li>Numbers board: 7, 28 and 90-day windows; break-even line is month cost per day (FC5, merged). Per-film ROI never fills: per-film revenue is not measured server-side (TEHUTI, 12:48). Server builder wiring per PR 169; not re-tested.</li>
-<li>Edit box (FD4, merged PR 175): title, thumbnail and date from List, Board, Calendar and Steps. Packaging route and seals reload: route on main per PR 175 description; not re-tested here.</li>
-<li>Breakouts (FD2, merged PR 173): bend and refresh routes built on branch (TEHUTI, 14:28). Not re-tested on main.</li>
-<li>Colab pill and standalone check (FD3, FD1, merged PRs 174 and 172): reported built; not re-tested here.</li>
-<li>Still open: Ideas Seal title list empty on a worktree copy only; YouTube link not tried on the real site (mocked); Settings Account theme wrote the shared profile (02:14).</li>
-<li>Live server: whether it runs the newest merged code is not on record.</li>
+<li>On main: PRs 158 to 184. Numbers board, Edit box, breakouts, Colab pill, and the 1-tap cover switch are merged. Not re-tested here.</li>
+<li><b>Packaging route, not reconciled:</b> PR 175 says it is on main. TEHUTI (14:28) says it was added in unpushed b11b0ec3. TEHUTI (17:07) says the route ignores chosen_slot, so covers trade places as bytes.</li>
+<li>Bend and refresh contracts: fixed on b11b0ec3, not on main.</li>
+<li>Model routes: TEHUTI (17:07) said agent PATCH refuses non-catalog models and the catalog ignores include_legacy. Not stated fixed. Live model route built per 17:32. resolve_active_llm still swaps DeepSeek ids (15:49). Neon setting sends an id not on the live list.</li>
+<li>Tour: 7 stops. Settings button still says "Open 4-Step Setup" (the card has 2 steps). Settings header says "Formula 1.3" (TEHUTI, 17:57). Users who finished the old tour see the new one only through Replay Welcome Tour.</li>
+<li>Demo comments hidden in Approvals. Live rows stay until someone runs <code>--clean-demo-comments</code>.</li>
+<li>Still open: Ideas Seal title list empty on a worktree copy only; YouTube link mocked; Settings Account theme wrote the shared profile (02:14).</li>
+<li>Whether the live server runs the newest merged code is not on record.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
 <li>One APK built. Nothing has run on a real phone. Android emulator (lead, 24 Nov): 19 checks passed, 3 failed, then paused.</li>
-<li>Cross-city link: three devices paired live (11 Dec 19:22). A quick link changes on restart. None is named on record.</li>
-<li>No Mac app build shipped. PR 39's claim is not verified.</li>
-<li>Version: VERSION file said 1.3.6. PR 175 and FD lanes say 1.3.7 or 1.3.8. New branch lanes say 1.4.0. Not reconciled.</li>
-<li>Main tree dirty per MUNGURA (12:18): juju-motion/skills/style-sampling/SKILL.md, runs/decision.tsv, runs/meter/cap.json, runs/meter/ledger.jsonl.</li>
+<li>Phone List edit path proven in a scratch walk at 390 wide (TEHUTI, 13:57): the row menu's "Edit title &amp; thumbnail" opens the sheet.</li>
+<li>Cross-city link: three devices paired live (11 Dec 19:22). A quick link changes on restart.</li>
+<li>No Mac app build shipped.</li>
+<li>Version: main VERSION 1.4.0 per commit 9122d00a and PR 183. Some screens still show 1.3.x (TEHUTI, 17:57).</li>
+<li>Main tree dirty per MUNGURA (12:18): style-sampling SKILL.md, runs/decision.tsv, runs/meter/cap.json, runs/meter/ledger.jsonl.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>The live agent page did not answer at 16:10. Running agents are unknown. This is not proof that nothing runs.</li>
-<li>Transcripts written in the last 10 minutes: 3.</li>
-<li>Mac load at 16:10: 10, 7, 8.</li>
-<li>Last messages on record: lead 15:55; TEHUTI 15:54 (V140 layered prompts), 15:49 (V140 live models); TEHUTI 14:28 (FD5 glue, committed, unpushed).</li>
+<li>The live agent page did not answer at 18:11. Running agents are unknown.</li>
+<li>Last messages: lead 18:04 (Red re-locking voice before pods; Yellow 148 of 159; Orange 121 of 157). Worker 18:07 (78 cut-outs running). TEHUTI 18:04 (Red in pods).</li>
+<li>Transcripts in the last 10 minutes: 0. This does not prove nothing runs.</li>
 </ul>
 <h2>Money spent on services</h2>
-<p>Total $41.4358 over 14,250 calls. Unchanged since 14:09 and FACTS at 16:10.</p>
+<p>Total $42.7546 over 14,659 calls. It was $41.4358 over 14,250 at 16:10.</p>
 <ul>
 <li>DeepSeek: $11.1549, 7,340 ok, 23 failed. Last ok 11 Dec 23:50.</li>
 <li>OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.</li>
 <li>Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec. Balance −CA$4.67, read 09 Dec, not re-read. No top-up on record.</li>
-<li>Inworld: $5.7659, 1,056 ok, 2 failed. Last ok 11 Dec 19:46.</li>
+<li>Inworld: $7.0847, 1,461 ok, 6 failed. Last ok 12 Dec 16:39. Up $1.32 from batch 2 voice (lead: $2.00 batch limit).</li>
 <li>WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.</li>
 <li>Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.</li>
-<li>Voice cap: $41.44 of $45.</li>
-<li>Nano Banana test (lead, 15:47): plan route, no API key, billing unknown. Not in the ledger.</li>
+<li>Voice cap: $41.44 of $45 on the last sheet. The cap file was raised from $40 to $45 with no recorded reason (lead, 16:12).</li>
+<li>Nano Banana: plan route, no API key, billing unknown. Not in the ledger, so its spend is not counted.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
 <li>Four pilot preview files overwritten at 01:09 by a test click. Not recovered.</li>
 <li>Bench video overwritten 15:08 on 11 Dec. Not restored on record.</li>
-<li>Five tests fail on main 8011d75d: bench_master timeout; four P5 size and word checks. Lead decision needed on SKILL detail (TEHUTI, 14:28).</li>
-<li>Numbers: <code>/api/numbers</code> wiring and sw.js precache not confirmed. Per-film ROI never fills. Server sends series fields the client does not read.</li>
-<li>Break-even formula: judged by MUNGURA; Ambi decides.</li>
-<li>Demo comments: live rows stay until someone runs <code>--clean-demo-comments</code>.</li>
-<li>Live server routes: not re-checked against main at 16:10.</li>
-<li>Version mismatch across backend, screens and new branches.</li>
-<li>RedSeal quotes: 5 of 6 do not match the named book edition (lead, 00:21). Not fixed.</li>
+<li>Five main tests fail (above). Audit score 94 below 95.</li>
+<li>Packaging route conflict (above). Packaging reply carries the film folder inside its video field (TEHUTI, 17:32).</li>
+<li>No approved flag on any Seal on disk, so all read False (TEHUTI, 17:32).</li>
+<li>Plate-echo rule relaxed for digit plates: a threshold change for the lead to decide (17:32). A saved medium effort is re-tiered once.</li>
+<li>Craft cards: no live caller passes them yet (15:54). Live model picker built against routes not yet walked in a browser (17:07).</li>
+<li>FD5 glue b11b0ec3: unpushed; zero failures not proven.</li>
+<li>Batch 2: Yellow and Orange harvests still rerunning. Pods, stitch, still checks, renders, and Orange fact checks not done.</li>
+<li>Worker: "no more image generation" conflicts with the Nano Banana cut-outs (above).</li>
+<li>Worker: Magritte "Lovers" is held out of the published pack. Yellow tiles also use works still in copyright.</li>
+<li>RedSeal quotes: 5 of 6 do not match the named book edition (lead, 00:21).</li>
 <li>Blackout tails: encoder rounds the last second up. Fixing means re-encoding.</li>
-<li>Pinterest picture rights proven only for the Gérôme painting.</li>
+<li>Pinterest picture rights proven only for one painting.</li>
 <li>Title generator ignores the idea it is given. Craft check module missing from this checkout (lead, 00:21).</li>
-<li>Lead: thumbnail batch rejected at 15:50. Nano Banana cut test pending. Fix path not proven.</li>
-<li>Craft cards and live model picker not yet called by any live path (TEHUTI, 15:49, 15:54).</li>
-<li>PR 176 checks show FAILURE on the PR list. Cause not on record.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Upload RedSeal to the Library of Tehuti: go or no-go. The lead notes its scripts were hand-written by an agent, not made by Juju.</li>
-<li>Post the Red Seal film with title "Why Talking Too Much Quietly Ruins Your Life" and thumbnail STAY QUIET. Lead asked for this at 15:51 and 15:55.</li>
+<li>Upload RedSeal to the Library of Tehuti: go or no-go. The lead notes its scripts were hand-written by an agent.</li>
+<li>Post the Red Seal film, title "Why Talking Too Much Quietly Ruins Your Life", thumbnail STAY QUIET (lead asked at 15:51 and 15:55).</li>
 <li>Confirm the OrangeSeal and YellowSeal channel links.</li>
-<li>Decide Pinterest picture rights for the Pizza thumbnails.</li>
-<li>Yellow parade: keep or replace the second William James figure.</li>
-<li>Blackout tail: approve a re-encode job, or accept the grey tail.</li>
-<li>Watch one Pizza master in full. No outside viewer has.</li>
+<li>Decide whether the 90 cut-outs continue, given your "no more image generation".</li>
+<li>Decide whether the Magritte "Lovers" tile goes into the published pack.</li>
+<li>Decide Pinterest picture rights for the pizza thumbnails.</li>
+<li>Yellow parade: keep or replace the repeated figure.</li>
+<li>Blackout tail: approve a re-encode, or accept the grey tail.</li>
+<li>Watch one pizza master in full. No outside viewer has.</li>
 <li>Google balance: no top-up or spend decision on record. Voice cap $41.44 of $45.</li>
 <li>Formula migration: go-ahead to move run folders and change database ids.</li>
 <li>Restart the live server, if the newest code is needed.</li>
 <li>Break-even formula (month cost per day): Ambi decides, per MUNGURA.</li>
-<li>Branches V140 live models and layered prompts: whether they go to main. No decision on record.</li>
-<li>Branch FD5 glue (b11b0ec3): push and PR decision not on record.</li>
-<li>Five failing main tests: move SKILL detail to references, or raise the threshold. Lead decision on record as needed.</li>
+<li>FD5 glue b11b0ec3: push and PR decision not on record.</li>
+<li>Five failing main tests: move SKILL detail to references, or raise the threshold (lead decision).</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
 <li>Pull requests: 0 open, 60 merged, 0 closed</li>
-<li>Paid calls in the test ledger: 14250, $41.4358 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 5.7659, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
-<li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1056 ok, 2 refused or failed, last ok 11 Dec 19:46 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
+<li>Paid calls in the test ledger: 14659, $42.7546 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 7.0847, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
+<li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1461 ok, 6 refused or failed, last ok 12 Dec 16:39 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 45,945 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: 4 DONE, 4 FAILED, 24 HOLD</li>
 <li>Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)</li>
-<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 3</li>
+<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 595 kept, 77 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [10, 7, 8]</li>
+<li>Mac load (1, 5, 15 min): [9, 8, 7]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
