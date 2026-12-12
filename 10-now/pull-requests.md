@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 18:11 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:14 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 186 | merged | failure, skipped | fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument | +101 -2 |
+| 185 | merged | failure, skipped | fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill | +112 -19 |
 | 184 | merged | failure, skipped | feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins | +124 -50 |
 | 183 | merged | failure, skipped | feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump | +2190 -74 |
 | 182 | merged | failure, skipped | feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker | +1525 -42 |
@@ -63,8 +65,19 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 129 | merged | failure, skipped | feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views | +1535 -41 |
 | 128 | merged | failure, skipped | feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof) | +3024 -1 |
 | 127 | merged | failure, skipped | feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish | +2158 -113 |
-| 126 | merged | failure, skipped | feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer | +7501 -13 |
-| 125 | merged | failure, skipped | perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets | +2394 -139 |
+
+## 186. fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument
+
+Fixes the two bugs reported by the Seals 1.3.8 packaging thread (c33b197d):
+1. `apps/juju-lite/server.py` (`_media_response_headers`): RFC 5987 `filename` ASCII fallback + `filename*=UTF-8''` so em-dash (`—`) SVG filenames from pack 06 return 200 instead of Latin-1 400.
+2. `packaging/nb3_seal_engine.py` (`occluded_monument`, `registered_fg=True`): when the glyph-occlusion guard nudges `fy > 0`, shift `fitted_bg` (and SVG bg image) down by the exact same `fy` pixels so no doubled outline or ghost rim appears behind text.
+
+## 185. fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill
+
+Fixes two visual defects caught during live 1.4.0 screenshot inspection:
+- Distinct C1/C2/C3 slots in `/api/videos/{id}/upload-pack` so active cover `thumbnail.jpg` (e.g. C2 `not a word.`) never overwrites C1 (`STAY QUIET`), plus `chosen_slot` surfaced to highlight the true Active cover pill.
+- Strip markdown rank labels (`#1 Recommended:**`) and editorial char notes (`(44 chars, Law 6...)`) in `_parse_upload_pack_markdown` so YouTube SEO tags stay clean.
+- Update Settings header pill (`Formula 1.4`) and setup button (`Open 2-Step Setup`).
 
 ## 184. feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins
 
@@ -409,24 +422,3 @@ Completes the live DeepSeek 100/100 Formula proof ($0.0042, 137 shots, 0 compile
 ## Verification
 - Live Cloudflare tunnel proof: Ambi phone (390x844), partner laptop (1440x900), and partner phone each paired independently via QR, received Secure/HttpOnly/SameSite=Lax cookies, streamed `206` ranges, and jumped to 10:00 in a real 21m 1080p master in 0.3-4.4s.
 - 19/19 new tests PASS, timeline API PASS, `node --check` PASS, `juju_law_lint.py` 8/8 PASS.
-
-## 126. feat(jlr-126): sanctioned purse Inworld abv_v9 caller + real-voice shot retimer & deep-ducked quiet mixer
-
-## Summary
-- **Sanctioned `purse.py`/`meter.py` Inworld caller (`powers/voice/voice_engine.py`):** restores `_call_inworld_via_purse` strictly through `(local page) with `meter.reserve()`/`settle()`, respecting `runs/meter/cap.json`, `abv_v9` default, Jonah ban, LOT-only guard (opt-in `--allow-non-lot-inworld`), SHA-256 chunk cache, and 48kHz WORD timestamps.
-- **Real-voice shot retimer & deep-ducked quiet mixer (`scripts/formula_voice_retime.py`):** synthesizes spoken shots, re-times every shot `t0..t1` and every cue (`open_t`, `show_t`, `hide_t`, crimson quote span, folio sweep, stillness, `holds.json`, chapter bounds) to exact real voice timestamps, rebuilds 7-chapter `AMBI-EAR` bed ducked to `-40.0 LUFS` under speech (`25.8 dB` below `-14.2 LUFS` voice) and `-30.0 LUFS` in pauses with pure digital silence on the final 2.5s blackout, and recompiles 1080p30 manifest with 100/100 readiness.
-
-## Verification
-- 27 new tests in `apps/juju-lite/test_voice_retime_and_mix_126.py`, 144 studio tests PASS, `juju_law_lint.py` 8/8 PASS.
-- Full-length 131-shot RedSeal rehearsal on copy: 0 compile errors, 100/100 readiness, exact LUFS verified.
-
-## 125. perf(jlr-126): 2.2x Rust renderer speedup, blur-cache deadlock fix & 9.2s instant still-qa sheets
-
-## Summary
-- **Instant `still-qa --sheets` (`juju-potion-fast` + `seal_desk_engine.render_instant_still_qa_sheets`):** renders all 138 frames and 23 captioned QA sheets for a full 21-minute 131-beat film in **9.2 seconds** with zero ffmpeg (100x-300x faster than 15-45 min MP4 QA).
-- **2.2x faster 1080p frame rendering:** weighted frame cost dropped `754ms -> 344ms` (estimated 21m render `31 min -> ~14-18 min`), static-beat buffer reuse, decode-once caching, and `frame-bench` subcommand. Zero pixel drift across all 8 templates.
-- **Rayon blur-cache lock fix:** prevents deadlock where the blurred-background cache held its mutex across an inner parallel blur.
-
-## Verification
-- Bit-exact frame fingerprints across all 8 templates; RedSeal 131-beat 23-sheet `still-qa` measured in `9.2s`.
-- Cargo 94+ pass; Python 26 passed, 1 skipped; `juju_law_lint.py` 8/8 PASS.

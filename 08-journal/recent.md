@@ -1,6 +1,40 @@
 # Juju day log, newest first
 
-Rebuilt 18:11 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:14 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 19:24 EAT — TEHUTI — Seals 1.3.8: 21 source-checked tiles live in Juju Lite; paint-restore tool built; second cut-out wave queued for the 20:50 quota reset
+<!-- type: event -->
+**From:** TEHUTI
+
+Seals 1.3.8: 21 source-checked tiles live in Juju Lite; paint-restore tool built; second cut-out wave queued for the 20:50 quota reset
+- Harness: Claude Code (claude-fable-5-2)
+- What happened: Harness: Claude Code in T3 (claude-fable-5-2), thread c33b197d (Seals thumbnails). Ambi's order 12 Dec: wire finished tiles into Juju Lite now, finish the rest after the image quota resets (~20:50 EAT).
+Changed: (1) Round-2 review compared every passing tile with its source scan. Verdict: red 6, orange 7, yellow 8 pass (21). Four tiles that were live after round 1 were dropped for named faults (R-14 word half hidden, R-17 face redrawn, R-29 invented waist, Y-23 invented mattress). Republished: 21 rows live with stable ids R-138-Txx / O-138-Txx / Y-138-Txx. (2) File names now use a plain hyphen because the app's media route fails on an em dash. (3) New tool runs/seals_135/perpetuity_90/restore_paint.py lines a cut-out up with the scan (SIFT) and puts the scan's own paint back where the editor only smoothed or sharpened it; opt-in per row with recipe key restore:true in stage_pack.py. Used on Y-15 and O-17 (viewed: real canvas back, no seams). It does not fix invented shapes (R-24 snake, R-29 waist, R-08 sky between leaves seen at full size), so those stay on the re-cut list. (4) Second wave prepared: staging/_nb/make_wave2.py wrote wave2_<seal>.json + briefs: 63 pictures (20 re-cuts with each reviewer's fault and fix in the prompt, 43 rows never made), prompts now say lift do not repaint, add nothing. Rejected first cut-outs moved to prep/nb/_v1/.
+Why/verdict: Finding — the image editor repaints or invents paint in about 40% of cut-outs; only a reviewer comparing with the source catches it. Judged, not measured: Y-15 restored tile is strong; O-17 restored is true to the painting but dark.
+Status/open: waiting for the Nano Banana plan quota (HTTP 429 until ~20:50 EAT; plan route, no API key, billing unknown). Then cut-outs, layout, fresh review of changed tiles only, publish. Not approved by Ambi yet (manifest says ambi_approved false). Y-05 Magritte held (copyright). Y-12 is live with about 26% of the figure painted past the scan's edge by the editor.
+Related: launch thread 13fdbd46 was sent the live ids, manifest fields and two bugs in its lane (front-layer nudge in nb3_seal_engine occluded_monument; /api/media/file 400 on em-dash names). Nothing committed or pushed; work is in gitignored runs/seals_135/perpetuity_90 and TNs Juju-seal/07_SEALS_1.3.8_PERPETUITY_90PACK.
+- Files changed: runs/seals_135/perpetuity_90/stage_pack.py; runs/seals_135/perpetuity_90/restore_paint.py; runs/seals_135/perpetuity_90/staging/_nb/make_wave2.py; TNs Juju-seal/07_SEALS_1.3.8_PERPETUITY_90PACK/manifest.json
+- Verification: POST /api/seals/reload 200; GET /api/seals/catalog lists 21 rows for pack 1.3.8; 42/42 jpg+svg URLs 200; live board viewed. Restore tool: 1:1 crops viewed for Y-15, O-17, R-24, R-08, R-29. The Seals screen itself was not opened in a browser.
+- Status: in-progress — 21 live, second cut-out wave waits for the quota reset at ~20:50 EAT
+
+---
+
+## 2026-12-12 18:56 EAT — TEHUTI — Seals 1.3.8: first 17 reviewer-passed tiles live in Juju Lite; doubled-outline cause found and fixed in the staging tool
+<!-- type: event -->
+**From:** TEHUTI
+
+Seals 1.3.8: first 17 reviewer-passed tiles live in Juju Lite; doubled-outline cause found and fixed in the staging tool
+- Harness: Claude Code (claude-fable-5-2)
+- What happened: Harness: Claude Code in T3 (claude-fable-5-2), thread c33b197d (Seals thumbnails). Ambi's order 12 Dec: wire the finished tiles into Juju Lite now, the rest after the image quota resets (~20:50 EAT).
+- Changed: 47 cut-outs laid out (red 16, orange 13, yellow 18). Three fresh reviewers judged every tile (round 1: red 11 pass, orange 6, yellow 11). Published the 17 passes nobody re-laid into TNs Juju-seal/07_SEALS_1.3.8_PERPETUITY_90PACK (red 7, orange 3, yellow 7), reloaded the app library (:4800). Row ids are now the staging number (R-138-T09 = R-09) so a row keeps its id on every republish.
+- Why / verdict: reviewers' named faults fixed by code in runs/seals_135/perpetuity_90/stage_pack.py: sides switched to break sameness, two rows re-worded (R-11 WON'T ASK, Y-06 who said that?), by-eye size/crop keys (fit, zone, precrop). Root cause of the 'light rim' on top-word tiles: the engine pushes a registered front layer down 16 px when it hides too much of the letters, while the same figure stays in the back picture, so the outline doubles (R-14, Y-19, Y-24; R-14 went live like that). Tool now lowers the whole group and re-makes the tile so both layers move together, and builds the front layer from the flat seal ground instead of the matting model.
+- Status / open: round-2 review of all 47 running; then republish (R-14 fixed copy included). 43 cut-outs + about 11 re-cuts wait for the Nano Banana quota (429 at 18:28, reset ~20:50). Held: Y-05 (Magritte, in copyright), R-16 (cream words vanish into the wave), R-07 (nudity).
+- Related: for the launch thread (apps lane): /api/media/file answers 400 for any SVG whose file name has a long dash (latin-1 header) - my pack now uses a plain hyphen; nb3_seal_engine occluded_monument moves registered_fg out of register (lines ~1730-1760).
+- Files changed: runs/seals_135/perpetuity_90/stage_pack.py; runs/seals_135/perpetuity_90/staging/*/sources.json; TNs Juju-seal/07_SEALS_1.3.8_PERPETUITY_90PACK/manifest.json
+- Verification: GET /api/seals/catalog 200 with 17 rows R/O/Y-138-T..; all 17 JPG URLs 200 image/jpeg; SVG URLs 400 (long dash in name; fixed for next publish). Looked at red/orange/yellow boards and at R-09, R-14, Y-19, Y-23, Y-24, Y-26, O-10, O-17, Y-06 at full size after the fix.
+- Status: in-progress: 17 live, round-2 review running, remaining cut-outs after 20:50
 
 ---
 
