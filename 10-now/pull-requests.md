@@ -1,11 +1,20 @@
 # Pull requests on the private Juju repo
 
-As of 12:07 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 14:09 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 166 | merged | failure, queued | feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card | +1335 -393 |
+| 175 | open | queued | feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments | +1931 -10 |
+| 174 | merged | failure, skipped | feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card | +982 -25 |
+| 173 | merged | failure, skipped | feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles | +973 -60 |
+| 172 | merged | failure, skipped | feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload | +1754 -55 |
+| 171 | merged | failure, skipped | feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock) | +499 -125 |
+| 170 | merged | failure, skipped | feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips) | +1485 -90 |
+| 169 | merged | failure, skipped | feat(juju-lite 1.3.7 FC4B): Wire Panoptics Numbers API, qa_frames, 409 guards, P0 security, real Autopilot & 1.3.7 bump | +874 -68 |
+| 168 | merged | failure, skipped | feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab | +2704 -245 |
+| 167 | merged | failure, skipped |  | +1801 -94 |
+| 166 | merged | failure, skipped | feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card | +1335 -393 |
 | 165 | merged | failure, skipped | feat(juju-lite 1.3.7 FC1): Panoptics analytics data engine, Studio CSV/ZIP importer, deduplicated cost join & 3-state money flow | +3368 -0 |
 | 164 | merged | failure, skipped | feat(juju-lite 1.3.7 P5): Deterministic craft_polisher auto-polish engine & sharpen all system prompts, skills and studio MDs | +1495 -124 |
 | 163 | merged | failure, skipped | feat(juju-lite 1.3.7 P4): Polish all 27 bots' speech, slash commands, Chat curtain peek & eradicate user-facing 0.8.1 | +1076 -267 |
@@ -56,15 +65,52 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 118 | merged | failure, skipped | feat(jlr-126): Juju Lite multi-laptop LAN HTTP Range streaming, Direct 1:1 cockpit & QA viewer | +791 -29 |
 | 117 | merged | failure, skipped | fix(jlr-126): true RGBA BiRefNet cutouts, Wave-2 frameless modes & persistent blur backdrop | +316 -30 |
 | 116 | merged | failure, skipped | feat(jlr-126): Wave-2 timeline.v2 engine, local BiRefNet cutout cache, spoken-quote gates & Vision Critic auto-polish | +1207 -107 |
-| 115 | merged | failure, skipped | feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director | +2125 -275 |
-| 114 | merged | failure, skipped | feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls | +563 -11 |
-| 113 | merged | failure, skipped | chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs | +537 -0 |
-| 112 | merged | failure, skipped | feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish | +2035 -107 |
-| 111 | merged | failure, skipped | feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap | +3936 -24 |
-| 110 | merged | failure, skipped | fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check | +51 -11 |
-| 109 | merged | failure, skipped | refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character | +0 -839818 |
-| 108 | merged | failure, skipped | refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates | +1 -269174 |
-| 107 | merged | failure, skipped | refactor(purge): delete 68.6K dead juju-lite lines & shrink agent prose 99.75% (AGENTS.md 2.0 KB) | +160 -91436 |
+
+## 175. feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments
+
+Fleet D FD4 (Opus 5.5): Adds 1-click Quick Edit (Title, C1-C3 Thumbnail, Calendar date) across List/Board/Calendar/Steps logging every tweak to Edit History, adds scripts/juju_attach_packaging.py for external agents/threads, and hides all 3 fake seeded demo comments in Approvals -> Comments. Verified: 25/25 new + 212 wider tests, 8/8 law lint.
+
+## 174. feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card
+
+Fleet D FD3 (Opus 5.5): Adds live Colab Drama 3 auto-sense pill + 'Copy Auto-Connect Colab Snippet', strips all hardcoded 1.3/Locked 1.3.5 Seals labels + adds 'Reload Seals & Skills', and adds 5-row Standalone Studio Check card in Settings & Computer. Verified: 319 passed / 0 failed, 17/17 new tests, 4/4 planted faults, 8/8 law lint.
+
+## 173. feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles
+
+Fleet D FD2 (Opus 5.5): Renders 12/12 real YouTube breakout thumbnails (0 CSP errors) with 'Bend for <Channel>' + weekly refresh bar; collapses Chat right rail into ONE serene 'Auto-active on every film' Studio Brain card with plain-English lessons & collapsed Behind-the-Curtain drawer; removes raw vid_ IDs from Numbers -> Niche tests. Verified: 21/21 new tests, 16/16 planted faults, 8/8 law lint.
+
+## 172. feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload
+
+Fleet D FD1 (Opus 5.5): Fixes /api/curtain false '23 items' to calm; adds POST /api/ideas/bend-outlier & weekly /api/ideas/refresh-outliers; adds zero-cookie Colab auto-register snippet + /api/voice/fish/auto-register; adds POST /api/seals/reload & POST /api/studio/standalone-check (40ms cold / 3ms warm). Verified: 24/24 new tests, 4/4 planted faults, 8/8 law lint.
+
+## 171. feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock)
+
+Cleans out slop-teaching rules, wires Studio Director (`supervisor`) directly to `thumbnail_designer` & Seals 1.3.5, and adds the 90-format Global Non-Dual Mysticism / Power / Consciousness perpetuity catalog.
+
+### Summary
+- **De-slopped:** Stripped mandatory `@PallidPope` brick-word/concentric-circle stamping (clean museum canvas grain default; subtle texture rare & story-earned only), removed all `80ms` nerd jargon, and banned stale vault-pile recycling + from-scratch AI generation + art-project abstractions (cubist shards, empty curtains, solo throne portraits, broken watches, blurry stock faces).
+- **Locked Proven Laws:** Zero-From-Scratch real-artwork extraction (preserve 100% original brushwork + organic edge completion), Half-Millisecond Human Communication Law (`<=0.5ms`), Always Fresh-Harvest First (Wikimedia/Cleveland/Met + Pinterest JSON), and Proven Seal Ink Physics (White on Red, Black preferred on Orange, Black strictly on Yellow).
+- **Global 90-Format Catalog:** Added `packaging/global_mysticism_catalog.py` (30 Red Global Non-Dual Mysticism incl. Kashmir Shaivism / Utpaladeva / Abhinavagupta, Nilotic / Meroitic / Kemetic Papyrus, Taoist / Chan / Shinto Ukiyo-e, Persian Sufi, Celtic / Nordic + 30 Orange Global Power + 30 Yellow Global 0.5ms Perception Shock).
+- **Studio Director Wiring:** Upgraded `supervisor.json` to Seals 1.3.5, wired `thumbnail_designer` handoff, and injected the 1.3.5 contract block for `supervisor` in `prompt_compiler.py`.
+
+### Verification
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS** (all 10 protected files untouched)
+- `pytest`: **83/83 PASS**
+
+## 170. feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips)
+
+Fleet C FC5 (Opus 5.5): Fixes daily break-even to month_cost / days_in_month ($310/31d -> $10.00/day, never $103.33); adds Profit Calendar tab with complete-day streaks; ranks Latest Video by first-day views with Top-10 drawer & alerts; adds 7-day avg on Views, >120d monthly rollup, exact hover tooltips, Sankey A->B tooltips & per-video ROI/Cost incomplete. Verified: 66/66 pytest, 9/9 planted faults, 8/8 law lint.
+
+## 169. feat(juju-lite 1.3.7 FC4B): Wire Panoptics Numbers API, qa_frames, 409 guards, P0 security, real Autopilot & 1.3.7 bump
+
+Fleet C FC4B (Neon Med): Wires yt_numbers + youtube_sync into /api/numbers?period_days=, /api/numbers/import, /api/numbers/freshness & 6h refresh loop; attaches qa_frames frame_url on Timeline/Scenes; 409 FinishedMasterError; P0 /api/media/file & purge-test-videos privacy locks; per-user SSRF-safe Colab voice; real Autopilot (21m, make_formula_film); sw.js gold-7 + VERSION 1.3.7. Verified: 907/907 pytest, 8/8 law lint, Polish Bench 78.7 -> 97.5.
+
+## 168. feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab
+
+Fleet C FC2 (Opus 5.5): Replaces empty bar charts with 4-column Panoptics Net Profit Money Flow Sankey (Money flow | Donut), 9 KPI sparkline tiles, Financial Performance chart with Not-in-yet lag band, smooth Views/Audience/RPM curves, Traffic/Device/Top Video bars, Latest Film checkpoints, Details tab + Studio CSV drop zone. Verified: 780/780 pytest, 83+79 targeted, 87/91 browser checks, 8/8 law lint.
+
+## 167. 
+
+
 
 ## 166. feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card
 
@@ -437,89 +483,3 @@ Completes Wave 1+2 integration:
 - `apps/juju-lite/seal_desk_engine.py`: `ensure_cutout_png()` (local `$0.00` MIT `BiRefNet_lite` ONNX + SHA-256 cache), `timeline.v2` 7-mode compiler forwarding all Wave-1 Rust primitives, `save/load_episode_skeleton()`, word-clock `0.0s` noun lock, `<=3.8s` thought cap + `>4.0s` `thesis_accumulate`, hard readiness gates (`unspoken_folio_quote`, `stacked_thought_cards`, `long_static_thought_card`, `low_vision_resonance`), and 1-call `run_contact_sheet_vision_critic()` inside `auto_polish_timeline()`.
 - `apps/juju-lite/server.py`: Wired exact keyword args + `anchors`/`locked_quotes`/`locked` aliases for `longform_script_engine.build_topdown_episode_skeleton()`.
 - Verified integrated across ALL Wave 1+2 suites: 43/43 PASS (`test_timeline_api_126.py` + `test_seal_desk_engine_126.py` + `test_os_director_wave8.py`), `juju_law_lint.py` 8/8 PASS.
-
-## 115. feat(jlr-126): Wave-1 Pure-Rust Three Pillars x Bygone primitives + Wave-2 7-Act top-down script & director
-
-Merges Wave-1 Pure-Rust graphics primitives and Wave-2 Top-Down 7-Act Script & Word-Clock Director:
-- `crates/juju-potion-fast/src/{canvas,seal_desk_os}.rs`: `blur_rgba_separable()`, persistent sharp→blur chapter stage with O(1) `OsStageCache`, RGBA `cutout_alpha` + silhouette drop-shadow + ease-in-out rail slide, 2D affine `angle_deg` rotation + clamped zoom/pan, `inactive_blur_px <= 18.0` rack-focus triptych, full-bleed dimmed live-highlighted `folio_lines`, `reveal_lines` thesis accumulation, crimson `#CC2222` emphasis, strengthened `CoolLunar` slate-indigo LUT + deterministic 35mm grain.
-- `apps/juju-lite/longform_script_engine.py`: `TOPDOWN_7ACT_BUDGETS`, `build_topdown_episode_skeleton()` (3 Seals with verbatim `powers/folio/quotes.json`), `validate_spoken_quote_lock()`, `render_topdown_prompt_contract()`.
-- `scripts/potion_flow/os_director.py`: Hard Spoken-Quote Lock (`>=60%`), Anti-Dead-Air Thought Card Law (zero back-to-back, `reveal_lines` on `>4s` cards), Wave-1 Rust passthrough, `sanitize_thematic_titlebar()`.
-- Verified: `cargo test` 74/74 PASS + release binary built, `test_os_director_wave8.py` 24/24 PASS, `juju_law_lint.py` 8/8 PASS.
-
-## 114. feat(jlr-126): compact Juju Lite Seal Desk 2.0 cockpit, 7-Act skeleton API & instant shot controls
-
-Wave 2A (merging as we go):
-- `apps/juju-lite/server.py`: `timeline.v2` shot normalization, `GET /timeline` returns `episode_skeleton` + 7-mode `visual_modes` catalog, `POST /timeline/skeleton`, and instant metadata-only `POST /timeline/swap-shot` (0 crawl) with defensive `ensure_cutout_png` hook.
-- `apps/juju-lite/web/js/views/videos.js`: Compact Top-Down Bar (Readiness pill, 7-Act Skeleton status / `Lock 7-Act Skeleton`, `Vision Auto-Polish`, `Render 1080p`) + per-shot 7-mode dropdown, `Cutout PNG` toggle, `Tilt°`/`Zoom` micro-controls, and Bond/Cue/Vision badges.
-- Verified: `node --check videos.js` OK, `pytest` 20/20 PASS, `juju_law_lint.py` 8/8 PASS.
-
-## 113. chore(jlr-126): ignore vendored headless Chrome & cached Folio plates, commit Dec 9 docs
-
-Cleans up T3 Code's `+39,484` untracked working-tree noise by adding `/powers/motion/vendor/` (downloaded `chrome-headless-shell` + 38,549-line license) and `/powers/folio/plates/` (locally downloaded Archive.org `.jp2` cache) to `.gitignore` (keeping all files 100% intact on disk), and tracks the 4 Dec-9 architectural handoff docs in `docs/`.
-
-- `python3 scripts/juju_law_lint.py` -> 8/8 PASS
-
-## 112. feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish
-
-## Summary
-Rigorous Wave-3 + visual-audit polish across all 3 Seals (`RedSeal`, `OrangeSeal`, `YellowSeal`), verified end-to-end strictly through Juju Lite HTTP API + Pure-Rust `juju-potion-fast` 1080p30 renders.
-
-### What Shipped
-1. **Crawler Taste & Era Intelligence (`apps/juju-lite/harvester/web_crawl_connector.py`):**
-   - 4-mode era classifier (`modern_cinema`, `archival_esoteric`, `strategic_noir`, `surreal_liminal`) with semantic token-overlap relevance scoring (`score_candidate_relevance`).
-   - Parallel `site:pinterest.com` `ddgs` fetcher + Wikimedia fallback-only on `modern_cinema` beats (removed `"35mm"` lens-chart trigger).
-   - **Zero-token local Tesseract OCR gate** (`detect_burned_in_text_slop`) blocking blog banners, lens charts (`50mm`/`85mm`), medical diagrams, `.ai` watermarks, and stock watermark brands (`videvo`, `shutterstock`, `getty`, `istock`, `alamy`, `pond5`).
-   - PIL pixel aesthetic vetoes (`assess_image_aesthetics`): white-border cutouts (`>48%`), flat frames (`<14` std), bright SaaS UI headers, and rainbow mobile-game/cartoon screenshots (`vivid_pct >= 0.22` across `>= 8` hue buckets).
-2. **Director Thought Cards & Curated-Shot Preservation (`scripts/potion_flow/os_director.py`):**
-   - `extract_punchy_thought_line` ensures complete sentences/clauses with zero dangling truncations or clock-colon splits (`5:15`).
-   - 5-pivot `REAV_CENTER_ROTATION` with zero back-to-back duplicate thought cards.
-   - Fixed `_auto_wire_6_structures` so films with authored `thought_card`s never have curated `os_window` visual shots overwritten with `"Notice that."`.
-   - Allowed genuine widescreen cinema windows (`rh < 0.45 and rw < 0.44`).
-3. **Juju Lite Readiness, Auto-Polish, Cross-Seal Uniqueness & UI (`apps/juju-lite/seal_desk_engine.py`, `server.py`, `videos.js`):**
-   - `evaluate_timeline_readiness` + `auto_polish_timeline` + `POST /api/videos/{id}/timeline/auto-polish`.
-   - Shared cross-seal visual ledger (`JUJU_SHARED_VISUAL_LEDGER`) enforcing **0% image overlap** across channels.
-   - Readiness pill, `Auto-Polish` button, and inline `titlebar` editor in `videos.js`.
-
-### Verification (Exact Gates Run on This Commit)
-- `python3 scripts/juju_law_lint.py` -> **8/8 PASS** (20.93 ms)
-- `python3 scripts/pins-check.py .` -> **gone: 0**
-- `node --check apps/juju-lite/web/js/views/videos.js` -> **OK**
-- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml` -> **66 passed, 0 failed**
-- 12-suite `pytest` -> **149 passed, 0 failed** (including 120-beat 20-minute stress test, OCR/cartoon/watermark vetoes, and auto-wire preservation)
-- Live 3-Seal 1080p30 E2E through Juju Lite HTTP API: **20/20 unique images (0 cross-seal dupes)**, real pre-1929 Folio scans (Ptah-Hotep 1918, Sun Tzu 1910, Bergson 1910), visually inspected frame-by-frame across all 3 approval sheets and 1080p 12-frame MP4 strips.
-
-## 111. feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap
-
-## What Changed
-- **Guaranteed $0.00 Non-Stock Open-Web + IIIF Harvester** (`apps/juju-lite/harvester/web_crawl_connector.py`, `longform_harvester.py`):
-  - 3-tier zero-key parallel supply: `ddgs` open-web + direct `i.pinimg.com/originals/` Pinterest index, live-verified V&A / Wellcome / Cleveland IIIF (with 2-word anchor distillation), and Wikimedia / Flickr `_b.jpg` / NASA.
-  - Strict anti-stock & anti-AI-slop domain blocklist (zero Pexels/Pixabay/Unsplash/Shutterstock/Craiyon/Stockcake) + cinematic aspect-ratio guard (`0.58 <= w/h <= 2.35`).
-  - Fixed all 4 DR2 `0/7` harvester root causes: raised `retry_budget_s_param` `17s -> 45s` + guaranteed `20s` post-Stage-1 retry budget, relaxed Stage-0 deadlines, wired non-stock crawl into `MODERN_PSYCH`, resilient fallback on OAuth Vision 429/timeout, and persisted `alternatives[]` per beat.
-- **Single-Door Seal Desk Engine Wired Directly into Juju Lite** (`apps/juju-lite/seal_desk_engine.py`, `apps/juju-lite/pipeline.py`, `scripts/potion_flow/os_director.py`):
-  - `pipeline.py::render_video_1080p` now short-circuits `is_seal_desk` BEFORE legacy `recipe_compiler` straight into `seal_desk_engine.render_seal_desk_mp4`.
-  - Hydrates real pixel-space Folio `line_rects`, enforces exact editable shot titlebars (zero fallback title leaks), enforces `max_uses=1` (zero modulo recycling), generates 4-column visual `approval_sheet.jpg`, and widens 3-window layout slots so 16:9/3:2 photography never triggers tiny-window rejections.
-- **VidRush-Style Editable Timeline & Targeted Shot-Swap (API + UI)** (`apps/juju-lite/server.py`, `apps/juju-lite/web/js/views/videos.js`):
-  - Added `GET /api/videos/{video_id}/timeline`, `POST /api/videos/{video_id}/timeline/swap-shot`, and `POST /api/videos/{video_id}/timeline/re-render`.
-  - Added `Timeline` sub-tab in `videos.js` (zero edits to `ideas.js`, `app.css`, or Fish Drama 3 `.ipynb` files).
-
-## Verification (Live End-to-End Through Juju Lite HTTP API)
-- `GET /api/videos/vid_jlr126_e2e_redseal_proof/timeline?build=1` -> HTTP 200, **7/7 unique non-stock images** (0 repeats, 0 stock slop, 3 alternatives/shot, real 1918 Ptah-Hotep Folio scan on `approval_sheet.jpg`).
-- `POST /api/videos/vid_jlr126_e2e_redseal_proof/render-1080p` -> HTTP 200, **86.355s 720p30 Pure-Rust MP4** (`48.51 MB`, `-14.3 LUFS`, `-1.9 dBTP`, `0` freezes, `0.0s` unintended silence).
-- `POST /api/videos/vid_jlr126_e2e_redseal_proof/timeline/swap-shot` + `POST /timeline/re-render` -> HTTP 200, cleanly swapped `shot_009` live, refreshed `approval_sheet.jpg`, re-rendered MP4 with exact titlebars (`HALF BREATH`, `LATE LAMP`, `IRON HINGE`, `STEADY HAND`, `WINDOW RAIN`, `CALM LEDGER`).
-- Gates: 137 pytest PASS (12 suites), 66 Rust `cargo test` PASS, `juju_law_lint.py` 8/8 PASS, `pins-check.py` `gone: 0`, `node --check videos.js` OK.
-
-## 110. fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check
-
-Fixes 3 test regressions surfaced by the Great Purge + strict circuit breakers: (1) supplies 4x unique synthetic assets in `benchmark_longform_3seals_20m` so 20-minute 3-Seal stress runs satisfy `max_uses=1` without disabling the no-recycle breaker; (2) inlines `_load_wav`/`_silence_runs` in `powers/voice/test_fish_drama3_takegate.py` after deleting one-off proof scripts; (3) asserts `q-red-amenemapt-silence` resolves strictly to `budge-amen-em-apt-1924` (never `ptah-hotep-1918`) when plates exist on disk. Verified: 123/123 pytest pass, 66/66 cargo test pass, 8/8 `juju_law_lint.py` pass.
-
-## 109. refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character
-
-Great Purge Worker 2 (PR 4/4): removes 839,818 dead lines across 2,487 legacy files in `powers/bakeoff/`, `runs/character/`, `flow/`, `mockups/`, dead `powers/{kora,motion,hand,quill,board,relic,score,forma}`, `taste/`, `harvest/wave1/`, `juju-lowpoly/`, and `tools/`. Preserves `powers/{voice,ear,folio,jolteon}`, `powers/forma/cast/library/`, `runs/meter/*`, and all protected/pinned files. 58/58 pytest pass, `server.APP_VERSION=1.2.6`, 0 pin regressions.
-
-## 108. refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates
-
-Great Purge Worker 3 (PR 3/4): removes 269,174 dead lines across 606 files in legacy `scripts/`, `systems/lot_jade_core/`, `packaging/`, and 11 unreferenced Rust crates in `crates/`. Preserves all protected files, `juju-potion-fast`, `juju-conduct`, `juju-skills`, Seals `doctor --all-seals`, and `scripts/potion_flow/`. 75/75 pytest pass, 0 pin regressions.
-
-## 107. refactor(purge): delete 68.6K dead juju-lite lines & shrink agent prose 99.75% (AGENTS.md 2.0 KB)
-
-Great Purge Worker 4 (PR 2/4): removes 91,436 lines across 427 files (68,597 dead `apps/juju-lite/` lines + 3,531,568 B -> 8,995 B agent prose, 99.75% reduction; root `AGENTS.md` shrunk 8,626 B -> 2,055 B). Preserves `server.py`, `ideas.js`, `app.css`, `WORKER.md`, `docs/AMBI-EAR.md`, `CANON.md`, `jstack/PRINCIPLES.md`, `contracts/*.schema.json`. 77/77 pytest pass, `server.APP_VERSION=1.2.6`.

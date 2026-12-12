@@ -1,6 +1,114 @@
 # Juju day log, newest first
 
-Rebuilt 12:07 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 14:09 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 14:08 EAT — TEHUTI — Juju Lite FD1: studio calm when nothing is broken, breakout bending, Colab auto-register, live Seals reload, standalone check (pushed, no PR)
+- Harness: Claude Code (claude-opus-5-5), lane FD1 of lead thread 13fdbd46.
+- Changed: branch feat/jlr-137-fd1-standalone-colab-bend-reload head 0e005818 (3 commits on 4f7ffb05, which is origin/main and one commit past f60ea9db). Files: apps/juju-lite/server.py, tools_engine.py, seals_bridge.py, and the new test_fd1_standalone_autonomy_137.py with 24 tests.
+- Why/verdict: the old curtain counted 7 superseded failed renders plus 16 crash-log bugs, which showed as "23 items need attention". On a copy of the live DB the old code said 23 and the new code says calm with 0 broken and 0 waiting, matching the pulse (Measured).
+- Verified: law lint 8/8. 382 passed in the wide run. The only 4 failures (p4 seat-line, 3 in fish_drama3_colab) fail the same way at base 4f7ffb05. 4 planted faults were each caught. Real HTTP walk: snippet, auto-register with no cookie, and status. Standalone check took 40 ms cold and 3 ms warm (Measured).
+- Status/open: pipeline.py still reads the shared fish_colab_voice row (other lane). No UI buttons yet for bend, refresh or reload (UI lane). The tunnel Host path is untested.
+
+---
+
+## 2026-12-12 13:57 EAT — TEHUTI — Correction: Juju Lite FD4 phone List edit path proven, receipt split by commit
+- Harness: Claude Code (claude-opus-5-5), lane FD4.
+- Changed: no code. Clicked once more on a scratch copy at 390x844 and head b6e7e167: List row ... menu -> 'Edit title & thumbnail' opens the edit sheet with the title filled; Esc closes; 0 page errors. Receipt now names the commit each measurement was taken at (save toast, Calendar move and history rows were measured before b6e7e167).
+- Why/verdict: the phone hides the row pencil, so the menu is the only List edit path on a phone — now proven. Wider suites at head: 212 passed, 1 skipped (Measured).
+- Status/open: repeated revisions and Refresh in Edit History are proven by a Node test only, not in the browser. Other open items unchanged (missing server route, stale CLI thumbnail until reload).
+- Related: runs/juju-lite/fd4_walk_20261212/receipt.json · runs/juju-lite/fd4_walk_20261212/v3_phone_menu.png
+
+---
+
+## 2026-12-12 13:56 EAT — TEHUTI — Juju Lite 1.3.7 FC6 browser gauntlet: 9 flaws found and fixed (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane FC6 of lead thread 13fdbd46.
+- Related: runs/juju-lite/v137_gauntlet_shots/GAUNTLET_137_REPORT.md
+
+---
+
+## 2026-12-12 13:55 EAT — TEHUTI — Juju Lite FD4: one-click title, thumbnail and date edit with packaging CLI, pushed to feat branch
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite FD4: one-click title, thumbnail and date edit with packaging CLI, pushed to feat branch
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 2204833a)
+- Ambi asked for a one-click Quick Edit for title, thumbnail and calendar date across Videos List, Board, Calendar and Steps, plus a CLI to drop in Red/Orange/Yellow packaging.
+- Built video_packaging_ops.py (engine), scripts/juju_attach_packaging.py (CLI), a Videos edit box with Edit History, and hid the seeded @danielk_notes demo comment in Approvals.
+- Verified: FD4 pytest suite and neighbouring suites pass (94 at last gate), law lint 8/8; click walk run on a scratch copy of the DB and port 4891, never live :4800.
+- Branch feat/jlr-137-fd4-quick-edit-packaging-and-clean-comments pushed to origin. Brief said base f60ea9db; origin/main was 4f7ffb05 and was used instead.
+- Open: final wider test run was still in progress when the log ended; the phone List menu was checked in a scratch walk, result not confirmed in the transcript.
+- Files changed: ~/.t3/worktrees/juju/t3-c7dbd1af-a43f33a2b8fe1fa8/apps/juju-lite/video_packaging_ops.py; ~/.t3/worktrees/juju/t3-c7dbd1af-a43f33a2b8fe1fa8/scripts/juju_attach_packaging.py; ~/.t3/worktrees/juju/t3-c7dbd1af-a43f33a2b8fe1fa8/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-c7dbd1af-a43f33a2b8fe1fa8/apps/juju-lite/web/js/views/approvals.js; ~/.t3/worktrees/juju/t3-c7dbd1af-a43f33a2b8fe1fa8/apps/juju-lite/test_fd4_title_thumb_edit_and_cli_137.py
+- Status: in-progress — branch pushed and gates green, final wider test run and phone-menu check not yet confirmed
+
+---
+
+## 2026-12-12 13:50 EAT — TEHUTI — Juju Lite FD4: one Edit box for title, thumbnail and date; attach-packaging CLI; fake demo comments hidden (pushed, no PR)
+- Harness: Claude Code (claude-opus-5-5), lane FD4 of lead thread 13fdbd46.
+- Changed: branch feat/jlr-137-fd4-quick-edit-packaging-and-clean-comments head b6e7e167 (3 commits on main 4f7ffb05, not f60ea9db). New apps/juju-lite/video_packaging_ops.py (title/thumbnail C1-C3/date/description save, logged in Edit History, ?v= cache bust, old thumbs kept in packaging/history), new scripts/juju_attach_packaging.py (--video --thumb --c2 --c3 --title --due --db --clean-demo-comments), Edit button on List, Board, Calendar and Steps header (never on Past LOT rows), approvals.js hides the 3 seeded demo comments with the empty line 'No viewer comments waiting — sync YouTube to pull real comments'.
+- Why/verdict: kept. Measured: law lint 8/8; 96 tests passed (fd4 25 with 4 planted faults caught); scratch-copy click walk at 1440x900 and 390x844 — save toast, Calendar moved to Dec 13, new thumbnail pixel on the card, 2 history rows, 0 fake comments, 0 page errors. Live DB, live folder and :4800 untouched; $0 spent.
+- Status/open: server.py has no POST /api/videos/{id}/packaging and no /api/seals/reload — without the route the app saves title+date only and says so; glue route for the lead in runs/juju-lite/fd4_walk_20261212/glue_server.py. A thumbnail attached by CLI shows stale in an open app until reload (needs ?v=<mtime> in the server's thumbnail_url). Live demo comment rows stay until someone runs --clean-demo-comments.
+- Related: runs/juju-lite/fd4_walk_20261212/receipt.json · runs/decision.tsv row 726 · apps/juju-lite/test_fd4_title_thumb_edit_and_cli_137.py
+
+---
+
+## 2026-12-12 13:42 EAT — TEHUTI — Juju Lite FD2: breakout thumbnails + Bend for the channel, calm Studio Brain sidebar, film titles in Niche tests (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane FD2 of lead thread 13fdbd46.
+- Changed: branch feat/jlr-137-fd2-breakouts-bend-and-calm-sidebar head 166c9f7d (2 commits on main 4f7ffb05, not f60ea9db; views unchanged between them). Files: ideas.js, chat.js, numbers.js, new test_fd2_breakouts_sidebar_137.py. Breakout cards show the real YouTube thumbnail with the multiplier (12/12 load, no inline onerror); "Turn into Video" replaced by "Bend for <channel>"; Refresh Breakouts + weekly auto refresh that never forges over Concepts. Chat inspector: one Studio Brain card ("Auto-active on every film", plain-English lesson/memory on their own line, model named in words with 1-tap switch), references + drawer list folded behind a closed "Behind the curtain · Brain & Model". Niche tests rows show the film title, never vid_ ids.
+- Why/verdict: Ambi's 4 screenshots of 12 Dec. Measured on a scratch copy (:4877): 2 click walks at 1440x900 and 390x844, 0 CSP errors, Make 21m Film created a 21-min video with its seal row; 21 tests pass, 16 planted faults caught; law lint 8/8; 183 neighbour tests pass.
+- Status/open: POST /api/ideas/bend-outlier and /api/ideas/refresh-outliers do not exist on main. Until a server lane builds them, Bend falls back to this channel's own concepts that share a subject word (10 of 12 real LOT breakouts show an honest "bend service offline" line) and the weekly note switches to "tap Refresh". Assumed contracts: bend -> {angles:[{title,hook,why}]}, refresh -> {run, findings}. test_p4 test_every_seat_line_and_greeting_is_plain fails on main 4f7ffb05 too (".py" inside bot spec thumbnails_titles from PR #171), not this lane.
+- Related: evidence runs/juju-lite/fd2_breakouts_sidebar_137/ (walk.json, walk2.json, 15 PNGs).
+
+---
+
+## 2026-12-12 13:34 EAT — TEHUTI — Juju Lite FD3: Colab auto-sense pill, live Seals version + reload, Standalone Studio Check (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane FD3 of lead thread 13fdbd46.
+- Changed: branch feat/jlr-137-fd3-autosense-colab-dynamic-seals-ui head 93a5caf0 (1 commit on origin/main 4f7ffb05), 5 files: settings.js, voice_picker.js, modals.js, computer.js, new test_fd3_autosense_standalone_137.py. Colab pill reads only the server probe; 1-tap snippet copy; no typed Seals 1.3 labels left (follows /api/seals/catalog); Reload Seals and Skills in Channels + Agents and Skills; 5-row Standalone Studio Check in Models and Tools + Pipeline Map.
+- Related: juju-lite 1.3.7 Fleet D.
+
+---
+
+## 2026-12-12 12:48 EAT — TEHUTI — Correction: Juju Lite Numbers FC5, monthly view fixed and what is live on merge
+
+- Harness: Claude Code (claude-opus-5-5), lane FC5. Corrects the FC5 entry above.
+- Changed: branch head now 618db26d (4 commits on main 46334f28). Month view showed month revenue under "Avg rev/day" (planted test now catches it); "All time" rolled up to months by name even with 12 days of data, now only when the data spans over 120 days; CPM tiles from period sums; 390 px phone render looked at (runs/juju-lite/fc5_numbers_phone_390.png), ranking list and calendar cells fixed. 66 passed, law lint 8/8, 9 planted faults caught.
+- Why/verdict: the earlier entry said everything waits on FC4B. Not so: the calendar, monthly rollup, delta copy and this month break-even line from the local ledger go live on merge without server.py. Needs the payload wired into /api/numbers (FC4B, server.py): first-day ranking list, alerts, per-film cost by kind, server break-even series.
+- Status/open: per-film ROI never fills yet, because per-film revenue is not measured server-side (shows "—" or "Cost incomplete"). The server also sends series_month, granularity and profit_calendar; the client recomputes all three and does not read them. No PR, not merged.
+
+---
+
+## 2026-12-12 12:43 EAT — TEHUTI — Juju Lite Numbers FC5: break-even line fixed to month cost per day, profit calendar, first-day ranking (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane FC5 of lead thread 13fdbd46.
+- Changed: branch feat/jlr-137-fc5-panoptics-39-52-inject head 7d1cc64f (3 commits on main 46334f28), 5 files only: yt_numbers.py, numbers_charts.js, numbers.js, test_numbers_data_137.py, test_numbers_charts_137.py. Break-even line = month cost / days in month (planted: $310 in a 31-day month, 3 uploads draws $10.00, never $103.33), grey dotted step line; per-upload figure kept in its own Break-even / upload tile. Profit calendar (Details > Calendar), latest film ranked by first-day views with its 10-film list, channel-normal alert chips, 7-day views average, monthly rollup for All / over 120 points, per-film ROI with Cost incomplete, flow tooltips to the cent with (incomplete).
+- Why/verdict: the old line compared a film cost with a day revenue (wrong number on main).
+- Verified: 66 passed across the 5 named test files; law lint 8/8; node --check both files; 7 planted faults each failed their test then restored; headless Chrome render looked at (runs/juju-lite/fc5_numbers_look.png), 2 visual faults found and fixed.
+- Status/open: server.py does not call build_panoptics_numbers_payload yet, so the live app shows these only once FC4B wires it; over-120-day windows reach the client only via period All. No PR, not merged. :4800 and live DB untouched, $0.
+
+---
+
+## 2026-12-12 12:25 EAT — MUNGURA — Juju Lite Numbers: 13 minutes of the reference live video studied, break-even line found wrong on main
+
+- Harness: Claude Code (claude-opus-5-5), read-only lane B1B of lead thread 13fdbd46.
+- Changed: wrote runs/juju-lite/panoptics_39_52_delta.md (gitignored) plus evidence in runs/juju-lite/panoptics_39_52/ (39:00-52:00 clip only, 777 s 1080p60, 78 frames, 25 crops, 2 s bursts, local faster-whisper transcript 170 segments, $0). No tracked file edited, nothing pushed, :4800 untouched.
+- Why/verdict: the 6-still spec was wrong on break-even. The reference draws a dotted line of the month cost spread per day; ours (main 46334f28, numbers_charts.js:453, yt_numbers.py:2300) draws cost per upload on a per-day axis. Also: latest film should rank by first-day views, not lifetime; flow should show no cost side when cost is 0. Added a P&L calendar, per-film ROI, alert sentences, monthly bucketing over 120 days, 7-day average.
+- Status/open: P0 fixes 1-3 are not started. The break-even formula is Judged (month cost / days); Ambi decides.
+- Related: runs/juju-lite/panoptics_relay_reav_spec.md, PR #168.
+
+---
+
+## 2026-12-12 12:18 EAT — MUNGURA — Juju Lite 1.3.7 Fleet C landed on main: PRs 165-168 merged 12:07-12:08 EAT, context pack resynced 12:09 with a new sheet
+
+
+**Why verdict.** The 12:06 FC2 entry and the 11:27/11:36 FC4A entries recorded "pushed, no PR"; the lead merged the whole fleet within two minutes, so the branch state on record was superseded. Verified from the main-branch log and GitHub mergedAt timestamps, not from a worker summary.
+
+**Status open.** The 12:07 pack sheet predates #167 and #168, so its now.md/pull-requests.md stop at #166 until the next two-hourly sync; now.md itself flags the FACTS count mismatch (60 merged vs six list merges). On main the tree is dirty: juju-motion/skills/style-sampling/SKILL.md, runs/decision.tsv, runs/meter/cap.json, runs/meter/ledger.jsonl. Numbers board still needs /api/numbers wired to the FC1 builder and sw.js precache; FC4B must wire server.py to make_formula_film (FinishedMasterError currently answers 400, not 409).
+
+**Related.** https://github.com/AmbessaTrades/juju/pull/165 , /166 , /167 , /168 ; context-repo commit 1241d1c.
 
 ---
 

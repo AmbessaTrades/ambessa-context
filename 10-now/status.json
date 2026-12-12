@@ -1,8 +1,113 @@
 {
- "as_of": "12:07 EAT, Sat 12 Dec 2026",
+ "as_of": "14:09 EAT, Sat 12 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 172,
+   "title": "feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "QUEUED",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T11:09:07Z",
+   "merged": "2026-12-12T11:09:11Z",
+   "added": 1754,
+   "removed": 55
+  },
+  {
+   "number": 171,
+   "title": "feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:54:18Z",
+   "merged": "2026-12-12T09:54:21Z",
+   "added": 499,
+   "removed": 125
+  },
+  {
+   "number": 170,
+   "title": "feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:49:59Z",
+   "merged": "2026-12-12T09:50:03Z",
+   "added": 1485,
+   "removed": 90
+  },
+  {
+   "number": 169,
+   "title": "feat(juju-lite 1.3.7 FC4B): Wire Panoptics Numbers API, qa_frames, 409 guards, P0 security, real Autopilot & 1.3.7 bump",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:49:53Z",
+   "merged": "2026-12-12T09:49:56Z",
+   "added": 874,
+   "removed": 68
+  },
+  {
+   "number": 168,
+   "title": "feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:08:35Z",
+   "merged": "2026-12-12T09:08:38Z",
+   "added": 2704,
+   "removed": 245
+  },
+  {
+   "number": 167,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:07:42Z",
+   "merged": "2026-12-12T09:07:46Z",
+   "added": 1801,
+   "removed": 94
+  },
+  {
+   "number": 166,
+   "title": "feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:07:35Z",
+   "merged": "2026-12-12T09:07:39Z",
+   "added": 1335,
+   "removed": 393
+  },
+  {
+   "number": 165,
+   "title": "feat(juju-lite 1.3.7 FC1): Panoptics analytics data engine, Studio CSV/ZIP importer, deduplicated cost join & 3-state money flow",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T09:07:28Z",
+   "merged": "2026-12-12T09:07:32Z",
+   "added": 3368,
+   "removed": 0
+  },
   {
    "number": 164,
    "title": "feat(juju-lite 1.3.7 P5): Deterministic craft_polisher auto-polish engine & sharpen all system prompts, skills and studio MDs",
@@ -678,110 +783,6 @@
    "merged": "2026-12-11T03:37:53Z",
    "added": 537,
    "removed": 0
-  },
-  {
-   "number": 112,
-   "title": "feat(jlr-126): 3-Seal visual rigor, zero-token OCR/cartoon/watermark gates, readiness & auto-polish",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T19:39:34Z",
-   "merged": "2026-12-10T19:40:02Z",
-   "added": 2035,
-   "removed": 107
-  },
-  {
-   "number": 111,
-   "title": "feat(jlr-126): zsh non-stock open-web + IIIF harvester, single-door Seal Desk Juju Lite wiring, and VidRush-style editable timeline & shot-swap",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T18:35:47Z",
-   "merged": "2026-12-10T18:36:46Z",
-   "added": 3936,
-   "removed": 24
-  },
-  {
-   "number": 110,
-   "title": "fix(jlr-126): post-purge 123/123 test parity — unique 20m stress pool & strict folio check",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T17:30:19Z",
-   "merged": "2026-12-10T17:30:25Z",
-   "added": 51,
-   "removed": 11
-  },
-  {
-   "number": 109,
-   "title": "refactor(purge): remove 839K dead lines across bakeoff, mockups, legacy powers & runs/character",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T17:17:53Z",
-   "merged": "2026-12-10T17:18:29Z",
-   "added": 0,
-   "removed": 839818
-  },
-  {
-   "number": 108,
-   "title": "refactor(purge): remove 269K dead lines across legacy scripts, systems, packaging & crates",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T17:17:49Z",
-   "merged": "2026-12-10T17:18:24Z",
-   "added": 1,
-   "removed": 269174
-  },
-  {
-   "number": 107,
-   "title": "refactor(purge): delete 68.6K dead juju-lite lines & shrink agent prose 99.75% (AGENTS.md 2.0 KB)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T17:17:44Z",
-   "merged": "2026-12-10T17:18:20Z",
-   "added": 160,
-   "removed": 91436
-  },
-  {
-   "number": 106,
-   "title": "feat(jlr): executable repo-law linter, prose ablation proof & 4 video circuit breakers",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T17:17:16Z",
-   "merged": "2026-12-10T17:18:15Z",
-   "added": 8626,
-   "removed": 19
-  },
-  {
-   "number": 105,
-   "title": "fix(jlr): 1.26 lightning batched two-stage harvester + mode-aware single-sheet reviewer",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T16:22:52Z",
-   "merged": "2026-12-10T16:23:55Z",
-   "added": 1665,
-   "removed": 369
   }
  ],
  "ledger": {
@@ -908,32 +909,31 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "9d73984a 12 Dec 10:57 Merge pull request #164 from AmbessaTrades/feat/jlr-137-p5-mds-prompts-skills-autopolish",
-  "c7fd3857 12 Dec 10:56 Merge pull request #163 from AmbessaTrades/feat/jlr-137-p4-bot-voice-chat-and-wording",
-  "4cc59347 12 Dec 10:55 fix(p5-137): keep creative_director under its no-growth cap after Seals 1.3.5 merge",
-  "2bc10c3a 12 Dec 10:51 merge origin/main (PR #159 Seals 1.3.5) into P4 bot voice: keep both",
-  "205483e4 12 Dec 10:49 Merge origin/main (3aaca11e) into P5: keep Seals 1.3.5 Vexian doctrine and P5 autopolish",
-  "3aaca11e 12 Dec 10:45 Merge pull request #162 from AmbessaTrades/feat/jlr-137-p3-views-previews-curtain-polish",
-  "1d61ccfc 12 Dec 10:45 Merge pull request #161 from AmbessaTrades/feat/jlr-137-p2-emil-design-eng-shell-and-curtain",
-  "ea402cc3 12 Dec 10:45 Merge pull request #160 from AmbessaTrades/feat/jlr-137-p1-curtain-api-and-polish-bench",
-  "0e960b08 12 Dec 10:43 feat(seals-1.3.5): align Juju Lite thumbnail manager brain & skills with Vexian color-block doctrine (#159)",
-  "5e7a40c1 12 Dec 10:31 fix(juju-lite p3): Final 1080p preview says 'not run yet' instead of 'look again' when the picture check has not run",
-  "135244f9 12 Dec 10:26 fix(juju-lite p3): approval craft checks read in words; Script & Voice preview plays the stage wav and reads the chapter opening",
-  "cf6e489b 12 Dec 10:20 fix(juju-lite p3): phone film pane scrolls with the page so an opened stage card is seen; lightbox keys keep the pinned Escape guard"
+  "4f7ffb05 12 Dec 12:54 feat(seals-1.3.5): de-slop director/thumbnail brain, lock Zero-From-Scratch & Global 90-format catalog (#171)",
+  "f60ea9db 12 Dec 12:50 Merge pull request #170 from AmbessaTrades/feat/jlr-137-fc5-panoptics-39-52-inject",
+  "21e4460d 12 Dec 12:49 Merge pull request #169 from AmbessaTrades/feat/jlr-137-fc4b-server-wiring-and-bench",
+  "618db26d 12 Dec 12:47 fix(juju-lite numbers): month view keeps per-day header tiles; All rolls up only past 120 days of data; phone layout",
+  "15c918d5 12 Dec 12:44 fix(juju-lite 1.3.7): skip malformed local SKILL.md after recording warning in /api/skills/discover",
+  "7d1cc64f 12 Dec 12:42 fix(juju-lite numbers): calendar scales profit and loss days separately; ranking tag stays on its row",
+  "ab280612 12 Dec 12:41 feat(juju-lite numbers): dotted month break-even line, profit calendar, first-day ranking list, 7-day average, monthly rollup, per-film ROI",
+  "ae97e9b1 12 Dec 12:34 fix(juju-lite numbers): break-even line is month cost / days in month; first-day ranking, alerts, calendar, ROI data",
+  "c213818e 12 Dec 12:26 feat(juju-lite 1.3.7): wire Panoptics numbers, P0 security guards, autopilot, scenes frame_url & 1.3.7 bump (FC4B)",
+  "46334f28 12 Dec 12:08 Merge pull request #168 from AmbessaTrades/feat/jlr-137-fc2-panoptics-numbers-ui",
+  "3a312b22 12 Dec 12:07 Merge pull request #167 from AmbessaTrades/feat/jlr-137-fc4a-unified-formula-colab-seals"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
- "attempts": "594 kept, 77 reverted, 52 inconclusive",
+ "attempts": "595 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "5 open pull requests"
+   "detail": "6 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 1"
+   "detail": "branch main, ahead 0, behind 7, uncommitted files outside runs/ 1"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9d73984 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 4f7ffb0 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1044,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  14,
-  8,
-  5
+  3,
+  4,
+  4
  ],
  "sheet_written": true
 }

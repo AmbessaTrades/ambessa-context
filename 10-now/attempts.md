@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 12:07 EAT, Sat 12 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 725 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 14:09 EAT, Sat 12 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 726 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 12-12 10:49 | FD4 | One Edit box saves title, thumbnail and date into every view, with history, and hides seeded demo comments; video_packaging_ops.py + juju_attach_packaging.py CLI + Edit button on List/Board/Calendar/Steps + demo comment filter | no manual edit; 3 fake comments shown | scratch walk: save toast, calendar Dec 13, new thumb pixel, 2 history rows, 0 fake comments, 96 tests pass | kept |
 | 12-11 22:18 | r4-gold-ui | remote shows plain link state + 3 device cards + Copied; remoteLinkState/remoteDevicesFor, copyWithFeedback, probe on Refresh | 2 person cards, toast-only copy | Offline pill real body, 3 cards, Copied->revert 1.6s, 0px overflow | kept |
 | 12-11 22:18 | r4-gold-ui | F focuses Needs Fix without double approve; bind-once keydown, selected card only; inline box -> optimisticRequestChanges | no box, no F | F focuses, typing af approves nothing, status changes_requested | kept |
 | 12-11 22:18 | r4-gold-ui | own-idea bar starts a 21m film on the channel seal; buildCustomTopicPayload + POST /api/videos -> Steps | no bar | POST 200 both sizes, 21.0 min seal_desk rows | kept |
@@ -158,4 +159,3 @@ As of 12:07 EAT, Sat 12 Dec 2026. One row for each change a worker measured (one
 | 11-28 23:31 | map-systems | map design systems carry measured numbers, typed odds laws and the ten-slot brief; qa/odds.py apply: 27 fields given numbers from donor lyRHFOcNMTU at 1080p or engine code; blocks measured, odds, brief | numbers_check 20/12/12 | numbers_check 5/6/6 (left: ids code reads); test_pick 30/30; canon FALSE(1) as before | kept |
 | 11-28 23:22 | script-bend | the spirit bend reads machine because of a tidy closing epigram and a negated parallel; line 20 epigram replaced by a concrete turn; closing refusal cut to one clause | blind smell: machine 4 (donor machine 5) | blind smell: machine 2, ranked more human than its donor (donor machine 4); every bend ranked above its own donor | kept |
 | 11-28 23:18 | feels | zoompan rounds its crop to whole pixels so a slow push stalls and jumps; the push is drawn by PIL (bicubic, float box) and piped into ffmpeg; x264 -tune grain; solemn on_plate_mix 0.45->0.6 (plate dE to vast was 2.56) | pass-1 vast jitter 0.300 px, solemn 0.339 px (apply.py smooth); 54 and 64 direction flips | see powers/feels/proof/smooth.jsonl | kept |
-| 11-28 23:17 | power-gather | the Art Institute's 60-a-minute gap was applied to its IIIF picture server too, so its small pictures came one a second and missed the 3 s window; net.rs: the 1 s gap only on api.artic.edu | cold, candidates in ~5-6 s: q1 14, q2 25, q3 30, q4 20 (runs/after/v1/times.jsonl) | cold: q1 24 in 7.07 s, q2 30 in 5.78 s, q3 30 in 6.33 s, q4 30 in 5.01 s | kept |
