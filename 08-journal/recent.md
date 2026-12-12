@@ -1,6 +1,52 @@
 # Juju day log, newest first
 
-Rebuilt 20:14 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:17 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 22:09 EAT — TEHUTI — Batch 2 Juju films: fixed mismatched pictures and re-rendered Red, Yellow and Orange
+<!-- type: event -->
+**From:** TEHUTI
+
+Batch 2 Juju films: fixed mismatched pictures and re-rendered Red, Yellow and Orange
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
+- Ambi's catch: pictures that did not match the spoken line. Swapped the bad pictures in Red, Yellow and Orange, and fixed the chapter-wide label that caused it.
+- Red master rebuilt (1234.86 s, 1080p30, verify passed) and re-registered in Juju Lite. Its ch5_s12 and ch6_s10 swaps read readiness 100 with 0 defects.
+- Cross-film audit (batch_audit.json) reports 0 duplicate pictures across the three films. Nine title flags were checked at full size and confirmed as real works with no watermarks.
+- Still open: the Orange re-render (rerender3) and the Red and Yellow window-swap passes were still running at the last check. Title-bar credits are drafted but not yet rendered. The line-fit pass (LINEFIT_BRIEF.md) has not started.
+- Files changed: runs/longform-20m-batch2/LESSONS.md; runs/longform-20m-batch2/LINEFIT_BRIEF.md; runs/longform-20m-batch2/tools/titlebar_credits.py; runs/longform-20m-batch2/tools/line_table.py; runs/longform-20m-batch2/yellowseal/titlebar_credits.json; runs/longform-20m-batch2/orangeseal/titlebar_credits.json; runs/longform-20m-batch2/redseal/rerender2.log; runs/longform-20m-batch2/tools/master_frames.py
+- Status: in-progress — Red re-rendered and registered; Yellow and Orange swaps and re-renders still pending, line-fit pass not started.
+
+---
+
+## 2026-12-12 21:21 EAT — TEHUTI — Juju 1.4 live benchmark: three 20-minute Seal films built, rendered and registered in Juju Lite
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.4 live benchmark: three 20-minute Seal films built, rendered and registered in Juju Lite
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
+- Kickoff from lead agent (T3 thread 13fdbd46) asked for 3 voiced 1080p30 Juju 1.4 masters (RedSeal, OrangeSeal, YellowSeal), about 21 min each, timed against yesterday's 12-hour run.
+- Built SEO packs: Red 18 tags, Yellow 17, Orange 18, all under 500 chars with 7 chapters. Picture swaps ran several passes until each film passed the frame-by-frame eye check.
+- Red first render measured -14.2 LUFS with all 6 black breaths at luma 0. A Red re-render started after the ch1 opener fix; its result is not yet verified.
+- All 3 masters registered in Juju Lite at Final QC with thumbnails, title and description; each plays from the app. Timing receipt written. The Day 1 last-second motion fault appears on all 3 films.
+- Still open: Red re-render and its audit, LUFS and luma checks on Yellow and Orange, the scoreboard to the lead thread. Batch 3 starts only if every bar passes.
+- Files changed: runs/longform-20m-batch2/BENCHMARK_TIMING_RECEIPT.md; runs/longform-20m-batch2/LESSONS.md; runs/longform-20m-batch2/tools/register_film.py; runs/longform-20m-batch2/tools/eye_swap.py; runs/longform-20m-batch2/tools/build_seo_pack.py
+- Status: in-progress — Orange and Yellow rendered and registered; Red re-rendering after final fixes, audit still open.
+
+---
+
+## 2026-12-12 20:28 EAT — TEHUTI — Juju seals: round-3 reviews failed 3 tiles, paint-restore speckle fixed, 64-picture wave staged for quota reset
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju seals: round-3 reviews failed 3 tiles, paint-restore speckle fixed, 64-picture wave staged for quota reset
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 334a43ed)
+- Fresh reviewers judged the new round-3 tiles. R-14 (red) and O-17 (orange) failed. Y-15 was also failed, so none of the three went live.
+- Fixed restore_paint.py: the put-back paint was going gritty (a resampling fault). Before/after close-ups checked, speckle gone.
+- Live set unchanged at 21 tiles. The wave is staged: 64 pictures (21 re-cuts with reviewer corrections, 43 new), one worker per seal, job files and briefs written.
+- Image quota resets around 20:50 (from the workers' error records). The wave launches on a timer when it reopens. Not yet launched at 20:27.
+- Files changed: runs/seals_135/perpetuity_90/restore_paint.py; runs/seals_135/perpetuity_90/staging/red/review_round3.json; runs/seals_135/perpetuity_90/staging/orange/review_round3.json; runs/seals_135/perpetuity_90/staging/red/tiles/R-14.jpg
+- Status: in-progress — wave of 64 pictures staged, waiting on image quota reset around 20:50 before launch; 21 tiles still live.
 
 ---
 

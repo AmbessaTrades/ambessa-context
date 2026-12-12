@@ -55,91 +55,87 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 20:14 EAT, Sat 12 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 22:17 EAT, Sat 12 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 20:14 EAT, Sat 12 Dec 2026. Last sheet: 18:11 EAT, same day.
+As of 22:17 EAT, Sat 12 Dec 2026. Last sheet: 20:14 EAT, same day.
 
-- **Main has 60 merged PRs, 0 open, 0 closed.** Unchanged. The newest merges are PRs 185 (15:21 UTC) and 186 (16:29 UTC). Every merged PR shows checks FAILURE and SKIPPED. Cause not on record. PR 177 still has no title in the list.
-- **Main head is d0651801** (merge of PR 186, 19:29 EAT). Commit c8f9f9b3 says seals 1.3.8 em-dash SVG headers and a registered_fg fix. Commit 3f01bebf says juju-lite 1.4.0 distinct upload-pack slots and Formula 1.4 pill. Not tested here.
-- **Mac load** 38, 30, 23 at 20:14. It was 9, 8, 7 at 18:11.
-- **Agent transcripts written in the last 10 minutes:** 0 at 20:14.
-- **Paid spend:** 14,659 calls, $42.7546. Unchanged since 18:11. No new paid ledger rows on record.
-- **Batch 2 films (lead, worker, 19:57):** Red is rendered, measured and registered at Final QC. Orange and Yellow are in 1080p render. The worker says batch 3 starts only if every bar passes and the meter keeps at least $1.60 headroom.
-- **Seals 1.3.8 tiles (lead, TEHUTI, 19:26):** 21 tiles live in Juju Lite (red 6, orange 7, yellow 8). Second cut-out wave of 64 waits for the Nano Banana quota, which the lead expects to reopen around 20:45 to 20:50.
-- **Corrected at 19:31 (lead):** three tiles fixed without the image tool were all failed by fresh reviewers. None went live. The lead says the live count is still 21.
+- **Main has 60 merged PRs, 0 open, 0 closed.** Unchanged. Newest merges: PR 185 (15:21 UTC) and PR 186 (16:29 UTC). All merged PRs show checks FAILURE and SKIPPED. Cause not on record. PR 177 still has no title.
+- **Main head is d0651801** (merge of PR 186). Not tested here.
+- **Mac load** 4, 8, 16 at 22:17. It was 38, 30, 23 at 20:14.
+- **Agent transcripts written in the last 10 minutes:** 3 at 22:17. The live agent page did not answer, so running agents are unknown.
+- **Paid spend:** 14,659 calls, $42.7546. Unchanged since 20:14.
+- **Batch 2 films (TEHUTI, 21:21 and 22:09; lead 22:11):** Red, Yellow and Orange were built and registered in Juju Lite at Final QC. The 22:09 entry says Red was re-rendered and re-registered. Orange and Yellow window swaps and re-renders were still pending at 22:09. The lead says all window swaps are in and every film is at readiness 100 (22:11). Line-fit agents were started at 22:11 for the three films. Corrected: the 20:14 sheet said batch 3 was waiting on the bars; no batch 3 entry is on record.
+- **Seals 1.3.8 wave (worker, 20:52):** three workers started at 20:51 to cut 64 pictures (Red 23, Orange 21, Yellow 20). No worker has reported back on record. The 20:14 sheet said 21 tiles live; the last record is still 21 live (TEHUTI, 19:24; worker 20:52).
 
 ## What worked and what failed
 
 **Worked** (judge named):
-- Red batch 2 film rendered and measured (worker, 19:57): loudness -14.2 LUFS, all 6 black breaths at luma 0. One flat second at the end, left as is. Registered at Final QC.
-- Orange passed the frame check after its last fixes (worker, 19:55). One junk cut-out, a coffee-cup logo, was replaced by La Tour's own picture.
-- Yellow passed the frame check (worker, 19:56), including the Parmigianino hand crop.
-- Paint-restore on two failed rows, Y-15 and O-17 (lead, 19:21). Real canvas back, no seams. Later the lead fixed gritty put-back paint (19:31).
-- Seals 1.3.8 round-2 review (TEHUTI, 19:24): 21 tiles pass against their source scan. Four dropped for named faults.
-- Live Seals list (TEHUTI, 19:24): 21 rows and 42 of 42 picture links return 200. The Seals screen itself was not opened in a browser.
+- Batch 2 films built with 1080p renders and registered at Final QC with thumbnails, title and description (TEHUTI, 21:21). Each plays from the app. Judged by TEHUTI.
+- Red master rebuilt (1234.86 s, 1080p30, verify passed) and re-registered (TEHUTI, 22:09). Red's ch5_s12 and ch6_s10 read readiness 100, 0 defects.
+- Cross-film audit (batch_audit.json): 0 duplicate pictures across the three films (TEHUTI, 22:09).
+- Nine title flags checked at full size; confirmed as real works with no watermarks (TEHUTI, 22:09).
+- Red first measure: -14.2 LUFS, all 6 black breaths at luma 0 (TEHUTI, 21:21). This was the first render; the Red re-render result is not on record.
+- Paint-restore on Y-15 and O-17 (worker, 19:21). Speckle fixed (worker, 19:31; TEHUTI, 20:28).
+- Seals 1.3.8 round-2 review (TEHUTI, 19:24): 21 tiles pass against their source scan.
+- Juju Lite 1.4.0 closer backend (TEHUTI, 17:32): 367 tests pass over 14 files; law lint 8/8; zero paid calls. Not merged.
 
 **Failed or open:**
-- Batch 2 harvests: the picture cache returned pictures other slots already used. Patched by TEHUTI at 18:04 for one film. Not stated as fixed for all.
-- Five tests fail on clean main 8011d75d (TEHUTI, 14:28): bench_master 30 s limit, and four P5 size and word checks. Not reported fixed.
-- Audit score 94, below the bar of 95 (TEHUTI, 15:54). Still red as last reported.
-- Image tool repaints or invents paint in about 4 of 10 cut-outs (lead, 19:26; TEHUTI, 19:24: about 40%). New prompts forbid it. Not measured beyond reviewers.
-- Y-15 "STRANGER" and R-14 "SPAT OUT" and O-17 "then wait." failed fresh review at 19:31. O-17 is dropped; Y-15 and R-14 are on the next re-cut or review list.
-- Worker: Red's last second is flat, inside the planned closing black.
+- Lead: first swaps used a chapter-wide label, which caused Ambi's catch. Corrected at 22:06 by the lead: the cause was the chapter-wide label, not only the picture. Corrected at 22:22? No: credits must be plain ASCII, 2–3 words, no "of" (lead, 22:01).
+- Y-15 "STRANGER", R-14 "SPAT OUT" and O-17 "then wait." failed fresh review at 20:28 (TEHUTI). The 19:31 worker report said O-17 is dropped. Not reported fixed.
+- Red and orange Formula masters fail the direct_v2 gate on a leftover Dossier card (TEHUTI, 11:36). Not on record as fixed.
+- Five tests fail on clean main 8011d75d (TEHUTI, 14:28). Not reported fixed. The audit score 94 is below 95 (TEHUTI, 15:54).
+- Image tool repaints or invents paint in about 4 of 10 cut-outs (worker, 19:26; TEHUTI, 19:24).
 - Chat seal regex forces RedSeal on any channel (MUNGURA, 10:24). Not on record as fixed.
 - Formula masters 131, 133, 142: 0 step rows, 0 approvals (MUNGURA, 10:24). Not on record as fixed.
-- Red and orange Formula masters fail the direct_v2 gate on a leftover Dossier card (TEHUTI, 11:36). Not on record as fixed.
+- Packaging reply carries the film folder inside its video field (TEHUTI, 17:32). Not on record as fixed.
 - YouTube public feed returned 503 three times (MUNGURA, 10:50).
-- Blackout tails and closing black: see Broken section.
 
 **Ambi's refusals** (his sense, not softened):
 - 24 Nov: code-drawn frames "garbage". Script line: "What kind of slop is that?" Dot strip: "the worst looking thing ive ever seen".
 - 6 Dec: a one-minute depiction "very weak". A screen "a mess". Agent spend "useless".
 - 8 Dec, via lead: Juju Lite films "such terrible slop".
 - 9 Dec, via worker: teacup film "worst video I've ever seen".
+- 12 Dec, via TEHUTI (22:09): Ambi caught pictures that did not match the spoken line in Red, Yellow and Orange. The lead named the chapter-wide label as the cause (22:06).
 - Undated, via lead: "Understood: no more image generation". The worker's cut-outs use Nano Banana. No record that Ambi allowed it.
 
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done. Unchanged.
-- Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Unchanged. Newest HOLD: ottoman12f, 25 Nov 11:25, stopped at Pictures and form. DONE: strip-japan, 60 s, 0.008751 US.
-- Batch 2 (worker 19:57; lead 19:18): Red is rendered, measured and registered at Final QC with 3 thumbnails, title and description. Orange and Yellow in 1080p render, two renders at once (the limit). No stitch of Orange or Yellow yet. Not measured yet.
-- Batch 2 titles locked (TEHUTI 16:20): RED "Worst Enemy… Alone", ORANGE "Size You Up…", YELLOW "Never Seen Your Own Face". Scripts 3,291 to 3,350 words, 140 to 143 shots, gate craft 100. Voice done 20:35 to 20:47 (Inworld, per TEHUTI 16:59).
-- Earlier pizza masters (lead, 00:21, 12 Dec): motion check, RedSeal pass; OrangeSeal and YellowSeal one flag each. No outside viewer has watched a full master.
+- Whole-film runs on disk: 4 DONE, 4 FAILED, 24 HOLD. Unchanged. Newest HOLD: ottoman12f, 25 Nov 11:25. DONE: strip-japan, 60 s, 0.008751 US.
+- Batch 2 films (TEHUTI 21:21 and 22:09; lead 22:11): Red, Yellow and Orange registered at Final QC with thumbnails, title and description. Red re-rendered and re-registered. Yellow and Orange window swaps finished per the lead (22:11): every film at readiness 100. Line-fit pass for each film started at 22:11 (lead). Not measured yet.
+- Title-bar credits: drafted, not rendered (TEHUTI, 22:09). Lead rule: plain ASCII, 2–3 words, no "of" (22:01).
+- Batch 2 titles locked (TEHUTI 16:20): RED "Worst Enemy… Alone", ORANGE "Size You Up…", YELLOW "Never Seen Your Own Face". Scripts 3,291 to 3,350 words, 140 to 143 shots. Voice done 20:35 to 20:47.
 - Pipeline pauses at the $50 workspace and $25 channel caps. No setting changes them (worker, 01:08).
 - Formula id migration not done (worker, 23:01 on 11 Dec).
 
 ## Web app and rooms
 
 - On main: PRs 158 to 186. Merged, not re-tested here.
-- PR 185 (main 3f01bebf): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags, Formula 1.4 pill. PR 186 (c8f9f9b3): em-dash SVG headers, registered_fg fix. Not tested here.
-- **Packaging route, not reconciled:** PR 175 says it is on main. TEHUTI (14:28) says it was added in unpushed b11b0ec3. TEHUTI (17:07) says the route ignores chosen_slot, so covers trade places as bytes. The status of this after PR 185 is not on record.
-- Bend and refresh contracts: fixed on b11b0ec3, not on main.
-- Model routes: live model route built per 17:32. resolve_active_llm still swaps DeepSeek ids (15:49). Neon setting sends an id not on the live list. Not stated fixed.
-- Tour: 7 stops. Settings button still says "Open 4-Step Setup" (the card has 2 steps). Settings header says "Formula 1.3" (TEHUTI, 17:57). Not stated fixed.
+- Juju Lite 1.4.0 lanes on branches, not merged: V140 live models (a9a06719, TEHUTI 15:49), craft cards (9e15cdda, 15:54), video pick and Thumbnail Designer folded into Packaging (69b6672b, 16:15), UI closer (859b6b67, 17:07), backend closer (ee446530, 17:32), guide and test pins (3ef1cffb, 17:57). All "pushed, no PR" (TEHUTI).
+- Known gaps in those lanes: no live catalog route; packaging route ignores chosen_slot (covers trade places as bytes); resolve_active_llm still swaps DeepSeek ids (TEHUTI 15:49); Settings button still says "Open 4-Step Setup" and header says "Formula 1.3" (TEHUTI 17:57). Not stated fixed.
+- Packaging route, not reconciled: PR 175 says it is on main; TEHUTI (14:28) says it lives on an unpushed branch. Route status after PR 185 not on record.
 - Demo comments hidden in Approvals. Live rows stay until someone runs `--clean-demo-comments`.
-- Still open: Ideas Seal title list empty on a worktree copy only; YouTube link mocked; Settings Account theme wrote the shared profile (02:14).
 - Whether the live server runs the newest merged code is not on record.
 
 ## Mac app and APK
 
 - One APK built. Nothing has run on a real phone. Android emulator (lead, 24 Nov): 19 checks passed, 3 failed, then paused.
-- Phone List edit path proven in a scratch walk at 390 wide (TEHUTI, 13:57).
-- Cross-city link: three devices paired live (11 Dec 19:22). A quick link changes on restart.
+- Cross-city link: three devices paired live (11 Dec 19:22).
 - No Mac app build shipped.
 - Version: main VERSION 1.4.0 per commit 9122d00a and PR 183. Some screens still show 1.3.x (TEHUTI, 17:57).
-- Main tree dirty per MUNGURA (12:18): style-sampling SKILL.md, runs/decision.tsv, runs/meter/cap.json, runs/meter/ledger.jsonl.
+- Main tree dirty per MUNGURA (12:18).
 
 ## Agents running now
 
-- The live agent page did not answer at 20:14. Running agents are unknown.
-- Last messages: worker 19:57 (Orange and Yellow renders running). Lead 19:31 (wave of 64 waiting for quota, starts around 20:45). TEHUTI 19:24 (second cut-out wave prepared, waits for quota reset).
-- Transcripts in the last 10 minutes: 0. This does not prove nothing runs.
+- The live agent page did not answer. Running agents are unknown.
+- Transcripts in the last 10 minutes: 3 at 22:17. This does not name the agents.
+- Last messages: lead 22:11 (line-fit agents starting for Red, Yellow, Orange). Worker 20:52 (three cut-out workers started at 20:51; no report back). TEHUTI 22:09 (window swaps and Orange re-render still running at last check).
 
 ## Money spent on services
 
-Total $42.7546 over 14,659 calls. Unchanged since 18:11.
+Total $42.7546 over 14,659 calls. Unchanged since 20:14.
 
 - DeepSeek: $11.1549, 7,340 ok, 23 failed. Last ok 11 Dec 23:50.
 - OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.
@@ -148,43 +144,38 @@ Total $42.7546 over 14,659 calls. Unchanged since 18:11.
 - WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
 - Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
 - Voice cap: $41.44 of $45. The cap file was raised from $40 to $45 with no recorded reason (TEHUTI 16:20).
-- Nano Banana: plan route, no API key, billing unknown. Not in the ledger, so its spend is not counted. Quota 429 until about 20:50 (TEHUTI 18:56, 19:24).
-- Worker's batch 3 rule: starts only if the meter leaves at least $1.60 headroom (worker 19:57).
+- Nano Banana: plan route, no API key, billing unknown. Not in the ledger. Quota 429 until about 20:50 (TEHUTI 18:56, 19:24). Whether the quota reopened is not on record.
 
 ## Broken, blocked or open
 
 - Four pilot preview files overwritten at 01:09 by a test click. Not recovered.
 - Bench video overwritten 15:08 on 11 Dec. Not restored on record.
-- Five main tests fail (above). Audit score 94 below 95.
-- Packaging route conflict (above). Packaging reply carries the film folder inside its video field (TEHUTI, 17:32).
-- No approved flag on any Seal on disk, so all read False (TEHUTI, 17:32). Manifest still says ambi_approved false (TEHUTI, 19:24).
+- Five main tests fail on clean main 8011d75d. Audit score 94 below 95.
+- No approved flag on any Seal on disk; manifest still says ambi_approved false (TEHUTI, 19:24).
 - Seals 1.3.8: 21 live. Y-12 live with about a quarter of its figure painted past the scan's edge (lead 19:26). Y-05 Magritte held (copyright). Other held rows: R-16, R-07 (nudity), R-24 (invented snake), R-29, R-08.
-- Seals file names: long dash broke the media route (400). Now plain hyphen (TEHUTI 19:24). Route fix for old names not on record.
-- Batch 2: Red's last second flat. Yellow and Orange renders running. Stitch, still checks, renders and Orange fact checks not done.
+- Seals file names: long dash broke the media route (400). Now plain hyphen (TEHUTI 19:24).
+- Batch 2: Yellow and Orange window swaps, re-renders, stitch, still checks and line-fit pass still to finish (lead 22:11; TEHUTI 22:09). Title-bar credits not rendered.
 - Worker: "no more image generation" conflicts with the Nano Banana cut-outs (above).
 - Worker: Magritte "Lovers" is held out of the published pack. Yellow tiles also use works still in copyright.
 - RedSeal quotes: 5 of 6 do not match the named book edition (lead, 00:21).
 - Blackout tails: encoder rounds the last second up. Fixing means re-encoding.
-- Pinterest picture rights proven only for one painting.
 - Title generator ignores the idea it is given. Craft check module missing from this checkout (lead, 00:21).
 
 ## Waiting on Ambi
 
-1. Upload RedSeal to the Library of Tehuti: go or no-go. The lead notes its scripts were hand-written by an agent.
+1. Upload RedSeal to the Library of Tehuti: go or no-go.
 2. Post the Red Seal film, title "Why Talking Too Much Quietly Ruins Your Life", thumbnail STAY QUIET (lead asked at 15:51 and 15:55).
 3. Confirm the OrangeSeal and YellowSeal channel links.
-4. Decide whether the 64-picture second cut-out wave continues, given your "no more image generation" (lead 19:26 asks for the go-ahead; quota reopens about 20:50).
+4. Decide whether the 64-picture second cut-out wave continues, given your "no more image generation". The wave was launched at 20:51 (worker 20:52).
 5. Decide whether the Magritte "Lovers" tile goes into the published pack.
 6. Decide Pinterest picture rights for the pizza thumbnails.
-7. Yellow parade: keep or replace the repeated figure.
-8. Blackout tail: approve a re-encode, or accept the grey tail.
-9. Watch one pizza master in full. No outside viewer has.
-10. Google balance: no top-up or spend decision on record. Voice cap $41.44 of $45.
-11. Formula migration: go-ahead to move run folders and change database ids.
-12. Restart the live server, if the newest code is needed.
-13. Break-even formula (month cost per day): Ambi decides, per MUNGURA.
-14. Five failing main tests: move SKILL detail to references, or raise the threshold (lead decision).
-15. Y-12 pull from the live pack, or keep (lead asks, 19:26).
+7. Blackout tail: approve a re-encode, or accept the grey tail.
+8. Watch one batch 2 film in full. No outside viewer has.
+9. Google balance: no top-up or spend decision on record. Voice cap $41.44 of $45.
+10. Formula migration: go-ahead to move run folders and change database ids.
+11. Restart the live server, if the newest code is needed.
+12. Five failing main tests: move SKILL detail to references, or raise the threshold (lead decision).
+13. Y-12 pull from the live pack, or keep (lead asks, 19:26).
 
 ## Counted by code
 
@@ -196,7 +187,7 @@ Total $42.7546 over 14,659 calls. Unchanged since 18:11.
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: 4 DONE, 4 FAILED, 24 HOLD
 - Newest film runs: ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)
-- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
+- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 3
 - Logged attempts: 595 kept, 77 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [38, 30, 23]
+- Mac load (1, 5, 15 min): [4, 8, 16]
 - The live agent page did not answer, so running agents are unknown
