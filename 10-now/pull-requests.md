@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 06:01 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:00 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 158 | merged | failure, skipped |  | +572 -57 |
 | 157 | merged | failure, skipped |  | +275 -13 |
 | 156 | merged | failure, skipped | perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH) | +2511 -249 |
 | 155 | merged | failure, skipped | perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES) | +687 -30 |
@@ -64,7 +65,10 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 101 | merged | failure, skipped | feat(jlr): 1.26 calibrated sentence-to-frame coherence oracle + 3-fleet master benchmark | +1665 -72 |
 | 100 | merged | failure, skipped | feat(jlr): standalone 1.2.6 UX benchmark & approvals hygiene | +751 -9 |
 | 99 | merged | failure, skipped | feat(jlr-126): 6-structure storyboard & OS director + creative Linux filenames + zero dropped spoken | +581 -14 |
-| 98 | merged | failure, skipped | Juju Lite 1.2.6: De-bloat Chat History, Compact References & 6-Bot Baton Handoff | +499 -11 |
+
+## 158. 
+
+
 
 ## 157. 
 
@@ -759,15 +763,3 @@ Upgrades `apps/juju-lite/bench_coherence.py` to the **Calibrated Sentence-to-Fra
   },
   "all_planted_faults_count": 24
 } — **PASS** (24/24 planted faults blocked)
-
-## 98. Juju Lite 1.2.6: De-bloat Chat History, Compact References & 6-Bot Baton Handoff
-
-### Summary
-- **De-bloated Chat History**: Collapses long bot messages (>220 chars or >3 lines) by default into a scannable card (Bot Badge -> 1-line Action/Result + metric pills + `Show full` / `Show less` toggle), cutting visible text clutter by >60% (85.7% on multi-paragraph bot walls).
-- **6-Bot Baton Handoff Pills**: Renders inline `Researcher -> Scriptwriter -> VO -> Storyboarder -> Director -> Editor` chain pills on bot handoff messages and the live handoff banner.
-- **Compact Right-Hand References Drawer**: Groups references by beat/chapter with deduplication, visual-first icon/thumb + title + source tag + 1-line why-it-matters capped at <=24 visible words with a `More` / `Less` toggle.
-- **Version Sync (1.2.6)**: Updated `state.js`, `app.js`, and `views/chat.js` to `1.2.6` with live `store.getAppVersion()` preference. Zero edits to `ideas.js`, `approvals.js`, `app.css`, `server.py`, or `seed.py`.
-
-### Verification
-- `node --check` passed on `state.js`, `app.js`, `views/chat.js`
-- `python3 -m pytest apps/juju-lite/test_ui_text_economy_126.py -q`: 7 passed

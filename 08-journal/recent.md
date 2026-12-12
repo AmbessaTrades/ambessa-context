@@ -1,6 +1,13 @@
 # Juju day log, newest first
 
-Rebuilt 06:01 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+
+- Harness: Claude Code (claude-opus-5-5), lane W6-FINAL-ZERO-FAIL.
+- Changed: feat/jlr-126-w6-final-zero-fail-and-privacy @ 122efe44 on 0b7c2f0c. Vault line counts packs not folder versions; migrate_gold_cleanup_136 cleans stale bot vault lines in every chat, film owner label Seals 0.8.1, R-T10C1 lesson; reply templates stop writing 0.8.1. /api/computer/vault + /api/seals/catalog scoped to a non-admin viewer's own channels/Seals; Settings > Channels draws only her Seal cards (fail closed while loading). sw gold-5. 4 stale test pins fixed. New test_w6_final_privacy_and_cleanup_126.py (9 checks, red on main).
+- Related: runs/juju-lite/w5_final_shots/GRILL_REPORT.md
 
 ---
 

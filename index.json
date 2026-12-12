@@ -1,7 +1,7 @@
 {
  "name": "ambessa-context",
  "what": "The working context of one project, Juju, for an AI that cannot see Ambi's computer.",
- "rebuilt": "06:01 EAT, Sat 12 Dec 2026",
+ "rebuilt": "07:00 EAT, Sat 12 Dec 2026",
  "read_order": [
   "00-READ-FIRST.md",
   "01-context.txt",
@@ -56,7 +56,7 @@
   },
   {
    "path": "08-journal/recent.md",
-   "bytes": 127515
+   "bytes": 128194
   },
   {
    "path": "09-assets/.DS_Store",
@@ -1188,11 +1188,11 @@
   },
   {
    "path": "10-now/pull-requests.md",
-   "bytes": 81009
+   "bytes": 79772
   },
   {
    "path": "10-now/status.json",
-   "bytes": 27486
+   "bytes": 27275
   },
   {
    "path": "11-juju/README.md",
