@@ -1,10 +1,17 @@
 # Pull requests on the private Juju repo
 
-As of 01:59 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 04:01 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 150 | merged | failure, skipped | feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER) | +544 -30 |
+| 149 | merged | failure, skipped | feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate | +1634 -29 |
+| 148 | merged | failure, skipped | feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5 | +1043 -33 |
+| 147 | merged | failure, skipped | feat(juju-lite): Studio Pulse feed, fixed Universal Search + LOT archive, CmdK 13 destinations, Chat/Guide polish & 44px phone CSS (W2-4) | +1311 -195 |
+| 146 | merged | failure, skipped | feat(juju-lite): eliminate 309 Ideas CSP errors, upgrade Approvals Money Gate, real Mac RAM in Computer & master guards in Videos (W2-3) | +747 -81 |
+| 145 | merged | failure, skipped | feat(juju-lite): kill 225Hz Numbers & 382-req pairing loops, consolidate Settings 15->8 & upgrade Numbers scorecard (W2-2) | +1216 -124 |
+| 144 | merged | failure, skipped | feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1) | +1439 -89 |
 | 143 | merged | failure, skipped | feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog | +173 -31 |
 | 142 | merged | failure, skipped | feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5) | +846 -22 |
 | 141 | merged | failure, skipped | feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4) | +883 -169 |
@@ -58,13 +65,53 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 93 | merged | failure, skipped | feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only | +141 -4 |
 | 92 | merged | failure, skipped | fix(jlr): normalize 3-seal 20m script adapter in bench_coherence | +149 -0 |
 | 91 | merged | failure, skipped | feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting | +712 -7 |
-| 90 | merged | failure, skipped | JLR-90: Brutally Honest Coherence, Pixel-Blank & 20-30m 3-Seal Stress Benchmark Engine | +1377 -0 |
-| 89 | merged | failure, skipped | JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells | +266 -107 |
-| 88 | merged | failure, skipped | JLR: 3-Minute Zero-Black Three-Pillars Proof & Benchmark Runner | +357 -0 |
-| 87 | merged | failure, skipped | JLR: 10x Harvester Wire-Byte Reduction & Strict Modern-vs-Ancient Visual Matcher | +862 -66 |
-| 86 | merged | failure, skipped | JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts | +546 -258 |
-| 85 | merged | failure, skipped | JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction | +531 -4 |
-| 84 | merged | failure, skipped | JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock | +840 -130 |
+
+## 150. feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER)
+
+Adds shared find_vanity_brand_leak guard across longform_script_engine, chapter_swarm_director, formula_stitch, and seal_desk_engine compile_direct_v2_manifest; strips dossier/presentation credit-card prompts from blueprints & skills while preserving 100% of LOT Kemetic worldview & channel voice. Tests: 74 new + 229 across 7 suites, law lint 8/8, text economy 7/7.
+
+## 149. feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate
+
+Rebuilds JUJU SEALS 1.3.5 engine & blueprints per Ambi's audit:
+- Removes all vertical divider lines from `asymmetric_right_type` (`packaging/nb3_seal_engine.py`) and `bp_04`/`bp_05` (`packaging/nb3_sketch_blueprints.py`).
+- Adds `bottom_monument` and `mixed_media_collage` (top/bottom/left/right/top_left/top_right anchors, opt-in `clean_negative_space`, Hard Yellow Physics) + full-fidelity 100% full-bleed `occluded_monument` with optional pixel-registered `registered_fg` cutouts.
+- Restores canonical 12-blueprint generator (`packaging/nb3_sketch_blueprints.py`) at 1.3.5.
+- Gates `TNs Juju-seal/06_SEALS_1.3.5*` indexing in `apps/juju-lite/seals_bridge.py` on explicit `"verified_approved": true` in `manifest.json`.
+- Verified: `python3 scripts/juju_law_lint.py` (8/8 PASS) and `pytest packaging/test_seals_13_engine.py apps/juju-lite/test_seals_packaging_bridge_126.py` (57/57 PASS).
+
+## 148. feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5
+
+### Summary
+Evolves JUJU SEALS to **1.3.5** — uniting present-tense **YOU-first** packaging with **real ancient authority figures & museum paintings** cropped cleanly onto tactile Red / Orange / Yellow Seal grounds at `$0.00`:
+
+- **Unified Multi-Source Seals 1.3.5 Harvester (`packaging/seals_135_harvester.py`):** Merges Formula Harvest zero-CAPTCHA museum IIIF & open-web connectors (`web_crawl_connector.py`: Met Museum CC0, Cleveland Museum of Art 3400px, V&A, Wikimedia Commons, `ddgs` + `LocalVisualIndex`) with Zero-Browser Pinterest Rabbit-Hole (`packaging/pinterest_harvester.py`) under a thread-safe `SealsAirgapLedger` (`sha256` + `dHash > 10` cross-concept dedup & air-gap against all 469 film visuals). Zero CAPTCHA/Cloudflare bypassing, zero paid API keys.
+- **BiRefNet Authority-Character Cropper (`packaging/seals_135_cropper.py`):** Single-session local `birefnet-lite.onnx` batch extractor (`powers/cut/.venv/bin/python`, worktree-safe) with connected-component dust removal, smart `hero_bust`/`half_body` portrait framing for 168px readability, edge defringing, and 3 gallery tonal modes (`monochrome_stone`, `museum_oil`, `ink_woodcut`).
+- **Engine & Juju Lite 1.3.5 Wiring (`packaging/nb3_seal_engine.py`, `packaging/seal_coherence_gate.py`, `apps/juju-lite/seals_bridge.py`):**
+  - Upgrades `SEALS_VERSION` / `SEALS_NB3_VERSION` to `"1.3.5"` and `PACKAGING_SCHEMA` to `"juju-seal-packaging/1.3.5"`.
+  - Adds `forge_seal_135_local` with `pre_cutout_rgba`, `hero_bust_crop`, `tonal_mode`, and `authority_shadow`.
+  - Hooks `seals_135_harvester` directly into `seals_bridge.py:_default_pinterest_harvest` and indexes `TNs Juju-seal/06_SEALS_1.3.5_*` at Priority 0.
+- **Proof & Tests:** Added unit tests for `seals_135_cropper` & `SealsAirgapLedger` (`packaging/test_seals_13_engine.py`); forged & visually audited **75 unique 1.3.5 masters** (25 Red + 25 Orange + 25 Yellow) + 75 editable 5-layer SVGs + 9 contact boards.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` — 8/8 PASS
+- `python3 -m pytest packaging/test_seals_13_engine.py apps/juju-lite/test_seals_packaging_bridge_126.py apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_ui_text_economy_126.py apps/juju-lite/test_6bot_handoff_126.py apps/juju-lite/test_bench_coherence.py apps/juju-lite/test_jlr_wire_bench.py -q` — 89/89 PASS
+- Zero Protected Files touched; `$0.00` compute.
+
+## 147. feat(juju-lite): Studio Pulse feed, fixed Universal Search + LOT archive, CmdK 13 destinations, Chat/Guide polish & 44px phone CSS (W2-4)
+
+Adds signal-only Studio Pulse feed, fixes broken flat/grouped live Search + Memory filter + Old LOT videos ('Not made here'), wires 13 CmdK destinations, aligns Studio Director chat labels + markdown-free previews + 1-row 390px composer, raises phone tap targets to 44px, fixes clipping/scroll hints, bumps SW cache to gold-2. Tests: 15/15 new, law lint 8/8.
+
+## 146. feat(juju-lite): eliminate 309 Ideas CSP errors, upgrade Approvals Money Gate, real Mac RAM in Computer & master guards in Videos (W2-3)
+
+Replaces inline onerror handlers with CSP-safe listeners (309->0 console errors at 1440x900 & 390x844), unifies Ideas Make Film CTA & cleans lightbox/badges, adds Approvals Money Gate + Clear Test Videos confirm + deduplicated Needs Fix toast + Remote link, removes fake 16GB log in Computer, and guards finished masters in Videos. Tests: 46/46, law lint 8/8.
+
+## 145. feat(juju-lite): kill 225Hz Numbers & 382-req pairing loops, consolidate Settings 15->8 & upgrade Numbers scorecard (W2-2)
+
+Drops Numbers idle redraws from 3,964->0 (desktop) & 3,376->0 (phone), drops pair-code storm from 392->1, consolidates Settings 15->8 while keeping all 21 legacy tab IDs, polishes Craft & Laws sub-tabs, and upgrades Numbers to real velocity + unit economics + calm count-up spend. Tests: 107/107, law lint 8/8.
+
+## 144. feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1)
+
+Fixes Computer->Files 500, Steps->Scenes 500, sandboxed .svg 200, graceful local skills discovery, per-user theme toggle, Style Guide heading-strip + auto-repair, /api/pulse, unified /api/search + LOT archive, real Mac RAM on /api/health, measured velocity/unit economics, brainstorm topic routing, supervisor Seal skill, and soft UI monthly-cap removal (real meter/purse untouched). Tests: 78/78 + 16/16, law lint 8/8.
 
 ## 143. feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog
 
@@ -776,105 +823,3 @@ Eliminates off-topic ancient landmarks (e.g. Temple at Dendur on Friday dinner b
 ## Verification
 - Live proof: `search_pinterest_video_clips` discovered & `ffprobe`-validated real Pinterest MP4 (`720x1280`, `12.6s`, `1.62 MB`, `https://v1.pinimg.com/videos/iht/expMp4/d5/61/87/d561871a7fbd48050bbc1579218e9e68_720w.mp4`).
 - `python3 -m pytest apps/juju-lite/test_deep_harvester.py -q`: **19 passed in 18.25s**.
-
-## 90. JLR-90: Brutally Honest Coherence, Pixel-Blank & 20-30m 3-Seal Stress Benchmark Engine
-
-Implements PR JLR-90 on `jlr/true-coherence-benchmark`:
-- `apps/juju-lite/bench_coherence.py`: fail-closed `audit_pixel_blanks` (FFmpeg `fps=2,signalstats` YAVG < 18.0), `audit_visual_voice_coherence` (880x640 JPEG Q70 contact sheet + Claude Code OAuth Vision critic), `audit_audio_and_pacing` (motionqa, ebur128, silencedetect, visual cadence), `benchmark_longform_3seals_20m` (3-Seal end-to-end compile & 20m/30m 6-stage budget projection), and `compute_overall_pass` hard gate.
-- `apps/juju-lite/server.py`: adds `GET /api/bench/coherence`.
-- `apps/juju-lite/test_bench_coherence.py`: 6/6 pytest passing.
-
-## 89. JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells
-
-## Summary
-- **BIG Switzer-Black `Breathe...`**: Removed `stroke_ring` completely in `render_thought_card` and `render_breathe_beat` (`crates/juju-potion-fast/src/scenes.rs`); rendered `Breathe...` in `Switzer-Black` (`148.0 * s` in `thought_card` with `±2.5%` breathing scale pulse, `132.0 * s` in `render_breathe_beat`).
-- **Unclipped `thought_card`**: Raised word cap from `7` to `10` words cleanly with smooth auto-scaled sizing (`<=3w: 110-114px`, `4-5w: 90-94px`, `6-7w: 70-74px`, `8-10w: 56-60px`, `max_width = 0.82 * w`) so 8-word lines like `"The moment you perform stillness, you lose it."` never clip. Added Rust unit tests for both.
-- **Zero Unscheduled Mid-Speech Blanks**: Removed auto-injection of dark `Breathe...` cards during active narration in `scripts/potion_flow/os_director.py`; `Breathe...` now only renders on explicit script-marked breath beats. Enforced `windows[0].open_t = 0.0` and `fade_in_s <= 0.12` on every `os_window` beat, and extended `assert_zero_timeline_gaps` to verify `window[0].open_t <= 0.15`.
-- **Musical Turn Swells & 3.0s Chapter Handoffs**: Added `build_musical_turn_swell_envelope` (+10 dB smooth `0.45s` cosine swell for `1.2-2.2s` at chapter boundaries & explicit silent pockets, strictly gated on silent speech RMS) and `CHAPTER_XFADE_S = 3.0` in `powers/ear/juju_ear_v2.py`, keeping general SFX frozen and `-36 dBFS` clicks intact.
-
-## Verification
-- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml`: 64 passed (both new `scenes::tests` passed; 2 pre-existing worktree-only missing-untracked-asset tests)
-- `python3 scripts/potion_flow/os_director.py --self-test`: PASS (24/24 planted faults blocked)
-- `python3 -m pytest scripts/potion_flow/test_os_director_wave8.py -q`: 10 passed
-- `powers/ear/juju_ear_v2.py` swell unit check: `EAR_V2_SWELL_TEST_PASS 1 3.162`
-
-## 88. JLR: 3-Minute Zero-Black Three-Pillars Proof & Benchmark Runner
-
-Adds scripts/render_jlr_3min_proof.py verifying zero accidental black drops, Three Pillars 7.2s stacking-window cadence, JLR-3 modern-vs-ancient era wall, JLR-2 dead-air trim, and 0.0% frozen_pct MotionQA PASS.
-
-## 87. JLR: 10x Harvester Wire-Byte Reduction & Strict Modern-vs-Ancient Visual Matcher
-
-## Summary
-- **Right-Sized Wire Downloads & Gzip**: AIC IIIF `/full/843,`, V&A & Wellcome IIIF `/full/900,`, Wikimedia `iiurlwidth=960` (`thumburl`), Met `primaryImageSmall`, Pinterest `/736x/` over multi-MB `/originals/`, plus `Accept-Encoding: gzip, deflate` with transparent decode on all HTTP API calls.
-- **Compact OAuth Vision Sheets & Ultra-Dense JSON**: `build_chapter_contact_sheet` now renders 4×4 `220×160` cells (`880×640` JPEG Q68, **51.65 KB** avg vs 500–900 KB = **~12–17× smaller**); `curate_chapter_batch` uses ultra-compact `{"b","p","s","d","q"}` JSON output.
-- **Real Wire Telemetry**: `harvest_telemetry.json` records `wire_bytes_sent`, `wire_bytes_received`, `image_bytes_received`, `image_downloads`, `avg_image_kb`, `vision_sheet_kb`, `vision_sheets`, and `beat_era_counts`.
-- **Strict Modern-vs-Ancient Visual Matcher**: Added `classify_beat_era(spoken_text, beat_lane)` (`MODERN_PSYCH` | `HISTORICAL_ANCIENT` | `SYMBOLIC_ESOTERIC`), HARD SOURCE & ERA WALL (blocks `objectEndDate < 1915`, powdered wigs, Baroque nobility, Renaissance anatomy sketches, caricatures on modern beats), 19 verified modern monochrome/noir/solitude `/ideas/` nodes in `pinterest_ideas_graph.json`, and `era_mismatch` VETO (`bond_score=0.0`, `REHARVEST`) in `vision_decision_gate.py`.
-
-## Live Measured Proof (6 Beats: 3 MODERN_PSYCH + 3 HISTORICAL_ANCIENT)
-- **Wire bytes received**: `46,197,613 B` (pre-`/736x/` originals) → `5,049,413 B` (**9.15× drop**, 89.1% reduction)
-- **`avg_image_kb`**: `1,152.15 KB` → `125.01 KB` (**9.22× reduction**; modern beats: `76.4 KB`, `76.9 KB`, `107.1 KB`)
-- **`vision_sheet_kb`**: `51.65 KB` (`880×640` JPEG Q68; **~12–17× smaller** than 500–900 KB baseline)
-- **Harvest wall time**: `82s` → `30s` (**2.7× faster**)
-- **Modern era mismatches**: **0** powdered wigs / anatomy sketches / French caricatures on all 3 modern beats.
-
-## Tests
-- `pytest apps/juju-lite/test_deep_harvester.py`: **16/16 PASS**
-- `pytest apps/juju-lite/test_vision_art_director.py`: **15/15** non-worktree tests PASS (tests 16–17 fail pre-existing only because gitignored `runs/juju-lite/seal_pools/` is absent in worktree).
-
-## 86. JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts
-
-## Summary
-1. **Zero-Black Contiguous Timeline Law** (`os_director.py`, `render_pilot_20m_full.py`, `test_os_director_wave8.py`):
-   - Enforces gapless contiguity (`S[i].t_end = S[i+1].t_start`) via `enforce_zero_timeline_gaps` so outgoing visuals hold calmly across breath pauses instead of dropping to black.
-   - Hard invariant `assert_zero_timeline_gaps(spec)` (`max_gap_s <= 0.001`) wired into `assert_seal_desk_invariants` + planted-fault self-test `zero_black_timeline_gap` (24/24 planted faults PASS).
-2. **Three Pillars 5–9s Pacing Density** (`os_director.py`, `storyboard_director.py`):
-   - Automatically subdivides any long visual beat (`> 12s`) into sentence-aligned `5.5–9.0s` stacked-window evolutions (`PACING_MAX_UNEVOLVED_S = 9.5s`), killing 33s–76s frozen scenes while keeping the 0:00–0:45 Cold Open clean.
-3. **Subtle `thought_card` Living Breath in Pure Rust** (`seal_desk_os.rs`, `scenes.rs`):
-   - Adds `±0.4%` scale/luminance drift at `0.15 Hz` (`thought_card_breath_scale`, `apply_thought_card_breath`) so `motionqa.py` sees 0 unplanned flat seconds while obsidian ground stays pure `#000000`.
-   - Unit test `thought_card_breath_has_nonzero_luma_delta_and_stays_subtle` PASS + `cargo build --release` PASS.
-4. **Compact Bot-Prompt Wire-Byte Compression** (`agents_roster.py`, 11 active `bot_specs/agents/*.json`):
-   - Total active prompt wire bytes (11 active specs + `UNIVERSAL_STUDIO_FLOOR` + `HOUSE_RULES_BLOCK`): **66,676 B → 40,550 B (-39.2% / -26,126 B)**
-   - 11 active specs: **65,212 B → 39,590 B (-39.3%)**; floors: **1,464 B → 960 B (-34.4%)**.
-   - 100% of Seal Desk laws, backticked tokens, thresholds, bans, lanes, tools/commands, and handoffs preserved.
-
-## Verification
-- `python3 scripts/potion_flow/os_director.py --self-test`: **24/24 planted faults PASS**
-- `python3 apps/juju-lite/skill_linter.py`: **58/58 PASS**
-- `python3 -m pytest -q scripts/potion_flow/test_os_director_wave8.py apps/juju-lite/test_v120_storyboard_motionqa.py`: **18/18 PASS**
-- `apps/juju-lite/test_v106_prompts_cohere_routing.py`: **5/5 unit tests PASS** (the 6th, `test_2_knowledge_hygiene_and_v106_migration`, fails pre-existing in worktrees where `runs/juju-lite/juju_lite.db` is absent)
-- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml` (`thought_card_breath_has_nonzero_luma_delta_and_stays_subtle` PASS; 61/64 pass, 3 pre-existing worktree/timing failures unrelated to diff) + `cargo build --release` PASS
-
-## 85. JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction
-
-## Summary
-Internal wire-byte & latency benchmark engine (`apps/juju-lite/bench_jlr.py`) + **73.41× (98.64%)** Juju Lite HTTP wire-byte reduction via Brotli/GZip compression middleware, weak ETag + `If-None-Match` → `304 Not Modified` on hot read endpoints & static assets, compact wire projection for disabled/retired/paused agents, client-side ETag caching in `web/js/api.js`, and `GET /api/bench/jlr` telemetry.
-
-## Exact Before / After Wire-Byte Measurements (`bench_jlr.py --compare baseline`)
-| Metric | Before (Baseline) | After (JLR-1) | Reduction |
-|---|---:|---:|---:|
-| **Total Wire Bytes (Cold + 5m Session)** | **68,425,502 B** | **932,103 B** | **73.41× (98.64%)** |
-| Cold Load Wire Bytes | 1,814,882 B | 331,727 B | 5.47× (81.72%) |
-| Static JS/CSS Bundle Bytes | 647,483 B | 142,189 B | 4.55× (78.04%) |
-| `/api/bootstrap` First Load | 1,005,704 B | 159,231 B | 6.32× (84.17%) |
-| 5-Minute Active Session (240 polls) | 66,610,620 B | 600,376 B | **110.95× (99.10%)** |
-| 6 Creative Video Team Bot Specs | 38,989 B | 38,989 B | tracked per-seat |
-| WebSocket Upgrade + Initial Frames | 445 B | 445 B | verified |
-
-## Verification
-- `python3 -m pytest apps/juju-lite/test_jlr_wire_bench.py apps/juju-lite/test_one_message_orchestrator.py` → **13 passed**
-- `node --check apps/juju-lite/web/js/api.js apps/juju-lite/web/js/state.js` → **PASS**
-
-## 84. JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock
-
-Owned files only: fish_drama3_colab.py, voice_engine.py, test_fish_drama3_takegate.py (new), scripts/synthesize_banyan_proof.py (new).
-
-- Chunker: MAX_CHUNK_CHARS 720->450, abbreviation-glued (port of TubeLoop chunk.ts). voice_engine: 1800-char continuous chunks for Inworld 1.5 Max (LOT).
-- Dead air: -42 dB gate; lead keep 0.08s, trail keep 0.14s (natural decay kept), internal >0.85s -> 0.48s; 12ms half-cosine only at cut points.
-- TAKEGATE: score_chunk_take (centroid drift >12%, 3-band cosine <0.94, <6 chars/s) -> up to 3 attempts (seed+attempt, tighter temp), closest pick, +/-1.5 dB RMS match, 24ms equal-power splice within a beat. Chunk 0 is the anchor.
-- Wire: response_format opus default, graceful fallback to wav.
-- Seals: orange/yellow -> JF-10 Banyan (e686ae64...), red -> JF-21 / Inworld abv_v9.
-
-Measured on real 1026.5s pilot_20m_voice_abv10.wav (non-destructive): stalls 2.35/5.14/2.0/2.09/8.07/6.81/2.03/9.03/2.09s -> max silence 9.03s -> 0.85s, 0 runs >=2s remain, 46.2s removed.
-Wire (60s slice, 16-bit 48k mono WAV 93.8 KB/s): opus 24k 3.24 KB/s = 28.9x; mp3 48k 5.87 KB/s = 16.0x.
-Live Colab was offline (no FISH_DRAMA3_ENDPOINT): no synthesis faked; synthesize_banyan_proof.py ran the offline benchmark.
-Tests: pytest test_fish_drama3_takegate.py test_pause_wedge.py -> 21 passed. Note: pre-existing test_fish_drama3_colab.py::test_vault_and_gpu_routing fails identically on main (env: no endpoint).

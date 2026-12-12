@@ -1,6 +1,58 @@
 # Juju day log, newest first
 
-Rebuilt 01:59 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 04:01 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a93735e6)
+- Ambi's brief: zero P0s, zero console errors, zero 500s, no overflow, full suite green, every screen checked by eye. Work on branch feat/jlr-126-w3-final-gold-gauntlet, no PR, no merge.
+- Root-caused the order-dependent test failure: bench_jlr.measure() left JUJU_LITE_DB pointing at its bench DB. Fixed it to restore env; the failing order now passes 316/316.
+- Still open: full apps/juju-lite suite was still running at handoff; the pins-check failure on skill packs (ghost-onions, pr-gauntlet) predates these changes; push and day log not yet done.
+- Files changed: ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/bench_jlr.py; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/seed.py; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/web/js/views/computer.js; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/web/js/views/settings.js; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/test_w3_gold_gauntlet_126.py; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/docs/JUJU-LITE-UX-ARCHITECTURE.md; ~/.t3/worktrees/juju/t3-fd4a70be-42e117adf0664506/apps/juju-lite/test_seals_packaging_bridge_126.py
+- Status: in-progress — fixes committed locally; full suite, push and day log still pending
+
+---
+
+## 2026-12-12 02:21 EAT — TEHUTI — Juju Lite W2-2 follow-up: loop guards release on load, head now 241f6ca6 (pushed)
+
+- Harness: Claude Code (claude-opus-5-5), lane W2-2. Supersedes the 92fec32d head in the 02:10 entry.
+- Changed: feat/jlr-126-w2-settings-numbers-craft-gold @ 241f6ca6 (pushed, no PR). Auto-load guards now release a key once its data is loaded (so a later cache clear refetches once); first open of Settings with no tab set lands on Craft & Laws and draws; Voice card reads "Not measured · Refresh to check again" instead of a forever "Checking"; unpriced $0 ledger rows read Not measured.
+- Why-verdict: Measured on scratch :4897 (scratch DB copy): idle Numbers rebuilds 0/10 s, voice cache clear -> exactly 1 GET /api/voice/status then settles; pair calls 1/1/1. Gates at 241f6ca6: node --check 3/3, law lint 8/8, kickoff suite + new test file 107 passed. test_ux_cohesion_126 line 311 (spendBudgetUsd == 50) still fails, same as on main, waits for W2-1.
+- Status-open: Paused lanes block under Helpers is in code (settings.js:3129) and tested, not yet seen on screen. No PR opened (lead's call). Scratch server stopped; :4800 never touched.
+- Related: juju, juju-lite, W2-1 backend lane.
+
+---
+
+## 2026-12-12 02:15 EAT — TEHUTI — Juju Lite W2-3: Ideas, Approvals, Computer and Videos polish pushed (no PR)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), lane W2-3.
+- Changed: branch feat/jlr-126-w2-ideas-approvals-computer-videos-gold @ b320be64 (3 commits on bc735547; 5 files only: ideas.js, approvals.js, computer.js, videos.js, new test_w2_views_polish_126.py). One CSP-safe capture listener replaces every inline onerror; one Make Film + length pill (21m + panel length) per card; money-lever badges on approvals; Clear Test Videos asks first; phone button -> Computer > Remote; one Needs Fix toast; finished master hides Run next step and pilot/storyboard need a second tap; fake [guard]/[ear] log lines gone; Mac memory chip reads /api/health; Formula naming; List/Calendar copy.
+- Why/verdict: Measured on a scratch DB copy at :4899 (headless Brave, 1440 and 390): CSP console errors 0 on both (dogfood: 309); broken thumbnails retried 1+3 times (handler now runs); Needs Fix with the real POST = 1 toast while memory_saved was broadcast; first pilot tap sends 0 requests; Clear Test Videos first tap sends 0. Tests: kickoff line 46 passed; law lint 8/8; spend_ledger unchanged.
+- Status/open: (1) /api/health has no memory field -> Mac chip hidden until server.py adds system.memory (server lane). (2) Pill is 21m + panel length, not 20m/30m: 21m pinned by test_ux_cohesion/test_guided_steps, and the 21m door cannot carry vault C1/C2/C3. (3) Not done: approvals lever sort, "Approve script -> voice" copy, Computer tab renames. (4) Baseline failure test_scorecard_uses_only_sourced_numbers (numbers.js) unchanged. Lead opens PR/merges; main moved to c2cb2bf1 since branching.
+- Related: runs/juju-lite/overnight_dogfood_report.md, runs/juju-lite/ux_gold_blueprint.md
+
+---
+
+## 2026-12-12 02:14 EAT — TEHUTI — Juju Lite W2-4: Studio Pulse, archive search, per-person theme, phone polish (branch pushed)
+
+- Harness: Claude Code (claude-opus-5-5), Wave-2 lane W2-4.
+- Changed: branch feat/jlr-126-w2-pulse-search-chat-css-gold @ f186684f (pushed, no PR). 8 files: app.js, modals.js, views/chat.js, guide.js, app.css, responsive.css, sw.js (gold-2), new test_w2_shell_pulse_search_css_126.py (15 tests).
+- Status-open: test_gold_design_system_pwa_126.py:140 pins gold-1 and needs a lead countersign to read gold-2; test_scorecard_uses_only_sourced_numbers already fails at the base commit; GET /api/pulse does not exist on the server yet (404, falls back to local); Settings Account theme buttons (settings.js) still write the shared profile.
+- Related: runs/juju-lite/overnight_dogfood_report.md, ux_gold_blueprint.md §3.4-3.5.
+
+---
+
+## 2026-12-12 02:10 EAT — TEHUTI — Juju Lite W2-2: Numbers and pairing loops stopped, Settings 15 to 8, Money cards (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane W2-2.
+- Changed: branch feat/jlr-126-w2-settings-numbers-craft-gold @ 92fec32d (from origin/main bc735547). Files: web/js/views/settings.js, web/js/views/numbers.js, web/js/state.js, new test_w2_settings_numbers_gold_126.py (19 tests).
+- Status/open: no PR, no merge. Velocity and unit-economics cards read W2-1 server fields when they land; until then speed and voice cost show Not measured. The kickoff label OS Window <=25% has no source in the matrix (it says 15-20% per seal); the card shows the real shares.
+- Related: runs/juju-lite/overnight_dogfood_report.md P0-2, P0-3, P1-11, P2-14; ux_gold_blueprint.md sections 2, 3.1, 3.2.
 
 ---
 

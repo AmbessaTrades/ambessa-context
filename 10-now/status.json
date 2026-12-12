@@ -1,8 +1,99 @@
 {
- "as_of": "01:59 EAT, Sat 12 Dec 2026",
+ "as_of": "04:01 EAT, Sat 12 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 150,
+   "title": "feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T00:42:50Z",
+   "merged": "2026-12-12T00:42:53Z",
+   "added": 544,
+   "removed": 30
+  },
+  {
+   "number": 149,
+   "title": "feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T00:35:39Z",
+   "merged": "2026-12-12T00:35:43Z",
+   "added": 1634,
+   "removed": 29
+  },
+  {
+   "number": 148,
+   "title": "feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T00:07:33Z",
+   "merged": "2026-12-12T00:07:37Z",
+   "added": 1043,
+   "removed": 33
+  },
+  {
+   "number": 147,
+   "title": "feat(juju-lite): Studio Pulse feed, fixed Universal Search + LOT archive, CmdK 13 destinations, Chat/Guide polish & 44px phone CSS (W2-4)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T23:44:46Z",
+   "merged": "2026-12-11T23:44:49Z",
+   "added": 1311,
+   "removed": 195
+  },
+  {
+   "number": 146,
+   "title": "feat(juju-lite): eliminate 309 Ideas CSP errors, upgrade Approvals Money Gate, real Mac RAM in Computer & master guards in Videos (W2-3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T23:44:38Z",
+   "merged": "2026-12-11T23:44:42Z",
+   "added": 747,
+   "removed": 81
+  },
+  {
+   "number": 145,
+   "title": "feat(juju-lite): kill 225Hz Numbers & 382-req pairing loops, consolidate Settings 15->8 & upgrade Numbers scorecard (W2-2)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T23:44:30Z",
+   "merged": "2026-12-11T23:44:34Z",
+   "added": 1216,
+   "removed": 124
+  },
+  {
+   "number": 144,
+   "title": "feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-11T23:44:22Z",
+   "merged": "2026-12-11T23:44:26Z",
+   "added": 1439,
+   "removed": 89
+  },
   {
    "number": 143,
    "title": "feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog",
@@ -691,97 +782,6 @@
    "merged": "2026-12-10T13:31:40Z",
    "added": 712,
    "removed": 7
-  },
-  {
-   "number": 90,
-   "title": "JLR-90: Brutally Honest Coherence, Pixel-Blank & 20-30m 3-Seal Stress Benchmark Engine",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:26:38Z",
-   "merged": "2026-12-10T13:27:43Z",
-   "added": 1377,
-   "removed": 0
-  },
-  {
-   "number": 89,
-   "title": "JLR-89: BIG Switzer-Black Breathe, unclipped thought_card, zero mid-speech blanks & musical turn swells",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:26:15Z",
-   "merged": "2026-12-10T13:27:05Z",
-   "added": 266,
-   "removed": 107
-  },
-  {
-   "number": 88,
-   "title": "JLR: 3-Minute Zero-Black Three-Pillars Proof & Benchmark Runner",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:04:21Z",
-   "merged": "2026-12-10T13:04:28Z",
-   "added": 357,
-   "removed": 0
-  },
-  {
-   "number": 87,
-   "title": "JLR: 10x Harvester Wire-Byte Reduction & Strict Modern-vs-Ancient Visual Matcher",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T12:51:44Z",
-   "merged": "2026-12-10T12:52:31Z",
-   "added": 862,
-   "removed": 66
-  },
-  {
-   "number": 86,
-   "title": "JLR: Zero-Black Contiguous Timeline, Three Pillars 5-9s Pacing, Thought-Card Motion & Compact Bot Prompts",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T12:49:15Z",
-   "merged": "2026-12-10T12:50:03Z",
-   "added": 546,
-   "removed": 258
-  },
-  {
-   "number": 85,
-   "title": "JLR: Internal Bot-Speed & Wire-Byte Benchmark Engine + 10x Juju Lite HTTP/Delta Reduction",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T12:47:28Z",
-   "merged": "2026-12-10T12:48:14Z",
-   "added": 531,
-   "removed": 4
-  },
-  {
-   "number": 84,
-   "title": "JLR: TubeLoop VoiceBatch 450-Char Chunker, Clean Dead-Air Trim, TAKEGATE Anti-Drift & Banyan/Inworld Lock",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T12:42:19Z",
-   "merged": "2026-12-10T12:43:13Z",
-   "added": 840,
-   "removed": 130
   }
  ],
  "ledger": {
@@ -908,18 +908,18 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "c2cb2bf1 12 Dec 01:54 feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog (#143)",
-  "bc735547 12 Dec 01:41 Merge pull request #141 from AmbessaTrades/feat/jlr-126-gold-ideas-approvals-computer",
-  "25813df6 12 Dec 01:38 Merge origin/main into feat/jlr-126-gold-ideas-approvals-computer (Seals 1.3 + R4 gold pass)",
-  "81ec19f4 12 Dec 01:34 Merge pull request #142 from AmbessaTrades/feat/jlr-126-gold-design-system-and-mobile-pwa",
-  "536ad10f 12 Dec 01:33 Merge pull request #140 from AmbessaTrades/feat/jlr-126-remove-monthly-budget-and-brain-ux",
-  "9f8cae27 12 Dec 01:33 Merge pull request #139 from AmbessaTrades/feat/jlr-126-lot-archive-calendar-and-views",
-  "0658b71d 12 Dec 01:33 Merge pull request #138 from AmbessaTrades/feat/jlr-126-real-brain-formula-wiring",
-  "be1fe268 12 Dec 01:30 test(jlr-126): prove the live pipeline call carries the Formula craft block once, in the variable suffix",
-  "f4f6158e 12 Dec 01:19 feat(seals-1.3): restore 8-composition $0.00 SVG/JPG engine, Law 6 YOU-first title gate & wire Juju Lite 1.3 packaging (#137)",
-  "34b83f20 12 Dec 01:06 feat(jlr-126): gold pass on Ideas, Approvals and Computer Remote",
-  "2ff0b214 12 Dec 01:09 fix(jlr-126): Channel Settings never writes a hidden $25 budget on save",
-  "df091a61 12 Dec 01:08 fix(jlr-126): scoped token count, global Formula rows, honest purse/drawer labels, guard unsaved Style Guide"
+  "355f5d6c 12 Dec 03:42 Merge pull request #150 from AmbessaTrades/feat/jlr-126-no-vanity-dossier-intros",
+  "18c8cbc2 12 Dec 03:37 fix(no-vanity-intros): card vs prose keys, \"A ... Production\", research-dossier heading",
+  "88d35bd8 12 Dec 03:35 feat(seals-1.3.5): kill vertical dividers, add bottom_monument & mixed_media_collage, restore 12 blueprints, gate 1.3.5 approval (#149)",
+  "7bc1c7f5 12 Dec 03:32 fix(no-vanity-intros): no Seal/Dossier/Presentation/channel-name card can reach a film",
+  "d427064b 12 Dec 03:07 feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5 (#148)",
+  "e5e981ff 12 Dec 02:44 Merge pull request #147 from AmbessaTrades/feat/jlr-126-w2-pulse-search-chat-css-gold",
+  "8af7a449 12 Dec 02:44 Merge pull request #146 from AmbessaTrades/feat/jlr-126-w2-ideas-approvals-computer-videos-gold",
+  "51f2b047 12 Dec 02:44 Merge pull request #145 from AmbessaTrades/feat/jlr-126-w2-settings-numbers-craft-gold",
+  "84226dcd 12 Dec 02:44 Merge pull request #144 from AmbessaTrades/feat/jlr-126-w2-backend-p0-pulse-search-style",
+  "2e3a8721 12 Dec 02:31 W2-1 test: velocity test starts from an empty render history (full-suite order leak)",
+  "241f6ca6 12 Dec 02:14 Loop guards release a key once its data is loaded; first open of Settings re-draws",
+  "b320be64 12 Dec 02:12 Juju Lite W2-3: List due column fits (92 px), \"No date\" instead of a clipped label"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -978,7 +978,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now c2cb2bf with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 355f5d6 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1044,9 +1044,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  6,
   4,
-  4
+  8,
+  8
  ],
  "sheet_written": true
 }
