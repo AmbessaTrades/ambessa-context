@@ -1,6 +1,38 @@
 # Juju day log, newest first
 
-Rebuilt 08:03 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:05 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 10:00 EAT — TEHUTI — Juju Lite P2 polish: Behind the Curtain drawer, press feedback and keyboard shortcuts pushed to branch
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite P2 polish: Behind the Curtain drawer, press feedback and keyboard shortcuts pushed to branch
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 78408c1d)
+- Lane P2 brief: make Juju Lite feel like a joy and add a quiet 'Behind the Curtain' studio drawer. Branch cut from origin/main 48246462.
+- CSS: nine sticky hover lifts moved behind a mouse-only query; new ease tokens added; press feedback now beats hover, and reduced motion cancels squeezes and lifts.
+- Shell: rail pill and phone More entry open the curtain drawer; command palette gets Behind the Curtain and Keyboard Shortcuts; '.', '?', 'g f' and 'g k' keys added.
+- Verified: new test_p2_emil_craft_polish_137.py passes 36/36; 3 of 3 planted faults caught; law lint 8/8; live headless click walk at 1440x900 and 390x844 passed 23 checks.
+- Pushed 0e7ef82b and 1de4f885 to feat/jlr-137-p2-emil-design-eng-shell-and-curtain. Open: the full Juju Lite suite on the branch has not run yet; the baseline run was about 77% done.
+- Files changed: ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/styles/app.css; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/styles/tokens.css; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/styles/responsive.css; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/styles/mobile_remote.css; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/js/app.js; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/js/modals.js; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/web/js/state.js; ~/.t3/worktrees/juju/t3-1664aaf3-a48ea5b512907716/apps/juju-lite/test_p2_emil_craft_polish_137.py
+- Status: in-progress — code pushed and live-checked; full branch test suite still pending
+
+---
+
+## 2026-12-12 09:50 EAT — TEHUTI — Juju Lite P4: one studio voice for the 27 bots, 0.8.1 wording cleared, chat curtain and chips added
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite P4: one studio voice for the 27 bots, 0.8.1 wording cleared, chat curtain and chips added
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 082d27b8)
+- Ambi asked: "Polish. The full Suite. Of buttons features. Map wording how the Bots speak... How they bring it all together?" Agent branched from origin/main and rewrote seat lines for all 27 bots and 9 teams.
+- Removed legacy 0.8.1 and MonthlyBudget wording across slash_commands, seed, seals_bridge, llm_bridge, tools_engine, enforcers, pipeline and chat.js, keeping file paths unchanged. Added a 1.3.7 migration in db.py.
+- Added chat.js curtain peek, next-move chips on the latest Director reply only, seat greetings, a CLASSIC pill, and plain-text thread previews. A new test caught a mid-line markdown leak, which was fixed.
+- Verified: juju law lint 8/8; live-DB copy showed only label fields changed, with user messages, memories and lessons byte-identical; screen walk at desktop and phone sizes with no console errors.
+- Open: the full pytest suite was still running at the end and no result was reported. The commit command was issued but its output was not shown.
+- Files changed: ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/agents_roster.py; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/db.py; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/seed.py; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/slash_commands.py; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/seals_bridge.py; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/llm_bridge.py; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/web/js/views/chat.js; ~/.t3/worktrees/juju/t3-ccef7503-348ca6752e0316fb/apps/juju-lite/test_p4_bot_voice_and_chat_137.py
+- Status: in-progress — branch work and checks done; full pytest suite result still pending
 
 ---
 
