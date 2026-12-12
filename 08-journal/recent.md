@@ -1,6 +1,57 @@
 # Juju day log, newest first
 
-Rebuilt 04:01 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 06:01 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 05:52 EAT — TEHUTI — Juju Lite W5-GRILL-UX: final live-browser grill clean, 7 screen flaws fixed (branch pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5), lane W5-GRILL-UX.
+- Related: runs/juju-lite/w5_final_shots/GRILL_REPORT.md
+
+---
+
+## 2026-12-12 05:51 EAT — TEHUTI — Juju Lite grill on scratch :4896: fixed 6 UI flaws, pushed 2 commits to a feature branch, no PR
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite grill on scratch :4896: fixed 6 UI flaws, pushed 2 commits to a feature branch, no PR
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a6b79430)
+- Verified: browser grill pass 4 reported 300 of 300 checks passing with 0 console, HTTP and page errors. 7 new tests fail on clean main and pass on the branch. JS syntax check passed on 18 of 18 files.
+- Pushed commits d0ce34ad and 37b0f0d2. Full pytest run: 672 passed, and 10 failing tests were also red on main. The final full run was still going when the transcript ended, so its result is unverified.
+- Still open: wait for the final pytest result; GRILL_REPORT.md is written in w5_final_shots. Seal and TN assets were copied into the worktree because the media door refuses paths outside the repo.
+- Files changed: ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/web/js/state.js; ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/web/js/views/computer.js; ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/web/js/modals.js; ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/web/js/views/settings.js; ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/web/styles/responsive.css; ~/.t3/worktrees/juju/t3-f7c9de54-785de1811bc4a920/apps/juju-lite/test_w5_grill_ux_126.py; runs/juju-lite/w5_final_shots/GRILL_REPORT.md
+- Status: in-progress — fixes committed and pushed, browser grill green, final full pytest run not yet confirmed
+
+---
+
+## 2026-12-12 04:26 EAT — TEHUTI — Juju Lite W4-VERSION-3CH: one VERSION file 1.3.6, 3:18 AM screen cleanup, morning 3-channel proof (pushed, no PR)
+
+- Harness: Claude Code (claude-opus-5-5).
+- Changed: feat/jlr-126-w4-version-136-and-3ch-morning-proof @ 9e07689e. VERSION + scripts/bump_version.py; db.migrate_gold_cleanup_136 (Studio Director + 3 seat lines, thread subtitles, Dec 9 welcome cards, cap metrics to Spent so far); footer and Visual Look read Formula · <Seal>; Studio Director card counts channel lessons and memories; new test_morning_3channel_multiuser_126.py.
+- Status-open: backend still reports 1.2.6 (law lint L_VERSION_126 and 3 tests pin it; needs THRESHOLD CHANGE PR); Settings pill text pinned to "Juju Lite · Formula 1.3" by a W2 test, so the version is only in its tooltip; installed app may need sw cache bump.
+- Related: gates 61/61, wider suite 199/199, law lint 8/8.
+
+---
+
+## 2026-12-12 04:25 EAT — TEHUTI — Juju Lite 1.3.6: single VERSION file, stale 3:18 AM items cleaned, 3-channel morning test added
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.3.6: single VERSION file, stale 3:18 AM items cleaned, 3-channel morning test added
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 957a41d8)
+- Ambi asked for one version source (apps/juju-lite/VERSION = 1.3.6) plus a bump helper, so versions stop being hunted across files. Added scripts/bump_version.py with --print and --bump.
+- Added an idempotent migrate_gold_cleanup_136 in db.py, run on startup and also in seed.py as the last step. It fixes stale welcome cards, the Studio Director line and the Carrying card. A second run changes nothing.
+- Open: the law lint pins '1.2.6' in index.html and app.js, so the package tag stays 1.2.6 while the visible title shows 1.3.6. The wider studio test run was still going in the background when the work stopped.
+- Files changed: ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/VERSION; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/scripts/bump_version.py; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/db.py; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/seed.py; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/web/js/views/chat.js; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/web/js/views/settings.js; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/web/index.html; ~/.t3/worktrees/juju/t3-0d65fc43-fd68387d1092c3fd/apps/juju-lite/test_morning_3channel_multiuser_126.py
+- Status: in-progress — branch feat/jlr-126-w4-version-136-and-3ch-morning-proof pushed; no PR opened; wider studio test run still pending
+
+---
+
+
+- Harness: Claude Code (claude-opus-5-5), lane W3-GOLD.
+- Why-verdict: Measured: browser gauntlet on scratch :4898 (DB copy) 254 checks, 0 fail, 0 console/page errors, 0 4xx/5xx, 140 shots in runs/juju-lite/gold_morning_shots/. pytest apps/juju-lite 563 passed, 2 skipped; text economy 7/7 on HEAD; law lint 8/8; node --check 18/18.
+- Related: juju-lite, docs/JUJU-LITE-UX-ARCHITECTURE.md
 
 ---
 

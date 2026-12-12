@@ -1,8 +1,99 @@
 {
- "as_of": "04:01 EAT, Sat 12 Dec 2026",
+ "as_of": "06:01 EAT, Sat 12 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 157,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T02:53:30Z",
+   "merged": "2026-12-12T02:53:34Z",
+   "added": 275,
+   "removed": 13
+  },
+  {
+   "number": 156,
+   "title": "perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T02:13:36Z",
+   "merged": "2026-12-12T02:13:39Z",
+   "added": 2511,
+   "removed": 249
+  },
+  {
+   "number": 155,
+   "title": "perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T01:32:28Z",
+   "merged": "2026-12-12T01:32:32Z",
+   "added": 687,
+   "removed": 30
+  },
+  {
+   "number": 154,
+   "title": "perf(potion): 8.62x Rust raster + NEON YUV420p pipe + VideoToolbox (-74.2% render time -> 5.86m/22m master, SSIM 0.9867) (W4-RUST-TURBO)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T01:29:00Z",
+   "merged": "2026-12-12T01:29:03Z",
+   "added": 4691,
+   "removed": 549
+  },
+  {
+   "number": 153,
+   "title": "feat(juju-lite): single-source 1.3.6 VERSION, live DB 3:18 AM screenshot cleanup & 3-channel multi-user morning proof (W4-VERSION-3CH)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T01:27:47Z",
+   "merged": "2026-12-12T01:27:50Z",
+   "added": 761,
+   "removed": 35
+  },
+  {
+   "number": 152,
+   "title": "fix(juju-lite): W3-GOLD visual gauntlet (254/254 browser checks, 563/563 pytest), archive privacy, per-user theme & UX Mermaid doc",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T01:08:43Z",
+   "merged": "2026-12-12T01:08:47Z",
+   "added": 394,
+   "removed": 12
+  },
+  {
+   "number": 151,
+   "title": "perf(formula): parallel 7-pod multi-API engine (DeepSeek/OpenRouter/Gemini/Claude), -55.7%/-60.3% LLM wire bytes & -70%..-85% stage latency (W4-PARALLEL-PIPELINE)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T01:03:40Z",
+   "merged": "2026-12-12T01:03:44Z",
+   "added": 1546,
+   "removed": 272
+  },
   {
    "number": 150,
    "title": "feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER)",
@@ -691,97 +782,6 @@
    "merged": "2026-12-10T15:19:21Z",
    "added": 499,
    "removed": 11
-  },
-  {
-   "number": 97,
-   "title": "JLR 1.2.6: Permanent Jonah Voice Ban & Concise 6-Bot Creative Team Handoffs",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T15:18:00Z",
-   "merged": "2026-12-10T15:18:43Z",
-   "added": 340,
-   "removed": 15
-  },
-  {
-   "number": 96,
-   "title": "fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T14:23:35Z",
-   "merged": "2026-12-10T14:24:08Z",
-   "added": 2,
-   "removed": 1
-  },
-  {
-   "number": 95,
-   "title": "feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T14:03:16Z",
-   "merged": "2026-12-10T14:03:57Z",
-   "added": 3329,
-   "removed": 559
-  },
-  {
-   "number": 94,
-   "title": "feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:59:07Z",
-   "merged": "2026-12-10T13:59:42Z",
-   "added": 911,
-   "removed": 128
-  },
-  {
-   "number": 93,
-   "title": "feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:41:11Z",
-   "merged": "2026-12-10T13:42:22Z",
-   "added": 141,
-   "removed": 4
-  },
-  {
-   "number": 92,
-   "title": "fix(jlr): normalize 3-seal 20m script adapter in bench_coherence",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:36:11Z",
-   "merged": "2026-12-10T13:37:35Z",
-   "added": 149,
-   "removed": 0
-  },
-  {
-   "number": 91,
-   "title": "feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-10T13:30:50Z",
-   "merged": "2026-12-10T13:31:40Z",
-   "added": 712,
-   "removed": 7
   }
  ],
  "ledger": {
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 16,
-   "lines": 25071
+   "lines": 29668
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 41348,
+ "rust_lines": 45945,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -908,18 +908,16 @@
   "sJiaWNxYFUA": 2
  },
  "main_commits": [
-  "355f5d6c 12 Dec 03:42 Merge pull request #150 from AmbessaTrades/feat/jlr-126-no-vanity-dossier-intros",
-  "18c8cbc2 12 Dec 03:37 fix(no-vanity-intros): card vs prose keys, \"A ... Production\", research-dossier heading",
-  "88d35bd8 12 Dec 03:35 feat(seals-1.3.5): kill vertical dividers, add bottom_monument & mixed_media_collage, restore 12 blueprints, gate 1.3.5 approval (#149)",
-  "7bc1c7f5 12 Dec 03:32 fix(no-vanity-intros): no Seal/Dossier/Presentation/channel-name card can reach a film",
-  "d427064b 12 Dec 03:07 feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5 (#148)",
-  "e5e981ff 12 Dec 02:44 Merge pull request #147 from AmbessaTrades/feat/jlr-126-w2-pulse-search-chat-css-gold",
-  "8af7a449 12 Dec 02:44 Merge pull request #146 from AmbessaTrades/feat/jlr-126-w2-ideas-approvals-computer-videos-gold",
-  "51f2b047 12 Dec 02:44 Merge pull request #145 from AmbessaTrades/feat/jlr-126-w2-settings-numbers-craft-gold",
-  "84226dcd 12 Dec 02:44 Merge pull request #144 from AmbessaTrades/feat/jlr-126-w2-backend-p0-pulse-search-style",
-  "2e3a8721 12 Dec 02:31 W2-1 test: velocity test starts from an empty render history (full-suite order leak)",
-  "241f6ca6 12 Dec 02:14 Loop guards release a key once its data is loaded; first open of Settings re-draws",
-  "b320be64 12 Dec 02:12 Juju Lite W2-3: List due column fits (92 px), \"No date\" instead of a clipped label"
+  "0b7c2f0c 12 Dec 05:53 Merge pull request #157 from AmbessaTrades/feat/jlr-126-w5-grill-ux-final-polish",
+  "1c02d56f 12 Dec 05:13 Merge pull request #156 from AmbessaTrades/feat/jlr-126-w5-grill-tech-perf-and-bytes",
+  "533dc5bc 12 Dec 05:09 perf(w5-grill-tech): slim /api/bootstrap -61.5%, in-memory JS/CSS minify+Brotli, NEON8/folio/still-qa speedup & 3.8x formula_stitch",
+  "92788a2f 12 Dec 04:32 Merge pull request #155 from AmbessaTrades/feat/jlr-126-w4-half-wire-bytes",
+  "16bfc740 12 Dec 04:29 Merge pull request #154 from AmbessaTrades/feat/jlr-126-w4-rust-potion-60pct-speedup",
+  "a588f745 12 Dec 04:27 Merge pull request #153 from AmbessaTrades/feat/jlr-126-w4-version-136-and-3ch-morning-proof",
+  "5a204a1c 12 Dec 04:27 perf(juju-potion-fast): 68-74% faster 1080p30 renders via NEON YUV420p ring pipeline + VideoToolbox auto-accel",
+  "1d428c72 12 Dec 04:26 feat(w4-half-bytes): cut Juju Lite HTTP wire bytes >=50% with GZip, SHA-256 ETag/304, api.js dedupe & dynamic VERSION",
+  "9e07689e 12 Dec 04:22 feat(w4-version-3ch): one VERSION file (1.3.6), Gold 1.3.6 cleanup of the 3:18 AM screen, morning 3-channel proof",
+  "ec390121 12 Dec 04:08 Merge pull request #152 from AmbessaTrades/feat/jlr-126-w3-final-gold-gauntlet"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
@@ -978,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 355f5d6 with 1, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 0b7c2f0 with 1, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1044,9 +1042,9 @@
  "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
  "live_agents": 0,
  "load": [
-  4,
-  8,
-  8
+  2,
+  2,
+  2
  ],
  "sheet_written": true
 }

@@ -1,10 +1,17 @@
 # Pull requests on the private Juju repo
 
-As of 04:01 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 06:01 EAT, Sat 12 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 157 | merged | failure, skipped |  | +275 -13 |
+| 156 | merged | failure, skipped | perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH) | +2511 -249 |
+| 155 | merged | failure, skipped | perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES) | +687 -30 |
+| 154 | merged | failure, skipped | perf(potion): 8.62x Rust raster + NEON YUV420p pipe + VideoToolbox (-74.2% render time -> 5.86m/22m master, SSIM 0.9867) (W4-RUST-TURBO) | +4691 -549 |
+| 153 | merged | failure, skipped | feat(juju-lite): single-source 1.3.6 VERSION, live DB 3:18 AM screenshot cleanup & 3-channel multi-user morning proof (W4-VERSION-3CH) | +761 -35 |
+| 152 | merged | failure, skipped | fix(juju-lite): W3-GOLD visual gauntlet (254/254 browser checks, 563/563 pytest), archive privacy, per-user theme & UX Mermaid doc | +394 -12 |
+| 151 | merged | failure, skipped | perf(formula): parallel 7-pod multi-API engine (DeepSeek/OpenRouter/Gemini/Claude), -55.7%/-60.3% LLM wire bytes & -70%..-85% stage latency (W4-PARALLEL-PIPELINE) | +1546 -272 |
 | 150 | merged | failure, skipped | feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER) | +544 -30 |
 | 149 | merged | failure, skipped | feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate | +1634 -29 |
 | 148 | merged | failure, skipped | feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5 | +1043 -33 |
@@ -58,13 +65,34 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 100 | merged | failure, skipped | feat(jlr): standalone 1.2.6 UX benchmark & approvals hygiene | +751 -9 |
 | 99 | merged | failure, skipped | feat(jlr-126): 6-structure storyboard & OS director + creative Linux filenames + zero dropped spoken | +581 -14 |
 | 98 | merged | failure, skipped | Juju Lite 1.2.6: De-bloat Chat History, Compact References & 6-Bot Baton Handoff | +499 -11 |
-| 97 | merged | failure, skipped | JLR 1.2.6: Permanent Jonah Voice Ban & Concise 6-Bot Creative Team Handoffs | +340 -15 |
-| 96 | merged | failure, skipped | fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation | +2 -1 |
-| 95 | merged | failure, skipped | feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars | +3329 -559 |
-| 94 | merged | failure, skipped | feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto | +911 -128 |
-| 93 | merged | failure, skipped | feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only | +141 -4 |
-| 92 | merged | failure, skipped | fix(jlr): normalize 3-seal 20m script adapter in bench_coherence | +149 -0 |
-| 91 | merged | failure, skipped | feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting | +712 -7 |
+
+## 157. 
+
+
+
+## 156. perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH)
+
+Cuts /api/bootstrap -61.5% br (-91.5% vs raw -> 62.2 KB) and combined cold load to 562.2 KB br (-85.0% vs raw) via safe mtime-cached in-memory JS/CSS minify + Brotli q10/q5 + compact bootstrap (enabled skills & pending approvals 100% intact); pushes Rust Potion to 143.7 fps (4.59m projected per 22m 1080p30 master, 11.38x raster vs Dec 11, SSIM 0.9946 / PSNR 50.25 dB vs libx264); cuts formula_stitch stages -73.7% (54.0s -> 14.2s) and still-qa raster -36.1%. Tests: 103 Rust + 53 pytest + 8/8 law lint.
+
+## 155. perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES)
+
+Adds GZipMiddleware, weak ETag/304 across all hot API & static routes, client-side ETag cache + mutation invalidation + in-flight GET dedupe + hidden-tab poll pause in api.js, compact /api/overview, dynamic apps/juju-lite/VERSION reader, and sw.js gold-3 bump. Measured: -81.5% cold target APIs, -100% 5-cycle polling (35/35 HTTP 304), -58.9% session bytes vs prior HEAD (-91.1% vs raw). Tests: 96/96 passed, law lint 8/8.
+
+## 154. perf(potion): 8.62x Rust raster + NEON YUV420p pipe + VideoToolbox (-74.2% render time -> 5.86m/22m master, SSIM 0.9867) (W4-RUST-TURBO)
+
+Cuts 1080p30 steady render+encode time -74.2% vs libx264 (29.0 -> 112.7 FPS; projected 22m master 22.73m -> 5.86m) and -65.1% vs prior VideoToolbox while IMPROVING VideoToolbox quality (SSIM 0.9749 -> 0.9867, PSNR 39.74 -> 43.25 dB). Single-thread raster 8.62x faster (123.94 -> 14.38 ms/frame), pipe traffic -62.5% (NEON YUV420p), zero-barrier ring pipeline, peak RSS 681.7 MB, runtime fallback to libx264. Tests: 101+2 Rust + 4/4 pytest + 8/8 law lint.
+
+## 153. feat(juju-lite): single-source 1.3.6 VERSION, live DB 3:18 AM screenshot cleanup & 3-channel multi-user morning proof (W4-VERSION-3CH)
+
+
+
+## 152. fix(juju-lite): W3-GOLD visual gauntlet (254/254 browser checks, 563/563 pytest), archive privacy, per-user theme & UX Mermaid doc
+
+
+
+## 151. perf(formula): parallel 7-pod multi-API engine (DeepSeek/OpenRouter/Gemini/Claude), -55.7%/-60.3% LLM wire bytes & -70%..-85% stage latency (W4-PARALLEL-PIPELINE)
+
+Measures -55.7% raw (-60.3% cached) LLM wire bytes on 137-shot RedSeal script (98,972 B -> 43,824 B / 39,288 B) with 100/100 readiness & 0 duplicates; cuts 7-pod swarm wall time -70.1%, 7-act script engine -82.7%, critic repair -85.2%, bounded voice -73.6%; unblocks DeepSeek Direct, OpenRouter, Gemini 2.5/3/4, and Claude with prompt caching & <think> stripping. Tests: 162+40 passed, law lint 8/8.
 
 ## 150. feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER)
 
@@ -743,83 +771,3 @@ Upgrades `apps/juju-lite/bench_coherence.py` to the **Calibrated Sentence-to-Fra
 ### Verification
 - `node --check` passed on `state.js`, `app.js`, `views/chat.js`
 - `python3 -m pytest apps/juju-lite/test_ui_text_economy_126.py -q`: 7 passed
-
-## 97. JLR 1.2.6: Permanent Jonah Voice Ban & Concise 6-Bot Creative Team Handoffs
-
-## Summary
-- **Unified App Version 1.2.6:** Bumped `apps/juju-lite/__init__.py` `__version__ = "1.2.6"` and exposed `APP_VERSION = "1.26"` in `__init__.py` and `orchestrator_flow.py`.
-- **Permanent Jonah Voice Ban:** Added `BANNED_WEAK_VOICES = frozenset({"jonah"})` and `assert_voice_not_banned()` raising `ValueError` in both `powers/voice/voice_engine.py` and `powers/voice/fish_drama3_colab.py`. Verified zero `Jonah` references in `agents_roster.py`, `orchestrator_flow.py`, and `bot_specs/agents/*.json`.
-- **6-Bot Creative Team Handoffs + Concise Chat Economy:**
-  - Updated all 6 active video-team bot specs (`researcher`, `scriptwriter`, `vo_artist`, `storyboarder`, `creative_director`, `video_editor`) with explicit `handoff_contract` blocks (`max_chat_chars: 260`, voice lock, concrete visual_subject, 0 rejected leakage, 0 SFX / -36 dBFS clicks).
-  - Added `format_concise_handoff_message(from_bot, to_bot, artifact_summary, metrics)` in `apps/juju-lite/orchestrator_flow.py` capping every chat bubble to `<= 260` chars while storing full structured JSON in `card_json`.
-
-## Verification
-- `python3 -m pytest powers/voice/test_fish_drama3_takegate.py apps/juju-lite/test_6bot_handoff_126.py -q` -> **22 passed**.
-
-## 96. fix(jlr): Claude OAuth Vision CLI -- separator & flickr mock isolation
-
-Fixes `claude -p --allowedTools Read -- <prompt>` option terminator in `apps/juju-lite/bench_coherence.py` so prompts containing `--` never break live OAuth Vision audits, and isolates `search_flickr_cinema` in `test_modern_psych_harvester_never_calls_museum_search`. Verified 40/40 tests PASS.
-
-## 95. feat(jlr): Pinterest-first 200-node modern/cinema engine, Flickr B&W connector, and diegetic OS titlebars
-
-## Summary
-- **A. Expanded `apps/juju-lite/harvester/pinterest_ideas_graph.json`**: Polite BFS crawl expanded from 62 nodes to **200 LIVE verified-200 modern/relatable/cinema/esoteric Pinterest `/ideas/` nodes** (201 fetches), tagged with rich mood/era tags (`modern_despair`, `genz_solitude`, `bw_cinema`, `spiritual_dilemma`, `film_noir_power`, `time_perception`, `esoteric_ink`, `liminal_shadow`, `modern_psych`) and strictly stripped of food/fashion/nails/decor/memes/cartoon junk via `_NODE_DENY_RE`.
-- **B. Upgraded `apps/juju-lite/harvester/pinterest_connector.py`**: `search_ideas_live()` now matches structured modern/esoteric keywords against expanded node slugs + tags, follows up to **2 live child `/ideas/` hops**, extracts pin alt-text + titles + `v1.pinimg.com/...720w.mp4` video clips, enforces `packaging/seal_lexicon.py` `ANTI_SLOP_NEGATIVE_RE` + `REP_MODES["non_raced_or_melanated"]` bans, and returns `>= 12` fresh candidates per call while keeping Mode A (`PINTEREST_SESSION_COOKIE`) seamlessly wired.
-- **C. Added `apps/juju-lite/harvester/flickr_cinema_connector.py`**: Zero-key `zsh.00` Flickr public tag-intersection connector (`tagmode=all`, polite `0.35s` pacing, `_m.jpg -> _b.jpg` 1024px upgrade, slop/watermark/tourist filtering, structured query-to-tag routing, `source="flickr_cinema"`).
-- **D. Fixed raw scraped OS window titlebars in `scripts/potion_flow/os_director.py`**: Rejects raw scraped filenames/SEO junk (`ALONE UNSPLASH NATR6`, `MODERN REFORMERS IN`, `FILM NOIR LIGHTING`, `BUST MAN FACING`, `HEAD VIRGIN IN`) and derives clean 2–4 word ALL-CAPS diegetic titles from `concept`/`spoken`.
-
-## Verification
-- `python3 -m pytest apps/juju-lite/harvester/test_pinterest_first_engine.py scripts/potion_flow/test_os_director_wave8.py -q` -> **15 passed in 10.66s** (including live Pinterest Ideas `>= 12` candidates and live Flickr Cinema `>= 5` 1024px `_b.jpg` candidates).
-
-## 94. feat(jlr): Pinterest-first query router, modern keyword structuring & caricature/parlor veto
-
-## Summary
-- **Structured Relatable Pinterest Keyword Formulas** (`query_architect.py`): emits tailored Pinterest & Modern Cinema formulas per beat meaning + Seal (Modern Despair, RedSeal Spiritual Dilemma, OrangeSeal Social Power, YellowSeal Time/Perception Glitch) with cached `packaging/seal_lexicon.py` integration (`< 0.25s`).
-- **Hard Source Priority Flip** (`query_architect.py` + `longform_harvester.py`):
-  - `MODERN_PSYCH`: strictly routes to `["pinterest_rabbit_hole", "flickr_cinema"]` and hard-locks out museum APIs.
-  - `SYMBOLIC_ESOTERIC`: Pass 1 = 100% Pinterest + Flickr; curated museum monochrome etchings/woodcuts only on Pass 2 fallback if `< 2` candidates.
-  - `HISTORICAL_ANCIENT`: triggered only on explicit historical/ancient era/tradition/figure cues.
-- **100% Beat Fill Guarantee** (`longform_harvester.py`): automatic Pass 2 Pinterest `/ideas/` child-hop (`hops=2`) + Flickr fallback with `0.62` retry bond floor while keeping anti-slop & anti-caricature hard.
-- **Permanent Museum Caricature & Parlor Slop Veto** (`museum_connectors.py` + `vision_decision_gate.py`): hard-vetoes Gillray, Rowlandson, Cruikshank, Hogarth, Daumier cartoons, Regency ballrooms, Victorian parlors, tavern barroom brawls, bullfights, powdered wigs, pastel crowds, harp parlors, and sombrero street portraits, plus tightened OAuth Vision prompt (`INSTANT REJECT (score < 20)`).
-
-## Verification
-- `python3 -m pytest apps/juju-lite/harvester/test_deep_harvester.py -q`: **19 passed**
-- `python3 apps/juju-lite/harvester/query_architect.py`: **50m synthetic 300-beat self-test PASS**
-
-## 93. feat(jlr): lock Inworld TTS 1.5 Max strictly to LOT (RedSeal) only
-
-Enforces Ambi's hard voice-routing law across Juju Lite and `powers/voice`:
-
-- **OrangeSeal & YellowSeal default to Fish Drama 3 (`fish_colab`)** with `JF-10 · Banyan` (`SEAL_DEFAULT_FISH_VOICE["orange"]="JF-10"`, `["yellow"]="JF-10"`), while keeping all Drama 3 vault voices (`JF-01..JF-20`) selectable.
-- **Patched files (4):**
-  - `apps/juju-lite/server.py` (`_write_autopilot_voice_mode`)
-  - `apps/juju-lite/tools_engine.py` (`tool_voice_synthesize` non-LOT Inworld 409 guard)
-  - `powers/voice/voice_engine.py` (`is_lot_channel`, `enforce_inworld_lot_only`, CLI `--channel` / `--allow-non-lot-inworld-test`)
-  - `powers/voice/test_fish_drama3_takegate.py` (unit tests: **16 passed**)
-
-## 92. fix(jlr): normalize 3-seal 20m script adapter in bench_coherence
-
-## Summary
-Fixes 3 real field-mapping bugs in `apps/juju-lite/bench_coherence.py`'s `benchmark_longform_3seals_20m()` discovered during the 3-Seal 20m stress audit:
-1. Maps real verified `folio_anchors` / `powers/folio/quotes.json` citations onto `folio_quote` beats for `redseal` and `orangeseal` (zero fake/placeholder citations).
-2. Flattens `spoken_md` paragraph chapters in `yellowseal_20m_script.json` into timed director beats with chapter `folio_anchors` attached.
-
-## Verification
-- `python3 -m pytest -q apps/juju-lite/test_bench_coherence.py`: **6/6 PASS** (1.72s)
-- `benchmark_longform_3seals_20m()`: **3/3 PASS** (`redseal` 38 beats, `orangeseal` 35 beats, `yellowseal` 36 beats; `max_gap_s=0.0` across all 3)
-- Consolidated report: `runs/jlr_x3_seals/stress_3seals_20m.json`
-
-## 91. feat(jlr-91): Esoteric 3-layer harvester, anti-vehicle/landmark vetoes & Pinterest MP4 clip harvesting
-
-## Summary
-Eliminates off-topic ancient landmarks (e.g. Temple at Dendur on Friday dinner beat) and military/aircraft slop (e.g. WW2 Lancaster Bomber on digital distraction beat), upgrades query architecture to 3 meaning layers, enforces 3-sub-score vision coherence gating with 3-round parallel reharvest, and adds zero-login Pinterest MP4 video clip harvesting.
-
-## Changes
-- **Pinterest MP4 Video Clip Harvesting** (`apps/juju-lite/harvester/pinterest_connector.py`): Added `search_pinterest_video_clips(query, seal, max_clips=6)` parsing direct `v*.pinimg.com/...*.mp4` URLs + poster thumbnails + alt text from public `/ideas/` pages (0 login, 0 CAPTCHA), filtering slop, downloading compact clips (<= 3.0 MB), validating via `ffprobe` (3-15s, width >= 480), and returning `HarvestCandidate` dicts with `media_type="video_clip"`.
-- **Hard Anti-Vehicle & Anti-Landmark Guards** (`apps/juju-lite/harvester/museum_connectors.py`, `vision_decision_gate.py`, `longform_harvester.py`): Added `is_offtopic_vehicle_or_military` and `is_unjustified_ancient_landmark`, wired into vision post-validation and fallback selection.
-- **3-Layer Meaning Architecture** (`apps/juju-lite/harvester/query_architect.py`): Upgraded `extract_human_reasoning_queries` to encode Literal/Concrete Moment, Esoteric/Symbolic Resonance, and Instructive Clarity.
-- **Strict Vision Coherence Gate** (`apps/juju-lite/harvester/vision_decision_gate.py`, `longform_harvester.py`): Added `coherence`, `purity`, `resonance` sub-scores to OAuth Vision prompt, hard-gating `coherence < 65` OR `purity < 75` OR `bond_score < 68` into targeted `REHARVEST` (up to 3 parallel rounds).
-
-## Verification
-- Live proof: `search_pinterest_video_clips` discovered & `ffprobe`-validated real Pinterest MP4 (`720x1280`, `12.6s`, `1.62 MB`, `https://v1.pinimg.com/videos/iht/expMp4/d5/61/87/d561871a7fbd48050bbc1579218e9e68_720w.mp4`).
-- `python3 -m pytest apps/juju-lite/test_deep_harvester.py -q`: **19 passed in 18.25s**.
