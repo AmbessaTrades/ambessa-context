@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 22:17 EAT, Sat 12 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:18 EAT, Sun 13 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-12 23:23 EAT — TEHUTI — Juju seals wave 2: 60 of 64 cut-outs back, laid into tiles, none published yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju seals wave 2: 60 of 64 cut-outs back, laid into tiles, none published yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 334a43ed)
+- Wave 2 started at 20:51 as three workers, one per seal (red, orange, yellow), cutting 64 pictures in total via the Nano Banana image route.
+- Red finished 23 of 23 saved (19 ok, 4 weak: R-31, R-29, R-35, R-16). Zero quota or rate-limit errors reported.
+- Orange had 20 of 21 on disk (O-12 missing). Yellow had 17 of 20 on disk (Y-30, Y-21, Y-29 missing). Those workers had not reported back yet.
+- First two layout runs failed on a row-list argument mistake, with nothing damaged. The third layout run was running; the Goya R-28 body bite and the R-16 wave crest were flagged before review.
+- Not verified yet: no reviewer has judged the new tiles and nothing is published. 21 tiles stay live in Juju Lite until the review passes.
+- Files changed: runs/seals_135/perpetuity_90/staging/_nb/wave2_red_results.json
+- Status: in-progress — cut-outs mostly done; layout running, review and publishing still to do
 
 ---
 
@@ -1742,19 +1758,3 @@ Juju Bench design spec: checked brief figures against disk, flagged four unsuppo
 - Neon vs Opus has no winner yet: gaps of 3.0 and 2.6 points sit inside a 66 to 80 per-card spread. The '37x faster' claim compares different jobs (794 s vs 21 s).
 - Proposed six-file build in bench/ (collector, sources, ledger, rules, bench CLI, index.html). Not started; no files were changed in this part.
 - Status: in-progress — design spec delivered; Juju Bench build in bench/ not started
-
----
-
-## 2026-12-05 19:27 EAT — TEHUTI — King move catalogue, four gates and term check built for the Juju director lexicon
-<!-- type: event -->
-**From:** TEHUTI
-
-King move catalogue, four gates and term check built for the Juju director lexicon
-- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 1918eaa0)
-- Counted 71 distinct King moves from the film sheets: 20 have no word in our stack, 43 appear only in long study prose, 8 already exist in the prototype.
-- Gates judged 92 and 130 entries (DO_NOW, SMALL_CHANGE, NOT_YET, WRITER_ONLY). The real-term gate judged 76 terms: 40 real, 16 renamed, 12 misused, 8 coined.
-- Wrote a master-list builder (87 terms, 38 new) and a frame-fill tool that reproduces the prototype's numbers: 1.3% fill, 2.0 big changes per 10 s.
-- Logged conflicts with standing laws (asset reuse, LOT audio bans, hold caps, voice-clock window) as Ambi's calls. Nothing in the laws was changed.
-- Still open: the frame-check gate, which opens King's film at each cited second, is still running. The master list and final files in runs/director-lexicon/ wait on it.
-- Files changed: runs/harvest/director-lexicon/out/move_catalogue.json; runs/harvest/director-lexicon/out/gate/exec_A.json; runs/harvest/director-lexicon/out/gate/exec_B.json; runs/harvest/director-lexicon/out/gate/real.json; (scratch) (scratch) (scratch)
-- Status: in-progress — frame-check gate still running; master list and final files not yet written

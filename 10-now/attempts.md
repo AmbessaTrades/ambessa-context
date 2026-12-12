@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 22:17 EAT, Sat 12 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 726 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 00:18 EAT, Sun 13 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 727 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 12-12 20:19 | linefit-redseal | pictures that show what each line names fix the mismatch Ambi caught; 51 shots / 57 pictures re-picked via eye_swap (3 rounds), 4 windows set | mismatched pictures per lead list + own sheet review | readiness 100, defects 0, cross-film dup files 0, Red junk titles 0 | kept |
 | 12-12 10:49 | FD4 | One Edit box saves title, thumbnail and date into every view, with history, and hides seeded demo comments; video_packaging_ops.py + juju_attach_packaging.py CLI + Edit button on List/Board/Calendar/Steps + demo comment filter | no manual edit; 3 fake comments shown | scratch walk: save toast, calendar Dec 13, new thumb pixel, 2 history rows, 0 fake comments, 96 tests pass | kept |
 | 12-11 22:18 | r4-gold-ui | remote shows plain link state + 3 device cards + Copied; remoteLinkState/remoteDevicesFor, copyWithFeedback, probe on Refresh | 2 person cards, toast-only copy | Offline pill real body, 3 cards, Copied->revert 1.6s, 0px overflow | kept |
 | 12-11 22:18 | r4-gold-ui | F focuses Needs Fix without double approve; bind-once keydown, selected card only; inline box -> optimisticRequestChanges | no box, no F | F focuses, typing af approves nothing, status changes_requested | kept |
@@ -158,4 +159,3 @@ As of 22:17 EAT, Sat 12 Dec 2026. One row for each change a worker measured (one
 | 11-28 23:37 | script-check | the 23 bend and script rules can be code that refuses planted faults; flow/script_check.py + flow/script_fixtures (24 fixtures) + coded fields in flow/scripts.json | 0 of 23 coded | 23 of 23 coded, selftest 23/23; strong F13 F14 (candidates) | kept |
 | 11-28 23:31 | map-systems | map design systems carry measured numbers, typed odds laws and the ten-slot brief; qa/odds.py apply: 27 fields given numbers from donor lyRHFOcNMTU at 1080p or engine code; blocks measured, odds, brief | numbers_check 20/12/12 | numbers_check 5/6/6 (left: ids code reads); test_pick 30/30; canon FALSE(1) as before | kept |
 | 11-28 23:22 | script-bend | the spirit bend reads machine because of a tidy closing epigram and a negated parallel; line 20 epigram replaced by a concrete turn; closing refusal cut to one clause | blind smell: machine 4 (donor machine 5) | blind smell: machine 2, ranked more human than its donor (donor machine 4); every bend ranked above its own donor | kept |
-| 11-28 23:18 | feels | zoompan rounds its crop to whole pixels so a slow push stalls and jumps; the push is drawn by PIL (bicubic, float box) and piped into ffmpeg; x264 -tune grain; solemn on_plate_mix 0.45->0.6 (plate dE to vast was 2.56) | pass-1 vast jitter 0.300 px, solemn 0.339 px (apply.py smooth); 54 and 64 direction flips | see powers/feels/proof/smooth.jsonl | kept |
