@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 00:18 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 02:19 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 191 | merged | failure, skipped | swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit | +597 -18 |
+| 190 | merged | failure, skipped | rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes) | +101 -15 |
+| 189 | merged | failure, skipped | harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill | +289 -21 |
+| 188 | merged | failure, skipped | engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa) | +563 -64 |
+| 187 | merged | failure, skipped | seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media | +69 -6 |
 | 186 | merged | failure, skipped | fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument | +101 -2 |
 | 185 | merged | failure, skipped | fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill | +112 -19 |
 | 184 | merged | failure, skipped | feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins | +124 -50 |
@@ -60,11 +65,58 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 134 | merged | failure, skipped | feat(jlr-126): live DeepSeek 100/100 formula proof and Seals 1.2.6 3-up packaging | +2759 -123 |
 | 133 | merged | failure, skipped | feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge | +1985 -3 |
 | 132 | merged | failure, skipped | feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow | +1046 -40 |
-| 131 | merged | failure, skipped | refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue | +718 -115 |
-| 130 | merged | failure, skipped | perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest | +1428 -273 |
-| 129 | merged | failure, skipped | feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views | +1535 -41 |
-| 128 | merged | failure, skipped | feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof) | +3024 -1 |
-| 127 | merged | failure, skipped | feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish | +2158 -113 |
+
+## 191. swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit
+
+Closes remaining Batch 2 director defects (Defects 6-16, Lessons 11-19) and Ambi's Minute-1 visual catches:
+- Word-clock synced `quote_blocks.show_t` (`_phrase_time_local - 0.18s`) in `seal_desk_engine.py` (kills 0:00-0:03 early quote popup).
+- Persisting `blur_stage_composite` opens at `<=0.15s` vs `0.55s` on fresh stages.
+- Per-picture `derive_picture_titlebar` on `os_window_over_stage` (kills chapter-wide 'PAPYRUS SPELL 30B' labels) + stale `micro_credit` strip on mismatch.
+- Expanded `candidate_ban` (Batch-2 junk + unrequested amulet/figurine trinkets), museum-first backdrop/anchor sorting, and `enforce_face_floor` ban guard.
+- `darken_quote_backdrops` updates `quote_dim_source` on swapped non-`quote_dim` images (no resurrection).
+- Overlapped Voice + Harvest in `run_chapter_swarm` + native `audit_film_pictures` / `audit_batch_pictures` emitting `swarm/pre_render_audit.json` and `swarm/stages_and_cutouts_review.json`.
+- Verified: law lint 8/8, 152/152 focused swarm+defect+parallel+vanity tests, 7/7 UI text economy.
+
+## 190. rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes)
+
+Root-causes and permanently fixes the 33-100ms spoken-text + red-bar glitch flashes Ambi caught at ~23.97s, ~41.9s, ~49.1s, and ~56.7s in Batch 2:
+
+- **Root Cause**: `build_scene_groups` rounds `t1 * fps` (e.g. `24.0112 * 30 = 720.34 -> 720`), so the next cached scene starts at `t = 720/30 = 24.000 < t1`. Inside `encode_frame_range_with_codec`, global `manifest.beat_index_at(t)` wandered back to the clean uncached previous beat, missed `caches.os_beats`, and silently fell through to `scenes.rs`, flashing a black card with the full spoken paragraph + red bar for 1-2 frames.
+- **Fix**:
+  1. Added `resolve_beat_index(manifest, allowed_beats, t)` clamping cached segment frame lookups strictly to `group.beat_indices`.
+  2. Added fail-loud guard in `render_dynamic_frame_into_raw` refusing silent `scenes.rs` fallback on `seal_desk_os`/`seal_desk_folio` beats.
+  3. Bumped scene cache schema tag to `clamped-beat-v2` so no previously flashed cached segments are ever reused.
+  4. Added unit regression test `cached_scene_boundary_rounding_never_strays_to_neighbor_beat_or_flashes_fallback`.
+- **Verified**: 104/104 non-asset cargo tests pass in worktree (106/106 verified on main), release binary rebuilt & installed to `bin/juju-potion-fast`, `juju_law_lint` 8/8.
+
+## 189. harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill
+
+Fixes HANDOFF_DEFECTS.md items 4, 6, 7, 11, 13, 15 + kills the Batch 2 Sudanese Amulet / figurine / 65-min harvest bottleneck:
+
+- **apps/juju-lite/harvester/local_ms_index.py**: whole-word distinctive token matching (no 5-char prefix collisions like `georg->George Michael`), require title token overlap, and screen out Batch-2 junk titles.
+- **apps/juju-lite/harvester/web_crawl_connector.py**: museum/Commons sources first in `CANDIDATE_SOURCES` + Tier-1 Museum-First short-circuit for named artworks/historical queries; integrates Batch-2 junk-title ban pre-download; adds `amulet/figurine/statuette/scarab/shabti/talisman` to `_DECORATIVE_OBJECT_RE`; adds `is_offtopic_museum_mismatch()` rejecting 0-overlap museum results like 'Sudanese amulet' for 'electrotherapy induction coil'.
+- **scripts/formula_harvest.py**: `DEFAULT_HARVEST_WORKERS = 12` (2x concurrency) + refills every empty slot even without ledger collision (Defect 4).
+- **Verified**: `juju_law_lint` 8/8, all new & regression harvester/formula/seal_desk tests green, `test_ui_text_economy_126` 7/7.
+
+## 188. engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa)
+
+Fixes HANDOFF_DEFECTS.md items 1, 2, 3, 9, 14, 16, 17, 18 + motionqa trailing-EOF bucket:
+
+- **scripts/motionqa.py**: clamp flat-second window to `[i, min(i + 1, dur)]` so planned end-blackouts ending before the next integer second never trigger a false fault.
+- **scripts/formula_stitch.py**: skip `shutil.copy2` on same resolved path (Defect 1), auto-head-crop tall portraits for 16:9 full-bleed (Defect 18), add `swap_shot_picture` syncing abs paths, `quote_dim_source`, `micro_credit`, and OS window titlebar (Defects 12/14/16), expose `quote_source` in `shot_images`.
+- **powers/voice/voice_engine.py**: cross-process 5-slot `fcntl.flock` Inworld concurrency lock + bounded HTTP 429 retry (Defect 3).
+- **apps/juju-lite/seal_desk_engine.py**: load-adaptive cutout timeout `180-300s` (Defect 9) + `make_soft_card_cutout_png` feathered soft-card fallback for painting crops that tear under matte keying (Defect 17).
+- **apps/juju-lite/longform_script_engine.py**: derive `build_topdown_episode_skeleton` top-down from custom title/topic and calibrate `TOPDOWN_TARGET_WPM = 160.0` (~3,350w for 20.5m, Defect 2).
+- **Verified**: `juju_law_lint` 8/8, `motionqa --selftest` PASS, 75/75 pytest passed, `test_ui_text_economy_126` 7/7.
+
+## 187. seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media
+
+Follows up on Ambi's Pack 07 direction relayed from the thumbnails thread:
+
+- **.agents/skills/{red,orange,yellow}seal/SKILL.md**: adds the <=50% European painting/print shelf cap and viewer+winner-first rule; updates Law 2 fresh-harvest guidance for global visual variety.
+- **packaging/fresh_seal_harvester.py**: adds `MAX_EUROPEAN_SHELF_SHARE = 0.50`, `EUROPEAN_FAMILY_LABELS`, and `check_european_shelf_cap()`.
+- **apps/juju-lite/server.py**: adds `Cache-Control: no-cache` to `_media_response_headers()` so browsers still use fast ETag/304 validation while picking up in-place Pack 07 pixel updates immediately without stale heuristic caching.
+- **Verified**: `juju_law_lint.py` 8/8, 114/114 passed (`test_v140_launch_backend`, `test_seals_138_engine`, `test_p5_autopolish_prompts_skills_137`), `test_ui_text_economy_126` 7/7.
 
 ## 186. fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument
 
@@ -373,52 +425,3 @@ Completes the live DeepSeek 100/100 Formula proof ($0.0042, 137 shots, 0 compile
 
 ## Verification
 - 48/48 tests PASS (`test_guided_steps_and_packaging_126.py`, `test_ux_cohesion_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_6bot_handoff_126.py`), `juju_law_lint.py` 8/8 PASS, click-through verified at 1440x900 and 390x844.
-
-## 131. refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue
-
-## Summary
-- **Clean 3-layer naming (`Seals` + `Formula` + `Potion`):** renames pipeline scripts (`formula_harvest.py`, `formula_stitch.py`, `formula_voice_retime.py`), presets (`formula_presets.json`), patches, tests (`test_formula_pipeline_126.py`), skills, playbook, and cleanout protection to `vid_<seal>_20m` / `runs/longform-20m/` with **0 remaining traces** of the old temporary label across `apps/`, `scripts/`, `docs/`, `.agents/`, and `data/seal_desk_*`.
-- **Final server & PWA glue:** `sw.js` precaches `mobile_remote.css` with bumped cache version; Catch-up & Numbers exclude approvals on archived/sample/missing videos (`enforcers.py`); Ch 1-7 swarm pills light live and across reloads; Numbers shows live visual cache count & QA sheet count; Chapter Swarm toggle switches production chains cleanly; Ideas preserves 21m target duration.
-
-## Verification
-- Zero matches grep confirmed; 226 passed, 5 skipped; 4/4 `node --check`; `juju_law_lint.py` 8/8 PASS; live check on :4877 verified all 5 glue items.
-
-## 130. perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest
-
-## Summary
-- **Byte-identical Rust speed push (`crates/juju-potion-fast/src/{seal_grade_row.rs, pixel_simd.rs, seal_desk_os.rs, render.rs}`):** 1.40x wall-time, 1.52x draw-time (`30.2ms -> 19.9ms/frame`), 1.73x CPU reduction on 90-frame 1080p30 VideoToolbox encodes (projected 21m film `~19m -> ~12.5m`, stacked on PR #125 -> ~3x faster than baseline) with identical frame hashes across all 3 Seals.
-- **Lock-safe concurrent harvest (`scripts/formula_harvest.py`):** shared URL + dHash reservation ledger eliminates cross-slot duplicates (`2 -> 0`) and slow refills (`1 -> 0`) on real cold runs.
-
-## Verification
-- Identical frame hashes & decoded frames across all 3 Seals; Cargo 97 passed, pipeline tests 40 passed, `juju_law_lint.py` 8/8 PASS.
-
-## 129. feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views
-
-## Summary
-- **Studio Brain Consolidation (`settings.js`, `app.js`):** unifies 8 overlapping brain panels into 3 clear hubs — **Craft & Laws** (Style Guide, Instructions, Voice & Mix, 6 Templates), **Studio Memory** (Memory, Lessons, Knowledge, My Scripts), and **Agents & Skills** (Skills, Model Routing, Chapter Swarm).
-- **Video / Steps / Board / Calendar / List (`videos.js`):** 6-stage Voice-First Swarm stepper with Ch 1-7 pills, Seal color dots, `21m` runtime, `100/100 Ready` badge, and direct QA gallery button (verified at 1440px and 390px).
-- **Approvals / Ideas / Numbers / Chat (`approvals.js`, `ideas.js`, `numbers.js`, `chat.js`):** archived videos excluded from waiting counts, 1-click 21m Swarm Film launch from Ideas, scannable Numbers scorecard, and live Chapter Swarm cards in Chat.
-
-## Verification
-- 62 tests PASS (`test_ux_cohesion_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_timeline_api_126.py`, `test_v2_readiness_and_cleanout_126.py`), 8/8 `node --check`, `juju_law_lint.py` 8/8 PASS, screenshots verified at 1440px and 390px.
-
-## 128. feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof)
-
-## Summary
-- **Voice-first 7-chapter subagent engine (`apps/juju-lite/chapter_swarm_director.py`):** runs voice synthesis + real word clock + deep-ducked quiet mix first, fans out 7 narrow per-chapter subagent calls (~18 shots + 1..6 candidate menu + strict blueprint schema), repairs/retries only bad shots (max 2 retries), verifies via Rust `still-qa`, stitches with `scripts/formula_stitch.py`, and streams live `film_events` into Juju Lite.
-- **Orchestrator wiring (`orchestrator_flow.py`, `tools_engine.py`, `llm_bridge.py`, `pipeline.py`):** registers `run_chapter_swarm_director` and routes 20-50m video requests on DeepSeek, Claude, or Gemini cleanly into the 7-chapter swarm (`JUJU_ORCH_ENGINE=legacy` opt-out).
-
-## Verification
-- Simulated messy DeepSeek 4.1 (think blocks, fences, dupes, bad templates, foreign font, quote spam) -> `100/100` ready, 0 compile errors, >75% text-free.
-- Real 137-shot Longform RedSeal rehearsal -> `100/100` ready, 0 compile errors, 83.5% text-free, 148 Rust `still-qa` frames inspected by eye.
-- 106 passed (2 skipped) + 87 AGENTS studio tests PASS + `juju_law_lint.py` 8/8 PASS.
-
-## 127. feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish
-
-## Summary
-- **Cross-city HTTPS tunnel (`scripts/juju_remote_tunnel.py`, `apps/juju-lite/server.py`):** manages both instant free TryCloudflare HTTPS links and permanent named tunnels (`JUJU_CLOUDFLARED_TOKEN` + `JUJU_REMOTE_HOSTNAME`), never writing tokens to disk or CLI args. Dynamically trusts ONLY the exact active HTTPS tunnel origin (`403` on foreign/HTTP origins, `401` when unauthenticated) and sets `Secure; HttpOnly; SameSite=Lax` cookies behind `X-Forwarded-Proto: https`.
-- **Individual multi-device pairing (`computer.js`, `phone_renderer.js`, `mobile_remote.css`):** Remote tab with 1-click Start/Stop, Copy Link, individual QR codes per person, signed-in devices list, tunnel-safe media URLs, and 390x844 phone polish (zero horizontal overflow, 44px touch targets).
-
-## Verification
-- Live Cloudflare tunnel proof: Ambi phone (390x844), partner laptop (1440x900), and partner phone each paired independently via QR, received Secure/HttpOnly/SameSite=Lax cookies, streamed `206` ranges, and jumped to 10:00 in a real 21m 1080p master in 0.3-4.4s.
-- 19/19 new tests PASS, timeline API PASS, `node --check` PASS, `juju_law_lint.py` 8/8 PASS.

@@ -1,8 +1,73 @@
 {
- "as_of": "00:18 EAT, Sun 13 Dec 2026",
+ "as_of": "02:19 EAT, Sun 13 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 191,
+   "title": "swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T22:57:21Z",
+   "merged": "2026-12-12T22:57:25Z",
+   "added": 597,
+   "removed": 18
+  },
+  {
+   "number": 190,
+   "title": "rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T22:44:24Z",
+   "merged": "2026-12-12T22:44:28Z",
+   "added": 101,
+   "removed": 15
+  },
+  {
+   "number": 189,
+   "title": "harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T22:25:53Z",
+   "merged": "2026-12-12T22:25:58Z",
+   "added": 289,
+   "removed": 21
+  },
+  {
+   "number": 188,
+   "title": "engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T21:58:47Z",
+   "merged": "2026-12-12T21:58:50Z",
+   "added": 563,
+   "removed": 64
+  },
+  {
+   "number": 187,
+   "title": "seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T21:39:23Z",
+   "merged": "2026-12-12T21:39:27Z",
+   "added": 69,
+   "removed": 6
+  },
   {
    "number": 186,
    "title": "fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument",
@@ -717,71 +782,6 @@
    "merged": "2026-12-11T20:03:31Z",
    "added": 1046,
    "removed": 40
-  },
-  {
-   "number": 131,
-   "title": "refactor(jlr-126): standardize Seals + Formula + Potion naming & wire final Juju Lite server/PWA glue",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T18:24:29Z",
-   "merged": "2026-12-11T18:24:32Z",
-   "added": 718,
-   "removed": 115
-  },
-  {
-   "number": 130,
-   "title": "perf(jlr-126): 1.5-1.7x byte-identical Rust SIMD/grade speedup & lock-safe zero-dupe parallel harvest",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T17:46:02Z",
-   "merged": "2026-12-11T17:46:05Z",
-   "added": 1428,
-   "removed": 273
-  },
-  {
-   "number": 129,
-   "title": "feat(jlr-126): Juju Lite UX cohesion — 3-hub studio brain, 6-stage swarm stepper & mobile-verified views",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T17:26:45Z",
-   "merged": "2026-12-11T17:26:48Z",
-   "added": 1535,
-   "removed": 41
-  },
-  {
-   "number": 128,
-   "title": "feat(jlr-126): Juju Lite voice-first 7-chapter subagent director (DeepSeek 4.1 proof)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T17:06:57Z",
-   "merged": "2026-12-11T17:07:00Z",
-   "added": 3024,
-   "removed": 1
-  },
-  {
-   "number": 127,
-   "title": "feat(jlr-126): cross-city Cloudflare HTTPS remote access, per-device QR pairing & dual-phone mobile polish",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T16:43:09Z",
-   "merged": "2026-12-11T16:43:12Z",
-   "added": 2158,
-   "removed": 113
   }
  ],
  "ledger": {
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 16,
-   "lines": 29668
+   "lines": 29754
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 45945,
+ "rust_lines": 46031,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -900,29 +900,23 @@
   "work-surfaces_light",
   "work-typography"
  ],
- "teardowns": {
-  "G4w-a8NgnnQ": 7,
-  "HmuQoak_IAg": 8,
-  "ZgpMtombn9A": 17,
-  "oRBu7wYuOSo": 0,
-  "sJiaWNxYFUA": 2
- },
+ "teardowns": {},
  "main_commits": [
+  "e02b8fb6 13 Dec 01:57 Merge pull request #191 from AmbessaTrades/feat/jlr-140-swarm-word-sync-labels-overlap-audit",
+  "4cae23a1 13 Dec 01:57 swarm(1.4.0): word-clock quote_block sync, per-picture titlebars, stale caption strip, museum-first stages/trinket ban, overlapped voice+harvest & film/batch audit",
+  "f1c1748f 13 Dec 01:44 Merge pull request #190 from AmbessaTrades/feat/jlr-140-rust-clamp-scene-beat-no-flash",
+  "0aedc638 13 Dec 01:44 rust(potion-fast): clamp cached scene-group beat lookup & fail loud on missing cache (kills 33-100ms spoken-text boundary flashes)",
+  "88795183 13 Dec 01:25 Merge pull request #189 from AmbessaTrades/feat/jlr-140-harvest-turbo-museum-first",
+  "307efcd3 13 Dec 01:25 harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache hygiene, junk/amulet/offtopic ban & empty-slot refill",
+  "9ae90bd6 13 Dec 00:58 Merge pull request #188 from AmbessaTrades/feat/jlr-140-engine-core-defect-fixes",
+  "858f8428 13 Dec 00:58 engine(1.4.0): fix Batch 2 core defects (SameFileError, Inworld 5-slot lock, 160wpm top-down skeleton, adaptive cutouts/soft-cards, portrait head-crop, motionqa EOF)",
+  "4450e824 13 Dec 00:39 Merge pull request #187 from AmbessaTrades/feat/jlr-140-seals-shelf-diversity-and-media-revalidate",
+  "857d6737 13 Dec 00:39 seals(1.3.8): enforce <=50% European shelf cap in skills/harvester + no-cache ETag revalidation on /api/media/file",
   "d0651801 12 Dec 19:29 Merge pull request #186 from AmbessaTrades/feat/jlr-140-emdash-media-and-registered-fg",
-  "c8f9f9b3 12 Dec 19:29 fix(seals 1.3.8): RFC 5987 Unicode Content-Disposition for em-dash SVGs & sync registered_fg bg shift in occluded_monument",
-  "7b90e302 12 Dec 18:21 Merge pull request #185 from AmbessaTrades/feat/jlr-140-packaging-thumbs-seo-polish",
-  "3f01bebf 12 Dec 18:20 fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill",
-  "1f8c6881 12 Dec 17:59 Merge pull request #184 from AmbessaTrades/feat/jlr-140-guide-onboarding-and-test-pins",
-  "3ef1cffb 12 Dec 17:55 fix(juju-lite 1.4.0): three tips stop overclaiming (archive rule as the code applies it, no fixed step or chapter counts); two long tour cards trimmed",
-  "04156371 12 Dec 17:46 fix(juju-lite 1.4.0): tour names the real buttons seen in a live walk (Sync now, Bring numbers in, Models & Tools, the Calm status word)",
-  "a82a33e5 12 Dec 17:42 feat(juju-lite 1.4.0): welcome tour and ? tips follow the real 1.4.0 flow; five old test pins match the upgraded behaviour",
-  "ef12a7c2 12 Dec 17:34 Merge pull request #183 from AmbessaTrades/feat/jlr-140-launch-backend-closer",
-  "b2c29416 12 Dec 17:32 Merge pull request #182 from AmbessaTrades/feat/jlr-140-launch-ui-closer",
-  "ee446530 12 Dec 17:32 test(juju-lite 1.4.0 closer): planted faults assert outright, scratch database for every test, effort clamp on a low-only model",
-  "9122d00a 12 Dec 17:09 feat(juju-lite 1.4.0 closer): VERSION 1.4.0, launch backend tests with planted faults, forge-batch refuses count 0"
+  "c8f9f9b3 12 Dec 19:29 fix(seals 1.3.8): RFC 5987 Unicode Content-Disposition for em-dash SVGs & sync registered_fg bg shift in occluded_monument"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
- "film_runs": "4 DONE, 4 FAILED, 24 HOLD",
+ "film_runs": "none",
  "attempts": "596 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
@@ -933,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 3"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 5"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -978,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now d065180 with 3, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now e02b8fb with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1041,12 +1035,12 @@
    "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
   }
  ],
- "newest_runs": "ottoman12f HOLD 25 Nov 11:25 (stopped at Pictures and form); proof12c FAILED 25 Nov 09:47 (stopped at Render and mix); proof12 HOLD 25 Nov 09:16 (stopped at Script and heal); proof75b HOLD 25 Nov 09:06 (stopped at Render and mix); proof75a HOLD 25 Nov 08:59 (stopped at Publish kit); strip-planets HOLD 25 Nov 08:41 (stopped at Deal and package); strip-pluto HOLD 25 Nov 08:40 (stopped at Render and mix); 20261125-083722-131d HOLD 25 Nov 08:37 (stopped at Deal and package); strip-japan DONE 25 Nov 08:34 (60 s, 0.008751 US); strip-bulgaria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-austria HOLD 25 Nov 08:11 (stopped at Deal and package); strip-manchuria HOLD 25 Nov 08:11 (stopped at Deal and package)",
- "live_agents": 17,
+ "newest_runs": "",
+ "live_agents": 0,
  "load": [
-  25,
-  40,
-  31
+  3,
+  4,
+  7
  ],
  "sheet_written": true
 }
