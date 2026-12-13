@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 02:19 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 04:21 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 196 | merged | failure, skipped | feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196) | +1161 -39 |
+| 195 | merged | failure, skipped | feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1) | +361 -395 |
+| 194 | merged | failure, skipped | feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1) | +966 -2 |
+| 193 | merged | failure, skipped | feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1) | +765 -30 |
+| 192 | merged | failure, skipped | feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1) | +2071 -132 |
 | 191 | merged | failure, skipped | swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit | +597 -18 |
 | 190 | merged | failure, skipped | rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes) | +101 -15 |
 | 189 | merged | failure, skipped | harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill | +289 -21 |
@@ -60,11 +65,67 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 139 | merged | failure, skipped | feat(juju-lite): surface 462 LOT archive videos ('Not made here') & mini-calendar across all Videos views (R2) | +954 -13 |
 | 138 | merged | failure, skipped | feat(juju-lite): wire real Formula 1.2.6 brain, auto-loaded skills & live 7-act script/swarm context (R1) | +1415 -42 |
 | 137 | merged | failure, skipped | feat(seals-1.3): restore 8-composition $0.00 SVG/JPG engine, Law 6 YOU-first title gate & wire Juju Lite 1.3 packaging | +4568 -188 |
-| 136 | merged | failure, skipped | feat(jlr-126): pass 3-up Seals 1.2.6 thumbnail fields through packaging API and orchestrator | +53 -3 |
-| 135 | merged | failure, skipped | feat(jlr-126): Notion 462-row archive in List, 3-tab lean modal, and single Studio Director chat | +1389 -385 |
-| 134 | merged | failure, skipped | feat(jlr-126): live DeepSeek 100/100 formula proof and Seals 1.2.6 3-up packaging | +2759 -123 |
-| 133 | merged | failure, skipped | feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge | +1985 -3 |
-| 132 | merged | failure, skipped | feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow | +1046 -40 |
+
+## 196. feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196)
+
+Wires Ambi's Seals 1.3.8 thumbnail ideation concept briefs end-to-end across Juju Lite 1.4.1+:
+- `seals_bridge.py`: preserves option-specific `concept_note` & `concept_brief` across Pack 06 (C1/C2/C3) & Pack 07 (61 tiles) in catalog and `lookup_seal_concept_brief`.
+- `tools_engine.py`: attaches chosen slot's concept brief & payoff anchor into `tool_brew_from_seal` film brief, deliverable artifact, and `packaging_manifest.json` (also fixes `active_reav` KeyError from purged stub).
+- `video_packaging_ops.py` + `server.py`: auto-resolves & persists option-specific concept briefs on Link to Existing Video / Cover Switch, clears stale briefs on unrelated uploads, enforces fail-loud JSON/size validation, and closes cross-Seal privacy leaks across `pack_row_id`, `c1..c3_path`, and `chosen_slot`.
+- `orchestrator_flow.py` + `longform_script_engine.py` + `chapter_swarm_director.py`: injects thumbnail payoff brief into Scriptwriter (system prompt + Act 1 anchor) and chapter pods ONLY when present (0 bytes when absent), with zero stale disk leaking onto fresh covers.
+- `web/js/views/ideas.js`: renders concise plain-English artwork & concept note inside the zoom lightbox, updates live across C1/C2/C3 & Compare 3-Up, and passes `chosen_slot` on Make Film from zoomed Seal pack rows.
+- Permanent tests: `apps/juju-lite/test_overlord_seal_concept_brief_141.py` (6/6 passing, including all 4 independent Critic blocker regressions) + 82/82 existing launch/UI tests + 7/7 UI text economy + 8/8 law lint.
+
+## 195. feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1)
+
+## Summary
+- Fixes chaos-discovered production bug (Trial 45): Rembrandt's *Night Watch* (`night[\s_-]+watch`) is no longer misclassified as a wristwatch/timepiece on YellowSeal, while clocks/pocket watches/hourglasses remain strictly enforced; frozen into `CHAOS_REPLAY_SEEDS`.
+- Directive 6 surgical dead-code pruning: removes 9 verified zero-caller dead functions (**-393 LOC** net deletion across `tools_engine.py`, `llm_bridge.py`, `storyboard_director.py`, and `pipeline.py`).
+
+## Verification (Measured)
+- `pytest test_overlord_chaos_swarm_140.py`: **5/5 passed (26,000+ assertions, 2.3s, ~96 MB RSS)**
+- `pytest test_overlord_* test_v140_poteto_layered_prompts test_ux_standalone_126 test_ui_text_economy_126 test_6bot_handoff_126 test_jlr_wire_bench harvester/test_deep_harvester`: **100% passed**
+- `scripts/juju_law_lint.py`: **8/8 passed**
+- Tier-0 protected files: **0 modified**
+
+## 194. feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1)
+
+## Summary
+- Adds batched FFmpeg 4-frame cut-boundary flash scanner (`qc_engine.scan_mp4_cut_boundary_flashes`) detecting 1-frame and 2-frame (33-67ms) unintended black or foreign/fallback seam flashes while exempting planned blackouts & seam fades, with fail-closed ffprobe/frame-count checks, plus `generate_whole_film_review_pack`.
+- Implements Bakeoff B winner (`B3_PipelinedDAG`) in `pipeline.BatchVisualClaimLedger` + `pipeline.run_batch_formula_films`: process-global <= 2 heavy Rust render cap (M1 16GB safe), <= 3 overlapped prep lanes, `stage_clock.tsv` telemetry, DB/run_dir chapter resolution, and fail-closed cross-film `audit_batch_pictures`.
+- Upgrades `finish_formula_film` to run `scan_mp4_cut_boundary_flashes` on `potion_path`/`manifest_path` and fail closed (`needs_attention=1`, `ok=False`) on any flash.
+
+## Verification (Measured)
+- `pytest test_ui_text_economy_126.py`: **7 passed**
+- `scripts/juju_law_lint.py`: **8/8 passed**
+- Tier-0 protected files: **0 modified**
+
+## 193. feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1)
+
+## Summary
+- Implements Bakeoff C winner (`C2b_Balanced`) wiring `emotional_feel` + verdict face-feel ranking into `os_director._select_image` and `chapter_swarm_director.enforce_face_floor` (closes `WORD_PICTURE_BOND.md` §11 gap).
+- Stamps verifiable `bond_link`, `trigger_word`, and `emotional_feel` across ALL shots (including `ctx.locked` `folio_page_live -> folio_verbatim`), adds `align_shots_to_speech_breath` (cut-on-the-breath + 1.4-1.7s trigger-word lead), and blocks 0% narrator artwork pointing.
+- Upgrades opt-in Poteto stage craft cards (`craft_polisher._CARD_ROWS`) within strict `test_v140_poteto_layered_prompts.py` caps (byte-identical default prefixes, <=1400 B/card, 0 em-dashes, 0 cross-stage leaks, Kemetic strictly RedSeal-only), upgrades `score_script_craft` (anchored `Not X. It's Y.` with zero FP on primary quotes + narrator pointing), and wires Three Pillars `held_promise` into `longform_script_engine`.
+- Rust `juju-potion-fast`: upper-clamps `local_t` to `[0.0, beat.duration()]`, fixes cached keyframe `resolve_beat_index` clamp, and adds a 10,000-trial multi-beat fractional-boundary property test proving Invariant I1.
+
+## Verification (Measured)
+- `pytest test_overlord_reav_weakmodel_141.py test_v140_poteto_layered_prompts.py test_overlord_fit_hygiene_141.py test_batch2_engine_defects_140.py scripts/potion_flow/test_os_director_wave8.py`: **111 passed**
+- `pytest test_ui_text_economy_126.py`: **passed**
+- `cargo test invariant_i1_10000`: **10,000 fractional boundaries passed (0.29s)**
+- `scripts/juju_law_lint.py`: **8/8 passed**
+- Tier-0 protected files: **0 modified**
+
+## 192. feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1)
+
+## Summary
+- Implements Bakeoff A winner (`A3_4PlaneForensics`, 100% accuracy on 48 real Batch-2 bad + Bygone golden cases) in `chapter_swarm_director.verify_line_picture_fit`.
+- Enforces every-surface hygiene (`image_path`, `quote_dim_source`, `portrait_crop_source`, `evidence_image`, `os_windows`, `panels`, `overlays` including `cutout_path`, `anchor_cutouts`, `backdrop`) with foreground luma >= 65 and `build_stages_and_cutouts_sheet` + `build_quarter_crop_sheets`.
+- Closes all rat strategies & critic findings (F1-F10 + B1-B5): `quote_dim` metadata resolution, pixel-critic rebuild pre-audit re-run gating `ready`, `auto_repair_pre_audit` film-wide dedupe, union-find cross-film artwork clustering + 256-bit dHash, `local_cache` provider resolution, `claim_cache` / `_ClaimedOnlyIndex` luma+res floors, `HARD_NEVER_EXEMPT_BAN_RE`, `owner_video_id` cache isolation, and `formula_stitch.atomic_swap_surface` single choke point.
+
+## Verification (Measured)
+- `pytest test_overlord_fit_hygiene_141.py test_batch2_engine_defects_140.py test_chapter_swarm_deepseek_126.py harvester/test_deep_harvester.py test_ui_text_economy_126.py`: **142 passed**
+- `scripts/juju_law_lint.py`: **8/8 passed**
+- Tier-0 protected files: **0 modified**
 
 ## 191. swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit
 
@@ -394,34 +455,3 @@ Restores and upgrades the full **JUJU SEALS `1.3`** packaging engine (`$0.00` lo
 - `python3 scripts/juju_law_lint.py`: **8/8 PASS**
 - Combined pytest suite (`test_seals_13_engine.py`, `test_seals_packaging_bridge_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_6bot_handoff_126.py`, `test_bench_coherence.py`, `test_jlr_wire_bench.py`): **86/86 PASS**
 - Zero paid API calls, zero Protected Files edited.
-
-## 136. feat(jlr-126): pass 3-up Seals 1.2.6 thumbnail fields through packaging API and orchestrator
-
-Passes c1_url, c2_url, c3_url, strip_url, plate_variants, and seals_version through POST /api/seals/{seal}/generate-packaging and orchestrator_flow.build_packaging_choices, upgrades the fresh-DB Thumbnail Designer seed line in seed.py to Seals 1.2.6, and adds API assertions covering all 6 fields.
-
-## 135. feat(jlr-126): Notion 462-row archive in List, 3-tab lean modal, and single Studio Director chat
-
-Folds the 462-row Notion @LOT VID CALENDAR archive + 379 local thumbnails into Juju Lite List view (/api/archive/notion + /api/archive/notion/thumb/{name}), replaces the dev WAV field in the + modal with 3 snappy tabs (Schedule Ready, New From Seal + 2-sec New Channel + 3-up C1/C2/C3 covers, YouTube Link oEmbed with pipeline lock), collapses specialist chats under a single Studio Director front door, adds 20s cross-device live refresh, and fixes the List 7/7 Formula stage column.
-
-## 134. feat(jlr-126): live DeepSeek 100/100 formula proof and Seals 1.2.6 3-up packaging
-
-Completes the live DeepSeek 100/100 Formula proof ($0.0042, 137 shots, 0 compile errors, 0 duplicates, 79.2% text-free screen time, Switzer-only) and upgrades Juju Lite Seals packaging from 0.8.1 to 1.2.6 with full 3-up C1/C2/C3 + 1x3 contact strip generation across all 192 indexed pack thumbnails.
-
-## 133. feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge
-
-## Summary
-- **Authoritative disk-truth 7-stage prober (`server.py`):** `_probe_formula_stages` inspects real on-disk artifacts (`thumbnail.jpg` + `seal_row_id`, script, voiced WAV + deep-duck mix, unique harvested images, 7 chapters/events, QA sheets + `100/100` readiness, `final.mp4`). All three live 22-minute masters read `7/7 · Verified` with `Inworld abv_v9`; adds auth-gated `GET /api/videos/{id}/thumbnail`.
-- **Perpetual Seals + Pinterest packaging bridge (`seals_bridge.py`, `server.py`, `tools_engine.py`, `orchestrator_flow.py`):** `POST /api/seals/{seal}/generate-packaging` + `propose_seal_packaging` generate 3 non-repeating Seal-native Title+TN concepts via live Pinterest harvest (measured 3/3 in 44s, air-gapped from video beats) with clean Seal-vault fallback. Bare chat requests like "new orange video" emit 3 interactive `packaging_choices` cards before launching the 7-chapter swarm on the configured model (DeepSeek, OpenRouter, Claude, or Gemini).
-
-## Verification
-- 31/31 new tests PASS (`test_seals_packaging_bridge_126.py`), 6 required suites PASS, live Pinterest 3/3 in 44s, 7/7 verified on all 3 live masters, `juju_law_lint.py` 8/8 PASS.
-
-## 132. feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow
-
-## Summary
-- **Unified 7-stage Formula bar (`videos.js`, `app.css`):** replaces the conflicting `0/10` duplicate Steps layout on followed films with one truth-grounded bar (`Seal Packaging -> Script -> Voiceover -> Fast Harvest -> 7-Chapter Subagents -> 9s Still-QA & Stitch -> 1080p30 Master`). RedSeal strictly displays `Inworld abv_v9` (never Fish Drama 3).
-- **Thumbnails everywhere:** Board, Calendar, List, and Video header display 16:9 thumbnails cleanly.
-- **Guided packaging flow (`ideas.js`, `chat.js`):** adds `Forge Fresh Seal Concepts + TNs` with 1-click `Pick & Launch 21m Film` in Ideas, plus interactive `packaging_choices` cards and `New 21m Film (Guided)` chip (44px touch targets) in Chat.
-
-## Verification
-- 48/48 tests PASS (`test_guided_steps_and_packaging_126.py`, `test_ux_cohesion_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_6bot_handoff_126.py`), `juju_law_lint.py` 8/8 PASS, click-through verified at 1440x900 and 390x844.

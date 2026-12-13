@@ -1,135 +1,137 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 02:19 EAT, Sun 13 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 04:21 EAT, Sun 13 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 02:19 EAT, Sun 13 Dec 2026. Last sheet: 00:18 EAT, same day.</p>
+<p>As of 04:21 EAT, Sun 13 Dec 2026. Last sheet: 02:19 EAT, same day.</p>
 <ul>
-<li><b>Main:</b> 60 merged, 0 open, 0 closed. The count did not change, but the PR list now names #187 to #191 as merged (00:39 to 01:57 EAT). Head is e02b8fb6, was d0651801. Not tested here. All merged PRs still show checks FAILURE and SKIPPED. Cause not on record.</li>
-<li><b>Spend:</b> unchanged. 14,659 calls, $42.7546.</li>
-<li><b>Mac load</b> now 3, 4, 7 (was 25, 40, 31). Agent transcripts in the last 10 minutes: 0 (was 17). Logged attempts unchanged: 596 kept, 77 reverted, 52 inconclusive.</li>
-<li><b>Rust:</b> 46,031 lines in 10 crates (was 45,945).</li>
-<li><b>Whole-film runs on disk:</b> none now (was 4 DONE, 4 FAILED, 24 HOLD). Cause not on record.</li>
-<li><b>Corrected: live Seal count.</b> The lead reports 13 live at 00:55, then 15 at 01:00. At 01:56 the lead reports 15, last written 00:59. The 30 and 21 counts no longer stand.</li>
-<li><b>Corrected: Orange fixes.</b> The last sheet had two open. The worker reports both done: the Hall of Mirrors picture replaced, and the Memling portrait head-cropped. Re-stitched and rendered (00:45 to 00:51).</li>
-<li><b>Batch 2 films:</b> Red, Yellow and Orange re-rendered and registered at 00:45. Waiting for Ambi's approval.</li>
-<li><b>Lead (01:43):</b> the T3 connection lost its sign-in. The image-worker launch was refused, and the retry was refused too.</li>
-<li><b>Lead (01:56):</b> stopped all thumbnail work. Two agents had written into one folder for about 45 minutes, because the lead did not see Ambi's 00:56 message handing the thread to the Gemini fleet (lead's words).</li>
+<li><b>Main:</b> PRs 192 to 196 merged between 02:52 and 04:14 EAT. Total merged 60, open 0, closed 0. Head f661b3b6, was e02b8fb6. Not tested here. All merged PRs still show checks FAILURE and SKIPPED. Cause not on record.</li>
+<li><b>PR 196:</b> the commit message says it closed four critic blockers (cross-seal privacy, stale disk brief, C2 slot fidelity, fail-loud validation). Claimed by the commit; not tested here.</li>
+<li><b>Rust:</b> 46,131 lines in 10 crates (was 46,031).</li>
+<li><b>Mac load:</b> 3, 3, 2 (was 3, 4, 7). Agent transcripts in the last 10 minutes: 0.</li>
+<li><b>Unchanged:</b> spend ($42.7546, 14,659 calls), finish check (1 of 23), whole-film runs on disk (none), logged attempts (596 kept, 77 reverted, 52 inconclusive), live agent page (did not answer).</li>
+<li><b>No newer lead message</b> than 01:56, and no newer worker message than 00:51.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p><b>Worked</b> (judged by whoever is named):</p>
 <ul>
-<li>Batch 2 films: each 20½ minutes, -14.2 LUFS, no picture used in more than one film (501 checked). Judged by the worker's own checks. No outside viewer has watched one. Voice cost $1.32 for all three.</li>
+<li>Batch 2 films: three 20½-minute films at -14.2 LUFS, no picture reused across films (501 checked). Judged by the worker's own checks. No outside viewer has watched one.</li>
 <li>Round 7: the refused-ring tile passed both reviewers and the phone-size read (lead, 01:46). Not published.</li>
-<li>Cold read: 7 of 9 recut non-European tiles read at phone size (lead, 00:55). The cat tile: both readers said "this is about me".</li>
-<li>The coffin tile Y-26 "STILL AWAKE" passes both checks with its words whole (lead, 00:55). Held for Ambi.</li>
-<li>Publish tool now has a mix cap and a cold-read rule (lead, 00:09). Result not on record.</li>
+<li>Cold read: 7 of 9 recut non-European tiles read at phone size (lead, 00:55).</li>
+<li>Coffin tile Y-26 "STILL AWAKE" passes both checks with its words whole (lead, 00:55). Held for Ambi.</li>
+<li>Wave 2: 60 of 64 cut-outs back (TEHUTI, 23:23). Not reviewed.</li>
 </ul>
 <p><b>Failed or open:</b></p>
 <ul>
-<li>Five tiles failed the two-reviewer check on cut-out faults (lead, 00:55). Cause: the cut-out tool ate thin parts. Lead says fixed in the tool.</li>
-<li>The half-man, half-woman figure failed a third try (both readers see a goddess). The demon in the monk's robe is murky at phone size.</li>
-<li>Y-20 "WHO'S IN THERE?": a reviewer found an explicit fault at full size. Held. Only Ambi can clear it (lead, 01:56).</li>
-<li>Y-25 and Y-31: Ambi rejected both at midnight. The older review still says pass, so nothing stops them (lead).</li>
-<li>Y-11 "almost him.": the rights page for its 1938 photo was never read (lead).</li>
-<li>At 01:41 the lead swapped pictures on 19 rows. That moved one finished red tile (R-06) and six orange cut-outs aside. Not moved back.</li>
+<li>Five tiles failed the two-reviewer check on cut-out faults. The cut-out tool ate thin parts. Lead says fixed in the tool.</li>
+<li>The half-man, half-woman figure failed a third try. Both readers see a goddess.</li>
+<li>Y-20 "WHO'S IN THERE?": a reviewer found an explicit fault at full size. Only Ambi can clear it (lead, 01:56).</li>
+<li>Y-11: the rights page for its 1938 photo was never read.</li>
+<li>At 01:41 the lead swapped pictures on 19 rows. That moved one red tile (R-06) and six orange cut-outs aside. Not moved back.</li>
 <li>The image tool repaints or invents paint in about 4 in 10 cut-outs (TEHUTI, 19:24). Judged, not measured.</li>
-<li>Batch 3 did not run. The label, caption and background faults sit in main code (worker, 00:51).</li>
+<li>Round 3 (TEHUTI, 20:28): R-14, O-17 and Y-15 failed. None went live.</li>
+<li>Batch 3 did not run. Label, caption and background faults sit in main code (worker, 00:51).</li>
+<li>Four pilot preview files were overwritten at 01:09 by a test click. Not recovered.</li>
 </ul>
 <p><b>Ambi's refusals</b> (his sense, not softened):</p>
 <ul>
-<li>24 Nov: code-drawn frames "garbage". Script line: "What kind of slop is that?" Dot strip: "the worst looking thing ive ever seen".</li>
+<li>24 Nov: code-drawn frames "garbage". Script line "What kind of slop is that?" Dot strip "the worst looking thing ive ever seen".</li>
 <li>6 Dec: a one-minute depiction "very weak". A screen "a mess". Agent spend "useless".</li>
 <li>8 Dec, via lead: Juju Lite films "such terrible slop".</li>
 <li>9 Dec, via worker: teacup film "worst video I've ever seen".</li>
 <li>12 Dec, via TEHUTI: pictures did not match the spoken line in Red, Yellow, Orange. Fixed 22:09.</li>
-<li>12 Dec: local-cutter batch rejected (per lead). The lead also reports Ambi's 00:56 message as "whatever tools". The text is not on record.</li>
+<li>12 Dec: local-cutter batch rejected (per lead). Lead also reports a 00:56 message as "whatever tools"; text not on record.</li>
+<li>Midnight: Y-25 and Y-31 rejected (per lead).</li>
 <li>Undated, via lead: "no more image generation". Wave 2 ran on Nano Banana from 20:51. No record that Ambi allowed it.</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
-<li>Batch 2 is registered. Still open: title-bar credits not rendered (last on record 22:09). Line-fit pass not on record.</li>
-<li>Red and Yellow each end with one frozen second inside the planned fade to black. Same as Day 1. Fixing means re-encoding.</li>
-<li>Timing: 8 h 36 min from start to clean films, about Day 1's 8 hours (worker). The first finish at 4 h 07 min still had errors.</li>
-<li>Batch 2 titles locked (TEHUTI, 16:20): RED "Worst Enemy… Alone", ORANGE "Size You Up…", YELLOW "Never Seen Your Own Face".</li>
+<li>Batch 2 is registered in Juju Lite, waiting for Ambi's approval. Title-bar credits not rendered (last on record 22:09). Line-fit pass not on record.</li>
+<li>Red and Yellow each end with one frozen second inside the planned fade to black. Fixing means re-encoding.</li>
+<li>Timing: about 8 h 36 min from start to clean films (worker).</li>
+<li>Locked titles (TEHUTI, 16:20): RED "Worst Enemy… Alone"; ORANGE "Size You Up…"; YELLOW "Never Seen Your Own Face".</li>
 <li>Pipeline pauses at the $50 workspace and $25 channel caps. No setting changes them (worker).</li>
 <li>Formula id migration not done.</li>
+<li>PR 194 (03:25 EAT) adds a 3-film batch runner and a cut-flash scanner. Claimed by commit; not tested.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>On main: PRs 158 to 191 merged. Not re-tested here.</li>
+<li>On main: PRs 158 to 196 merged. Not re-tested here.</li>
 <li>Juju Lite shelf: 15 live tiles (lead, 01:56). Harvester enforces a 50% European cap (PR 187).</li>
+<li>PR 196 wires thumbnail concept briefs into Ideas, Make Film, Link Video and Scriptwriter. Claimed by commit; not tested.</li>
 <li>Known gaps (TEHUTI, 17:57): no live catalog route; packaging ignores chosen_slot; Settings says "Open 4-Step Setup"; header says "Formula 1.3".</li>
-<li>The long-dash file-name fault is fixed on main (PR 186). Pack files now use plain hyphens.</li>
+<li>Packaging reply puts the film folder inside its video field (TEHUTI, 17:32).</li>
+<li>Chat seal regex forces RedSeal on any channel (MUNGURA, 10:24).</li>
+<li>YouTube feed returned 503 three times (MUNGURA, 10:50).</li>
 <li>Whether the live server runs the newest code is not on record.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
 <li>One APK built. Nothing has run on a real phone. Emulator run (lead, 24 Nov): 19 checks passed, 3 failed. Paused.</li>
-<li>Cross-city link: three devices paired live (11 Dec 19:22).</li>
 <li>No Mac app build shipped.</li>
-<li>Version: main VERSION 1.4.0. Some screens still show 1.3.x (TEHUTI, 17:57).</li>
-<li>Main tree dirty per MUNGURA (12:18).</li>
+<li>Version: main VERSION is 1.4.0 (earlier report). PRs 193 to 195 commit messages say "Overlord 1.4.1". Which one ships is not on record. Some screens still show 1.3.x (TEHUTI, 17:57).</li>
+<li>Main tree dirty (MUNGURA, 12:18).</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>The live agent page did not answer. Running agents: unknown.</li>
-<li>Transcripts in the last 10 minutes: 0. Mac load 3, 4, 7.</li>
+<li>Live agent page did not answer. Running agents: unknown.</li>
+<li>Transcripts in the last 10 minutes: 0. Mac load 3, 3, 2.</li>
 <li>Lead: stopped all thumbnail work at 01:56. Fleet status not on record. Three image-agent processes with a local cutter were running at 01:49.</li>
-<li>Wave 2 (TEHUTI, 23:23): 60 of 64 cut-outs back. Red 23 of 23, Orange 20 of 21, Yellow 17 of 20 at that time. Not reviewed. Nothing published.</li>
+<li>Wave 2 (TEHUTI, 23:23): Red 23 of 23, Orange 20 of 21, Yellow 17 of 20. Not reviewed. Nothing published.</li>
 <li>Batch 2 workers: last message 00:51. Finished.</li>
 </ul>
 <h2>Money spent on services</h2>
 <p>Total $42.7546 over 14,659 calls. Unchanged.</p>
 <ul>
-<li>DeepSeek: $11.1549, 7,340 ok, 23 failed. Last ok 11 Dec 23:50.</li>
-<li>OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov 18:45.</li>
-<li>Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec 10:35. Balance −CA$4.67, read 09 Dec, not re-read.</li>
-<li>Inworld: $7.0847, 1,461 ok, 6 failed. Last ok 12 Dec 16:39.</li>
-<li>WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov 11:24.</li>
-<li>Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.</li>
+<li>DeepSeek $11.1549 (7,340 ok, 23 failed; last ok 11 Dec 23:50 EAT).</li>
+<li>OpenRouter $12.368 (5,574 ok, 49 failed; last ok 28 Nov 18:45 EAT).</li>
+<li>Google $11.7224 (170 ok, 16 failed; last ok 09 Dec 10:35 EAT). Balance −CA$4.67, read 09 Dec, not re-read.</li>
+<li>Inworld $7.0847 (1,461 ok, 6 failed; last ok 12 Dec 16:39 EAT).</li>
+<li>WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).</li>
+<li>Unsettled $0.1365 (9 failed). Lead-test $0.00 (3 failed).</li>
 <li>Voice cap $41.44 of $45. Raised from $40 with no recorded reason (TEHUTI, 16:20).</li>
-<li>Nano Banana: plan route, no API key, billing unknown. Outside the ledger. Wave 2 ran on it from 20:51.</li>
+<li>Nano Banana: plan route, no API key, billing unknown, outside the ledger. Wave 2 ran on it.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li><b>Blocked:</b> the lead's T3 connection lost sign-in (01:43). The 19-picture cut-out order is built and not sent.</li>
+<li><b>Blocked:</b> the lead's T3 connection lost its sign-in (01:43). No newer report. The 19-picture cut-out order is built and not sent.</li>
 <li><b>Yellow holds lost</b> in the fleet's newest yellow file: Y-20, Y-11, Y-25, Y-31 (lead, 01:56). Y-26 still pending.</li>
-<li><b>Restored work:</b> R-06 and six orange cut-outs moved aside at 01:41. Not restored.</li>
-<li><b>Seals:</b> no Seal has an approved flag. Manifest says ambi_approved false (TEHUTI, 19:24). Held: Y-05 Magritte (copyright), R-16, R-07 (nudity), R-24 (invented snake), R-29, R-08. Y-12 was live at 19:26 with about a quarter of its figure painted past the scan's edge. Status after the reset not on record.</li>
-<li><b>Five main tests fail</b> on clean main 8011d75d (TEHUTI, 14:28). Audit score 94, below 95 (TEHUTI, 15:54).</li>
-<li><b>Formula:</b> masters 131, 133, 142 have 0 step rows and 0 approvals (MUNGURA, 10:24). Red and Orange masters fail the direct_v2 gate on a leftover Dossier card (TEHUTI, 11:36). Neither is on record as fixed.</li>
-<li><b>Other faults on record, none on record as fixed:</b> chat seal regex forces RedSeal on any channel (MUNGURA, 10:24); packaging reply carries the film folder inside its video field (TEHUTI, 17:32); RedSeal quotes: 5 of 6 do not match the named edition (lead, per last sheet); YouTube feed returned 503 three times (MUNGURA, 10:50).</li>
-<li><b>Lost files:</b> four pilot preview files overwritten at 01:09 by a test click; bench video overwritten 15:08 on 11 Dec. Neither recovered.</li>
-<li><b>Conflicts:</b> "no more image generation" against the Nano Banana cut-outs; "Why Talking Too Much Quietly Ruins Your Life" (last sheet) against the locked Red title "Worst Enemy… Alone" (TEHUTI, 16:20); a 12 Dec local-cutter rejection against "whatever tools" (00:56, via lead).</li>
+<li><b>Moved aside, not restored:</b> R-06 and six orange cut-outs.</li>
+<li><b>Seals:</b> none approved (manifest ambi_approved false, TEHUTI, 19:24). Held: Y-05 Magritte (copyright), R-16, R-07 (nudity), R-24 (invented snake), R-29, R-08. Y-12 was live at 19:26 with a quarter of its figure painted past the scan's edge; status not on record.</li>
+<li><b>Five main tests fail</b> on clean main (TEHUTI, 14:28). Audit score 94, below 95 (TEHUTI, 15:54).</li>
+<li><b>Formula:</b> masters 131, 133, 142 have no step rows or approvals (MUNGURA, 10:24). Red and Orange fail the direct_v2 gate on a leftover Dossier card (TEHUTI, 11:36). Not on record as fixed.</li>
+<li><b>RedSeal quotes:</b> 5 of 6 do not match the named edition (lead, earlier report).</li>
+<li><b>Conflicts:</b> "no more image generation" against Nano Banana cut-outs; the 12 Dec local-cutter rejection against "whatever tools".</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
 <li>Yes or no on Y-26 "STILL AWAKE" (lead, 00:55).</li>
 <li>A word on Y-20 "WHO'S IN THERE?" (only Ambi can clear it).</li>
-<li>Reconnect the T3 connection: type /mcp in the lead's chat, pick t3-code.</li>
-<li>Give the swarm coordinator the handoff line the lead named (01:56).</li>
-<li>Choose the cutting method: the fleet uses a local cutter. Look at one tile beside an approved one before any batch goes live.</li>
+<li>Confirm the Y-25 and Y-31 rejections; the fleet's older review still says pass.</li>
+<li>Y-11: open the rights page for the 1938 photo.</li>
+<li>Reconnect T3: type /mcp in the lead's chat, pick t3-code.</li>
+<li>Give the swarm coordinator the handoff line the lead posted at 01:56.</li>
+<li>Choose the cutting method. Look at one tile beside an approved one before any batch goes live.</li>
 <li>Decide whether Nano Banana wave 2 may be used, given "no more image generation".</li>
-<li>Approve or reject Red, Yellow and Orange in Juju Lite. Watch one in full. No outside viewer has.</li>
+<li>Approve or reject Red, Yellow and Orange in Juju Lite. Watch one in full.</li>
 <li>Google balance and voice cap ($41.44 of $45): no decision on record.</li>
 <li>Blackout tail: approve a re-encode, or accept the grey tail.</li>
-<li>Magritte "Lovers" (Y-05): copyright decision for the published pack.</li>
-<li>Formula migration go-ahead; restart the live server if the newest code is needed; five failing tests (lead decision).</li>
+<li>Magritte "Lovers" (Y-05): copyright decision for the pack.</li>
+<li>Formula migration go-ahead, live server restart, and the five failing tests (lead decision).</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
 <li>Pull requests: 0 open, 60 merged, 0 closed</li>
 <li>Paid calls in the test ledger: 14659, $42.7546 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 7.0847, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1461 ok, 6 refused or failed, last ok 12 Dec 16:39 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
-<li>Rust: 46,031 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
+<li>Rust: 46,131 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none</li>
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 596 kept, 77 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [3, 4, 7]</li>
+<li>Mac load (1, 5, 15 min): [3, 3, 2]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

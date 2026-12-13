@@ -1,8 +1,73 @@
 {
- "as_of": "02:19 EAT, Sun 13 Dec 2026",
+ "as_of": "04:21 EAT, Sun 13 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 196,
+   "title": "feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T01:13:52Z",
+   "merged": "2026-12-13T01:14:27Z",
+   "added": 1161,
+   "removed": 39
+  },
+  {
+   "number": 195,
+   "title": "feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T00:40:35Z",
+   "merged": "2026-12-13T00:41:02Z",
+   "added": 361,
+   "removed": 395
+  },
+  {
+   "number": 194,
+   "title": "feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T00:25:59Z",
+   "merged": "2026-12-13T00:26:16Z",
+   "added": 966,
+   "removed": 2
+  },
+  {
+   "number": 193,
+   "title": "feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T00:10:57Z",
+   "merged": "2026-12-13T00:11:13Z",
+   "added": 765,
+   "removed": 30
+  },
+  {
+   "number": 192,
+   "title": "feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-12T23:52:06Z",
+   "merged": "2026-12-12T23:52:22Z",
+   "added": 2071,
+   "removed": 132
+  },
   {
    "number": 191,
    "title": "swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit",
@@ -717,71 +782,6 @@
    "merged": "2026-12-11T22:19:28Z",
    "added": 4568,
    "removed": 188
-  },
-  {
-   "number": 136,
-   "title": "feat(jlr-126): pass 3-up Seals 1.2.6 thumbnail fields through packaging API and orchestrator",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T21:18:13Z",
-   "merged": "2026-12-11T21:18:16Z",
-   "added": 53,
-   "removed": 3
-  },
-  {
-   "number": 135,
-   "title": "feat(jlr-126): Notion 462-row archive in List, 3-tab lean modal, and single Studio Director chat",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T21:10:07Z",
-   "merged": "2026-12-11T21:10:10Z",
-   "added": 1389,
-   "removed": 385
-  },
-  {
-   "number": 134,
-   "title": "feat(jlr-126): live DeepSeek 100/100 formula proof and Seals 1.2.6 3-up packaging",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T21:09:30Z",
-   "merged": "2026-12-11T21:09:34Z",
-   "added": 2759,
-   "removed": 123
-  },
-  {
-   "number": 133,
-   "title": "feat(jlr-126): disk-truth 7-stage Formula prober, thumbnail API & perpetual Seals+Pinterest packaging bridge",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T20:21:17Z",
-   "merged": "2026-12-11T20:21:21Z",
-   "added": 1985,
-   "removed": 3
-  },
-  {
-   "number": 132,
-   "title": "feat(jlr-126): unified truth-grounded 7-stage Formula Steps UI & guided Seal packaging flow",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T20:03:28Z",
-   "merged": "2026-12-11T20:03:31Z",
-   "added": 1046,
-   "removed": 40
   }
  ],
  "ledger": {
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 16,
-   "lines": 29754
+   "lines": 29854
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 46031,
+ "rust_lines": 46131,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,18 +902,18 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "e02b8fb6 13 Dec 01:57 Merge pull request #191 from AmbessaTrades/feat/jlr-140-swarm-word-sync-labels-overlap-audit",
-  "4cae23a1 13 Dec 01:57 swarm(1.4.0): word-clock quote_block sync, per-picture titlebars, stale caption strip, museum-first stages/trinket ban, overlapped voice+harvest & film/batch audit",
-  "f1c1748f 13 Dec 01:44 Merge pull request #190 from AmbessaTrades/feat/jlr-140-rust-clamp-scene-beat-no-flash",
-  "0aedc638 13 Dec 01:44 rust(potion-fast): clamp cached scene-group beat lookup & fail loud on missing cache (kills 33-100ms spoken-text boundary flashes)",
-  "88795183 13 Dec 01:25 Merge pull request #189 from AmbessaTrades/feat/jlr-140-harvest-turbo-museum-first",
-  "307efcd3 13 Dec 01:25 harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache hygiene, junk/amulet/offtopic ban & empty-slot refill",
-  "9ae90bd6 13 Dec 00:58 Merge pull request #188 from AmbessaTrades/feat/jlr-140-engine-core-defect-fixes",
-  "858f8428 13 Dec 00:58 engine(1.4.0): fix Batch 2 core defects (SameFileError, Inworld 5-slot lock, 160wpm top-down skeleton, adaptive cutouts/soft-cards, portrait head-crop, motionqa EOF)",
-  "4450e824 13 Dec 00:39 Merge pull request #187 from AmbessaTrades/feat/jlr-140-seals-shelf-diversity-and-media-revalidate",
-  "857d6737 13 Dec 00:39 seals(1.3.8): enforce <=50% European shelf cap in skills/harvester + no-cache ETag revalidation on /api/media/file",
-  "d0651801 12 Dec 19:29 Merge pull request #186 from AmbessaTrades/feat/jlr-140-emdash-media-and-registered-fg",
-  "c8f9f9b3 12 Dec 19:29 fix(seals 1.3.8): RFC 5987 Unicode Content-Disposition for em-dash SVGs & sync registered_fg bg shift in occluded_monument"
+  "f661b3b6 13 Dec 04:14 Merge pull request #196 from AmbessaTrades/feat/overlord-141-seal-concept-brief-wiring",
+  "b07477a4 13 Dec 04:13 fix(juju-lite): PR #196 close all 4 critic blockers (cross-seal privacy, stale disk brief, C2 slot fidelity, fail-loud validation)",
+  "c8855946 13 Dec 03:57 feat(juju-lite): PR #196 wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter",
+  "f3f8fd46 13 Dec 03:41 Merge pull request #195 from AmbessaTrades/feat/overlord-141-chaos-swarm-and-prune",
+  "080f2f49 13 Dec 03:40 fix(tests): PR #195 critic blockers — unconditional 206 /api/media/file & strict 404 privacy checks",
+  "b8ec0f22 13 Dec 03:32 feat(juju-lite): PR #195 10,000-trial chaos swarm, Night Watch YellowSeal fix & 393 LOC dead-code prune",
+  "d379ce06 13 Dec 03:26 Merge pull request #194 from AmbessaTrades/feat/overlord-141-batch-runner-cutflash-qc",
+  "0dbb74e0 13 Dec 03:25 feat(juju-lite): PR #194 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API",
+  "3d828e2b 13 Dec 03:11 Merge pull request #193 from AmbessaTrades/feat/overlord-141-reav-cards-weak-model",
+  "af5256e1 13 Dec 03:10 feat(juju-lite,potion): PR #193 REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof",
+  "e9b1badf 13 Dec 02:52 Merge pull request #192 from AmbessaTrades/feat/overlord-141-fit-hygiene-rat-killer",
+  "d0b1671e 13 Dec 02:50 feat(juju-lite): PR #192 Bakeoff A 4-Plane fit, every-surface hygiene & atomic swaps"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 5"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 4"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e02b8fb with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now f661b3b with 4, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1039,8 +1039,8 @@
  "live_agents": 0,
  "load": [
   3,
-  4,
-  7
+  3,
+  2
  ],
  "sheet_written": true
 }
