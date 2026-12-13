@@ -1,11 +1,13 @@
 # Pull requests on the private Juju repo
 
-As of 18:30 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:31 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 227 | open | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +123 -14 |
+| 229 | open | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5457 -34 |
+| 228 | merged | failure, skipped | feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense | +1893 -98 |
+| 227 | merged | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +147 -17 |
 | 226 | merged | failure, skipped | fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet | +35 -15 |
 | 225 | merged | failure, skipped | feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture | +2605 -201 |
 | 224 | merged | failure, skipped | feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes | +246 -60 |
@@ -63,8 +65,37 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 172 | merged | failure, skipped | feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload | +1754 -55 |
 | 171 | merged | failure, skipped | feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock) | +499 -125 |
 | 170 | merged | failure, skipped | feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips) | +1485 -90 |
-| 169 | merged | failure, skipped | feat(juju-lite 1.3.7 FC4B): Wire Panoptics Numbers API, qa_frames, 409 guards, P0 security, real Autopilot & 1.3.7 bump | +874 -68 |
-| 168 | merged | failure, skipped | feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab | +2704 -245 |
+
+## 229. feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI
+
+## Summary
+Implements **Overlord Directive 11 — Studio Assets Vault (`1.4.3+`)** strictly within the disjoint 14-file scope (`0` Tier-0 hits, `0` peer-worktree overlaps, `prompt_compiler.py` 100% untouched).
+
+### What Shipped
+1. **Per-Login / Per-Seal Assets Vault (`db.py`, `vault_assets.py`, `scripts/juju_vault_drop.py`)**
+   - Additive `studio_assets` + `studio_asset_links` tables and video delete-cascade auto-unlinking (`linked -> loose`).
+   - Durable SHA-256 idempotent storage under `runs/juju-lite/vault/<owner>/<seal>/` plus one-command T3 drop-in CLI (`--seed-today-scripts` seeds today's 6 scripts + 3 paired storyboards cleanly with `0` duplicates on re-run and `0` LOT/Ambi strings in Yellow).
+2. **Bot Tools, Verbal Resolver & Orchestrator/Chat Wiring (`tools_engine.py`, `orchestrator_flow.py`, `server.py`)**
+   - Registered 4 viewer-scoped bot tools (`vault_list_assets`, `vault_get_asset`, `vault_save_asset`, `vault_link_to_video`) in both `_TOOL_HANDLERS` and `TOOL_SCHEMAS`.
+   - Deterministic verbal resolver (`resolve_vault_reference`) for natural spoken/text Vault requests + explicit `vault_asset_ids` attachments, pre-wiring scripts into `deliverable_versions` and flipping `loose -> linked` without bloating static `BASE_BUNDLE` / `SUPERVISOR_CAP`.
+3. **Desktop (`1440×900`) & Mobile (`412×915`, `390×844`) UI/UX (`computer.js`, `chat.js`, `videos.js`, `api.js`, `state.js`, `app.css`, `sw.js` `gold-17`)**
+   - Preserves the 3-tab `Studio & Phone` shell (`Phone & Pairing`, `Files & Exports`, `Mac Health`), upgrading `Files & Exports` to open onto a calm Assets Vault (`Loose` / `Linked` / `All`, scrollable type & Seal filters, `+ Add asset`, full Reader modal, lazy-rendered legacy exports).
+   - Adds quiet `Vault` quick-attach sheet + dismissible chip in `chat.js` and `From Vault` picker in `videos.js`.
+
+## Verification (M)
+- `test_vault_assets_143.py`: **5/5 PASS** (CRUD, multipart upload, SHA-256 dedupe, CLI seed + Yellow clean audit, 4 bot tools, verbal resolver + orchestrator + chat 404, 1,000-trial privacy/traversal/prompt-injection chaos).
+- `test_v140_poteto_layered_prompts.py`: **36/36 PASS** (`BASE_BUNDLE` & `SUPERVISOR_CAP` byte-locked).
+- `test_ui_text_economy_126.py`, `test_ux_standalone_126.py`, `test_6bot_handoff_126.py`: **ALL PASS**.
+- `scripts/juju_law_lint.py`: **8/8 PASS**.
+- `scripts/overlord_canary.py --fast --branch-only`: **CANARY: PASS**.
+
+## 228. feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense
+
+## Summary
+- **Universal Settings-Driven Pixel Vision ()**: Added `llm_bridge.call_vision_for_agent` / `resolve_agent_vision_route` routing strictly through whichever provider & model is configured for the 7-agent roster in **Juju Lite Settings › Models & Tools** (OpenRouter multimodal `image_url`, Gemini REST, Anthropic REST, OpenAI/Together/Grok/Ollama, lean `claude-code` / `gemini-cli` OAuth) — ZERO hardcoded provider lock-in, 100% zero-Hermes / zero-CLI Windows safe, raw+resolved `seal_vault` privacy wall, fail-loud on corrupt/empty images or zero multimodal providers.
+- **Default Reasoning Effort `high` across all 7 Pipeline Agents**: Upgraded default effort from `medium` -> `high` (auto-clamped per model's `reasoning_levels`, respecting explicit Settings overrides) while keeping `BASE_BUNDLE` & `SUPERVISOR_CAP` 100% byte-identical.
+- **Poisoned Cache Defense ()**: Added `vision_caption` / `vision_verified` SQLite schema + atomic `BEGIN IMMEDIATE` FTS5 sync, `has_url_slug_title_contradiction`, `purge_poisoned_cache_entries`, Nordic `ø/æ/œ/ß/ł/đ` folding, strict `>= 2` non-generic own `title + vision_caption` matching (never stale `old_query`), and `>= 3` reserved live museum slots per beat in `scripts/formula_harvest.py`.
+- **Verification**: 3 rounds of independent Adversarial Critic -> `VERDICT: PASS (0 blockers)`; `juju_law_lint.py` 8/8 PASS; `test_visual_cohesion_143.py` (2,000+ planted-fault chaos trials + live DB verification) + `test_formula_pipeline_126.py` + `test_v140_poteto_layered_prompts.py` 79/79 PASS; `zsh.00` voice spend.
 
 ## 227. fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard
 
@@ -787,11 +818,3 @@ Cleans out slop-teaching rules, wires Studio Director (`supervisor`) directly to
 ## 170. feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips)
 
 Fleet C FC5 (Opus 5.5): Fixes daily break-even to month_cost / days_in_month ($310/31d -> $10.00/day, never $103.33); adds Profit Calendar tab with complete-day streaks; ranks Latest Video by first-day views with Top-10 drawer & alerts; adds 7-day avg on Views, >120d monthly rollup, exact hover tooltips, Sankey A->B tooltips & per-video ROI/Cost incomplete. Verified: 66/66 pytest, 9/9 planted faults, 8/8 law lint.
-
-## 169. feat(juju-lite 1.3.7 FC4B): Wire Panoptics Numbers API, qa_frames, 409 guards, P0 security, real Autopilot & 1.3.7 bump
-
-Fleet C FC4B (Neon Med): Wires yt_numbers + youtube_sync into /api/numbers?period_days=, /api/numbers/import, /api/numbers/freshness & 6h refresh loop; attaches qa_frames frame_url on Timeline/Scenes; 409 FinishedMasterError; P0 /api/media/file & purge-test-videos privacy locks; per-user SSRF-safe Colab voice; real Autopilot (21m, make_formula_film); sw.js gold-7 + VERSION 1.3.7. Verified: 907/907 pytest, 8/8 law lint, Polish Bench 78.7 -> 97.5.
-
-## 168. feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab
-
-Fleet C FC2 (Opus 5.5): Replaces empty bar charts with 4-column Panoptics Net Profit Money Flow Sankey (Money flow | Donut), 9 KPI sparkline tiles, Financial Performance chart with Not-in-yet lag band, smooth Views/Audience/RPM curves, Traffic/Device/Top Video bars, Latest Film checkpoints, Details tab + Studio CSV drop zone. Verified: 780/780 pytest, 83+79 targeted, 87/91 browser checks, 8/8 law lint.
