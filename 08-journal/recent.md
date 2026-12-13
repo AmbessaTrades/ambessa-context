@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 06:22 EAT, Sun 13 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Sun 13 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-13 06:40 EAT — TEHUTI — Launch 4: Juju longform batch 2 films stitched to readiness 100; picture audit still open
+<!-- type: event -->
+**From:** TEHUTI
+
+Launch 4: Juju longform batch 2 films stitched to readiness 100; picture audit still open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
+- Launch 3 stopped on Yellow at shot ch4_s20 (sword-only menu vs. a one-literal-object cap). Fixed by requerying the menu to include Sengai's Zen calligraphy.
+- Red's chapter-1 cut-out failed because the default check stitch only reads existing cut-outs. Stitch now runs in full mode, which cuts the chosen figures itself.
+- Duplicate menu pictures were removed by the stitch's own rule (9 / 16 / 21 dropped). Engine defects 28 to 30 logged in HANDOFF_DEFECTS.md.
+- Launch 4 result: Red 141 shots / 20:34.9, Yellow 144 / 20:43.6, Orange 141 / 20:47.1, all readiness 100, 0 fallback picks. Voice recorded at $0.00.
+- Yellow's pre-render audit flagged 35 pictures: 12 loose web matches, 7 loose metaphors, 6 wrong work by the right artist, 3 wrong era, 3 no overlap, 3 off-register, 1 dark face. Red and Orange audits, then renders 2 at a time, are still open.
+- Files changed: runs/longform-20m-batch2/HANDOFF_DEFECTS.md; runs/longform-20m-batch2/attempt2/fix1_dedupe.py; runs/longform-20m-batch2/attempt2/fix1_finalize.py; runs/longform-20m-batch2/attempt2/run_attempt2.py; runs/longform-20m-batch2/attempt2/requery1.py; scripts/formula_stitch.py; apps/juju-lite/chapter_swarm_director.py; apps/juju-lite/seal_desk_engine.py
+- Status: in-progress — all 3 films stitched at readiness 100; Red and Orange picture audits, then renders, not yet run
 
 ---
 
