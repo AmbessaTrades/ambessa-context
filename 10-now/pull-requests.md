@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 08:25 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 201 | merged | failure, skipped | fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33) | +1853 -471 |
 | 200 | merged | failure, skipped | fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200) | +250 -17 |
 | 199 | merged | failure, skipped | fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199) | +57 -1 |
 | 198 | merged | failure, skipped | fix(qc_engine): distinguish monotonic fade_in/out ramps from spoken-text fallback flashes (PR #198) | +42 -3 |
@@ -64,7 +65,21 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 144 | merged | failure, skipped | feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1) | +1439 -89 |
 | 143 | merged | failure, skipped | feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog | +173 -31 |
 | 142 | merged | failure, skipped | feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5) | +846 -22 |
-| 141 | merged | failure, skipped | feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4) | +883 -169 |
+
+## 201. fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33)
+
+## Summary
+Closes Batch 2 Attempt 2 Defects #24-#33 + all 6 independent Adversarial Critic blockers:
+- **Defect #31 (Single Choke Point Pick = Audit):** `PodContext` prunes `fit_hard_fail` slop and dark (`<65`) anchors BEFORE the model chooses; `validate_picks`, `fallback_pick`, `substitute_compliant`, `enforce_face_floor`, and `auto_repair_pre_audit` enforce the exact same `verify_line_picture_fit` gate; fixed FP1 (`classify_shot_bond_link` / `verify_line_picture_fit` only classify `named_artifact` from the spoken line, not exploratory harvest queries) and FP2 (strict verified museum/master provenance without trusting commercial/modern web slop or rejecting museum API records); supporting triptych panels evaluate `bond_link='auto'`.
+- **Defect #32 (Atomic Cross-Film Claim Ledger at Pick Time):** Added `BatchVisualClaimLedger.swap_shot` + `(realpath, mtime_ns)` hash cache + `release_film`, wired through `pipeline.run_batch_formula_films` -> `orchestrator_flow` -> `run_chapter_swarm` -> `PodContext` (atomic backdrop/anchor/plate claims, zero taken fallback), `CrossChapterClaimRegistry`, `_commit`, cross-round (including `panels[1:]`), `near_duplicate_swaps`, and all 3 `auto_repair_pre_audit` paths.
+- **Defect #30 (Unified dHash=24 + Cycle Guard + Concurrent Fetch):** Unified `DHASH_MAX_HAMMING == DHASH_NEAR == 24` with alpha-composite + `> 8` JPEG border trim across `formula_harvest`, `chapter_swarm_director`, and `formula_stitch`; added cycle guard to `near_duplicate_swaps` (including title-plate branch); refcount-locked `formula_harvest.ledger_fetch` for concurrent multi-film harvests.
+- **Defects #24, #25, #26, #27 (Harvest Hygiene & Exclusion):** Widened queries anchor on master artist or spoken subject nouns via museum-only sources first (zero interior-design bait); `run_harvest` passes novelty-contract banned SHAs + pre-owned ledger SHAs BEFORE `claim_cache`.
+- **Defects #28, #29, #33:** `make_formula_film` defaults `stitch_mode='full'` when non-offline and `stitch_film` passes `cutout_cache_dir=run_dir/'potion'` (no double `cutouts/cutouts/`); `fallback_pick` explicitly names `literal-object cap`; `LocalVisualIndex.release_video` automatically frees unrendered/failed film ownership locks.
+
+## Verification
+- Independent Adversarial Critic Recheck (`44914afe`): **VERDICT: PASS (0 blockers)**
+- Pytest: **98/98** (Overlord + Formula pipeline + launch backend), **7/7** `test_ui_text_economy_126`, **89/89** Overlord + deep harvester, **46/46** chaos swarm + deepseek swarm
+- Juju Law Lint: **8/8 PASS**; Tier-0 protected files: **0 touched**
 
 ## 200. fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200)
 
@@ -446,7 +461,3 @@ Polishes JUJU SEALS 1.3 local cutout/composition engine and Juju Lite 1.3 catalo
 ## 142. feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5)
 
 Refines tokens.css elevation/motion/tabular numerals, responsive.css phone bottom sheets & safe-area, removes budget cap from state.js, adds 13 palette destinations & plain-English API errors, bumps sw.js to juju-lite-v126-gold-1.
-
-## 141. feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4)
-
-Fixes dropped C1/C2/C3 variants & [object Object] donor display in Ideas, adds Start From Your Own Idea bar + thumbnail lightbox, adds Needs Fix -> Studio Memory + keyboard nav in Approvals, and refines Cross-City Online/Wi-Fi/Offline status + Her Laptop/Ambi's Phone/the Phone cards in Computer. Tests: 71 passed, law lint 8/8, desktop+mobile verified.
