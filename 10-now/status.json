@@ -1,44 +1,109 @@
 {
- "as_of": "14:28 EAT, Sun 13 Dec 2026",
+ "as_of": "16:29 EAT, Sun 13 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
   {
+   "number": 220,
+   "title": "feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T13:27:21Z",
+   "merged": "2026-12-13T13:27:42Z",
+   "added": 4705,
+   "removed": 5041
+  },
+  {
+   "number": 219,
+   "title": "test(dna): PR #5 — 150-film Monte Carlo chaos, Rat #1–#4 & D1–D7 Overlord proof suite",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T13:11:42Z",
+   "merged": "2026-12-13T13:17:20Z",
+   "added": 2987,
+   "removed": 0
+  },
+  {
+   "number": 218,
+   "title": "feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, 3-tab Studio & Phone, unified approval counts",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T12:51:54Z",
+   "merged": "2026-12-13T12:51:58Z",
+   "added": 675,
+   "removed": 994
+  },
+  {
+   "number": 217,
+   "title": "feat(mobile-apk): PR #1 — bulletproof Android APK v1.4.2, dual-endpoint failover, 1-scan pairing & Windows setup fix",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T12:19:03Z",
+   "merged": "2026-12-13T12:19:21Z",
+   "added": 2702,
+   "removed": 530
+  },
+  {
+   "number": 216,
+   "title": "feat(visual-cinema): REAV Beyond Directors, Head-Box Lock, Progressive Spotlight, Rat Hunter, V1..V8 & 10k Chaos",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T11:29:50Z",
+   "merged": "2026-12-13T11:30:41Z",
+   "added": 5080,
+   "removed": 182
+  },
+  {
    "number": 215,
    "title": "feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
    "opened": "2026-12-13T11:12:01Z",
-   "merged": null,
-   "added": 2357,
-   "removed": 199
+   "merged": "2026-12-13T12:13:27Z",
+   "added": 3139,
+   "removed": 204
   },
   {
    "number": 214,
    "title": "feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
    "opened": "2026-12-13T11:00:50Z",
-   "merged": null,
+   "merged": "2026-12-13T11:33:16Z",
    "added": 2312,
    "removed": 38
   },
   {
    "number": 213,
    "title": "feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
    "opened": "2026-12-13T10:59:32Z",
-   "merged": null,
+   "merged": "2026-12-13T11:29:08Z",
    "added": 1763,
    "removed": 36
   },
@@ -717,71 +782,6 @@
    "merged": "2026-12-12T07:45:15Z",
    "added": 1888,
    "removed": 91
-  },
-  {
-   "number": 160,
-   "title": "feat(juju-lite 1.3.7 P1): Behind-the-Curtain telemetry API, upload pack, QA sheets & 6-pillar polish benchmark",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T07:45:05Z",
-   "merged": "2026-12-12T07:45:08Z",
-   "added": 2238,
-   "removed": 19
-  },
-  {
-   "number": 159,
-   "title": "feat(seals-1.3.5): align Juju Lite Thumbnail Manager brain + skills with Vexian doctrine & shock-taste packaging",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T07:43:17Z",
-   "merged": "2026-12-12T07:43:20Z",
-   "added": 580,
-   "removed": 129
-  },
-  {
-   "number": 158,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T03:33:57Z",
-   "merged": "2026-12-12T03:34:01Z",
-   "added": 572,
-   "removed": 57
-  },
-  {
-   "number": 157,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T02:53:30Z",
-   "merged": "2026-12-12T02:53:34Z",
-   "added": 275,
-   "removed": 13
-  },
-  {
-   "number": 156,
-   "title": "perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T02:13:36Z",
-   "merged": "2026-12-12T02:13:39Z",
-   "added": 2511,
-   "removed": 249
   }
  ],
  "ledger": {
@@ -902,26 +902,27 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "6810b5eb 13 Dec 14:18 Merge pull request #211 from AmbessaTrades/feat/overlord-brain-141-studio-memory-ui",
-  "19a8de1d 13 Dec 13:57 Merge pull request #212 from AmbessaTrades/feat/overlord-visual-141-rust-cinema",
-  "4b0798ba 13 Dec 13:51 fix(juju-potion-fast): resolve all 4 critic blockers (B1-B4) + N1/N2 hardening",
-  "b9296c92 13 Dec 13:28 feat(juju-potion-fast): close 4 REAV visual craft gaps + 10k Rust chaos suite",
-  "cebd8afb 13 Dec 13:47 feat(juju-lite 1.4.1): plain-English Studio Memory, Style Guide Revert & Quality Checks UI",
-  "458ad9f5 13 Dec 13:45 docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70 (#210)",
-  "73b8c8fa 13 Dec 13:37 Merge pull request #205 from AmbessaTrades/feat/dna-pr1-7axis-constitution",
-  "facb6aee 13 Dec 13:33 merge(main): reconcile PR #205 with PR #204 Compound Brain (relevant_lessons, echo_decay, pod_brief_lines)",
-  "aa2a6446 13 Dec 13:30 merge(main): reconcile PR #205 7-Axis Engine with PR #207 script spines/openings",
-  "f54a5e7e 13 Dec 13:29 Merge pull request #204 from AmbessaTrades/feat/overlord-brain-141-core-engine",
-  "c38b099c 13 Dec 13:27 Merge pull request #209 from AmbessaTrades/fix/overlord-142-canary-main-timeout"
+  "9361369e 13 Dec 16:27 Merge pull request #220 from AmbessaTrades/feat/overlord-script-141-adaptive-forge-and-chaos",
+  "cb28a5e9 13 Dec 16:24 fix(script-engine,orchestrator): close PR2 Critic R1/R2/R3 blockers (vanity card, unconditional craft scoring, visual-axis isolation)",
+  "9fe0168c 13 Dec 16:17 Merge pull request #219 from AmbessaTrades/feat/dna-pr5-montecarlo-150film-proof",
+  "8e1d8ee1 13 Dec 16:14 test(script-overlord): align Directive 5 dead-symbol ratchet with PR #215 Channel DNA merge",
+  "ad091517 13 Dec 16:12 Merge remote-tracking branch 'origin/main' into feat/overlord-script-141-adaptive-forge-and-chaos",
+  "7ecbc874 13 Dec 16:10 test(dna): add PR #5 150-film Monte Carlo chaos, Rat #1-4 & D1-D7 proof suite",
+  "b3c8a2ae 13 Dec 15:51 Merge pull request #218 from AmbessaTrades/feat/overlord-142-mobile-pr2-phantom-purge",
+  "36ec0a44 13 Dec 15:50 feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, build 3-tab Studio & Phone, unify approval counts",
+  "7c1f0b33 13 Dec 15:45 test(script-overlord): lock PR2 Critic B1-B5 + NB2 permanent regression ratchets (5,789 chaos trials)",
+  "f244e224 13 Dec 15:39 fix(script-engine,orchestrator): close PR2 Critic B1/B2-p2/B4-p2/B5 + NB1/NB2",
+  "9b10e128 13 Dec 15:19 Merge pull request #217 from AmbessaTrades/feat/overlord-142-mobile-pr1-apk-pairing",
+  "9943baae 13 Dec 15:18 fix(setup): accept ?code= param, 24h setup TTL, safe remote Windows launcher download"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "597 kept, 77 reverted, 52 inconclusive",
+ "attempts": "598 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "8 open pull requests"
+   "detail": "5 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
@@ -971,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 6810b5e with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9361369 with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1037,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  11,
-  10,
-  11
+  2,
+  4,
+  10
  ],
  "sheet_written": true
 }

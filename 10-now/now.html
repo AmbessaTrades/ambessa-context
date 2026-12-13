@@ -1,21 +1,23 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 14:28 EAT, Sun 13 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 16:29 EAT, Sun 13 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 14:28 EAT, Sun 13 Dec 2026. Last sheet: 12:27 EAT, same day.</p>
+<p>As of 16:29 EAT, Sun 13 Dec 2026. Last sheet: 14:28 EAT, same day.</p>
 <ul>
-<li>Newest message is the lead's at 06:50: Attempt 2 (Launch 4) stopped before render with 0 masters. Picture check flagged 43 in Red, 35 in Yellow, 18 in Orange. Lead reports 86 of 96 bad pictures sit in slots it never touched. Lead reports three 20½-minute films for Attempt 1 waiting in Approvals. Not reconciled with disk: no whole-film runs on disk.</li>
-<li>Day log MUNGURA, 11:45 EAT (newest log entry): Red and Orange Attempt 1 films were dismissed in Juju Lite from a local session at 08:45Z. No reason recorded. Yellow still pending. No approval or publish today. Recorded as seen, not explained.</li>
-<li>Main head is 6810b5eb (13 Dec 14:18, PR #211). Merged PRs now 57 by the 14:28 facts; the open PRs are 213, 214, 215, all with checks FAILURE and SKIPPED. Every merged PR still shows checks FAILURE and SKIPPED.</li>
-<li>Mac load: 11, 10, 11 (was 3, 3, 4). Agent transcripts written in the last 10 minutes: 0. Live agent page did not answer.</li>
-<li>Unchanged: spend $42.7546; finish check 1 of 23; logged attempts 597 kept, 77 reverted, 52 inconclusive; Rust 49,651 lines in 10 crates; rooms drawn 0; APK files 1; whole-film runs on disk: none.</li>
-<li>Not on record since 06:50 (lead) or 11:45 (MUNGURA): any render, any approval by Ambi.</li>
+<li>Main head is now 9361369e (13 Dec 16:27 EAT, PR #220). The last sheet had 6810b5eb (PR #211).</li>
+<li>Pull requests: 0 open, 60 merged (was 3 open, 57 merged). PRs 213, 214 and 215 now show as merged. Every merged PR still shows checks FAILURE and SKIPPED.</li>
+<li>Mac load 2, 4, 10 (was 11, 10, 11). Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.</li>
+<li>Logged attempts: 598 kept (was 597), 77 reverted, 52 inconclusive.</li>
+<li>Unchanged: spend $42.7546 over 14,659 calls; finish check 1 of 23; Rust 49,651 lines in 10 crates; rooms drawn 0; APK files 1; whole-film runs on disk: none; newest film runs: none listed; decisions: 0.</li>
+<li>No new lead or worker message. The lead's newest is 06:50. The worker's newest is 01:56.</li>
+<li>Newest day-log entry: MUNGURA, 11:45 EAT. Two Attempt 1 films (Red, Orange) were dismissed in Juju Lite at 08:45Z. No reason recorded. Yellow still pending.</li>
+<li>Not on record since 06:50 (lead) or 11:45 (MUNGURA): any render, or any approval or publish by Ambi.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>Judged by whoever is named.</p>
 <p><b>Worked</b></p>
 <ul>
-<li>Attempt 1 films were stitched at readiness 100 with no picture reused across films (501 checked). Judged by the lead's own checks. No outside viewer has watched one.</li>
+<li>Attempt 1 films stitched at readiness 100, with no picture reused across films (501 checked). Judged by the lead's own checks. No outside viewer has watched one.</li>
 <li>Fix round 1 (lead, 06:06): all 8 empty picture slots hold pictures the lead checked against their lines. Not judged by Ambi.</li>
 <li>Stitch in full mode (lead, 06:33 to 06:39): readiness 100, 0 fallback picks. Readiness is the engine's own score, not a judgment of the films.</li>
 <li>Voice: all 405 lines reused from saved recordings, $0.00 (lead).</li>
@@ -24,7 +26,7 @@
 </ul>
 <p><b>Failed or open</b></p>
 <ul>
-<li>Attempt 2 (Launch 4) stopped before render (lead, 06:50). Picture check flagged 43 in Red, 35 in Yellow, 18 in Orange. The three films share 31 pictures; the rule is zero.</li>
+<li>Attempt 2 (Launch 4) stopped before render with 0 masters (lead, 06:50). Picture check flagged 43 in Red, 35 in Yellow, 18 in Orange. The lead reports 86 of 96 bad pictures sit in slots it never touched. The three films share 31 pictures. The rule is zero.</li>
 <li>Yellow's 35 flags (lead, 06:40): 12 loose web matches, 7 loose metaphors, 6 wrong work by the right artist, 3 wrong era, 3 no overlap, 3 off-register, 1 dark face.</li>
 <li>Engine defects 19 to 30 logged. Fixes in PRs 197 to 201 are not verified by any render.</li>
 <li>Five tiles failed two reviewers on cut-out faults. Worker says the tool is fixed. Not verified.</li>
@@ -32,10 +34,8 @@
 <li>Y-20 "WHO'S IN THERE?": a reviewer found line-drawn genitals at full size (worker, 01:56).</li>
 <li>Y-11: the rights page for the 1938 photo was never read.</li>
 <li>At 01:41 a swap moved red tile R-06 and six orange cut-outs aside. Not restored.</li>
-<li>The image tool paints or invents paint in about 4 in 10 cut-outs (TEHUTI, 19:24). Judged, not measured.</li>
-<li>Round 3 (TEHUTI, 20:28): R-14, O-17 and Y-15 failed. None went live.</li>
 <li>Four pilot preview files were overwritten at 01:09. Not recovered.</li>
-<li>Attempt 1 films: two dismissed in Juju Lite at 08:45Z (MUNGURA, 11:45 EAT). No reason recorded. Not explained.</li>
+<li>Main tests: five fail on clean main (TEHUTI, 14:28). Main has moved since; not re-run. Audit score 94, below 95 (TEHUTI, 15:54).</li>
 </ul>
 <p><b>Ambi's refusals</b> (his sense, not softened)</p>
 <ul>
@@ -51,34 +51,34 @@
 <h2>App engine and films</h2>
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
-<li>Whole-film runs of <code>juju make</code> on disk: none. Lead reports three 20½-minute films in Approvals. Not reconciled. Two of the three were dismissed in Juju Lite (MUNGURA, 11:45 EAT); Yellow is pending.</li>
+<li>Whole-film runs of <code>juju make</code> on disk: none. The lead reported three 20½-minute films in Approvals (06:50). Not reconciled with disk. Two were dismissed in Juju Lite (MUNGURA, 11:45 EAT). Yellow is pending.</li>
 <li>Attempt 1 took 8 h 36 min for three films. Attempt 2 ran 2 h 03 min and made 0 masters (lead). That is not a speedup.</li>
 <li>Attempt 2 never got past the picture check. No frozen-frame, flash, loudness or black-frame result exists for it.</li>
 <li>Voice cost $0.00 because every recording was reused. The real Inworld balance was not checked.</li>
 <li>Batch 2 films: title-bar credits not rendered. Red and Yellow each end with one frozen second inside the fade to black. Fixing means re-encoding.</li>
 <li>The pipeline pauses at the $50 workspace and $25 channel caps. No setting changes them (worker).</li>
 <li>Formula id migration not done.</li>
+<li>The three unfinished films block 724 pictures from future films. Sent by the lead; no decision on record.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>On main: PRs 158 to 196 merged, plus 197 to 212 merged since. Not re-tested here.</li>
-<li>PRs 213, 214, 215 open: Channel DNA wiring, Compound Brain backend, Channel DNA in script engine. Checks FAILURE and SKIPPED.</li>
+<li>Since the last sheet, PRs 213 to 220 merged. They cover Channel DNA wiring, the Compound Brain backend, Channel DNA in the script engine, Visual Cinema, the phone APK, a studio cleanup, a 150-film Monte Carlo proof suite, and an Engine C forge. Claimed by title and commit. Not re-tested here. All show checks FAILURE and SKIPPED.</li>
+<li>Commit 9361369e claims PR 2 Critic blockers are closed. Claimed by commit; not tested.</li>
 <li>Juju Lite shelf: 15 tiles live. The harvester enforces a 50% European cap (PR 187).</li>
 <li>PR 196 wires thumbnail concept briefs into Ideas, Make Film, Link Video and Scriptwriter. Claimed by commit; not tested.</li>
-<li>Known gaps (TEHUTI, 17:57): no live catalog route; packaging ignores chosen_slot; Settings says "Open 4-Step Setup"; header says "Formula 1.3".</li>
-<li>Packaging reply puts the film folder inside its video field (TEHUTI, 17:32).</li>
-<li>Rooms drawn: 0. Whether the live server runs the newest code: not on record. A server restart waits on the lead's decision.</li>
+<li>Rooms drawn: 0. Whether the live server runs the newest code is not on record. A server restart waits on the lead's decision.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
 <li>One APK built. Nothing has run on a real phone. Not tested on a device.</li>
+<li>PR 217 (one-scan phone pairing, setup fix) merged 13 Dec. Claimed by title; not tested.</li>
 <li>No Mac app build shipped.</li>
-<li>Version: main VERSION reads 1.4.0 (earlier report). PRs 193 to 212 say "Overlord 1.4.1". Which one ships is not on record. Some screens show 1.3.x (TEHUTI, 17:57).</li>
+<li>Version: main VERSION reads 1.4.0 (earlier report). PRs 193 to 212 say "Overlord 1.4.1". PR 217's title says "APK v1.4.2". Which one ships is not on record.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
 <li>The live agent page did not answer. Running agents: unknown.</li>
-<li>Mac load 11, 10, 11. Transcripts in the last 10 minutes: 0.</li>
+<li>Mac load 2, 4, 10. Transcripts in the last 10 minutes: 0.</li>
 <li>Lead: last report 06:50, Attempt 2 stopped. No later report.</li>
 <li>Worker: stopped all thumbnail work at 01:56. No report since.</li>
 <li>Worker's T3 connection lost its sign-in at 01:43. Blocked.</li>
@@ -96,41 +96,38 @@
 <li>WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).</li>
 <li>Unsettled $0.1365 (9 failed). Lead-test $0.00 (3 failed).</li>
 <li>Cap: the lead reads the meter as $42.7546 of $45.00.</li>
-<li>Nano Banana: no API key on record; billing unknown; outside the ledger. Wave 2 ran on it from 20:51 on 12 Dec.</li>
+<li>Nano Banana: no billing record on file; outside the ledger. Wave 2 ran on it from 20:51 on 12 Dec.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
 <li>Blocked: the worker's T3 connection lost its sign-in (01:43). The 19-picture cut-out order is built and not sent.</li>
 <li>Yellow holds lost in the fleet's newest yellow file: Y-20, Y-11, Y-25, Y-31 (worker, 01:56). Y-26 pending.</li>
 <li>Moved aside, not restored: R-06 and six orange cut-outs.</li>
-<li>Seals: none approved (manifest ambi_approved false, TEHUTI, 19:24). Held: Y-05 Magritte (copyright), R-16, R-07 (nudity), R-24 (invented snake), R-29, R-08. Y-12 was live at 19:26 with a quarter of its figure past the scan edge. Status not on record.</li>
 <li>Engine: batch crash and defects 19 to 30 logged. The Attempt 2 stop is unresolved.</li>
-<li>Open with the Overlord: the three unfinished films block 724 pictures from future films. Sent by the lead; no decision on record.</li>
-<li>Approvals: Red and Orange dismissed without a recorded reason (MUNGURA, 11:45 EAT). Who dismissed them is not on record.</li>
-<li>Main tests: five fail on clean main (TEHUTI, 14:28). Audit score 94, below 95 (TEHUTI, 15:54).</li>
+<li>Approvals: Red and Orange dismissed without a recorded reason (MUNGURA, 11:45 EAT). Who dismissed them is not on record. Their Attempt 2 rows stay in Editing, flagged for attention. No approval or publish today.</li>
 <li>RedSeal quotes: 5 of 6 do not match the named edition (lead, earlier report).</li>
 <li>Conflicts open: "no more image generation" against the Nano Banana cut-outs; the 12 Dec local-cutter rejection against "whatever tools"; no whole-film runs on disk against films said to be in Approvals.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Watch Yellow's film in Approvals, about 20 minutes. Then approve or reject. Red and Orange were dismissed, not approved; say whether that stands.</li>
+<li>Watch Yellow's film in Approvals (about 20 minutes, per the lead; not on disk). Then approve or reject. Red and Orange were dismissed, not approved. Say whether that stands.</li>
 <li>Yes or no on Y-26 "STILL AWAKE" (lead, worker, 00:55).</li>
 <li>A word on Y-20 "WHO'S IN THERE?" (only Ambi can clear it).</li>
 <li>Confirm the Y-25 and Y-31 rejections. The fleet's older review still says pass.</li>
 <li>Y-11: open the rights page for the 1938 photo.</li>
+<li>Magritte "Lovers" (Y-05): copyright decision for the pack.</li>
 <li>Reconnect the T3 connection in the lead's chat, then pick t3-code.</li>
 <li>Give the swarm coordinator the handoff line the worker posted at 01:56.</li>
-<li>Choose the cutting method. Look at one tile beside an approved one before any batch goes live. None is approved yet.</li>
+<li>Choose the cutting method. Look at one tile beside an approved one before any batch goes live. None is approved.</li>
 <li>Decide whether Nano Banana wave 2 may be used, given "no more image generation".</li>
 <li>Google balance and voice cap: no decision on record.</li>
 <li>Blackout tail: approve a re-encode, or accept the grey tail.</li>
-<li>Magritte "Lovers" (Y-05): copyright decision for the pack.</li>
 <li>Formula migration go-ahead, live server restart, and the five failing tests (lead decision).</li>
 <li>The 31 shared pictures and the 96 bad pictures: whether to restart the picture audit or stop the batch line.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
-<li>Pull requests: 3 open, 57 merged, 0 closed</li>
+<li>Pull requests: 0 open, 60 merged, 0 closed</li>
 <li>Paid calls in the test ledger: 14659, $42.7546 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 7.0847, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1461 ok, 6 refused or failed, last ok 12 Dec 16:39 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 49,651 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
@@ -139,8 +136,8 @@
 <li>Whole-film runs of <code>juju make</code> on disk: none</li>
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
-<li>Logged attempts: 597 kept, 77 reverted, 52 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [11, 10, 11]</li>
+<li>Logged attempts: 598 kept, 77 reverted, 52 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [2, 4, 10]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
