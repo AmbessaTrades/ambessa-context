@@ -1,16 +1,16 @@
 # Juju now
 
-As of 10:26 EAT, Sun 13 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 12:27 EAT, Sun 13 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 10:26 EAT, Sun 13 Dec 2026. Last sheet: 08:25 EAT, same day.
+As of 12:27 EAT, Sun 13 Dec 2026. Last sheet: 10:26 EAT, same day.
 
-- Nothing new is on record since 08:25. The newest message is the lead's, at 06:50. The newest day-log entry is TEHUTI's, at 06:40. It still says the render was open. The lead's 06:50 stop replaces that.
-- Main head is still a7ee8efd. The list of merged PRs runs from 142 to 201, which is 60. That matches the FACTS count, so the earlier count conflict is settled. Every merged PR still shows checks FAILURE and SKIPPED.
-- Mac load: 12, 12, 11 (was 15, 14, 14). Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.
-- Launch 4 is still stopped at 06:50 with 0 masters (lead).
+- The newest message is the lead's, at 06:50. It stopped Launch 4 before render with 0 masters. The TEHUTI day-log entry (06:40) said the render was open. The lead's 06:50 stop supersedes it.
+- Main head is a7ee8efd (13 Dec 07:46, PR #201). Merged PRs run 142 to 201, which is 60. Every merged PR still shows checks FAILURE and SKIPPED.
+- Mac load: 3, 3, 4 (was 12, 12, 11). Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.
 - Unchanged: spend $42.7546; finish check 1 of 23; logged attempts 596 kept, 77 reverted, 52 inconclusive; Rust 46,131 lines in 10 crates; rooms drawn 0; APK files 1; whole-film runs on disk: none.
+- Not on record since 06:50: any new message, any render, any approval.
 
 ## What worked and what failed
 
@@ -20,7 +20,7 @@ Judged by whoever is named.
 - Fix round 1 (lead, 06:06): all 8 empty picture slots hold pictures the lead checked against their lines. Not judged by Ambi.
 - Stitch in full mode (lead, 06:33 to 06:39): readiness 100, 0 fallback picks. Readiness is the engine's own score, not a judgment of the films.
 - Voice: all 405 lines reused from saved recordings, $0.00 (lead).
-- Attempt 1's three films, about 20½ minutes each, with no picture reused across films (501 checked). Judged by the lead's and worker's own checks. No outside viewer has watched one. Waiting in Approvals.
+- Attempt 1's three films, about 20½ minutes each, with no picture reused across films (501 checked). Judged by the lead's and worker's own checks. No outside viewer has watched one. Waiting in Approvals, per the lead. Not reconciled with the disk count (see below).
 - Refused-ring tile passed both reviewers and the phone-size read (lead, 01:46). Not published.
 - Juju Lite shelf: 15 tiles live (worker, 01:56).
 
@@ -76,7 +76,7 @@ Judged by whoever is named.
 ## Agents running now
 
 - The live agent page did not answer. Running agents: unknown.
-- Mac load 12, 12, 11. Transcripts in the last 10 minutes: 0.
+- Mac load 3, 3, 4. Transcripts in the last 10 minutes: 0.
 - Lead: last report 06:50, launch 4 stopped. Its stated next step is to watch Red's film in Approvals. No later report.
 - Worker: stopped all thumbnail work at 01:56. No report since.
 - Worker's T3 connection lost its sign-in at 01:43. Blocked.
@@ -135,5 +135,5 @@ Total $42.7546 over 14,659 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 596 kept, 77 reverted, 52 inconclusive
-- Mac load (1, 5, 15 min): [12, 12, 11]
+- Mac load (1, 5, 15 min): [3, 3, 4]
 - The live agent page did not answer, so running agents are unknown
