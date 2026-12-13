@@ -1,10 +1,13 @@
 # Pull requests on the private Juju repo
 
-As of 22:32 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 00:34 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 236 | merged | failure, skipped | feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG) | +471 -51 |
+| 235 | merged | failure, skipped | feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit | +852 -11 |
+| 234 | merged | failure, skipped | fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence | +604 -163 |
 | 233 | merged | failure, skipped | chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3) | +265 -53 |
 | 232 | merged | failure, skipped | feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles | +8806 -88 |
 | 231 | merged | failure, skipped | fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion | +47 -2 |
@@ -62,9 +65,48 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 179 | merged | failure, skipped | feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing | +1317 -6 |
 | 178 | merged | failure, skipped | feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills | +1963 -124 |
 | 177 | merged | failure, skipped |  | +737 -96 |
-| 176 | merged | failure, skipped | feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper | +1628 -0 |
-| 175 | merged | failure, skipped | feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments | +1931 -10 |
-| 174 | merged | failure, skipped | feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card | +982 -25 |
+
+## 236. feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG)
+
+## 100x Visual Taste & UX Overhaul (Swarm-Verified Across 145 Screens)
+
+Grounded in `DEEP_TASTE_BLUEPRINT_100X.md` (Linear · Raycast · Vercel Geist · Stripe · Apple HIG iOS 18 · Frame.io):
+
+- **Obsidian Surface Ladder & Specular Depth (`tokens.css`, `app.css`):** Added `--outer`/`--bg`/`--panel`/`--card`/`--card-2`/`--well` luminance steps, Raycast `--specular-top` 1px light catch, `--elev-1`/`--elev-2` elevation, concentric radii (`6/8/12/16px`), and `tabular-nums` typography hierarchy.
+- **Floating Glass Chat Composer & 66ch Prose (`app.css`, `responsive.css`):** Calm 66ch reading measure, floating obsidian glass composer (`--r-lg`, `--elev-2`, `backdrop-filter: blur(16px)`), and zero `Film Mode` clipping on 390px mobile.
+- **1-Primary-CTA Discipline (`computer.js`, `responsive.css`):** Kept `Start cross-city link` as the sole primary white CTA on Studio Remote; demoted secondary actions to hairline obsidian buttons with full-width APK button layout on mobile.
+- **Approvals Mobile Thumb-Zone Rescue (`approvals.js`, `responsive.css`):** Added `.jl-apr-decision-dock` pinned cleanly above the mobile bottom nav bar with 44px `Approve` / `Needs Fix` targets.
+- **Emil Motion Craft & SW Bump (`sw.js`):** `juju-lite-v126-gold-21`, 100% Emil motion rules compliant (`67/67` pytest PASS, `8/8` Juju Law Lint PASS).
+
+## 235. feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit
+
+## Total UI/UX & Taste Overhaul (1.4.3+)
+
+- **Mobile Chat Composer ( & ):** Fixed `• Film Mode` clipping against Mic/Send; crisp 40–44px start height, 156px auto-grow cap, tight 4px toolbar rhythm.
+- **Videos Mobile Kanban-to-Stack:** Replaced horizontal multi-column Trello scrolling on `<= 820px` with a crisp **Stage Selector Pill Bar** (`All · Research · Title · Scripting · Voiceover · Editing · Final QC · Live`) + vertical stacked cards (`0px` horizontal overflow), preserving multi-column Kanban on desktop.
+- **Unified Scrollable Sub-Tabs & Emil Motion Craft:** Single-row scrollable sub-tabs on mobile, hairline card borders, restrained tabular KPIs, zero `⌘K` hints on touch viewports, and `@media (hover: hover) and (pointer: fine)` gated `.rail-update-btn:hover` (all Emil craft polish tests GREEN).
+- **Zero 404 Avatar Console Noise:** `/api/auth/avatar/{username}` serves a crisp `200 image/svg+xml` monogram when no custom photo is uploaded.
+
+### Verification
+- `pytest test_p2_emil_craft_polish_137.py test_ui_persistence_and_exhaustive_143.py test_pr1_chat_unblocker_143.py -q` (63/63 PASS)
+- `python3 scripts/juju_law_lint.py` (8/8 PASS)
+- `python3 scripts/overlord_canary.py --fast --branch-only` (CANARY: PASS)
+
+## 234. fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence
+
+## PR #1 — Urgent P0 Chat Unblocker & T3-Grade Persistence (1.4.3+)
+
+- **Kill mystery default-ON blue-dot `orchestrator_mode`:** Default OFF everywhere, clearly labeled `Film Mode` (visible on mobile too), plus hard server + client negation & casual-chat guard (`don't make`, `not yet`, `just checking`, `testing testing`, `what did u say`, `?`).
+- **Delete dangerous `Save as rule?` highlight popup & 1-tap chat rule traps:** Rules are only created intentionally in **Settings › Craft & Laws › Quality Checks**.
+- **Fix raw `vanity brand leak` crashes & overlapping mobile toasts:** Auto-scrub accidental internal engine mentions in drafts, translate raw Python exceptions into calm plain-English chat cards/toasts, cap toasts to 2, and move mobile toasts to top safe-area so they never cover the chat composer.
+- **Fix Android `SpeechRecognition` cumulative double-append.**
+- **T3-grade chat persistence & soft SPA Back stack:** Persist composer drafts in `localStorage`, expose active `orchestrator_runs` + `active_chat_turns` in `/api/bootstrap`, add `Stop / Cancel` buttons + cancel endpoints, and wire `history.pushState`/`popstate` soft back navigation.
+- **Gemini OAuth sibling fallback:** `build_selected_llm_chain` honors signed-in `gemini-cli` / `claude-code` OAuth siblings when API-key slugs aren't configured.
+
+### Verification
+- `python3 -m pytest apps/juju-lite/test_pr1_chat_unblocker_143.py -q` (18/18 PASS)
+- `python3 scripts/juju_law_lint.py` (8/8 PASS)
+- `node --check` PASS on all edited JS files
 
 ## 233. chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)
 
@@ -837,24 +879,4 @@ V140 Live Models (Fable 5.2 Med): Adds live_models.py (378 live OpenRouter model
 
 S138 (Opus 5.5): Manifest-first seals_version beats folder regex; >=1.3.8 visibility floor hides <1.3.8 while keeping live Reserves visible; adds packaging/fresh_seal_harvester.py (Cleveland Museum/Wikimedia/Pinterest), evaluate_seal_138_candidate, forge_seal_batch, and lean 8/8-passing Seal skills (craft 100/100). Verified: 32/32 new tests, 8/8 law lint.
 
-## 177. 
-
-
-
-## 176. feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper
-
-Adds `packaging/smart_seal_compositor.py` and `packaging/test_smart_seal_compositor.py` for 100x faster local $0.00 Seals packaging with zero accidental face collisions.
-
-### Summary
-- `strip_manuscript_frame()`: trims parchment margins, gilt borders, and calligraphy text boxes from Pahari/Persian/Ottoman/Ukiyo-e museum miniatures.
-- `isolate_artwork_to_seal_ground()`: isolates real museum artworks onto Blinding Signal Red/Orange/Yellow with museum canvas grain + organic edges while preserving pre-isolated Seal masters and extracting crisp BiRefNet L2 foreground masks.
-- `deliberate_place_and_compose()`: computes foreground + upper-head alpha masks and picks between `top_left_open`, `top_right_open`, `top_occluded_3plane` (head/sword cleanly in front of text), `asymmetric_left_clear`, `asymmetric_right_clear`, and `zero_word_full_bleed` — eliminating accidental face collisions (verified 0.0% overlap on Kashmir Shaivism `STOP FIGHTING`).
-- Gates: `python3 scripts/juju_law_lint.py` **8/8 PASS**, `pytest packaging/test_smart_seal_compositor.py packaging/test_seals_13_engine.py` **32/32 PASS**.
-
-## 175. feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments
-
-Fleet D FD4 (Opus 5.5): Adds 1-click Quick Edit (Title, C1-C3 Thumbnail, Calendar date) across List/Board/Calendar/Steps logging every tweak to Edit History, adds scripts/juju_attach_packaging.py for external agents/threads, and hides all 3 fake seeded demo comments in Approvals -> Comments. Verified: 25/25 new + 212 wider tests, 8/8 law lint.
-
-## 174. feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card
-
-Fleet D FD3 (Opus 5.5): Adds live Colab Drama 3 auto-sense pill + 'Copy Auto-Connect Colab Snippet', strips all hardcoded 1.3/Locked 1.3.5 Seals labels + adds 'Reload Seals & Skills', and adds 5-row Standalone Studio Check card in Settings & Computer. Verified: 319 passed / 0 failed, 17/17 new tests, 4/4 planted faults, 8/8 law lint.
+## 177.

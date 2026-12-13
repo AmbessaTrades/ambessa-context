@@ -1,6 +1,52 @@
 # Juju day log, newest first
 
-Rebuilt 22:32 EAT, Sun 13 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:34 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-14 00:02 EAT — TEHUTI — Juju Lite 2026 UI: wave 1 committed, purpose atlas fleet launched before any more redesign
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 2026 UI: wave 1 committed, purpose atlas fleet launched before any more redesign
+- Harness: Claude Code (claude-opus-5-5)
+- What happened: Changed. Took over thread a3889d3e (Juju Lite total UI/UX overlord) from the Antigravity provider. The three Wave 1 Opus workers (A design system/fonts/foley/lint, B shell+chat+ideas+videos, C approvals+numbers+computer+settings) finished; reviewed the diff (fonts route is an exact 7-name allowlist, no path joins) and committed it as checkpoint e0eb0d9e on feat/juju-2026-design-system-50-keywords (not merged). Ambi asked (13 Dec, ~23:40) that the fleet first understand what every menu, button, chart, calendar, board and chat is FOR before redesigning it. Built scripts/juju_ui_inventory.py (commit 5e40afc1): 1407 controls, 972 buttons, 892 joined to their listener and what it calls; --diff exits 1 if a redesign drops a control or its handler; 6 tests with planted faults. Launched workflow wf_45b37c5e-365 (Opus 5.5 medium, max 3 agents at a time): 13 screen areas, one purpose reader + one adversarial checker each, then a synthesis that writes the wave 2 build units with disjoint files.
+Why. Three overhauls in a row (#235, #236, tonight's design system) changed colour, fonts and spacing without asking what each screen is for; Ambi called the result generic before. The inventory is the factual floor and the guard that the redesign keeps every working feature.
+Status/open. Atlas running; output in runs/overlord-143/ui_2026_proof/purpose_atlas/ (cards/, synthesis.json). Wave 2 (purpose-driven redesign) starts only after each area's card exists. Hidden baseline faults from the #236 audit that its summary left out: 69 console errors (403/404 on every profile) and 46 stale-copy hits ('Seals 1.3' on Chat and most Settings screens, 'Formula 1.2.6' on Craft > Instructions). test_ui_text_economy_126::test_excluded_files_untouched compares against HEAD, so it is red only while files are uncommitted.
+Related. runs/prompts/overlord-suite/15_RADICAL_2026_UI_UX_DESIGN_SYSTEM_50_KEYWORDS.md; docs/JUJU-LITE-UX-ARCHITECTURE.md (1.3.7 prior); worktree ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a.
+- Files changed: apps/juju-lite/server.py; apps/juju-lite/web/index.html; apps/juju-lite/web/js/app.js; apps/juju-lite/web/js/modals.js; apps/juju-lite/web/js/views/*.js; apps/juju-lite/web/styles/tokens.css; apps/juju-lite/web/styles/design_system_2026.css; apps/juju-lite/web/js/sound.js; docs/JUJU-DESIGN-SYSTEM-2026.md; scripts/juju_ui_design_lint.py; scripts/juju_ui_inventory.py; apps/juju-lite/test_ui_inventory_143.py
+- Verification: node --check (as .mjs) 19/19; juju_ui_design_lint OK + self-test catches planted faults; juju_law_lint 8/8; server.py compiles; test_ui_inventory_143.py 6/6 (planted drop and lost-handler both caught). Not eye-verified yet: no signed-in screen of the new skin has been looked at.
+- Status: in-progress — purpose atlas workflow running; wave 2 waits on its cards
+
+---
+
+## 2026-12-13 23:47 EAT — TEHUTI — Juju Lite 2026 design system foundation: fonts route, tokens, CSS, sound and lint gate
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 2026 design system foundation: fonts route, tokens, CSS, sound and lint gate
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a64d5602)
+- Worker A brief: build the Radical 2026 Juju Lite design-system foundation (fonts, tokens, sound.js, lint), limited to a strict file scope.
+- Added GET /api/fonts/{name} serving 7 bundled foundry fonts. Unknown names and ../ paths return 404. Tokens, design_system_2026.css and the .j26 building blocks are in place.
+- Verified: node --check on sound.js passes; juju_ui_design_lint.py exits 0 and catches 17/17 planted faults; 62 peer tests pass; juju_law_lint 8/8; sign-in renders in the new fonts at two sizes with 0 console errors.
+- Still open: nothing is committed, because the shared worktree holds unfinished Worker B and C files. Scratch server was stopped.
+- Files changed: ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/index.html; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/styles/tokens.css; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/styles/design_system_2026.css; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/sound.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/docs/JUJU-DESIGN-SYSTEM-2026.md; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/scripts/juju_ui_design_lint.py
+- Status: complete — Worker A gates pass; changes are uncommitted in the shared worktree.
+
+---
+
+## 2026-12-13 23:44 EAT — TEHUTI — Juju Lite design overhaul, Worker B: seal aura, sound and five UI files edited, lints pass
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite design overhaul, Worker B: seal aura, sound and five UI files edited, lints pass
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 62e91dde)
+- Ambi's brief (Worker B, Radical 2026 Juju Lite Design System, 50 Keywords): sync data-seal on #app from the active channel, add sound/haptic cues, and restyle chat, ideas, videos and modals.
+- Edited app.js, modals.js, views/chat.js, views/ideas.js and views/videos.js only, in the disjoint file scope. Film-render palette in beat_contract.py left untouched; only UI Seal colors changed.
+- Verified: syntax clean on all 5 files; scripts/juju_ui_design_lint.py and scripts/juju_law_lint.py both pass.
+- Open: the ~37-suite pytest run was still going in the background when the transcript ends. No suite result is recorded yet, and the final report is pending.
+- Files changed: ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/app.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/modals.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/views/chat.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/views/videos.js
+- Status: in-progress — edits and lints done; the 37-suite pytest result is still pending
 
 ---
 
@@ -1671,118 +1717,3 @@ Mental-models research doc on Poteto (pstack), Linear and JStack for Juju pipeli
 - **Why/verdict:** Ambi asked for the full Linear / pstack / JStack / Poteto mental models, aimed at Juju Lite and video render speed. Findings: Cursor was acquired by SpaceX (Cursor post, 14 Aug 2026) and Poteto works on Grok Bot, so "Grok" was right. Her core model: trust comes from code-level constraints, with prose as the thinnest layer. Her team shipped 11,000 PRs in a month with about 0.5% reverted. Juju Lite (apps/juju-lite, 17,093 lines of Python) has ZERO commits; it is untracked and not ignored. The render baseline is 1.32x real time at 720p; reav_stage is 380/396 beats; the 4 QA decodes cost 383 s. The doc proposes 13 candidates (W1-W13), each with its kill measurement. Quote check: 236/241 quotes match saved sources, and the 5 misses are labelled examples.
 - **Status/open:** complete as research; nothing decided. Open: commit apps/juju-lite; 15 internal rule conflicts (C1-C19) await owners; W2 meaning gate and W3 capture bake-off are the first candidates. No code changed, nothing rendered. Not committed to git (not asked).
 - **Related:** docs/poteto/*, jstack/*, docs/adr/0018-poteto-constitution.md, runs/juju-0.8/speed_audit_20261206/, ~/AUH/AUDIT-2026-11-28/evidence/linear.json
-
----
-
-## 2026-12-06 21:42 EAT — MUNGURA — Stopped duplicate Juju agents; reviewed rival Relay V2 post; Ambi distress flagged
-<!-- type: event -->
-**From:** MUNGURA
-
-Stopped duplicate Juju agents; reviewed rival Relay V2 post; Ambi distress flagged
-- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
-- Ambi said the token spend was useless and the jj-potion thread already does this work. Agent cancelled 8 background agents and deleted the 15-minute watcher cron.
-- Agreed split: jj-potion thread owns all Juju builds. This thread only judges a render when Ambi pastes the mp4 path. Half-written picture maps remain in runs/juju-0.8/sight/images/, unread.
-- Ambi shared rival X post (Relay V2). Agent got it via a mirror and watched only the first 84 seconds: a setup menu, no finished video or views shown. Rest not verified.
-- Ambi said this made him feel suicidal. Agent gave Kenya and Canada crisis lines and asked if he is safe. He has not answered. Follow up before any work talk.
-- Files changed: ~/.claude/projects/-Users-Mungura-AUH-AMBESSA-intel-juju/memory/helper-thread-never-duplicates-builder.md
-- Status: in-progress — agents stopped and roles agreed; waiting on the jj-potion thread's next render; Ambi's wellbeing check unanswered.
-
----
-
-## 2026-12-06 20:54 EAT — TEHUTI — Built picture-map checker and frame puller for Juju; launched 8 review agents
-<!-- type: event -->
-**From:** TEHUTI
-
-Built picture-map checker and frame puller for Juju; launched 8 review agents
-- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
-- Ambi asked for a higher-leverage prompt and sub-agent plan to make Juju videos faster and better, and to see how the agent fleet reads frames.
-- Built sight_check.py, which fails picture maps that use the default box or start a zoom away from a face or figure. It caught a deliberately bad map.
-- Built frame_packet.py, which pulls one frame every 3 seconds with the spoken line. It produced 31 frames in 1.5 s on the 90-second test.
-- Split the 67-picture worklist into three parts and launched 8 medium-thinking agents: picture maps, Three Pillars donor grammar, frame judge, episode bible, speed.
-- Still open: the agents' results, including the picture maps, the frame judge's review of the 480p slice, and the shot plan that waits on the maps.
-- Files changed: scripts/sight/sight_check.py; scripts/sight/frame_packet.py; runs/juju-0.8/speed_audit_20261206/WAVE2_PLAN.md; runs/juju-0.8/sight/WORKLIST.txt
-- Status: in-progress — both tools built and tested; 8 agents running, no results back yet.
-
----
-
-## 2026-12-06 20:32 EAT — TEHUTI — Audited Juju film picture match (23/60), set 15-min thread watcher, sent fixes to builder
-<!-- type: event -->
-**From:** TEHUTI
-
-Audited Juju film picture match (23/60), set 15-min thread watcher, sent fixes to builder
-- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
-- Ambi asked for a 15-minute watcher on the jj-potion thread so the lead always has current context. Set it (checks at :07, :22, :37, :52); it only reads and never writes into the thread.
-- Audit 5 scored the last film's pictures against the spoken lines at 23/60 (38%). 16 of 30 frames were unrelated, and only 6 real images were used across 396 shots.
-- Root cause traced to build_and_voice_v2.py:287, which cuts long shots in two and fills the second half from 8 generic drawings that ignore the words. Audit 3 confirmed the director never reads the script.
-- On Ambi's 'send it', posted the fix plan into the jj-potion thread before the next film: name each line's picture, run a vision pass on the pictures, and use the 43 unused downloads.
-- Not yet verified: the new film has not rendered past a 90-second 480p test, and the thread has not confirmed the change. Next check is the watcher's pass on the thread's reply.
-- Files changed: runs/juju-0.8/speed_audit_20261206/SYNTHESIS.md; runs/juju-0.8/speed_audit_20261206/05_script_image_coherence.md; runs/juju-0.8/speed_audit_20261206/03_director_to_images.md; runs/juju-0.8/speed_audit_20261206/HANDOFF_TO_RN3_THREAD.md; runs/juju-0.8/speed_audit_20261206/thread_watch.md
-- Status: in-progress — watcher live and fix plan sent; the new film is not yet re-rendered or re-judged
-
----
-
-## 2026-12-06 20:25 EAT — MUNGURA — Juju speed + understanding audit: 6 Neon readers, root cause found
-
-**Changed.** Ran 6 read-only Gemini 4 Neon (medium) audits on thread a6f0372d's pipeline; reports + SYNTHESIS.md + HANDOFF_TO_RN3_THREAD.md in runs/juju-0.8/speed_audit_20261206/. Set a 15-min session cron (ec9357c6) that reads the thread and logs to thread_watch.md. No repo code edited.
-**Why/verdict.** Forget90 film: 6 real images in 396 shots (Measured); 61/141 reel-1 shots were blind fillers from build_and_voice_v2.py:287 pacing splitter; picture-matches-words 23/60 by eye (Judged). Speed: 50 min machine time for 32.5-min film; 6m23s of it 4x post-render re-reads; 1080p on x264 medium; cache key hashes whole juju_os_stage.py. Work is CPU/Chrome-bound, so many-core rented boxes beat GPUs.
-**Status/open.** Audit 03 (director vs images) pending. R-N3 script has 185 image beats vs 20 plates and 0 asset ids — handoff written, not yet posted to the thread.
-**Related.** juju, thread a6f0372d, render_potion.py, os_director.py.
-
----
-
-## 2026-12-06 20:22 EAT — TEHUTI — Speed audit of the Juju render pipeline started: 6 read-only Neon audits launched
-<!-- type: event -->
-**From:** TEHUTI
-
-Speed audit of the Juju render pipeline started: 6 read-only Neon audits launched
-- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 91d74d00)
-- Ambi asked what could make the script-to-director-to-images pipeline faster so a full 1080p or 720p film can ship, and whether the script writer and director understand each other and the images.
-- Six read-only Neon agents (medium) were launched to audit render speed, handoffs, image understanding, the critical path, script-image coherence, and two weeks of failures. Each writes one report into runs/juju-0.8/speed_audit_20261206/.
-- Code finding: every stage edit re-renders the whole film, because the renderer reuses a shot only if the 2,800-line stage file is byte-for-byte unchanged.
-- Measured: the last 32.5-min film at 720p took about 24.5 min to render (555 + 488 + 429 s across 3 reels). 1080p is set to a much slower encoder preset than 720p.
-- Still open: the six Neon reports have not been read yet, so no speed fix is verified or applied.
-- Files changed: runs/juju-0.8/speed_audit_20261206; scripts/render_potion.py
-- Status: in-progress — six audits running; reports not yet collected, no fix applied
-
----
-
-## 2026-12-06 12:37 EAT — TEHUTI — Read-only forensic pass on the Juju weeks-long score regression and the LOT belief log lookup
-<!-- type: event -->
-**From:** TEHUTI
-
-Read-only forensic pass on the Juju weeks-long score regression and the LOT belief log lookup
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 02057d69)
-- Ambi asked for a read-only look at the glitch (scores hit 75-85%, then fall back to 30-50% for weeks) and for where the LOT mystic/belief log lives. No repo files were edited.
-- Checked git log since Nov 15, runs/juju-0.8/lessons.jsonl, the decision.tsv tail, and T3 user turns Nov 20-Dec 6. The exact 75-85% to 30-50% wording was not found in user turns.
-- Five instances reported: Nov 24-26 rebuilds, Dec 3 thumbnail drop from 8.5 to 4/10 (commits 79616f7c, 963247b1), Red Seal critic scores 50 to 70 with 93.5% frozen, and Dec 6 Potion frozen share 58.1% to 42.8%.
-- The shared structural root cause was not stated in the visible output. Part 2 found candidate belief files (LOT BELIEFS, 03-LOT-BELIEFS.txt) but the transcript ends before a confirmed location.
-- Status: in-progress — Part 1 report delivered without a confirmed single root cause; Part 2 belief-log location not confirmed in transcript
-
----
-
-## 2026-12-06 12:15 EAT — MUNGURA — Read-only audit of T3 Runs #8-11 and Juju prose vs King REAV canon
-<!-- type: event -->
-**From:** MUNGURA
-
-Read-only audit of T3 Runs #8-11 and Juju prose vs King REAV canon
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session df24ea54)
-- Ambi asked for a read-only absorption of thread 14b778d3 Runs #8-#11, plus a Poteto prose audit and King vs REAV diff. No files were to be edited.
-- Done: pulled user/assistant text and the nine @w5-* prompts from statev2.sqlite (read-only), and compared them with the Run #10 @rn1-* prompts.
-- Done: inventoried 72 .md files (841,508 bytes) under the four folders, excluding _archive_legacy. Only one King REAV harvest folder exists on disk, so no second Fable pass was found.
-- Flagged: the King video title in video.info.json does not match the lexicon source line. Wave 5 and Run #10 plate prompts specify a 1.00 to 1.09 Ken Burns push that the King canon forbids.
-- Open: at the time of reading, Run #11 was still live with two @v3 subagents running and no assistant reply recorded.
-- Status: complete — read-only absorption report delivered; Run #11 was still live when read.
-
----
-
-## 2026-12-06 10:22 EAT — MUNGURA — Juju Bench design spec: checked brief figures against disk, flagged four unsupported claims
-<!-- type: event -->
-**From:** MUNGURA
-
-Juju Bench design spec: checked brief figures against disk, flagged four unsupported claims
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 4511a269)
-- Ambi asked for a Slopalytics-style Juju Bench design spec (<900 words) with no repo edits. The spec was written from real files on disk.
-- Four brief figures are not on disk: build_receipt.json, a Pinterest timing file, loop fps in the ledger, and the 62.0 vs 83.6 comparison (different judging methods).
-- Neon vs Opus has no winner yet: gaps of 3.0 and 2.6 points sit inside a 66 to 80 per-card spread. The '37x faster' claim compares different jobs (794 s vs 21 s).
-- Proposed six-file build in bench/ (collector, sources, ledger, rules, bench CLI, index.html). Not started; no files were changed in this part.
-- Status: in-progress — design spec delivered; Juju Bench build in bench/ not started

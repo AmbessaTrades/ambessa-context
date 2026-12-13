@@ -1,8 +1,47 @@
 {
- "as_of": "22:32 EAT, Sun 13 Dec 2026",
+ "as_of": "00:34 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 236,
+   "title": "feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T20:25:06Z",
+   "merged": "2026-12-13T20:25:10Z",
+   "added": 471,
+   "removed": 51
+  },
+  {
+   "number": 235,
+   "title": "feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T20:00:59Z",
+   "merged": "2026-12-13T20:01:04Z",
+   "added": 852,
+   "removed": 11
+  },
+  {
+   "number": 234,
+   "title": "fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T19:40:50Z",
+   "merged": "2026-12-13T19:40:55Z",
+   "added": 604,
+   "removed": 163
+  },
   {
    "number": 233,
    "title": "chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
@@ -743,55 +782,16 @@
    "merged": "2026-12-12T13:37:06Z",
    "added": 737,
    "removed": 96
-  },
-  {
-   "number": 176,
-   "title": "feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T11:16:26Z",
-   "merged": "2026-12-12T11:16:30Z",
-   "added": 1628,
-   "removed": 0
-  },
-  {
-   "number": 175,
-   "title": "feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T11:09:26Z",
-   "merged": "2026-12-12T11:09:30Z",
-   "added": 1931,
-   "removed": 10
-  },
-  {
-   "number": 174,
-   "title": "feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T11:09:20Z",
-   "merged": "2026-12-12T11:09:23Z",
-   "added": 982,
-   "removed": 25
   }
  ],
  "ledger": {
-  "calls": 14743,
-  "usd_total": 43.352,
+  "calls": 14779,
+  "usd_total": 43.4605,
   "usd_by_service": {
    "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 7.6821,
+   "inworld": 7.7906,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 1545,
+   "ok": 1581,
    "refused_or_failed": 6,
-   "last_ok": "13 Dec 22:25 EAT"
+   "last_ok": "13 Dec 23:42 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -902,18 +902,18 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "eb9a42ac 13 Dec 23:25 Merge pull request #236 from AmbessaTrades/feat/overlord-ui-100x-visual-craft",
+  "bb852316 13 Dec 23:24 feat(juju-lite): 100x visual taste & UX overhaul — obsidian surface ladder, specular cards, floating glass composer, 1-CTA discipline, thumb-zone Approvals & 18-panel Settings audit",
+  "e2a0bfbe 13 Dec 23:01 Merge pull request #235 from AmbessaTrades/feat/overlord-ui-pr2-core-overhaul",
+  "77dee5c1 13 Dec 23:00 feat(juju-lite): TASTE_SPEC_143 desktop+mobile visual overhaul, Videos mobile stage stack, SVG avatar monogram, Emil hover gate & 145-screen audit spider",
+  "8f1d3015 13 Dec 22:40 Merge pull request #234 from AmbessaTrades/t3/overlord-ui-pr1-chat-persistence",
+  "d3c5bd72 13 Dec 22:39 fix(juju-lite): PR #1 P0 chat unblocker, Film Mode default OFF, kill Save-as-Rule trap, top-safe toasts, Android dictation dedup & T3 chat persistence",
   "4b81d381 13 Dec 22:31 Merge pull request #233 from AmbessaTrades/feat/dynamic-version-143-sync",
   "f596bb1b 13 Dec 22:30 chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
   "4bf508fb 13 Dec 21:44 Merge pull request #232 from AmbessaTrades/feat/overlord-seals-141-packaging-engine",
   "1af7c549 13 Dec 21:31 fix(seals-143): resolve N1/N2 critic blockers, S3 lower badge clearance & unskippable title engine",
   "c762fb3b 13 Dec 20:57 seals(1.4.3): fix R6 audit blockers (sys import, BiRefNet coord lock, yellow dark-bg, 1.4.3 schema), chromakey cutouts & Platinum grade",
-  "979098f0 13 Dec 20:05 seals(1.4.3): close B1-B8 blockers, lock T1-T4 templates, add shock-bias harvesters & safe-zone engine",
-  "df865579 13 Dec 18:16 feat(seals): JUJU SEALS 1.4.3 collage engine, 3-axis anti-dupe, 6-door archive harvester & oldest-authentic melanated bias",
-  "ecf7f6f2 13 Dec 16:00 feat(seals): fix Pinterest /ideas/ live recall & add Seals 1.4.2 creative base",
-  "14b2e487 13 Dec 14:17 fix(seals): clamp F4 text bounds, add crisp-plate focal crop & dynamic pack version label",
-  "e654378a 13 Dec 13:16 feat(seals): upgrade JUJU SEALS 1.3.8 -> 1.4.1 (hard ethnographic ban, 8-format engine, 5000-trial chaos)",
-  "a6a99e29 13 Dec 21:38 Merge pull request #231 from AmbessaTrades/fix/cohesion-143-audit-flat-shots",
-  "48b7421c 13 Dec 21:36 fix(cohesion-143): read top-level timeline_swarm shots in audit_film_visual_cohesion when chapters list holds metadata"
+  "979098f0 13 Dec 20:05 seals(1.4.3): close B1-B8 blockers, lock T1-T4 templates, add shock-bias harvesters & safe-zone engine"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 4b81d38 with 4, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now eb9a42a with 4, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -987,7 +987,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "43.3520 spent and 0.0000 held of 10.00 US over 14743 rows (cap file 45.0, Ambi's ceiling 10.0)"
+   "detail": "43.4605 spent and 0.0000 held of 10.00 US over 14779 rows (cap file 45.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  3,
-  3,
-  4
+  5,
+  8,
+  7
  ],
  "sheet_written": true
 }
