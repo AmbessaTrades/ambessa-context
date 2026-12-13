@@ -1,10 +1,14 @@
 # Pull requests on the private Juju repo
 
-As of 04:21 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 06:22 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 200 | merged | failure, skipped | fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200) | +250 -17 |
+| 199 | merged | failure, skipped | fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199) | +57 -1 |
+| 198 | merged | failure, skipped | fix(qc_engine): distinguish monotonic fade_in/out ramps from spoken-text fallback flashes (PR #198) | +42 -3 |
+| 197 | merged | failure, skipped | fix(qc_engine): prevent ffmpeg SIGTTIN hang & stop decode at last cut frame in cut-flash scanner (PR #197) | +7 -6 |
 | 196 | merged | failure, skipped | feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196) | +1161 -39 |
 | 195 | merged | failure, skipped | feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1) | +361 -395 |
 | 194 | merged | failure, skipped | feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1) | +966 -2 |
@@ -61,10 +65,32 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 143 | merged | failure, skipped | feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog | +173 -31 |
 | 142 | merged | failure, skipped | feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5) | +846 -22 |
 | 141 | merged | failure, skipped | feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4) | +883 -169 |
-| 140 | merged | failure, skipped | feat(juju-lite): remove monthly budget countdowns, add calm count-up spend & Craft/Visual Look cohesion (R3) | +687 -189 |
-| 139 | merged | failure, skipped | feat(juju-lite): surface 462 LOT archive videos ('Not made here') & mini-calendar across all Videos views (R2) | +954 -13 |
-| 138 | merged | failure, skipped | feat(juju-lite): wire real Formula 1.2.6 brain, auto-loaded skills & live 7-act script/swarm context (R1) | +1415 -42 |
-| 137 | merged | failure, skipped | feat(seals-1.3): restore 8-composition $0.00 SVG/JPG engine, Law 6 YOU-first title gate & wire Juju Lite 1.3 packaging | +4568 -188 |
+
+## 200. fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200)
+
+Fixes both real-world blockers observed during Batch 2 Attempt 2's 3-film harvest:
+1. **Defect 20 (concurrent module-load race):** Guards `chapter_swarm_director._load_script_module` with `_SCRIPT_LOAD_LOCK` (and pops `sys.modules[key]` on exec failure) plus `_IMPORT_LOCK` in `scripts/formula_harvest.py`, eliminating `AttributeError: module '_juju_swarm_formula_harvest' has no attribute 'plan_jobs'` when 3 films launch simultaneously.
+2. **Defect 4 (empty slots on claimed single-work queries):** Adds deterministic `build_widened_queries(job, seal)` and an automatic widened refill pass inside `scripts/formula_harvest.py` when narrow refill still yields 0 usable pictures (Tier 1: sibling authentic museum works by the SAME named artist like Georges de La Tour, Vilhelm Hammershoi, Berthe Morisot; Tier 2: role/orientation/Seal-safe museum lanes). All ban, watermark, luma, resolution, and novelty-ledger guards remain strictly enforced; logs `[refill-widen]` and `report['widened_slots']`.
+3. Adds 16-thread race + widened-refill regression tests in `apps/juju-lite/test_overlord_fit_hygiene_141.py`.
+
+## 199. fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199)
+
+Fixes two live bugs reported immediately at Batch 2 Attempt 2 startup:
+1. `orchestrator_flow.run_chapter_swarm_orchestration` now accepts `fingerprint_ledger: str | Path | None = None` and forwards it to `chapter_swarm_director.run_chapter_swarm`, unblocking `pipeline.run_batch_formula_films(batch_dir=...)` -> `make_formula_film` -> `/api/formula/batch` (previously raised `TypeError` on line 1).
+2. `seal_desk_engine._find_rust_potion_binary()` now prioritizes `JUJU_POTION_FAST_BIN` -> pinned `bin/juju-potion-fast` -> shared `target/release/juju-potion-fast` before `crates/juju-potion-fast/target/{release,debug}`, preventing stale crate-local builds (`0b07ea35`) from shadowing the pinned `78631f6b` binary.
+3. Adds non-mocked signature binding + binary resolution priority regression tests in `apps/juju-lite/test_overlord_batch_and_qc_141.py`.
+
+## 198. fix(qc_engine): distinguish monotonic fade_in/out ramps from spoken-text fallback flashes (PR #198)
+
+Empirical canary render proof catch: real `seal_desk` manifests declare `fade_in_s=0.1, fade_out_s=0.1` on every beat, so frames `k, k+1` form a smooth monotonic brightness ramp (`0.87 -> 6.31 -> 36.48`), whereas Batch 2's pre-PR-190 fallback card spiked to `max=234` (`mean=23.24 -> 6.31`) inside the fade seam.
+- Adds `_is_planned_fade_step` and `_is_planned_two_frame_fade` in `qc_engine.scan_mp4_cut_boundary_flashes`: clean monotonic fade ramps on declared fade seams pass (`0` false positives), while bright fallback text cards inside a fade seam are still caught (`ok=False`).
+- Adds permanent planted-fault regression tests in `apps/juju-lite/test_overlord_batch_and_qc_141.py`.
+
+## 197. fix(qc_engine): prevent ffmpeg SIGTTIN hang & stop decode at last cut frame in cut-flash scanner (PR #197)
+
+Empirical render-proof catch: running `scan_mp4_cut_boundary_flashes` inside a backgrounded runner hung ffmpeg in `TN` (SIGTTIN) without `-nostdin` / `stdin=DEVNULL`, and without `-frames:v len(chunk)` ffmpeg decoded past the last cut frame of a 20m video.
+- Adds `-nostdin`, `stdin=subprocess.DEVNULL`, and `-frames:v str(len(chunk))` in `qc_engine.py` (+ `id` fallback for beat IDs).
+- Verified `test_overlord_batch_and_qc_141.py` (8/8), `test_ui_text_economy_126.py` (7/7), `juju_law_lint.py` (8/8).
 
 ## 196. feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196)
 
@@ -424,34 +450,3 @@ Refines tokens.css elevation/motion/tabular numerals, responsive.css phone botto
 ## 141. feat(juju-lite): polish Ideas 3-up/custom pitch, Approvals screening room & Cross-City Computer pairing (R4)
 
 Fixes dropped C1/C2/C3 variants & [object Object] donor display in Ideas, adds Start From Your Own Idea bar + thumbnail lightbox, adds Needs Fix -> Studio Memory + keyboard nav in Approvals, and refines Cross-City Online/Wi-Fi/Offline status + Her Laptop/Ambi's Phone/the Phone cards in Computer. Tests: 71 passed, law lint 8/8, desktop+mobile verified.
-
-## 140. feat(juju-lite): remove monthly budget countdowns, add calm count-up spend & Craft/Visual Look cohesion (R3)
-
-Removes Monthly budget/cap inputs & headroom countdowns across modals, settings, numbers, voice picker, channel_context & llm_bridge; adds calm count-up spend/tokens; clarifies Visual Look vs Style Guide; surfaces Live Formula Sources in Craft & Laws; preserves all Uploading future settings & paused bots. Tests: 29/29 + 50/50 passed, law lint 8/8.
-
-## 139. feat(juju-lite): surface 462 LOT archive videos ('Not made here') & mini-calendar across all Videos views (R2)
-
-Adds Calendar 2023-2026 mini-calendar year/month jumper, LOT-only 'Not made here' archive chips across Calendar, Board (toggle), List (year pills), and Steps (read-only archive card), plus fixes History table squeeze bug. Tests: 76 passed, law lint 8/8, desktop+mobile verified.
-
-## 138. feat(juju-lite): wire real Formula 1.2.6 brain, auto-loaded skills & live 7-act script/swarm context (R1)
-
-Upgrades active agent instructions, Formula 1.2.6 knowledge_items, core auto-loaded skills, live style_guide + agent_memory injection into 7-Act longform scriptwriter & 7-chapter swarm pods, and idempotent DB migration while keeping all 27 bots intact. Tests: 105 passed, law lint 8/8.
-
-## 137. feat(seals-1.3): restore 8-composition $0.00 SVG/JPG engine, Law 6 YOU-first title gate & wire Juju Lite 1.3 packaging
-
-## Summary
-Restores and upgrades the full **JUJU SEALS `1.3`** packaging engine (`$0.00` local default, zero paid `GEMINI_API_KEY` calls) and wires it cleanly into Juju Lite across `Ideas`, `Approvals`, `Chat`, `Settings`, `server.py`, and `orchestrator_flow.py`.
-
-- **Core Engine (`packaging/nb3_seal_engine.py`, `packaging/seal_coherence_gate.py`, `packaging/redseal_ideator.py`, `packaging/test_seals_13_engine.py`):**
-  - Restored from `302574ac^` and upgraded to `SEALS_VERSION = "1.3"`, `DEFAULT_NO_API_KEY = True`.
-  - Added `$0.00` `forge_seal_13_local(...)` entrypoint (real alpha matting + ink cleanup, 8 museum-grade spatial compositions, tactile paper-grain Seal grounds, `<= 14%` total / `<= 28%` letter-band auto-occlusion guard, Hard Yellow Physics `ValueError`, 5-layer editable `.svg` + `1280x720` `<= 307,200B` `.jpg`) and `build_oauth_pinterest_remix_brief(...)`.
-  - Added **Law 6 — "Tell YOU About YOU" Present-Tense Title Gate (`check_you_first_title`)** penalizing history-documentary framing in YouTube titles while rewarding present-tense second-person viewer tension, plus >2-word Anton stacking guard.
-- **Juju Lite `1.3` Wiring (`apps/juju-lite/seals_bridge.py`, `server.py`, `orchestrator_flow.py`, `tools_engine.py`, `web/js/views/{ideas,approvals,chat,settings}.js`, `web/js/modals.js`):**
-  - Replaced crude `ImageOps.colorize` / 58-42 split / 10px bottom-stripe preview fallback with real `$0.00` `forge_seal_13_local(...)` + editable `.svg` previews served at `/api/seals/{seal}/preview/{file}`.
-  - Mapped `three_up_variants()` to 3 genuinely distinct `1.3` outlier compositions (`C1: occluded_monument`, `C2: torn_paper_relic / asymmetric_right_type`, `C3: zero_word_full_bleed`).
-  - Wired Law 6 YOU-first title gate into `generate_seal_packaging_concepts()`, indexed `1.3` packs at Priority 0, and unified Seals UI labels onto `1.3`.
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
-- Combined pytest suite (`test_seals_13_engine.py`, `test_seals_packaging_bridge_126.py`, `test_ux_standalone_126.py`, `test_ui_text_economy_126.py`, `test_6bot_handoff_126.py`, `test_bench_coherence.py`, `test_jlr_wire_bench.py`): **86/86 PASS**
-- Zero paid API calls, zero Protected Files edited.
