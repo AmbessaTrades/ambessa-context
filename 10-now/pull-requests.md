@@ -1,10 +1,14 @@
 # Pull requests on the private Juju repo
 
-As of 00:34 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 02:35 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 240 | merged | failure, skipped | feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test | +69 -1 |
+| 239 | open | failure, skipped | fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync | +127 -7 |
+| 238 | open | failure, skipped |  | +507 -24 |
+| 237 | merged | failure, skipped | feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight | +4269 -167 |
 | 236 | merged | failure, skipped | feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG) | +471 -51 |
 | 235 | merged | failure, skipped | feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit | +852 -11 |
 | 234 | merged | failure, skipped | fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence | +604 -163 |
@@ -61,10 +65,169 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 183 | merged | failure, skipped | feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump | +2190 -74 |
 | 182 | merged | failure, skipped | feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker | +1525 -42 |
 | 181 | merged | failure, skipped | feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish | +1250 -32 |
-| 180 | merged | failure, skipped | feat(juju-lite 1.4.0): Poteto/Linear/J-Stack stage-scoped craft cards (full nuance, zero prose bloat) & supervisor cap fix | +431 -6 |
-| 179 | merged | failure, skipped | feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing | +1317 -6 |
-| 178 | merged | failure, skipped | feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills | +1963 -124 |
-| 177 | merged | failure, skipped |  | +737 -96 |
+
+## 240. feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test
+
+## Summary
+- Updates `apps/juju-lite/seals_bridge.py` (`_load_seals_13_packs`) with a deterministic same-semver folder-name tie-breaker (`(semver, dir.name)` descending) so newer numbered Seals `1.4.3` packs (`11_SEALS_1.4.3_REDSEAL_7DAY_VIRAL_PACK`) surface cleanly ahead of earlier same-semver packs (`10_SEALS_1.4.3_COLLAGE_MASTERWORK`) without hiding prior rows.
+- Ships the complete untracked 7-Day RedSeal Viral Pack (`11_SEALS_1.4.3_REDSEAL_7DAY_VIRAL_PACK`: `7` titles × `3` variants = `21` Platinum JPEGs + `21` SVGs + `7` daily strips + `7×3` Master Board + `168px` Blind Feed Board + `manifest.json`) and Wake-Up Receipt at `runs/overlord-143/REDSEAL_7DAY_21TN_RECEIPT.md`.
+
+## Verification
+- `./scripts/redseal doctor --all-seals`: `9/9 PASS` (`IMMORTAL & LOCKED`)
+- `python3 -m pytest apps/juju-lite/test_seals_141_overlord_chaos.py -q`: `12 passed, 0 failed`
+- `python3 scripts/juju_law_lint.py`: `8/8 passed`
+- `python3 scripts/overlord_canary.py --fast --branch-only`: `CANARY: PASS` (`0` Tier-0 protected files touched)
+- `seals_bridge.get_seals_catalog("red")` returns all `7` new `R-143-W1..W7` rows (`21` thumbs + full `concept_brief`s); `get_seals_catalog("yellow")` returns `0` RedSeal leaks.
+
+## 239. fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync
+
+Maker: claude-code-opus-5.5-lead
+
+## What changes
+
+1. **`db.read_app_version`** now reads line 1 of `apps/juju-lite/VERSION`.
+   - Since 1.4.3, that file carries a release note on line 2. The old code required the whole file to be `X.Y.Z`, so it fell back to `"1.3.6"`.
+   - On every start it then wrote 1.3.6 into `workspace_settings.app_version` and into the Formula labels of the channel style guides. The app flipped versions and showed a false **"Updated to v1.3.6"** toast over the Chat composer.
+   - `scripts/bump_version.py` now uses the same line-1 rule as `server._read_app_version`, and `--bump` writes only the new version line.
+2. **Version labels at the end of a sentence** (`_DYN_SEALS_VER_RE`, `_DYN_NAMED_SEAL_VER_RE`, `_DYN_FORMULA_VER_RE`) now get synced too.
+   - The path guard refused any version followed by a dot. That left `"..., Formula 1.2.6. Hunt verified primary sources"` in all ten built-in agents, visible on Craft › brain instructions.
+   - A dot now blocks the rewrite only when a word character follows it, so `1.2.6.md` and `1.3.5.1` stay untouched.
+
+## Measured on a copy of the live database (the next restart of :4800 will do exactly this)
+
+- `workspace_settings.app_version` goes from 1.3.6 to **1.4.3**.
+- Each of the 3 channel style guides has two "Formula 1.3.6" headings; they become 1.4.3.
+- Ten agent instructions change from "Formula 1.2.6." to "Formula 1.4.3.".
+- Nothing else changes.
+- The 145-screen walk on the private copy shows the toast gone from Chat at 1440×900. The "Formula 1.2.6" stale-copy hits go from 5 to 0 after a restart.
+
+## Tests
+
+- `test_app_version_one_source_143.py`: 4 red before the fix, now 5 green.
+  - Line-1 read.
+  - Fallback when no version is present.
+  - db and server agree.
+  - The seed stores 1.4.3.
+  - The bump tool works on a two-line file.
+- `test_version_label_sentence_end_143.py`: red, now green. It covers the sentence-end rewrite and checks that file names and longer versions are left alone.
+- `test_setup_version_and_autoupdate_141.py`: green. 11 passed in total.
+- `juju_law_lint.py`: 8/8.
+
+## Red before and after this PR (not caused by it; checked on the commit before the fix)
+
+- `test_v140_launch_backend::test_version_is_140_and_the_law_version_stays_126` and `test_morning_3channel_multiuser_126::{test_version_file_is_the_one_source, test_workspace_settings_carry_the_version}` hard-code `"1.4.0"`. Before the fix the last one read 1.3.6; now it reads 1.4.3.
+- `test_morning_3channel_multiuser_126::test_gold_cleanup_fixes_the_dec9_rows_and_is_idempotent`, `test_w2_settings_numbers_gold_126::test_header_pill_is_formula_14_and_one_line` and `test_v140_launch_backend::test_seals_skills_and_harvester_enforce_half_european_shelf_cap` fail the same way before and after.
+
+## Open (not changed here)
+
+`migrate_dynamic_version_sync` silently skips skills and knowledge items. It queries columns those tables do not have (`skills.description`, `knowledge_items.title`), and `except sqlite3.OperationalError: pass` hides the error.
+
+## CI
+
+GitHub Actions cannot start any job on this account (billing: "the account is at its limit"). The merge door waits for green checks.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+## 238. 
+
+Maker: claude-code-opus-5.5-lead
+
+## What changes
+
+1. **`GET /api/media/lot-samples`** fills Chat's attach-picture grid.
+   - Now: the LOT groups go only to a viewer who owns `ch_ambi_tehuti`, or to the trusted local owner. Everyone still gets the shared Juju brand pictures.
+   - The answer is now `private, no-store`. `sw.js` keeps any `/api` answer that lacks both, so the next person signed in on the same phone could have been served the owner's list offline.
+2. **Studio bugs** (`/api/bugs`):
+   - Only the owner can mark a bug fixed or won't-fix (`PATCH /api/bugs/{id}`) or run a scan (`POST /api/bugs/scan`). Anyone else gets 403.
+3. **Reporting a bug stays open to everyone, but it can no longer reach or rewrite a bug the reporter did not file.** Found by fresh reviewer 2 at d584f76a.
+   - `POST /api/bugs/auto-capture` merged a report into "the newest open bug whose text starts with `[fp:<fp>]`", for anyone, using the fingerprint as a raw `LIKE` pattern. Fingerprint `%` returned another channel's bug whole, and the report's text replaced its quote and fingerprint.
+     - Now a fingerprint matches only itself (`LIKE … ESCAPE`).
+     - A creator's reports live in her own namespace (`u:<user id>:`), so they merge only into her own earlier reports.
+     - Now a creator files only on her own channel: her first one when she names none, and 403 for anyone else's.
+     - Her report is always filed as open.
+     - Text starting `[fp:` is stored as `Report: [fp:…`.
+4. **A capture merges only into a bug on its own channel** (commit 48af1208). Found by fresh reviewer 4 at 4fbb0bf6.
+   - Now `auto_capture_bug` merges only into an open bug on the same channel (no channel matches no channel).
+   - The live scan closes only the bug it opened on the channel it checked.
+
+## Proof on a fresh copy of the live database
+
+The script is `runs/overlord-143/ui_2026_proof/pr_evidence/boot_probe.py`. It boots the branch's own server on a private port with real sign-ins, and runs each check locally and as a tunnel request (`cf-connecting-ip`). All three heads ran from the same checkout, except the d584f76a bug rows (see note 1).
+
+| | d584f76a | 4fbb0bf6 | 48af1208 (this head) |
+|---|---|---|---|
+| Ambi's attach list | 20, LOT groups included | 20, LOT groups included | 20, LOT groups included |
+| Picture list `Cache-Control` | none (test red) | `private, no-store` | `private, no-store` |
+| Ambi's bugs | 26 (open 26, overdue 16) | 26 (open 26, overdue 16) | 26 (open 26, overdue 16) |
+| Her own failure in her list, local / remote | not run | **no / no** | yes / yes |
+| No session, remote: list / auto-capture | not run | 401 / 401 | 401 / 401 |
+
+Evidence files, all in `runs/overlord-143/ui_2026_proof/pr_evidence/`:
+- d584f76a: `pr238_boot_on_live_copy.json` (attach lists) and `pr238_boot_on_live_copy_d584f76a_rerun.json` (bug rows).
+- 4fbb0bf6: `pr238_boot_on_live_copy_4fbb0bf6_v2.json`.
+- 48af1208: `pr238_boot_on_live_copy_48af1208.json`.
+
+Notes:
+1. The d584f76a rerun came from a second checkout that had no picture files on disk, so its attach row (Ambi 2) measures the missing files, not the code. The attach row above comes from the first d584f76a run, made in the same checkout as the later heads. Both heads have the same picture filter.
+2. The first run's file showed every bug count as `null` because the probe read the wrong key; that is fixed. An earlier body said "29" bugs; that number came from an older private copy. The live copy has 26.
+
+## Tests
+
+- `test_bugs_owner_scope_143.py`: 15 cases.
+  - 4 from the first commit.
+  - One existing guard changed: the studio's second capture of the same failure now names the same channel as its first, as every real caller does.
+- `test_lot_samples_privacy_143.py`: 3 cases. The offline-cache case was red at d584f76a (no `Cache-Control`).
+- Measured at this head: 42 passed. That is the two files above plus `test_fd1_standalone_autonomy_137.py`, the only other test that touches studio bugs. `juju_law_lint.py` passes 8/8.
+
+## Not closed by this PR (Wave 2, privacy unit)
+
+- `/api/media/file` has no viewer check, so a guessed path still serves.
+- The studio open/overdue bug counts in `/api/studio/cadence` and the catch-up brief are studio-wide for every viewer. Only the numbers leak, no text.
+- The Numbers payload reads `is_overdue`, but the field is `overdue`.
+- A creator's report can still name any `video_id` or `owner`. Nothing reads another channel's data through them: the bug list never joins videos.
+- The Report-a-problem dialog sends `source_quote`, but `POST /api/bugs` reads `description`, so the typed text is dropped. Older than this PR.
+- An owner's picture list cached by `sw.js` before this fix can still be served offline until the cache version changes. The cache-version bump lands with the 2026 design-system branch.
+- Owner side: at the 120-character fingerprint cut, a trailing space stops a repeat from merging.
+
+## Reviews and CI
+
+- d584f76a: reviewer 1 CLEAN, reviewer 2 FINDINGS (fixed in 4fbb0bf6).
+- 4fbb0bf6: reviewer 3 CLEAN, reviewer 4 FINDINGS (fixed in 48af1208).
+- 48af1208 needs two fresh reviews.
+
+GitHub Actions cannot start any job on this account: "the account is at its limit or your spending limit needs to be increased". The merge door (`scripts/pr_state.py merge`) needs green checks, so this PR waits for billing.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+## 237. feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight
+
+## Unified Cinema Foundation, Full-Color Revival & Pacing (`1.4.3+`)
+
+Stacks all 7 visual/pacing/intelligence upgrades cleanly on top of the Bygone Philosophy × Three Pillars foundation with **zero trade-offs**.
+
+### What Changed
+1. **Full-Color Revival (Zero Monochrome/Single-Color Washes):** Defaulted Red, Orange, and Yellow to `"natural"` full-color museum/archival pigment across Rust (`SealTonalGrade::None` in `seal_desk_os.rs`), Python (`seal_desk_engine.py`, `os_director.py`, `channel_dna.py`), preserving explicit legacy overrides.
+2. **`Star + Vintage (baked 720p24).mp4` at `0.35` IN FRONT OF EVERYTHING:** Raised `DEFAULT_STAR_VINTAGE_OPACITY` `0.22 -> 0.35` (`star_vintage.rs`, `seal_desk_engine.py`), composited strictly last on top of all layers, with exact `0.000` blackout on `Breathe...` / `blank_breath` / `thesis_black`.
+3. **Full Bygone × Three Pillars Layered Foundation Restored:**
+   - Wired `rebalance_timeline_foundation_grammar`, `enforce_alive_pacing_cadence`, `inject_sparse_resolve_word_highlights`, `evaluate_foundation_grammar_gate`, and `auto_repair_opening_cohesion` directly into `run_chapter_swarm`.
+   - Enforced `full_bleed_cinema <= 45%`, `blur_stage_composite >= 25%` (with BiRefNet/feathered soft-card matte fallback, zero silent demotion), `2–4` staggered click-popping retro Linux OS windows (`18–24%`, `-36 dBFS` clicks, clean archival titlebars banning `ZION COVER DESIGN` / `MUNJA CHAEKGEORI SCREEN` / `VENETIAN DESIGN`), OCR-verified pre-1929 `folio_page_live >= 1`/chapter with whisper Seal tints (`#F7E3E4`/`#F8ECE1`/`#F8F5DF`), and progressive `triptych_spotlight >= 1`/chapter (`active_window_idx` 0->1->2).
+4. **Alive Dynamic Pacing:** Splits single-image `full_bleed_cinema > 5.8s` at word boundaries into brisk `3.2–5.5s` continuity zooms and choreographs staggered internal visual events every `1.8–3.2s` inside layered beats (`0` inert holds `> 6.5–7.0s`).
+5. **True 2-Font Lock + Fleeting Editorial Chapter Stamp + DaVinci Resolve `Word Highlight`:**
+   - Locked `Switzer-Bold` (`&assets.fonts.bold`) for titles, chapter openers & OS titlebars; `Palatino Bold` for folio whisper footers and sparse Resolve `Word Highlight` (`#DCF4ED`/`#D5F0EA`, Softness `2.66`/Glow `0.33`/Blend `0.66`, crimson `#CC2222` pivot, `dim_plate_factor=0.65`, `< 0.82H`).
+   - Replaced static top-edge `header_text` with a fleeting `0.0–2.4s` top-left `Switzer-Bold` editorial chapter stamp + hairline + OS-window overlap guard (`0%` visible for `t >= 2.4s`).
+6. **Permanent Anti-Regression Gate (`scripts/foundation_video_audit.py`):** Temporal motion cadence (`events/min`, `max_event_gap_s`), color vibrancy (`sat_p75`, gray/blue wash %), `0.000` blackout verification, manifest grammar, sequential motion strips (`t+0s/+1s/+2s/+3s`), and fail-loud cohesion audit.
+
+### Proof & Verification
+- **Fresh 3-Chapter Inworld-Voiced 1080p30 Proofs (Total Inworld Spend: `$0.1085` across all 3 Seals):**
+  - **RedSeal:** `AUDIT PASS` | `23.30 ev/min`, `max_gap=6.0s`, `sat_p75=0.5515`, `gray=0.0%`, `blue=0.0%`, `fb=43.8%`, `bs=25.0%`, `os=18.8%`, `mw=50.0%`, `folio=1`, `trip=1`, `wh=3`, `clicks=9`, blackout `max_rgb=0`
+  - **OrangeSeal:** `AUDIT PASS` | `21.83 ev/min`, `max_gap=6.5s`, `sat_p75=0.6333`, `gray=5.8%`, `blue=0.0%`, `fb=40.0%`, `bs=26.7%`, `os=20.0%`, `mw=53.3%`, `folio=1`, `trip=1`, `wh=3`, `clicks=9`
+  - **YellowSeal:** `AUDIT PASS` | `23.30 ev/min`, `max_gap=6.0s`, `sat_p75=0.5390`, `gray=0.0%`, `blue=0.0%`, `fb=43.8%`, `bs=25.0%`, `os=18.8%`, `mw=50.0%`, `folio=1`, `trip=1`, `wh=3`, `clicks=9`, blackout `max_rgb=0`
+- **Gates:**
+  - `python3 scripts/juju_law_lint.py` -> **8/8 PASS**
+  - `python3 scripts/overlord_canary.py --fast --branch-only` -> **`CANARY: PASS`** (`0` Tier-0 protected files touched, `3/3` Rust binary SHA-256 parity `b8188314...`)
+  - Python suites (`test_visual_cohesion_143`, `test_formula_pipeline_126`, `test_channel_dna_*`, `test_seal_desk_engine_126`) -> **136 passed**
+  - Rust (`crates/juju-potion-fast`) -> **129 passed** (all new `spec1_*`, `spec5_*`, `c143_1..c143_5`, `visual_chaos_10k` PASS)
+  - Independent Medium Critic R2 -> **`VERDICT: PASS (0 blockers)`**
 
 ## 236. feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG)
 
@@ -866,17 +1029,3 @@ V140-CLOSER-UI (Fable 5.2 Med): Removes aliasSealsVersion lie, adds >=1.3.8 defa
 ## 181. feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish
 
 V140 Link & Cleanup (Fable 5.2 Med): Adds window.JujuStartLinkPackagingMode across Videos (excluding Past LOT), retires paused Thumbnail Designer sidebar noise into Packaging Strategist, strips Curtain markdown, fixes rail pill & Ideas button CSS. Verified: 21/21 new + 114 suite tests, 8/8 law lint.
-
-## 180. feat(juju-lite 1.4.0): Poteto/Linear/J-Stack stage-scoped craft cards (full nuance, zero prose bloat) & supervisor cap fix
-
-V140 Poteto/J-Stack (Fable 5.2 Med): Adds load_stage_craft_card(stage, seal) (600-1300B per stage, zero Kemetic leaks off RedSeal), brings supervisor back under cap (5893->3329B), updates jstack/PRINCIPLES.md. Verified: 36/36 new tests, 8/8 law lint.
-
-## 179. feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing
-
-V140 Live Models (Fable 5.2 Med): Adds live_models.py (378 live OpenRouter models in 0.55s, 0.3ms cache, offline snapshot) and removes 3 hardcoded swap bugs in llm_bridge.py so any future OpenRouter vendor/model or DeepSeek ID routes unchanged. Verified: 65/65 new tests, 8/8 law lint.
-
-## 178. feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills
-
-S138 (Opus 5.5): Manifest-first seals_version beats folder regex; >=1.3.8 visibility floor hides <1.3.8 while keeping live Reserves visible; adds packaging/fresh_seal_harvester.py (Cleveland Museum/Wikimedia/Pinterest), evaluate_seal_138_candidate, forge_seal_batch, and lean 8/8-passing Seal skills (craft 100/100). Verified: 32/32 new tests, 8/8 law lint.
-
-## 177.

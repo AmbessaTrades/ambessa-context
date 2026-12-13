@@ -1,8 +1,60 @@
 {
- "as_of": "00:34 EAT, Mon 14 Dec 2026",
+ "as_of": "02:35 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 240,
+   "title": "feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T23:17:12Z",
+   "merged": "2026-12-13T23:20:18Z",
+   "added": 69,
+   "removed": 1
+  },
+  {
+   "number": 239,
+   "title": "fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T22:00:09Z",
+   "merged": null,
+   "added": 127,
+   "removed": 7
+  },
+  {
+   "number": 238,
+   "title": "",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T21:59:51Z",
+   "merged": null,
+   "added": 507,
+   "removed": 24
+  },
+  {
+   "number": 237,
+   "title": "feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T21:39:06Z",
+   "merged": "2026-12-13T21:39:34Z",
+   "added": 4269,
+   "removed": 167
+  },
   {
    "number": 236,
    "title": "feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG)",
@@ -730,68 +782,16 @@
    "merged": "2026-12-12T13:37:36Z",
    "added": 1250,
    "removed": 32
-  },
-  {
-   "number": 180,
-   "title": "feat(juju-lite 1.4.0): Poteto/Linear/J-Stack stage-scoped craft cards (full nuance, zero prose bloat) & supervisor cap fix",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T13:37:25Z",
-   "merged": "2026-12-12T13:37:29Z",
-   "added": 431,
-   "removed": 6
-  },
-  {
-   "number": 179,
-   "title": "feat(juju-lite 1.4.0): Live OpenRouter (378+ models) & DeepSeek auto-discovery catalog + universal arbitrary model routing",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T13:37:18Z",
-   "merged": "2026-12-12T13:37:21Z",
-   "added": 1317,
-   "removed": 6
-  },
-  {
-   "number": 178,
-   "title": "feat(juju-lite 1.3.8 S138): Manifest-first Seals 1.3.8 loader, >=1.3.8 visibility floor, fresh museum harvester, quality gate & lean skills",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T13:37:10Z",
-   "merged": "2026-12-12T13:37:14Z",
-   "added": 1963,
-   "removed": 124
-  },
-  {
-   "number": 177,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T13:37:02Z",
-   "merged": "2026-12-12T13:37:06Z",
-   "added": 737,
-   "removed": 96
   }
  ],
  "ledger": {
-  "calls": 14779,
-  "usd_total": 43.4605,
+  "calls": 15079,
+  "usd_total": 44.5136,
   "usd_by_service": {
    "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 7.7906,
+   "inworld": 8.8437,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 1581,
+   "ok": 1881,
    "refused_or_failed": 6,
-   "last_ok": "13 Dec 23:42 EAT"
+   "last_ok": "14 Dec 01:08 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 19,
-   "lines": 35662
+   "lines": 36069
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 51939,
+ "rust_lines": 52346,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,6 +902,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "1a391fc0 14 Dec 00:39 Merge pull request #237 from AmbessaTrades/t3/cinema-foundation-color-pacing",
+  "db15249b 14 Dec 00:38 feat(cinema): unified 1.4.3+ foundation — full-color revival, Star+Vintage 0.35, layered OS/folio/triptych pacing & Resolve Word Highlight",
   "eb9a42ac 13 Dec 23:25 Merge pull request #236 from AmbessaTrades/feat/overlord-ui-100x-visual-craft",
   "bb852316 13 Dec 23:24 feat(juju-lite): 100x visual taste & UX overhaul — obsidian surface ladder, specular cards, floating glass composer, 1-CTA discipline, thumb-zone Approvals & 18-panel Settings audit",
   "e2a0bfbe 13 Dec 23:01 Merge pull request #235 from AmbessaTrades/feat/overlord-ui-pr2-core-overhaul",
@@ -911,9 +913,7 @@
   "4b81d381 13 Dec 22:31 Merge pull request #233 from AmbessaTrades/feat/dynamic-version-143-sync",
   "f596bb1b 13 Dec 22:30 chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
   "4bf508fb 13 Dec 21:44 Merge pull request #232 from AmbessaTrades/feat/overlord-seals-141-packaging-engine",
-  "1af7c549 13 Dec 21:31 fix(seals-143): resolve N1/N2 critic blockers, S3 lower badge clearance & unskippable title engine",
-  "c762fb3b 13 Dec 20:57 seals(1.4.3): fix R6 audit blockers (sys import, BiRefNet coord lock, yellow dark-bg, 1.4.3 schema), chromakey cutouts & Platinum grade",
-  "979098f0 13 Dec 20:05 seals(1.4.3): close B1-B8 blockers, lock T1-T4 templates, add shock-bias harvesters & safe-zone engine"
+  "1af7c549 13 Dec 21:31 fix(seals-143): resolve N1/N2 critic blockers, S3 lower badge clearance & unskippable title engine"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -922,12 +922,12 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "5 open pull requests"
+   "detail": "7 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 4"
+   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 4"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now eb9a42a with 4, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 1a391fc with 4, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -987,7 +987,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "43.4605 spent and 0.0000 held of 10.00 US over 14779 rows (cap file 45.0, Ambi's ceiling 10.0)"
+   "detail": "44.5136 spent and 0.0000 held of 10.00 US over 15079 rows (cap file 50.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1038,8 +1038,8 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  5,
-  8,
+  16,
+  11,
   7
  ],
  "sheet_written": true
