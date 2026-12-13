@@ -1,10 +1,17 @@
 # Pull requests on the private Juju repo
 
-As of 16:29 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 18:30 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 227 | open | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +123 -14 |
+| 226 | merged | failure, skipped | fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet | +35 -15 |
+| 225 | merged | failure, skipped | feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture | +2605 -201 |
+| 224 | merged | failure, skipped | feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes | +246 -60 |
+| 223 | merged | failure, skipped | feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes) | +1122 -212 |
+| 222 | merged | failure, skipped | feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials | +3416 -10 |
+| 221 | merged | failure, skipped | feat(juju-lite): mobile-first Calendar, Ideas, Steps, List, bottom sheets & 5000-trial chaos suite (PR3) | +1519 -117 |
 | 220 | merged | failure, skipped | feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm | +4705 -5041 |
 | 219 | merged | failure, skipped | test(dna): PR #5 — 150-film Monte Carlo chaos, Rat #1–#4 & D1–D7 Overlord proof suite | +2987 -0 |
 | 218 | merged | failure, skipped | feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, 3-tab Studio & Phone, unified approval counts | +675 -994 |
@@ -58,13 +65,150 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 170 | merged | failure, skipped | feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips) | +1485 -90 |
 | 169 | merged | failure, skipped | feat(juju-lite 1.3.7 FC4B): Wire Panoptics Numbers API, qa_frames, 409 guards, P0 security, real Autopilot & 1.3.7 bump | +874 -68 |
 | 168 | merged | failure, skipped | feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab | +2704 -245 |
-| 167 | merged | failure, skipped |  | +1801 -94 |
-| 166 | merged | failure, skipped | feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card | +1335 -393 |
-| 165 | merged | failure, skipped | feat(juju-lite 1.3.7 FC1): Panoptics analytics data engine, Studio CSV/ZIP importer, deduplicated cost join & 3-state money flow | +3368 -0 |
-| 164 | merged | failure, skipped | feat(juju-lite 1.3.7 P5): Deterministic craft_polisher auto-polish engine & sharpen all system prompts, skills and studio MDs | +1495 -124 |
-| 163 | merged | failure, skipped | feat(juju-lite 1.3.7 P4): Polish all 27 bots' speech, slash commands, Chat curtain peek & eradicate user-facing 0.8.1 | +1076 -267 |
-| 162 | merged | failure, skipped | feat(juju-lite 1.3.7 P3): Interactive 7-stage previews, 1-tap upload pack, keyboard 3-up lightbox & clean W5 views | +1976 -52 |
-| 161 | merged | failure, skipped | feat(juju-lite 1.3.7 P2): Emil Kowalski motion/CSS polish, ambient Behind-the-Curtain drawer & keyboard ergonomics | +1888 -91 |
+
+## 227. fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard
+
+## Summary
+Empirical fixes driven directly by Directive 6 Blind Turing Script Jury Round 2 (both independent blind jurors caught the exact same 3 engine seams):
+1. **Ch 1 -> Ch 2 Continuity Hand-Off (`longform_script_engine.py`):** When Engine C `hook_bakeoff` is active, run Wave 1 (Act-1 hook candidates + Ch 3..N) first, then pass Ch 1's actual closing lines (`ACTUAL CH 1 CLOSING LINES`) into Ch 2's user prompt so Act 2 never blindly re-introduces a person/year/setup named at the end of Act 1. Preserves single-wave parallelism for `hook_bakeoff=False` and byte-identical KV-cached `system_prompt` across all 7 chapters.
+2. **Smart `fake_anchor` & S2 Live-Viewer-Test Opening (`craft_polisher.py`):**
+   - Split `in/throughout/across history` into `_WEAK_HISTORY_ANCHOR_RE` flagged only when `<3` named-entity sentences exist (stops discarding well-anchored 760w live LLM chapters and splicing robotic fallback prose, while still catching unanchored fluff 100%).
+   - Honor S2 live physical viewer-test openings (`Hold your thumb...`, `Imagine you are...`, matching Three Pillars & YellowSeal) + 25s concrete anchor window while keeping pure abstract openings failing 100%.
+3. **Spoken Voice & Fallback Cleanup (`longform_script_engine.py`, `craft_polisher.py`):**
+   - Ban stock LLM documentary bio-intros (`Back in [YEAR], a [nationality] [profession] named...`, `found something much stranger`, `won't look at this room the same way again`, lazy Pop-Psych 101 pairings) and synthetic fallback phrasing (`cached move to save fuel`, `read that result cleanly`).
+4. **Permanent Planted-Fault Regression Tests (`test_script_overlord_141.py`):** Added `test_turing_r2_seam_handoff_live_test_opening_and_in_history_guard`.
+
+## Verification
+- `pytest`: 118 passed (incl. 7,789+ chaos trials, byte-locked prompts, concept_brief, ui_text_economy) + 2/2 `test_parallel_7pod_multiapi_126.py` longform/script parallel checks.
+- `longform_script_engine.py`: 3,593 LOC (< 3,600).
+- `overlord_canary.py --fast --branch-only`: PASS.
+- Independent R6 Critic: running next before merge.
+
+## 226. fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet
+
+## Summary
+Empirical Blind Turing Jury (Round 1) root-cause fix across 3 disjoint files (`craft_polisher.py`, `longform_script_engine.py`, `test_script_overlord_141.py`):
+
+1. **Spoken-Human Oral Voice Upgrade (`longform_script_engine.py`):**
+   - Upgraded `system_prompt` Laws 1 & 3 + `render_packaging_concept_hook` + `build_seal_script_brief` (`orangeseal` lens) to eliminate the exact 3 AI tells caught unanimously by both blind Turing jurors:
+     - Kill painting-prop recitation aloud (`visuals carry the art while your voice speaks the human stakes`).
+     - Kill rapid-fire 3–4 Wikipedia city-year scene-hopping inside the opening 90 seconds (stay deeply with ONE opening idea or primary witness for 60–90s first).
+     - Kill literary stage directions (`Pull a wooden chair...`, `Freeze on the third second...`) and synthetic dark-psych aphorisms (`hidden ledger`, `status ledger`, `the calmer chair`, `pace broadcasts strain`).
+2. **Turing Synthetic Slop Guard (`craft_polisher.py`):**
+   - Added all 9 Turing-diagnosed synthetic aphorisms & theatrical essay transitions to `_SOFT_SLOP`.
+3. **Round-2 Lane B Polish Locks (`NB1`–`NB3` + Critic R1 `B1`/`B2`):**
+   - Full non-truncated Seal postures (`posture[:380]`), underscore-safe `_AMBI_OWNED_SLUG_RE`, and `_NILOTIC_CHAIN_PAT` handling both single-term `no/without <nilotic>` negations and `"How to Live Without Fear According to Ancient Egypt"`.
+   - Independent R6 Critic (`critic-turing-r2`): **`VERDICT: PASS (0 blockers)`** at `cc13eedf`.
+
+## Test Plan
+- `python3 scripts/overlord_canary.py --fast --branch-only` -> **CANARY: PASS** (`C1`, `C2` 3/3, `C3` 8/8, `C6`) (M)
+- `python3 -m pytest apps/juju-lite/test_script_overlord_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py apps/juju-lite/test_p5_autopolish_prompts_skills_137.py -k "not test_pod_system_prompt_shrank_and_keeps_needles" -q` -> **78 passed** (M)
+- `longform_script_engine.py` = `3,585` LOC (`< 3,600`), `BASE_LONGFORM_SYSTEM_BYTES` & `BASE_BUNDLE` exact lock PASS (M)
+
+## 225. feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture
+
+## Cohesive 1.4.3 Lane A Summary
+
+### Deliverables (`C143_1..C143_4`)
+1. **Cross-Platform `Palatino Bold` Bundled in Repo (`C143_1`):** Extracted face index 2 (`('Palatino', 'Bold')`) from macOS `Palatino.ttc` into standalone cross-platform `design/foundry-winners/exact_matches/palatino/Palatino-Bold.ttf` (274,524 B, verified via `fontdue` + `PIL.ImageFont.truetype`, zero `/System/Library/Fonts` runtime dependency on Windows Pro x64 & macOS).
+2. **Strict 2-Font Interior Video Lock + Linux OS Pop-Up Box Preservation (`C143_1`, `C143_4`):**
+   - `Switzer` (pure B&W): ALL centered titles (`center_title`, `subtitle_text`), top concept/chapter headers (`header_text`), and retro Linux OS pop-up box titlebars (retro Linux OS window chrome & `[_][□][X]` buttons 100% intact).
+   - `Palatino Bold`: ALL other interior text (quote blocks, attributions, folio whisper citations, thesis accumulation lines, micro credits).
+   - Rejects all 3rd interior video fonts & `/System/Library/Fonts` paths fail-closed across `crates/juju-potion-fast/src/canvas.rs`, `scripts/formula_stitch.py`, and `scripts/juju_law_lint.py`. `design/foundry-winners/` stays untouched on disk for Seals 1.4.2 packaging.
+3. **DaVinci Resolve `Animated -> Word Highlight` (`Write On Words`) Engine (`C143_2`):**
+   - Pure-Rust Resolve physics in `seal_desk_os.rs`: sequential `Write On Words` (supporting `start_s/end_s`, `start/end`, `t0/t1`, automatic global-vs-local beat normalization), sparse cadence preserved, exact `(x, y, w)` placement (NEVER auto-centered, strict `< floor(0.82*H)` clearance), `#DCF4ED` ink, `#D5F0EA` Highlight Fill (`Softness 2.66`, `Glow 0.33`, `Blend 0.66`, `Outline OFF`, `Background OFF`), crimson `#CC2222` pivot accents, and `pure_bw_only` grayscale lock.
+4. **Global `Star + Vintage` Seamless Baked Texture Layer (`C143_3`):**
+   - `assets/baked_textures/*.mp4` gitignored; canonical fail-loud resolver (`--star-vintage-path` -> `$JUJU_STAR_VINTAGE_PATH` -> `assets/baked_textures/star_vintage_720p24.mp4` -> Mac master).
+   - 3-variant 1080p30 opacity bakeoff (`0.12` vs `0.22` vs `0.38`) won by `V2_Balanced_022` (`0.22`, logged to `runs/decision.tsv`).
+   - EOF-safe `StarVintageStream` respawn (zero FFmpeg `-stream_loop -1 -ss` hang across 49m05s loop wrap), strict `0.0/0` blackout gate on `Breathe` / `blank_breath` / all-null `thesis_black`, and zero cut-boundary fade-edge pops (`breath_env = 0.0`).
+
+### Verification
+- **Rust Tests & Planted-Fault Chaos:** 124/124 tests PASS in worktree (including 2,400 `cohesive_143_chaos` trials + `c143_critic_blocker_regressions_b1_to_b5` + 10,000 `visual_chaos_10k` trials).
+- **Python Gates:** `scripts/juju_law_lint.py` 8/8 PASS, `test_juju_law_lint.py` 8/8 PASS, `test_formula_pipeline_126.py` 40/40 PASS.
+- **Independent Adversarial Critic (Poteto R6):** 3 rounds, all blockers fixed & regression-locked -> **`VERDICT: PASS (0 blockers)`**.
+- **Scope:** Strictly 13 allowed Lane A files, 0 Tier-0 protected hits, 0 peer-worktree overlaps, `zsh.00` voice spend.
+
+## 224. feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes
+
+## Summary
+- **T3-Style Bottom-Left Update Icon (`#rail-update-btn`) & Real Build-SHA Detection:**
+  - Bumps `apps/juju-lite/VERSION` to `1.4.3` and `apps/juju-lite/web/sw.js` `CACHE_VERSION` to `juju-lite-v126-gold-16`.
+  - Adds `_read_app_build_sha()` to `/api/health` (`VERSION + git HEAD + web asset mtime`, cached 5s) so browsers/PWAs detect newly merged builds even when `VERSION` stays the same.
+  - Replaces the floating bottom-right pill with a sleek T3-style circular download icon with a top-right dot (`#rail-update-btn`) directly above the bottom-left profile avatar — rendered **ONLY** when an update is ready, with a matching dot on mobile's `More` button + `Update Ready` action inside the More sheet.
+- **Collapsible Live Model Picker & Native Gemini/Claude/DeepSeek Fix:**
+  - Fixes `/api/models/live-catalog` slicing off native `gemini` (`Gemini 4 Neon`, `Gemini 2.5 Pro`, `Gemini 2.5 Flash`), `claude-code`, and `deepseek` rows when OpenRouter returns 200+ models (`limit` bumped `80 -> 120`, non-OpenRouter native lanes always preserved!).
+  - Adds a crisp `Close ×` button (`data-lm-close`), `Escape`-key collapse, active `Close` toggle label on the seat row, and auto-collapse on pick inside `apps/juju-lite/web/js/views/settings.js`.
+
+## Verification
+- `pytest apps/juju-lite/test_setup_version_and_autoupdate_141.py apps/juju-lite/test_v140_launch_ui.py apps/juju-lite/test_v140_live_models.py apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_ui_text_economy_126.py -q` -> **107 passed**
+- `python3 scripts/juju_law_lint.py` -> **8/8 passed**
+- `python3 scripts/overlord_critic_packet.py --base origin/main --head HEAD --domain general` -> **PASS (0 Tier-0 hits, 0 peer collisions)**
+
+## 223. feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes)
+
+## Summary
+Atomic Cohesive `1.4.3` **Lane B** PR (`09_COHESIVE_143_UPGRADE_DIRECTIVE.md`) + empirical Script Engine Overlord (`02_SCRIPT_ENGINE_REAV_PLUS_OVERLORD.md`) production fixes — strictly scoped to our 5 disjoint Lane B files (`0` Tier-0 protected files, `0` peer-worktree overlaps):
+
+1. **`Seals 1.4.2` Taste Overlord Continuity (`C143_5`):**
+   - `longform_script_engine.py`, `prompt_compiler.py`, and `storyboard_director.py` consume `concept_brief` (`lineage_chain`, `direct_viewer_help`, `visual_hook`, `opening_15s_payoff`, optional `publish_window`, `channel_signature_id`) cleanly into `variable_suffix` ONLY (`BASE_BUNDLE` & `fixed_prefix` 100% byte-identical when absent).
+   - Enriched primary-source world lineage awareness (Pan-African, ancient Moorish, Nilotic/Kemetic when topic-invited, South Indian Śaiva/Tamil Siddhar, Himalayan Trika/Kaula, Ethiopian Ge'ez, Hermetic/Gnostic) + hard Matter-of-Fact zero-preach tone gate (`preachy_identity_lecture`).
+   - Reads `~/AUH/Loop/data/loop/lot/beliefs.json` (*"Beliefs are ground, never a line to say"*), mapping Ambi-owned OrangeSeal & YellowSeal channels to curated Seal-native silent postures (`0` Kemetic/religious/LOT-sermon leaks).
+   - Deterministic Picture-Off blind 3-Seal classifier verified **3/3 (`100.0% >= 90%`)** on real 7-chapter Turing scripts.
+3. **1.4.3 Strict 2-Font Interior Lock + Resolve `Word Highlight` + Linux OS Box Preserved:**
+   - Synced `craft_polisher.py` storyboard stage craft card (`1,258 B <= 1,400 B`, `"one font: switzer"` marker preserved, `0` em-dashes) and `storyboard_director.py` (`INTERIOR_TWO_FONT_LOCK_143` + live strict 2-font allowlist wired into `validate_storyboard()`).
+4. **Empirical Script Engine Production Fixes:**
+   - Fixed `topic_invites_nilotic` prohibitive-clause negation handling (strips negated filler lists without breaking genuine Egypt/Kemet titles).
+   - Expanded Fish Audio acting-cue bracket sanitizer (`[quiet wonder]`, `[measured pause]`, `[soft, deliberate]`, `[soft, quiet]`, `[hushed]`, `[deadpan]`, etc.) while preserving verbatim quotes byte-identically.
+   - Fixed `repair_script_slop` collapsing `"Breathe..."` -> `"Breathe."` and enforced per-chapter `Breathe...` deduplication on Red/Yellow + full inline/standalone stripping on OrangeSeal.
+5. **2,000+ Planted-Fault Chaos Trials + Independent R6 Critic PASS:**
+   - `apps/juju-lite/test_script_overlord_141.py`: 2,000+ `C143_5`/`C143_6` chaos trials + all 6 Round-1 Critic blockers (`B1`–`B6`) + `NB1`/`NB2` locked as permanent regressions.
+   - `longform_script_engine.py`: `3,585` lines (`< 3,600` Directive 5 pruning ratchet).
+   - Independent R6 Critic (`critic-lane-b`): **`VERDICT: PASS (0 blockers)`** at `7d56c5b0`.
+
+## Test Plan
+- `python3 scripts/juju_law_lint.py` -> **8/8 PASS** (M)
+- `python3 -m pytest apps/juju-lite/test_script_overlord_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py apps/juju-lite/test_p5_autopolish_prompts_skills_137.py apps/juju-lite/test_overlord_seal_concept_brief_141.py -k "not test_pod_system_prompt_shrank_and_keeps_needles" -q` -> **84 passed** (M)
+- `test_visual_cinema_chaos_141.py`, `test_channel_dna_overlord_141.py`, `test_channel_dna_wiring_141.py` -> **52 passed** (M)
+
+## 222. feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials
+
+## Summary
+Cohesive `1.4.3` Fleet Directive — **Lane C** atomic PR (`$0.00` local compute, zero voiceover spend, zero live `:4800` kills, strictly fenced to 8 allowed files):
+
+1. **Authentic Oldest-Melanated Ancient Depiction Policy (`C143_7` & `C143_8`):**
+   - Added [`apps/juju-lite/harvester/depiction_authenticity.py`](apps/juju-lite/harvester/depiction_authenticity.py) (pure Python, combined precompiled regexes + fast token prefilters, `< 0.5 ms`/candidate, `$0.00`).
+   - Covers 3 target historical domains (`ancient_egypt_kemet`, `ancient_moors`, `ancient_south_indian_gurus`) with zero distortion on modern/unrelated beats, hard bans goofy wooden masks / Kongo nail figures / tribal statues / figurines / idols / pedestal busts / coffins / 3D CGI statues (`C143_8`, 0% FP on 2D papyri/murals/reliefs/folios), hard-rejects refurbished/Eurocentric/Orientalist/Arab-centric/Hollywood/AI/contested-bust remakes (`C143_7`), and enriches matter-of-fact archive queries with zero preachy sermons (Rat #8).
+   - Wired across `query_architect.py`, `web_crawl_connector.py`, `vision_decision_gate.py` (plus archival-plate exemption for papyri/murals/frescoes/codices/illuminations), and `chapter_swarm_director.py`.
+
+2. **Cohesive `1.4.3` Channel DNA & Strategic LOT Worldview Sync (`C143_6`):**
+   - Updated `apps/juju-lite/channel_context.py` with `load_strategic_lot_worldview_ground(...)` and opt-in `include_strategic_lot_ground: bool = False` on `load_seal_belief_ground(...)` (keeping default `False` 100% byte-identical for `BASE_BUNDLE` parity).
+
+3. **2,400 Deterministic Planted-Fault Chaos Trials (`C143_6`, `C143_7`, `C143_8`):**
+   - Extended `apps/juju-lite/test_channel_dna_overlord_141.py` (all 12 existing tests untouched) with `test_c143_6_strategic_lot_grounding_800_chaos_trials` (800 trials), `test_c143_7_oldest_melanated_ancient_depiction_1000_chaos_trials` (1,000 trials), `test_c143_8_goofy_statue_ban_600_chaos_trials_and_latency` (600 trials + latency + CLI JSON parity), and CLI `--json-out` `cohesive_143_lane_c` block.
+
+## Verification (Measured `M`)
+- **7-file Overlord / DNA / Harvester / Prompt / Privacy Pytest Bar:** `162 passed in 275.71s` (`M`)
+- **Parallel Director Critic Repair Test:** `1 passed in 3.74s` (`M`)
+- **Cohesive 1.4.3 Chaos Suite (`seed=1432400`):** `2,400/2,400 passed` (`catch_rate=1.0`, `false_positive_rate=0.0`, `peak_ram_mb=3.717 MB < 50 MB`, `C143_8=2.9384s < 5.0s`, `avg_core_scorer_ms=0.3447 ms < 0.5 ms`) (`M`)
+- **Juju Law Lint:** `8/8 passed in 27.34 ms` (`M`)
+- **Critic Packet Pre-Flight (`--domain dna`):** `PASS (0 automated blockers; Tier-0 hits=0; peer collisions=0; 8/8 allowed files)` (`M`)
+- **Merge-Tree Dry Run (`origin/main` vs `HEAD`):** clean tree `ea0424e2791689e5b23e7a63c438295c9f584db7` (`M`)
+
+## 221. feat(juju-lite): mobile-first Calendar, Ideas, Steps, List, bottom sheets & 5000-trial chaos suite (PR3)
+
+## Summary
+Directive 3, 4, 5 & 6 of the Juju Lite 1.4.2+ Mobile UX, Android APK & Phantom Cleanup Overlord:
+
+- **Videos › Calendar Mobile Rebuild (Bakeoff Winner Variant A):** Clean 2-row header + collapsible Filter drawer, 7-day pill strip with colored Seal dots, scrollable vertical Day Agenda cards with thumbnails, 1-tap `Reschedule` date picker (with cross-week anchor sync), `Open Film`, and `Rest of This Week` list. Desktop 4-week calendar (`1440x900`) & `Past LOT` toggle preserved 100%.
+- **Videos › Steps & List Overhaul:** Pinned Active Video Banner on `Steps` (thumbnail, full title, Seal pill, synced `X/7 Complete` via `deriveFormulaFor`, `Watch Master` / `Run Next Step`); stacked mobile `List` cards so titles never crush to 1 letter.
+- **Ideas Mobile Overhaul (Bakeoff Winner Variant A):** Killed the 10-row header mountain + clipped `Do...` tab; purged visible dev-jargon (`No API Key (zsh.00)`, `4-Axis #1`); removed ALL thumbnail artwork overlays (`0` badge-over-art collisions everywhere, `[C1|C2|C3]` + plate copy + score neatly below the 16:9 frame); full-width active cover on `< 640px` (scoped to Seal Packs so Pinterest Ref Harvest stays visible!).
+- **Native Edge-to-Edge Bottom Sheets & Touch Polish:** Flush 2-column `More` bottom sheet (zero clipped `CHANNELS` or `Account`), native full-width `Studio Pulse` bottom sheet, zero macOS `⌘K` / keyboard legends on mobile/touch, global `dragstart` + `-webkit-user-drag: none` guard eliminating `"Can't drop images into this app."`, CSS-only Settings mobile layout (zero `settings.js` collision), `sw.js` bumped to `juju-lite-v126-gold-15`.
+- **5,000-Trial Chaos Swarm & 50-Shot Live Proof:** Added `test_5000_trial_mobile_pairing_failover_and_phantom_chaos_swarm` (2,500 pair-code fuzz + 1,500 dual-URL failover/studio_id pin + 1,000 Node unified-count/bench-filter trials + A1..A8 regression locks).
+
+## Verification
+- Independent Adversarial Critic (`f601cad5`) Round 2: **VERDICT: PASS** (0 Blockers, all 6 blockers + 7 nits verified closed).
+- `scripts/juju_law_lint.py`: **8/8 PASS**.
+- Post-commit pytest (`test_ui_text_economy_126.py`, `test_p2_emil_craft_polish_137.py`, `test_mobile_apk_overlord_142.py`, `test_w2_shell_pulse_search_css_126.py`, `test_w2_views_polish_126.py`): **87/87 PASS** (196/196 across all 10 UI suites).
 
 ## 220. feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm
 
@@ -651,31 +795,3 @@ Fleet C FC4B (Neon Med): Wires yt_numbers + youtube_sync into /api/numbers?perio
 ## 168. feat(juju-lite 1.3.7 FC2): Panoptics Net Profit Sankey, smooth SVG area/line curves, breakdowns & Details tab
 
 Fleet C FC2 (Opus 5.5): Replaces empty bar charts with 4-column Panoptics Net Profit Money Flow Sankey (Money flow | Donut), 9 KPI sparkline tiles, Financial Performance chart with Not-in-yet lag band, smooth Views/Audience/RPM curves, Traffic/Device/Top Video bars, Latest Film checkpoints, Details tab + Studio CSV drop zone. Verified: 780/780 pytest, 83+79 targeted, 87/91 browser checks, 8/8 law lint.
-
-## 167. 
-
-
-
-## 166. feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card
-
-Fleet C FC3 (Opus 5.5): Finished Formula films render 7-chapter Verified Scene Grid with 0 pilot/recipe errors; Autopilot 21m default + Run Autopilot Now + clean copy; New Channel drops LOT default + adds 1-sentence first-film box; Ideas simplified to 2 buttons; Approvals admin-only purge; single 3-step VPN+Colab card. Verified: 19/19 new + 269 neighbour + 162 studio tests, 8/8 law lint.
-
-## 165. feat(juju-lite 1.3.7 FC1): Panoptics analytics data engine, Studio CSV/ZIP importer, deduplicated cost join & 3-state money flow
-
-
-
-## 164. feat(juju-lite 1.3.7 P5): Deterministic craft_polisher auto-polish engine & sharpen all system prompts, skills and studio MDs
-
-Wave 1 P5 (Opus 5.5): Builds craft_polisher.py ($0, 9-14ms; MD audit 20->100), polishes all 8 .agents/skills SKILL.md, 6 J-Stack seats, CANON, playbooks, and live script/storyboard/vision prompts with smaller wire bytes and preserved RedSeal Kemetic voice. Verified: 239/239 pytest, 30/30 new tests, 8/8 law lint.
-
-## 163. feat(juju-lite 1.3.7 P4): Polish all 27 bots' speech, slash commands, Chat curtain peek & eradicate user-facing 0.8.1
-
-Wave 1 P4 (Opus 5.5): Upgrades all 27 bot specs + 9 teams to crisp action-first studio voices, eliminates user-facing 0.8.1 and Monthly budget across slash commands/seed/bridges/chat, adds idempotent migrate_polish_bot_voice_137, and adds collapsed Behind-the-Curtain peeks + Next Move chips in Chat. Verified: 118/118 targeted pytest, 8/8 law lint.
-
-## 162. feat(juju-lite 1.3.7 P3): Interactive 7-stage previews, 1-tap upload pack, keyboard 3-up lightbox & clean W5 views
-
-
-
-## 161. feat(juju-lite 1.3.7 P2): Emil Kowalski motion/CSS polish, ambient Behind-the-Curtain drawer & keyboard ergonomics
-
-Wave 1 P2 (Opus 5.5): Adds Kowalski easing tokens, @media (hover: hover) touch guards, :active 0.97 press, reduced-motion across all 4 stylesheets, 0ms Cmd+K, quiet Behind-the-Curtain drawer, ? shortcuts, g+key nav, copyWithFeedback, and cleans shell 0.8.1/cap strings. Verified: 83/83 targeted pytest, 23/23 browser checks, 8/8 law lint.

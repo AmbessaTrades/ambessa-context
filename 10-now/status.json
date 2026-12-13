@@ -1,8 +1,99 @@
 {
- "as_of": "16:29 EAT, Sun 13 Dec 2026",
+ "as_of": "18:30 EAT, Sun 13 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 227,
+   "title": "fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T15:20:02Z",
+   "merged": null,
+   "added": 123,
+   "removed": 14
+  },
+  {
+   "number": 226,
+   "title": "fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T14:59:20Z",
+   "merged": "2026-12-13T14:59:57Z",
+   "added": 35,
+   "removed": 15
+  },
+  {
+   "number": 225,
+   "title": "feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T14:58:54Z",
+   "merged": "2026-12-13T14:59:27Z",
+   "added": 2605,
+   "removed": 201
+  },
+  {
+   "number": 224,
+   "title": "feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T14:43:44Z",
+   "merged": "2026-12-13T14:45:10Z",
+   "added": 246,
+   "removed": 60
+  },
+  {
+   "number": 223,
+   "title": "feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T14:31:35Z",
+   "merged": "2026-12-13T14:32:06Z",
+   "added": 1122,
+   "removed": 212
+  },
+  {
+   "number": 222,
+   "title": "feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T14:00:59Z",
+   "merged": "2026-12-13T14:40:23Z",
+   "added": 3416,
+   "removed": 10
+  },
+  {
+   "number": 221,
+   "title": "feat(juju-lite): mobile-first Calendar, Ideas, Steps, List, bottom sheets & 5000-trial chaos suite (PR3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T13:44:09Z",
+   "merged": "2026-12-13T13:44:45Z",
+   "added": 1519,
+   "removed": 117
+  },
   {
    "number": 220,
    "title": "feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm",
@@ -691,97 +782,6 @@
    "merged": "2026-12-12T09:08:38Z",
    "added": 2704,
    "removed": 245
-  },
-  {
-   "number": 167,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T09:07:42Z",
-   "merged": "2026-12-12T09:07:46Z",
-   "added": 1801,
-   "removed": 94
-  },
-  {
-   "number": 166,
-   "title": "feat(juju-lite 1.3.7 FC3): Fix direct_v2 Scenes Grid UI, overhaul Autopilot & New Channel, 2-button Ideas & unified VPN/Colab card",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T09:07:35Z",
-   "merged": "2026-12-12T09:07:39Z",
-   "added": 1335,
-   "removed": 393
-  },
-  {
-   "number": 165,
-   "title": "feat(juju-lite 1.3.7 FC1): Panoptics analytics data engine, Studio CSV/ZIP importer, deduplicated cost join & 3-state money flow",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T09:07:28Z",
-   "merged": "2026-12-12T09:07:32Z",
-   "added": 3368,
-   "removed": 0
-  },
-  {
-   "number": 164,
-   "title": "feat(juju-lite 1.3.7 P5): Deterministic craft_polisher auto-polish engine & sharpen all system prompts, skills and studio MDs",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T07:46:15Z",
-   "merged": "2026-12-12T07:57:03Z",
-   "added": 1495,
-   "removed": 124
-  },
-  {
-   "number": 163,
-   "title": "feat(juju-lite 1.3.7 P4): Polish all 27 bots' speech, slash commands, Chat curtain peek & eradicate user-facing 0.8.1",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T07:45:24Z",
-   "merged": "2026-12-12T07:56:59Z",
-   "added": 1076,
-   "removed": 267
-  },
-  {
-   "number": 162,
-   "title": "feat(juju-lite 1.3.7 P3): Interactive 7-stage previews, 1-tap upload pack, keyboard 3-up lightbox & clean W5 views",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T07:45:18Z",
-   "merged": "2026-12-12T07:45:21Z",
-   "added": 1976,
-   "removed": 52
-  },
-  {
-   "number": 161,
-   "title": "feat(juju-lite 1.3.7 P2): Emil Kowalski motion/CSS polish, ambient Behind-the-Curtain drawer & keyboard ergonomics",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T07:45:11Z",
-   "merged": "2026-12-12T07:45:15Z",
-   "added": 1888,
-   "removed": 91
   }
  ],
  "ledger": {
@@ -853,8 +853,8 @@
    "lines": 0
   },
   "juju-potion-fast": {
-   "files": 17,
-   "lines": 33374
+   "files": 19,
+   "lines": 35662
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 49651,
+ "rust_lines": 51939,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,27 +902,27 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "9361369e 13 Dec 16:27 Merge pull request #220 from AmbessaTrades/feat/overlord-script-141-adaptive-forge-and-chaos",
-  "cb28a5e9 13 Dec 16:24 fix(script-engine,orchestrator): close PR2 Critic R1/R2/R3 blockers (vanity card, unconditional craft scoring, visual-axis isolation)",
-  "9fe0168c 13 Dec 16:17 Merge pull request #219 from AmbessaTrades/feat/dna-pr5-montecarlo-150film-proof",
-  "8e1d8ee1 13 Dec 16:14 test(script-overlord): align Directive 5 dead-symbol ratchet with PR #215 Channel DNA merge",
-  "ad091517 13 Dec 16:12 Merge remote-tracking branch 'origin/main' into feat/overlord-script-141-adaptive-forge-and-chaos",
-  "7ecbc874 13 Dec 16:10 test(dna): add PR #5 150-film Monte Carlo chaos, Rat #1-4 & D1-D7 proof suite",
-  "b3c8a2ae 13 Dec 15:51 Merge pull request #218 from AmbessaTrades/feat/overlord-142-mobile-pr2-phantom-purge",
-  "36ec0a44 13 Dec 15:50 feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, build 3-tab Studio & Phone, unify approval counts",
-  "7c1f0b33 13 Dec 15:45 test(script-overlord): lock PR2 Critic B1-B5 + NB2 permanent regression ratchets (5,789 chaos trials)",
-  "f244e224 13 Dec 15:39 fix(script-engine,orchestrator): close PR2 Critic B1/B2-p2/B4-p2/B5 + NB1/NB2",
-  "9b10e128 13 Dec 15:19 Merge pull request #217 from AmbessaTrades/feat/overlord-142-mobile-pr1-apk-pairing",
-  "9943baae 13 Dec 15:18 fix(setup): accept ?code= param, 24h setup TTL, safe remote Windows launcher download"
+  "a9262caa 13 Dec 17:59 Merge pull request #226 from AmbessaTrades/fix/overlord-script-141-spoken-human-turing",
+  "97a49886 13 Dec 17:59 Merge pull request #225 from AmbessaTrades/feat/overlord-143-lane-a-2font-resolve-star-vintage",
+  "af4e7420 13 Dec 17:53 fix(juju-potion-fast): resolve Round-2 Critic blockers (B1 OS fade-edge breath_env=0.0 eliminating cut-edge pop, B2 late beat-local quote timing preservation)",
+  "4d849696 13 Dec 17:39 fix(juju-potion-fast): resolve all 5 Critic blockers (B1 absolute word_timings, B2 StarVintage EOF respawn, B3 null stage_text + folio sv_env, B4 formula_stitch parity/font_path, B5 folio Palatino Bold + pure_bw thesis)",
+  "5a774b83 13 Dec 17:05 feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-font lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS box preservation & global Star+Vintage texture",
+  "cc13eedf 13 Dec 17:56 fix(script-engine): close B1/B2 regex regressions + strip em-dashes from spoken prompt",
+  "a179ef69 13 Dec 17:50 fix(script-engine,polisher): Spoken-Human Turing prompt upgrade (kill painting recitation, scene-hopping & synthetic aphorisms) + NB1-NB3 polishes",
+  "11029144 13 Dec 17:45 Merge pull request #224 from AmbessaTrades/feat/juju-143-t3-update-icon-and-live-model-picker",
+  "e5c8eaa3 13 Dec 17:40 feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes",
+  "a0a5a6e4 13 Dec 17:40 Merge pull request #222 from AmbessaTrades/feat/overlord-143-lane-c-melanated-dna-sync",
+  "22fafad3 13 Dec 17:36 fix(lane-c): resolve R2-B1 ('the Moors'/'a Moor') + N1/N2 polish & regressions",
+  "17b31fb6 13 Dec 17:32 Merge pull request #223 from AmbessaTrades/feat/overlord-143-lane-b-script-seals142-2font"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "598 kept, 77 reverted, 52 inconclusive",
+ "attempts": "600 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "5 open pull requests"
+   "detail": "6 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9361369 with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now a9262ca with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  2,
   4,
-  10
+  4,
+  4
  ],
  "sheet_written": true
 }
