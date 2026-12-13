@@ -1,20 +1,72 @@
 {
- "as_of": "20:31 EAT, Sun 13 Dec 2026",
+ "as_of": "22:32 EAT, Sun 13 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
   {
+   "number": 233,
+   "title": "chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T19:31:27Z",
+   "merged": "2026-12-13T19:31:55Z",
+   "added": 265,
+   "removed": 53
+  },
+  {
+   "number": 232,
+   "title": "feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T18:42:51Z",
+   "merged": "2026-12-13T18:44:02Z",
+   "added": 8806,
+   "removed": 88
+  },
+  {
+   "number": 231,
+   "title": "fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T18:36:45Z",
+   "merged": "2026-12-13T18:38:05Z",
+   "added": 47,
+   "removed": 2
+  },
+  {
+   "number": 230,
+   "title": "feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T17:32:44Z",
+   "merged": "2026-12-13T17:34:52Z",
+   "added": 2869,
+   "removed": 97
+  },
+  {
    "number": 229,
    "title": "feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
    "opened": "2026-12-13T16:48:06Z",
-   "merged": null,
-   "added": 5457,
-   "removed": 34
+   "merged": "2026-12-13T17:35:44Z",
+   "added": 5593,
+   "removed": 43
   },
   {
    "number": 228,
@@ -730,68 +782,16 @@
    "merged": "2026-12-12T11:09:23Z",
    "added": 982,
    "removed": 25
-  },
-  {
-   "number": 173,
-   "title": "feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T11:09:14Z",
-   "merged": "2026-12-12T11:09:18Z",
-   "added": 973,
-   "removed": 60
-  },
-  {
-   "number": 172,
-   "title": "feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T11:09:07Z",
-   "merged": "2026-12-12T11:09:11Z",
-   "added": 1754,
-   "removed": 55
-  },
-  {
-   "number": 171,
-   "title": "feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T09:54:18Z",
-   "merged": "2026-12-12T09:54:21Z",
-   "added": 499,
-   "removed": 125
-  },
-  {
-   "number": 170,
-   "title": "feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T09:49:59Z",
-   "merged": "2026-12-12T09:50:03Z",
-   "added": 1485,
-   "removed": 90
   }
  ],
  "ledger": {
-  "calls": 14659,
-  "usd_total": 42.7546,
+  "calls": 14743,
+  "usd_total": 43.352,
   "usd_by_service": {
    "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 7.0847,
+   "inworld": 7.6821,
    "unsettled": 0.1365,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 1461,
+   "ok": 1545,
    "refused_or_failed": 6,
-   "last_ok": "12 Dec 16:39 EAT"
+   "last_ok": "13 Dec 22:25 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -902,32 +902,32 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "2e2a1d7c 13 Dec 19:22 Merge pull request #228 from AmbessaTrades/feat/cohesion-143-pr1-vision-effort-index",
-  "06914ee7 13 Dec 19:17 fix(cohesion-143): close Round-2 Critic blockers (Tour France id=2518, seat override, gemini-high fallback, verified cache test)",
-  "6b2b63ce 13 Dec 19:05 fix(cohesion-143): resolve all 6 Critic blockers (B1-B6) and M1-M4 hardening",
-  "13d00f93 13 Dec 18:43 feat(cohesion-143): universal Settings vision bridge, high effort defaults, and K2 cache-poison defense",
-  "cfcd03f4 13 Dec 18:38 Merge pull request #227 from AmbessaTrades/fix/overlord-script-141-turing-seam-and-voice",
-  "0036374a 13 Dec 18:31 fix(script-engine): close PR #227 Critic B1/B2 loopholes & NB1/NB3",
-  "3c80dda1 13 Dec 18:17 fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard",
-  "a9262caa 13 Dec 17:59 Merge pull request #226 from AmbessaTrades/fix/overlord-script-141-spoken-human-turing",
-  "97a49886 13 Dec 17:59 Merge pull request #225 from AmbessaTrades/feat/overlord-143-lane-a-2font-resolve-star-vintage",
-  "af4e7420 13 Dec 17:53 fix(juju-potion-fast): resolve Round-2 Critic blockers (B1 OS fade-edge breath_env=0.0 eliminating cut-edge pop, B2 late beat-local quote timing preservation)",
-  "4d849696 13 Dec 17:39 fix(juju-potion-fast): resolve all 5 Critic blockers (B1 absolute word_timings, B2 StarVintage EOF respawn, B3 null stage_text + folio sv_env, B4 formula_stitch parity/font_path, B5 folio Palatino Bold + pure_bw thesis)",
-  "5a774b83 13 Dec 17:05 feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-font lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS box preservation & global Star+Vintage texture"
+  "4b81d381 13 Dec 22:31 Merge pull request #233 from AmbessaTrades/feat/dynamic-version-143-sync",
+  "f596bb1b 13 Dec 22:30 chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
+  "4bf508fb 13 Dec 21:44 Merge pull request #232 from AmbessaTrades/feat/overlord-seals-141-packaging-engine",
+  "1af7c549 13 Dec 21:31 fix(seals-143): resolve N1/N2 critic blockers, S3 lower badge clearance & unskippable title engine",
+  "c762fb3b 13 Dec 20:57 seals(1.4.3): fix R6 audit blockers (sys import, BiRefNet coord lock, yellow dark-bg, 1.4.3 schema), chromakey cutouts & Platinum grade",
+  "979098f0 13 Dec 20:05 seals(1.4.3): close B1-B8 blockers, lock T1-T4 templates, add shock-bias harvesters & safe-zone engine",
+  "df865579 13 Dec 18:16 feat(seals): JUJU SEALS 1.4.3 collage engine, 3-axis anti-dupe, 6-door archive harvester & oldest-authentic melanated bias",
+  "ecf7f6f2 13 Dec 16:00 feat(seals): fix Pinterest /ideas/ live recall & add Seals 1.4.2 creative base",
+  "14b2e487 13 Dec 14:17 fix(seals): clamp F4 text bounds, add crisp-plate focal crop & dynamic pack version label",
+  "e654378a 13 Dec 13:16 feat(seals): upgrade JUJU SEALS 1.3.8 -> 1.4.1 (hard ethnographic ban, 8-format engine, 5000-trial chaos)",
+  "a6a99e29 13 Dec 21:38 Merge pull request #231 from AmbessaTrades/fix/cohesion-143-audit-flat-shots",
+  "48b7421c 13 Dec 21:36 fix(cohesion-143): read top-level timeline_swarm shots in audit_film_visual_cohesion when chapters list holds metadata"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "600 kept, 77 reverted, 52 inconclusive",
+ "attempts": "601 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "6 open pull requests"
+   "detail": "5 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 5"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 4"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 2e2a1d7 with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 4b81d38 with 4, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -987,7 +987,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "42.7546 spent and 0.0000 held of 10.00 US over 14659 rows (cap file 45.0, Ambi's ceiling 10.0)"
+   "detail": "43.3520 spent and 0.0000 held of 10.00 US over 14743 rows (cap file 45.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  3
+  3,
+  3,
+  4
  ],
  "sheet_written": true
 }

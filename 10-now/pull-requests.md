@@ -1,11 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 20:31 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 22:32 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 229 | open | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5457 -34 |
+| 233 | merged | failure, skipped | chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3) | +265 -53 |
+| 232 | merged | failure, skipped | feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles | +8806 -88 |
+| 231 | merged | failure, skipped | fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion | +47 -2 |
+| 230 | merged | failure, skipped | feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2) | +2869 -97 |
+| 229 | merged | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5593 -43 |
 | 228 | merged | failure, skipped | feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense | +1893 -98 |
 | 227 | merged | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +147 -17 |
 | 226 | merged | failure, skipped | fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet | +35 -15 |
@@ -61,10 +65,72 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 176 | merged | failure, skipped | feat(seals-1.3.6): smart deliberate-placement + BiRefNet L2 layer-separation + manuscript border stripper | +1628 -0 |
 | 175 | merged | failure, skipped | feat(juju-lite 1.3.8 FD4): Simple 1-click Title/Thumbnail/Calendar edit across all Video views, universal packaging CLI & clean Comments | +1931 -10 |
 | 174 | merged | failure, skipped | feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card | +982 -25 |
-| 173 | merged | failure, skipped | feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles | +973 -60 |
-| 172 | merged | failure, skipped | feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload | +1754 -55 |
-| 171 | merged | failure, skipped | feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock) | +499 -125 |
-| 170 | merged | failure, skipped | feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips) | +1485 -90 |
+
+## 233. chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)
+
+## Summary
+Replaces hardcoded `Seals 1.3` / `1.3.5` / `Formula 1.2.6` / `Formula 1.4` / `Switzer only` strings with live dynamic reads from `seals_bridge.SEALS_VERSION` (`1.4.3`) and `apps/juju-lite/VERSION` (`1.4.3`) so every future bump auto-updates everywhere.
+
+### Changes
+- **`seals_bridge.py` & `server.py`:** Add `"version": SEALS_VERSION` to `get_seals_catalog` & `reload_seals_catalog`; expose `"seals_version"` on `/api/health`, `/api/workspace`, `/api/overview`.
+- **`tools_engine.py` & `prompt_compiler.py`:** Dynamically stamp live `seals_bridge.SEALS_VERSION` in `TOOL_CATALOG`, `TOOL_SCHEMAS`, Layer-3 packaging contract (`T1–T4` + shock-bias + oldest-authentic melanated archival bias), and `_ensure_seal_packaging_skill` while keeping `BASE_BUNDLE` & `SUPERVISOR_CAP <= 3330` 100% byte-locked.
+- **`db.py` & `seed.py`:** Add idempotent `migrate_dynamic_version_sync` (runs automatically on startup) syncing stale `Seals 1.3`/`1.3.5`, `Formula 1.2.6`/`1.4`, and `Switzer only` -> `Switzer + Palatino Bold` across `channels.style_json`, built-in `agents`, `skills`, `knowledge_items.title`, `videos.owner`, and non-user bot messages (preserving file paths & user messages byte-for-byte).
+- **Frontend (`app.js`, `modals.js`, `settings.js`, `ideas.js`, `approvals.js`, `chat.js`, `sw.js` → `gold-18`):** Sync live `seals_version` + `app_version` from `/api/health` and `/api/seals/catalog` immediately on boot; remove hardcoded `Formula 1.4` and `1.3` badges.
+
+## Verification (M)
+- `test_v140_poteto_layered_prompts.py` + `test_ui_text_economy_126.py` + `test_setup_version_and_autoupdate_141.py`: **47/47 PASS**.
+- `test_mobile_apk_overlord_142.py`: **10/10 PASS** (in worktree; signed APK verified on root `main`).
+- `scripts/juju_law_lint.py`: **8/8 PASS**.
+
+## 232. feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles
+
+## Summary
+Ships **JUJU SEALS 1.4.3** end-to-end into Juju Lite (`RedSeal`, `OrangeSeal`, `YellowSeal`) so Juju Lite's native agents produce non-duplicative 10/10 Platinum packaging in perpetuity across all channels (including disjoint sister channels on the same Seal).
+
+## What Shipped
+- **4 Locked Master Templates (`T1..T4`) & All-Star Font Suite (`F1..F4`):** `packaging/seals_143_collage_engine.py`, `packaging/seals_143_templates.json`, `docs/SEALS-143-TEMPLATE-SYSTEM.md`
+  - `T1` Seal-Rip Collage (`S1_SEAL_RIP_4QUAD_COLLAGE`), `T2` Floating Rip Triptych (`S2_FLOATING_RIP_TRIPTYCH`, auto top-rip head clearance `y >= 186px`), `T3` Cinematic Eye-Safe Slash (`S3_CINEMATIC_ITALIC_SLASH`, `y_band="lower"` `y1 <= 581 < 590` badge-safe), `T4` Pop-Out Collage & Stamp (`S4_POPOUT_COLLAGE_STAMP`, unobstructed TL/BL windows + `2.4px` right bokeh backdrop).
+  - Strict fidelity-locked `#00FF00` chroma-key extraction (border-connected flood-fill + interior emerald preservation + foreground-masked Platinum gallery grade `+19%` contrast, `+19%` dark lift, `-8` shadow toe) alongside coordinate-exact BiRefNet.
+  - Strict YellowSeal Hard Contrast Physics (`#0A0D0E` obsidian ink on `#FFD000` rip; vivid polychrome cosmic art parity).
+- **12-Year-Old Direct-To-You Unskippable Title Engine & 3-Axis Anti-Duplication:** `packaging/seals_142_lineage_antidupe.py`, `packaging/seals_channel_signatures.json`
+  - Bans scholarly glossary bloat & stiff labels (`ancient orders`, `this old trick`), enforces direct YOU/urgency hooks, `[#] Minutes` runtime placeholder rule, `<= 25%` power-keyword fatigue cap, cross-seal air-gap, and same-seal disjoint sister channels.
+- **6-Door Archive + Pinterest Harvesters (Shock Bias + Oldest-Authentic Melanated Bias):** `packaging/seals_142_archive_harvester.py`, `packaging/seals_141_engine.py`, `packaging/pinterest_harvester.py`, `apps/juju-lite/harvester/museum_connectors.py`, `apps/juju-lite/harvester/pinterest_connector.py`
+  - Hard ethnographic mask/statue/finger-stall ban (while allowing Chola 2D fresco murals), scoped Orientalist/refurbished-remake veto + oldest-authentic melanated rank boost (Cohesive 1.4.3 Lane D), and scroll-stop shock scoring.
+- **Juju Lite Studio Bridge & 3 Seal Skills:** `apps/juju-lite/seals_bridge.py`, `.agents/skills/{redseal,orangeseal,yellowseal}/SKILL.md`, `packaging/redseal.py`
+
+## Verification
+- Adversarial PR Critic (`084f493b`): **`VERDICT: PASS (0 blockers)`**
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
+- 9-suite `pytest` (`test_seals_141_overlord_chaos.py` + studio/harvester/compositor suites): **125 passed, 0 failed**
+- `python3 scripts/overlord_canary.py --fast --branch-only`: **CANARY: PASS** (0 Tier-0 protected files touched)
+- `TNs Juju-seal/10_SEALS_1.4.3_COLLAGE_MASTERWORK/`: 12 titles × 3 variants = 36 JPEGs + 36 SVGs + `TEMPLATE_BLUEPRINT_SHEET_143.jpg`, 3-axis anti-duplication `0` faults, visually verified.
+
+## 231. fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion
+
+Fixes a real production bug caught on Batch-2 timeline_swarm.json files: doc['chapters'] contains chapter metadata without nested 'shots', so audit_film_visual_cohesion now falls through to doc['shots'] when chapters yielded 0 shots. Verified: test_visual_cohesion_143.py 8/8 passed, juju_law_lint.py 8/8 passed.
+
+## 230. feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2)
+
+## Summary
+Closes Directives 2–5 (`K3`, `K4`, `K5`, `K6`, `K8`) of Cohesive 1.4.3+ Visual Cohesion, Universal Pixel Vision & Continuity (`10_VISUAL_COHESION_VISION_CONTINUITY_OVERLORD.md`) on top of merged PR #228 (`2e2a1d7c`):
+
+- **Continuity-Chain Same-Artwork Optical Zooms (`K5`):**
+  - `apps/juju-lite/storyboard_director.py`: `assign_continuity_groups(...)` links multi-beat artwork dissections (e.g. Goya Capricho 43 owls/bats, La Tour *The Cheat*) with distinct `focus_region` crops (`full_master`, `upper_detail`, `lower_detail`, `left_detail`, `right_detail`, `tight_face`), excluding `triptych_spotlight` & non-visual templates.
+  - `apps/juju-lite/vision_art_director.py` & `apps/juju-lite/seal_desk_engine.py`: `compute_focus_region_crop_and_motion(...)` drives tightened detail boxes (`h<=0.34, w<=0.48`) + optical zoom (`1.48x..1.76x`) verified live via `bin/juju-potion-fast still-qa` (`MAD full<->upper=59.7`, `left<->right=83.5`, `upper<->lower=77.4`).
+  - `apps/juju-lite/seal_desk_engine.py`, `scripts/formula_stitch.py`, `apps/juju-lite/chapter_swarm_director.py`: Contiguous `(chapter, continuity_group_id)` span dedupe exemption with distinct `focus_region`s while keeping non-consecutive reuse strictly blocked.
+- **Batched Universal Settings Pixel-Vision Sequence Jury (`K3`, `K8`):**
+  - `apps/juju-lite/harvester/vision_decision_gate.py`: `judge_chapter_sequence_batch(...)` packs `4x4` numbered sheets, routes 100% through `llm_bridge.call_vision_for_agent_sync(...)` (zero hardcoded provider lock-in), runs bounded concurrency `<= 3`, enforces `pixel_matches_label == True` & `subtext_fit_score >= 7` & `sequence_cohesion_score >= 7`, writes `vision_caption` back to SQLite (`verified=True` only on approved picked tiles), rejects all `top4` on `REHARVEST`, and fails loud below `90%` verification.
+- **Zero Silent Blind-Swap Overwrites & Legible Anchor Cutouts (`K4`):**
+  - `apps/juju-lite/chapter_swarm_director.py`: `auto_repair_pre_audit(..., require_vision_verified=True)` permanently bans silent `menu[0]` overwrites, syncs `swarm_pick` & `repair_provenance`, and repairs both dark and bright decorative-slop/micro-cutout (`< 18%` frame height) anchors; `tier2_museum_rescue` routes rescued anchor slots through the Vision Jury.
+- **Pre-Approvals `0:00–2:00` 100% & Full-Film `>= 94%` Cohesion Gate (`K6`):**
+  - `apps/juju-lite/chapter_swarm_director.py::audit_film_visual_cohesion(...)` verifies real PIL readability, enforces `100%` pass in `0:00–2:00` and `>= 94%` full-film floor before Approvals unlocks.
+- **5,000+ Deterministic Chaos Trials (`K1..K5`) + Critic Regression Locks:**
+  - `apps/juju-lite/test_visual_cohesion_143.py`: 88/88 pytest passed (`juju_law_lint.py` 8/8 passed).
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: 8/8 passed (M)
+- `python3 -m pytest apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_overlord_fit_hygiene_141.py apps/juju-lite/test_overlord_batch_and_qc_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py -q`: 88 passed, 0 failed (M)
+- `runs/meter/ledger.jsonl` unchanged at 14,659 lines ($0.00 voice spend, M)
 
 ## 229. feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI
 
@@ -792,29 +858,3 @@ Fleet D FD4 (Opus 5.5): Adds 1-click Quick Edit (Title, C1-C3 Thumbnail, Calenda
 ## 174. feat(juju-lite 1.3.8 FD3): Auto-sense Colab snippet UI, dynamic Seals live reload & Standalone Studio Self-Check card
 
 Fleet D FD3 (Opus 5.5): Adds live Colab Drama 3 auto-sense pill + 'Copy Auto-Connect Colab Snippet', strips all hardcoded 1.3/Locked 1.3.5 Seals labels + adds 'Reload Seals & Skills', and adds 5-row Standalone Studio Check card in Settings & Computer. Verified: 319 passed / 0 failed, 17/17 new tests, 4/4 planted faults, 8/8 law lint.
-
-## 173. feat(juju-lite 1.3.8 FD2): Real breakout thumbnails + structural Bend UI, calm single-card Chat Brain sidebar & clean Niche test titles
-
-Fleet D FD2 (Opus 5.5): Renders 12/12 real YouTube breakout thumbnails (0 CSP errors) with 'Bend for <Channel>' + weekly refresh bar; collapses Chat right rail into ONE serene 'Auto-active on every film' Studio Brain card with plain-English lessons & collapsed Behind-the-Curtain drawer; removes raw vid_ IDs from Numbers -> Niche tests. Verified: 21/21 new tests, 16/16 planted faults, 8/8 law lint.
-
-## 172. feat(juju-lite 1.3.8 FD1): Calm curtain fix, structural outlier bending, weekly outlier refresh, zero-paste Colab auto-register & live Seals reload
-
-Fleet D FD1 (Opus 5.5): Fixes /api/curtain false '23 items' to calm; adds POST /api/ideas/bend-outlier & weekly /api/ideas/refresh-outliers; adds zero-cookie Colab auto-register snippet + /api/voice/fish/auto-register; adds POST /api/seals/reload & POST /api/studio/standalone-check (40ms cold / 3ms warm). Verified: 24/24 new tests, 4/4 planted faults, 8/8 law lint.
-
-## 171. feat(seals-1.3.5): clean Studio Director & Thumbnail Designer brain + Global 90-format catalog (Zero-From-Scratch, 0.5ms shock)
-
-Cleans out slop-teaching rules, wires Studio Director (`supervisor`) directly to `thumbnail_designer` & Seals 1.3.5, and adds the 90-format Global Non-Dual Mysticism / Power / Consciousness perpetuity catalog.
-
-### Summary
-- **De-slopped:** Stripped mandatory `@PallidPope` brick-word/concentric-circle stamping (clean museum canvas grain default; subtle texture rare & story-earned only), removed all `80ms` nerd jargon, and banned stale vault-pile recycling + from-scratch AI generation + art-project abstractions (cubist shards, empty curtains, solo throne portraits, broken watches, blurry stock faces).
-- **Locked Proven Laws:** Zero-From-Scratch real-artwork extraction (preserve 100% original brushwork + organic edge completion), Half-Millisecond Human Communication Law (`<=0.5ms`), Always Fresh-Harvest First (Wikimedia/Cleveland/Met + Pinterest JSON), and Proven Seal Ink Physics (White on Red, Black preferred on Orange, Black strictly on Yellow).
-- **Global 90-Format Catalog:** Added `packaging/global_mysticism_catalog.py` (30 Red Global Non-Dual Mysticism incl. Kashmir Shaivism / Utpaladeva / Abhinavagupta, Nilotic / Meroitic / Kemetic Papyrus, Taoist / Chan / Shinto Ukiyo-e, Persian Sufi, Celtic / Nordic + 30 Orange Global Power + 30 Yellow Global 0.5ms Perception Shock).
-- **Studio Director Wiring:** Upgraded `supervisor.json` to Seals 1.3.5, wired `thumbnail_designer` handoff, and injected the 1.3.5 contract block for `supervisor` in `prompt_compiler.py`.
-
-### Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS** (all 10 protected files untouched)
-- `pytest`: **83/83 PASS**
-
-## 170. feat(juju-lite 1.3.7 FC5): Inject exact Panoptics 39:00-52:00 delta (daily break-even, Profit Calendar, 7d avg, ROI & tooltips)
-
-Fleet C FC5 (Opus 5.5): Fixes daily break-even to month_cost / days_in_month ($310/31d -> $10.00/day, never $103.33); adds Profit Calendar tab with complete-day streaks; ranks Latest Video by first-day views with Top-10 drawer & alerts; adds 7-day avg on Views, >120d monthly rollup, exact hover tooltips, Sankey A->B tooltips & per-video ROI/Cost incomplete. Verified: 66/66 pytest, 9/9 planted faults, 8/8 law lint.
