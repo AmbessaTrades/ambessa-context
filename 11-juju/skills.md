@@ -1,6 +1,6 @@
 # The Juju skills
 
-As of 12:27 EAT, Sun 13 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 14:28 EAT, Sun 13 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
@@ -28,7 +28,7 @@ As of 12:27 EAT, Sun 13 Dec 2026. One folder per skill in the private repo (`cra
 | `idea-before-picture` | Decide the thought a still must cause before what it shows. |
 | `impeccable-juju-ui` | Juju 0.7+ Live Sanctuary Front Door (mockups/v5/ ONLY — Show-Don't-Tell <=30w/card, 357-channel dynamic OAuth 0 Tehuti leaks, zero Spell Strip dropdowns, The Kora juju-tune, Earshot clicks, 26/26 Floor Linter). |
 | `juju-director` | Juju 0.7 pre-render storyboard & cut director: enforce Calls ShotScale & rhythm (1.4s bursts vs 8-13s holds), Ardhi quintic flights, zero ACT // HUDs, 240p churn -> 1080p master, log every cut. |
-| `juju-poteto-autopilot` | Run until done: exit predicate, one owner, live proof. |
+| `juju-poteto-autopilot` | Overlord x Poteto v3.0 run-until-done loop: exit predicate, atomic worktree PRs, adversarial critic, live 1080p/:4800 proof. |
 | `juju-roots` | Map history from the world book, a people's account first. |
 | `jujulogov01-svg-animator` | Motion states for the app's witch-cat mascot. |
 | `machete-razor` | Cut the extra part; undecided means no. |

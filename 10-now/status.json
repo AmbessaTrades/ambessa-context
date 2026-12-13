@@ -1,8 +1,190 @@
 {
- "as_of": "12:27 EAT, Sun 13 Dec 2026",
+ "as_of": "14:28 EAT, Sun 13 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 215,
+   "title": "feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T11:12:01Z",
+   "merged": null,
+   "added": 2357,
+   "removed": 199
+  },
+  {
+   "number": 214,
+   "title": "feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T11:00:50Z",
+   "merged": null,
+   "added": 2312,
+   "removed": 38
+  },
+  {
+   "number": 213,
+   "title": "feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:59:32Z",
+   "merged": null,
+   "added": 1763,
+   "removed": 36
+  },
+  {
+   "number": 212,
+   "title": "feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:56:48Z",
+   "merged": "2026-12-13T10:57:12Z",
+   "added": 3727,
+   "removed": 207
+  },
+  {
+   "number": 211,
+   "title": "feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:50:03Z",
+   "merged": "2026-12-13T11:18:51Z",
+   "added": 1682,
+   "removed": 59
+  },
+  {
+   "number": 210,
+   "title": "docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:45:06Z",
+   "merged": "2026-12-13T10:45:35Z",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "number": 209,
+   "title": "fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:27:15Z",
+   "merged": "2026-12-13T10:27:41Z",
+   "added": 3,
+   "removed": 3
+  },
+  {
+   "number": 208,
+   "title": "feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:21:48Z",
+   "merged": "2026-12-13T10:22:15Z",
+   "added": 4077,
+   "removed": 53
+  },
+  {
+   "number": 207,
+   "title": "feat(script-overlord): 6 adaptive spines/openings, 7 rat-killers, folio verifier & slop repair",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:19:04Z",
+   "merged": "2026-12-13T10:19:23Z",
+   "added": 1311,
+   "removed": 72
+  },
+  {
+   "number": 206,
+   "title": "ui(setup): live VERSION on /setup/{user}, auto-update browser CTA & quiet on-update 1-line notice",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:17:45Z",
+   "merged": "2026-12-13T10:17:49Z",
+   "added": 260,
+   "removed": 12
+  },
+  {
+   "number": 205,
+   "title": "feat(juju-lite): PR #1 Hard Channel DNA Constitution & 7-Axis Anti-Template Engine",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T10:10:01Z",
+   "merged": "2026-12-13T10:37:17Z",
+   "added": 3804,
+   "removed": 111
+  },
+  {
+   "number": 204,
+   "title": "feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T09:59:06Z",
+   "merged": "2026-12-13T10:29:34Z",
+   "added": 5154,
+   "removed": 14
+  },
+  {
+   "number": 203,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T09:54:52Z",
+   "merged": "2026-12-13T09:59:31Z",
+   "added": 1917,
+   "removed": 124
+  },
+  {
+   "number": 202,
+   "title": "feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T09:53:40Z",
+   "merged": "2026-12-13T10:04:50Z",
+   "added": 435,
+   "removed": 2
+  },
   {
    "number": 201,
    "title": "fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33)",
@@ -600,188 +782,6 @@
    "merged": "2026-12-12T02:13:39Z",
    "added": 2511,
    "removed": 249
-  },
-  {
-   "number": 155,
-   "title": "perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T01:32:28Z",
-   "merged": "2026-12-12T01:32:32Z",
-   "added": 687,
-   "removed": 30
-  },
-  {
-   "number": 154,
-   "title": "perf(potion): 8.62x Rust raster + NEON YUV420p pipe + VideoToolbox (-74.2% render time -> 5.86m/22m master, SSIM 0.9867) (W4-RUST-TURBO)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T01:29:00Z",
-   "merged": "2026-12-12T01:29:03Z",
-   "added": 4691,
-   "removed": 549
-  },
-  {
-   "number": 153,
-   "title": "feat(juju-lite): single-source 1.3.6 VERSION, live DB 3:18 AM screenshot cleanup & 3-channel multi-user morning proof (W4-VERSION-3CH)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T01:27:47Z",
-   "merged": "2026-12-12T01:27:50Z",
-   "added": 761,
-   "removed": 35
-  },
-  {
-   "number": 152,
-   "title": "fix(juju-lite): W3-GOLD visual gauntlet (254/254 browser checks, 563/563 pytest), archive privacy, per-user theme & UX Mermaid doc",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T01:08:43Z",
-   "merged": "2026-12-12T01:08:47Z",
-   "added": 394,
-   "removed": 12
-  },
-  {
-   "number": 151,
-   "title": "perf(formula): parallel 7-pod multi-API engine (DeepSeek/OpenRouter/Gemini/Claude), -55.7%/-60.3% LLM wire bytes & -70%..-85% stage latency (W4-PARALLEL-PIPELINE)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T01:03:40Z",
-   "merged": "2026-12-12T01:03:44Z",
-   "added": 1546,
-   "removed": 272
-  },
-  {
-   "number": 150,
-   "title": "feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T00:42:50Z",
-   "merged": "2026-12-12T00:42:53Z",
-   "added": 544,
-   "removed": 30
-  },
-  {
-   "number": 149,
-   "title": "feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T00:35:39Z",
-   "merged": "2026-12-12T00:35:43Z",
-   "added": 1634,
-   "removed": 29
-  },
-  {
-   "number": 148,
-   "title": "feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T00:07:33Z",
-   "merged": "2026-12-12T00:07:37Z",
-   "added": 1043,
-   "removed": 33
-  },
-  {
-   "number": 147,
-   "title": "feat(juju-lite): Studio Pulse feed, fixed Universal Search + LOT archive, CmdK 13 destinations, Chat/Guide polish & 44px phone CSS (W2-4)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T23:44:46Z",
-   "merged": "2026-12-11T23:44:49Z",
-   "added": 1311,
-   "removed": 195
-  },
-  {
-   "number": 146,
-   "title": "feat(juju-lite): eliminate 309 Ideas CSP errors, upgrade Approvals Money Gate, real Mac RAM in Computer & master guards in Videos (W2-3)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T23:44:38Z",
-   "merged": "2026-12-11T23:44:42Z",
-   "added": 747,
-   "removed": 81
-  },
-  {
-   "number": 145,
-   "title": "feat(juju-lite): kill 225Hz Numbers & 382-req pairing loops, consolidate Settings 15->8 & upgrade Numbers scorecard (W2-2)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T23:44:30Z",
-   "merged": "2026-12-11T23:44:34Z",
-   "added": 1216,
-   "removed": 124
-  },
-  {
-   "number": 144,
-   "title": "feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T23:44:22Z",
-   "merged": "2026-12-11T23:44:26Z",
-   "added": 1439,
-   "removed": 89
-  },
-  {
-   "number": 143,
-   "title": "feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T22:54:16Z",
-   "merged": "2026-12-11T22:54:20Z",
-   "added": 173,
-   "removed": 31
-  },
-  {
-   "number": 142,
-   "title": "feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-11T22:34:00Z",
-   "merged": "2026-12-11T22:34:04Z",
-   "added": 846,
-   "removed": 22
   }
  ],
  "ledger": {
@@ -853,8 +853,8 @@
    "lines": 0
   },
   "juju-potion-fast": {
-   "files": 16,
-   "lines": 29854
+   "files": 17,
+   "lines": 33374
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 46131,
+ "rust_lines": 49651,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,27 +902,26 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "a7ee8efd 13 Dec 07:46 Merge pull request #201 from AmbessaTrades/fix/overlord-141-align-pick-audit-crossfilm-and-release",
-  "f2a16deb 13 Dec 07:34 fix(overlord): close all 6 PR #201 Adversarial Critic blockers (atomic BatchVisualClaimLedger.swap_shot, strict provenance, triptych panel bond, title-plate cycle, potion cutout cache dir, refcounted ledger_fetch)",
-  "65b54649 13 Dec 07:12 fix(overlord): PR #201 align pick/audit fit, cross-film claim ledger, dHash=24 & failed-film index release (Defects #24-#33)",
-  "7b282fcf 13 Dec 05:45 Merge pull request #200 from AmbessaTrades/fix/overlord-141-script-loader-race-and-widening-refill",
-  "4899a3d4 13 Dec 05:44 fix(harvest): PR #200 thread-safe _load_script_module (Defect 20) & automatic query-widening refill on empty slots (Defect 4)",
-  "24c2be8c 13 Dec 04:58 Merge pull request #199 from AmbessaTrades/fix/overlord-141-batch-ledger-and-pinned-bin",
-  "26a719c0 13 Dec 04:57 fix(juju-lite): PR #199 accept fingerprint_ledger in run_chapter_swarm_orchestration & prefer pinned bin/juju-potion-fast",
-  "e22f0350 13 Dec 04:39 Merge pull request #198 from AmbessaTrades/fix/overlord-141-cutflash-fade-ramp-calibration",
-  "42ab35b2 13 Dec 04:38 fix(qc_engine): calibrate cut-flash scanner for monotonic fade_in/out ramps while still catching fallback cards (PR #198)",
-  "1c273541 13 Dec 04:31 Merge pull request #197 from AmbessaTrades/fix/overlord-141-cutflash-nostdin-and-frames-cap",
-  "81e2979f 13 Dec 04:30 fix(qc_engine): add -nostdin, DEVNULL stdin & -frames:v cap to scan_mp4_cut_boundary_flashes (PR #197)",
-  "f661b3b6 13 Dec 04:14 Merge pull request #196 from AmbessaTrades/feat/overlord-141-seal-concept-brief-wiring"
+  "6810b5eb 13 Dec 14:18 Merge pull request #211 from AmbessaTrades/feat/overlord-brain-141-studio-memory-ui",
+  "19a8de1d 13 Dec 13:57 Merge pull request #212 from AmbessaTrades/feat/overlord-visual-141-rust-cinema",
+  "4b0798ba 13 Dec 13:51 fix(juju-potion-fast): resolve all 4 critic blockers (B1-B4) + N1/N2 hardening",
+  "b9296c92 13 Dec 13:28 feat(juju-potion-fast): close 4 REAV visual craft gaps + 10k Rust chaos suite",
+  "cebd8afb 13 Dec 13:47 feat(juju-lite 1.4.1): plain-English Studio Memory, Style Guide Revert & Quality Checks UI",
+  "458ad9f5 13 Dec 13:45 docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70 (#210)",
+  "73b8c8fa 13 Dec 13:37 Merge pull request #205 from AmbessaTrades/feat/dna-pr1-7axis-constitution",
+  "facb6aee 13 Dec 13:33 merge(main): reconcile PR #205 with PR #204 Compound Brain (relevant_lessons, echo_decay, pod_brief_lines)",
+  "aa2a6446 13 Dec 13:30 merge(main): reconcile PR #205 7-Axis Engine with PR #207 script spines/openings",
+  "f54a5e7e 13 Dec 13:29 Merge pull request #204 from AmbessaTrades/feat/overlord-brain-141-core-engine",
+  "c38b099c 13 Dec 13:27 Merge pull request #209 from AmbessaTrades/fix/overlord-142-canary-main-timeout"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "596 kept, 77 reverted, 52 inconclusive",
+ "attempts": "597 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "5 open pull requests"
+   "detail": "8 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
@@ -972,7 +971,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now a7ee8ef with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 6810b5e with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,9 +1037,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  3,
-  3,
-  4
+  11,
+  10,
+  11
  ],
  "sheet_written": true
 }

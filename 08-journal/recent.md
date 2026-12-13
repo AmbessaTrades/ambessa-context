@@ -1,6 +1,18 @@
 # Juju day log, newest first
 
-Rebuilt 12:27 EAT, Sun 13 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 14:28 EAT, Sun 13 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-13 11:45 EAT — MUNGURA — Attempt 1 approvals: Red and Orange dismissed in Juju Lite, Yellow left pending
+
+**Changed.** Two dismissals from a local session (127.0.0.1): `POST /api/approvals/apr_1f0a50f2f7/dismiss` 200 at 08:45:19Z (Red, `vid_redseal_b2_20m`) and `POST /api/approvals/apr_be0120fd33/dismiss` 200 at 08:45:29Z (Orange, `vid_orangeseal_b2_20m`), 11:45 EAT — `server_4800.log` lines 590 and 605. `juju_lite.db` now reads both rows as `dismissed` with empty `decision_note`; `apr_b71f5c8e68` (Yellow) is still `pending`. The three Attempt-2 rows (`vid_903dfd8408`, `vid_4208476947`, `vid_e940bd6158`) stay in `Editing`, `needs_attention=1`, progress 60, last updated 03:38–03:44Z.
+
+**Why verdict.** Recorded as seen, not explained: before this change Attempt 1's three masters were reported waiting in Approvals (06:50 entry); after it two of the three no longer sit in the queue.
+
+**Status open.** No reason recorded for the two dismissals (empty `decision_note`); `GET /api/videos/vid_redseal_b2_20m/approval-sheet` and the orange equivalent return 404 in the same log window, so no sheet was served. Yellow's master remains unapproved; no film was approved or published today.
+
+**Related.** `runs/juju-lite/juju_lite.db` (approvals table); `runs/juju-lite/server_4800.log` lines 590, 605.
 
 ---
 

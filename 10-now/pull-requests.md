@@ -1,10 +1,24 @@
 # Pull requests on the private Juju repo
 
-As of 12:27 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 14:28 EAT, Sun 13 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 215 | open | failure, skipped | feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director | +2357 -199 |
+| 214 | open | failure, skipped | feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm | +2312 -38 |
+| 213 | open | failure, skipped | feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py | +1763 -36 |
+| 212 | merged | failure, skipped | feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos | +3727 -207 |
+| 211 | merged | failure, skipped | feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI | +1682 -59 |
+| 210 | merged | failure, skipped | docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70 | +1 -1 |
+| 209 | merged | failure, skipped | fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load | +3 -3 |
+| 208 | merged | failure, skipped | feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon | +4077 -53 |
+| 207 | merged | failure, skipped | feat(script-overlord): 6 adaptive spines/openings, 7 rat-killers, folio verifier & slop repair | +1311 -72 |
+| 206 | merged | failure, skipped | ui(setup): live VERSION on /setup/{user}, auto-update browser CTA & quiet on-update 1-line notice | +260 -12 |
+| 205 | merged | failure, skipped | feat(juju-lite): PR #1 Hard Channel DNA Constitution & 7-Axis Anti-Template Engine | +3804 -111 |
+| 204 | merged | failure, skipped | feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7) | +5154 -14 |
+| 203 | merged | failure, skipped |  | +1917 -124 |
+| 202 | merged | failure, skipped | feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview | +435 -2 |
 | 201 | merged | failure, skipped | fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33) | +1853 -471 |
 | 200 | merged | failure, skipped | fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200) | +250 -17 |
 | 199 | merged | failure, skipped | fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199) | +57 -1 |
@@ -51,20 +65,241 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 158 | merged | failure, skipped |  | +572 -57 |
 | 157 | merged | failure, skipped |  | +275 -13 |
 | 156 | merged | failure, skipped | perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH) | +2511 -249 |
-| 155 | merged | failure, skipped | perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES) | +687 -30 |
-| 154 | merged | failure, skipped | perf(potion): 8.62x Rust raster + NEON YUV420p pipe + VideoToolbox (-74.2% render time -> 5.86m/22m master, SSIM 0.9867) (W4-RUST-TURBO) | +4691 -549 |
-| 153 | merged | failure, skipped | feat(juju-lite): single-source 1.3.6 VERSION, live DB 3:18 AM screenshot cleanup & 3-channel multi-user morning proof (W4-VERSION-3CH) | +761 -35 |
-| 152 | merged | failure, skipped | fix(juju-lite): W3-GOLD visual gauntlet (254/254 browser checks, 563/563 pytest), archive privacy, per-user theme & UX Mermaid doc | +394 -12 |
-| 151 | merged | failure, skipped | perf(formula): parallel 7-pod multi-API engine (DeepSeek/OpenRouter/Gemini/Claude), -55.7%/-60.3% LLM wire bytes & -70%..-85% stage latency (W4-PARALLEL-PIPELINE) | +1546 -272 |
-| 150 | merged | failure, skipped | feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER) | +544 -30 |
-| 149 | merged | failure, skipped | feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate | +1634 -29 |
-| 148 | merged | failure, skipped | feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5 | +1043 -33 |
-| 147 | merged | failure, skipped | feat(juju-lite): Studio Pulse feed, fixed Universal Search + LOT archive, CmdK 13 destinations, Chat/Guide polish & 44px phone CSS (W2-4) | +1311 -195 |
-| 146 | merged | failure, skipped | feat(juju-lite): eliminate 309 Ideas CSP errors, upgrade Approvals Money Gate, real Mac RAM in Computer & master guards in Videos (W2-3) | +747 -81 |
-| 145 | merged | failure, skipped | feat(juju-lite): kill 225Hz Numbers & 382-req pairing loops, consolidate Settings 15->8 & upgrade Numbers scorecard (W2-2) | +1216 -124 |
-| 144 | merged | failure, skipped | feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1) | +1439 -89 |
-| 143 | merged | failure, skipped | feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog | +173 -31 |
-| 142 | merged | failure, skipped | feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5) | +846 -22 |
+
+## 215. feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director
+
+## Summary
+Delivers PR #3 of Directive 5 (`runs/prompts/overlord-suite/05_CHANNEL_DNA_ANTI_TEMPLATE_OVERLORD.md`): wires `channel_dna.py` and 7-Axis `anti_template_memory.py` into `channel_context.py`, `longform_script_engine.py`, and `chapter_swarm_director.py` with full `$0.00` integration test coverage.
+
+### Owned Scope (4 files strictly)
+- `apps/juju-lite/channel_context.py`:
+  - Records `nilotic_notes_invited` in `load_seal_belief_ground`, keeps RedSeal LOT universal human self-mastery free of forced Kemetic anchors when Nilotic notes are not invited (`<= 220` tokens), preserves byte-identical `BASE_BUNDLE` prompts when `title==""` and `brief==""`, and strictly isolates non-LOT custom RedSeal channels from `Loop/data/loop/lot/beliefs.json`.
+- `apps/juju-lite/longform_script_engine.py`:
+  - Wires the 6 canonical `NARRATIVE_SPINES` with `ban_last=4` via `anti_template_memory.pick_narrative_spine` while preserving legacy 4 spine aliases (`LEGACY_STRUCTURAL_SPINE_ALIASES`).
+  - Updates RedSeal voice to universal human self-mastery (topic-invited Nilotic notes only; zero `beliefs.json` / Kemetic bleed on non-LOT custom RedSeal channels).
+  - Upgrades `score_cross_channel_distinctness` + adds `evaluate_cross_channel_distinctness` (`min_score >= 0.85` across Red/Orange/Yellow briefs; same-Seal cosplay penalized `<= 0.65`).
+  - Adds `audit_script_channel_dna` & `enforce_script_channel_dna_gate` (Rat #3 blind classifier Seal-Cosplay rejection, D2 Orange 0-`Breathe...` stripping/lock, zero Kemetic bleed outside LOT, Yellow boardroom cliché & non-Act-5 clock rejection).
+- `apps/juju-lite/chapter_swarm_director.py`:
+  - Supports 6+ visual openings including `folio_manuscript_open` (`folio_page_live` + `opening_archetype` tracking in `apply_contract_to_pods` / `realized_opening`) and set-piece notes.
+  - Extends `apply_visual_ban` with D3 cross-history `banned_artwork_keys` cutting different-SHA scans of previously used artworks (failing loud on emptied slot).
+  - Enforces D2 strict timepiece law across ALL Seals (`0` clocks outside Yellow Act 5, max `1` in Yellow Act 5; Rembrandt `"Night Watch"` exempt).
+  - Adds Rat #2 per-artist cap (`<= 3`/film) & D4 European cultural cap (`<= 50%`/film) audit + deterministic repair (`audit_artist_and_culture_caps`, `enforce_artist_cap`, `enforce_european_cap`) wired into `audit_chapter_picks` and `critic_repair_picks`.
+  - Adds Rat #1 `enforce_template_distance_floor` (O(1) incremental text-free budget check, preserves opening/locked shots & adjacency) wired into `run_chapter_swarm`.
+  - Records full 7-axis fingerprints (`narrative_spine`, `set_pieces`, `color_temp_variation`, `pacing_profile`, `cultural_priority_region`, `used_artwork_keys`, `artist_counts`, `cultural_mix`, `template_sequence`) scoped by `channel_id`.
+- `apps/juju-lite/test_channel_dna_wiring_141.py` (NEW): 11 `$0.00` integration tests covering every wired enforcement path and Rat #1–#3 repair/rejection.
+
+## Verification (Measured in `.worktrees/wt-dna-003`)
+- `pytest test_channel_dna_wiring_141.py test_channel_dna_unit_141.py test_v140_poteto_layered_prompts.py test_overlord_batch_and_qc_141.py test_overlord_seal_concept_brief_141.py test_compound_brain_core_141.py -q`: **189 passed** (66.10s)
+- `pytest test_deepseek_live_vigor_126.py -k "anti_template or rotation or music or opening or triptych or fingerprint or lesson or contract" -q`: **8 passed, 31 deselected** (78.56s)
+- `pytest test_no_vanity_dossier_intro_126.py test_budget_removal_and_brain_ux_126.py -q`: **87 passed** (23.12s)
+- `python3 scripts/juju_law_lint.py`: **8/8 passed** (36.64 ms)
+- `git merge-tree --write-tree origin/main HEAD`: clean (`5531111ce3ed89c0f6e523a63a721739d67a165c`)
+
+### Baseline Note (`test_audit_catches_every_planted_pick_fault`)
+Pre-existing baseline failure on `main`: commit `65b54649` (PR #201) added single-choke-point `fit_hard_fail` pruning in `PodContext.__init__`, which prunes the planted `"Bronze map of the delta"` (#1) and `"Shutterstock temple photo"` (#2) fixtures and shifts `"Antique wall clock"` (#3) to `n=1`. Out of scope here (unowned test file; PR #201 hard-fail pruning preserved intact).
+
+## 214. feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm
+
+## Summary
+- Wires `apps/juju-lite/compound_brain.py` cleanly into Juju Lite's backend spine:
+  - `prompt_compiler.py`: bounded `variable_suffix` learned-memory injection (KV-prefix byte-locked; `BASE_BUNDLE` byte-identical on empty/default DB).
+  - `pipeline.py`: Loop 1 human correction capture in `request_changes`, learned-rule enforcement in `qc_script`, style-guide rollback snapshots on auto-relearn, plus closes cross-owner `agent_memory` leak at `L4513`.
+  - `chapter_swarm_director.py`: Loop 2 critic-repair harvesting & Loop 3 Echo Decay carry/slot consumption without adding bytes to default pod system prompt.
+  - `youtube_sync.py`: fail-soft Loop 3 YouTube outcome ingestion safe on minimal `:memory:` DBs.
+
+## Verification
+- Bar pytest: **197 passed, 0 failed** (including **5,000/5,000 chaos trials**).
+- Adjacent regressions: **32 passed, 0 failed**.
+- `juju_law_lint.py`: **8/8 PASS**; `python3 -m jstack status`: exit 0.
+
+## 213. feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py
+
+## Summary
+
+## Changes (Strictly Owned Files Only)
+- `apps/juju-lite/server.py`
+  - Imported `channel_dna` and `anti_template_memory` cleanly at module level.
+  - Wired read-only in-memory `dna_profile` hydration into `_hydrate_channel` (preserving stored `style_json["dna_profile"]`, compatible with `settings.js::resolveChannelDnaCardData`, zero DB mutation on read).
+  - Wired Rat #4 / D6 zero-code isolated DNA auto-generation + fail-loud HTTP `400` validation into `POST /api/channels` (preserving full backward compatibility without `seal`, hard-locking `prompt_pack="default"`, `lot_beliefs_allowed=False`, `shared_with_lot=False`, and per-channel slug-scoped ledger & memory paths).
+  - Added viewer-scoped (`scope.require_channel` -> HTTP `404` cross-user isolation) endpoints:
+    - `GET /api/channels/{channel_id}`
+    - `GET /api/channels/{channel_id}/dna` (DNA profile + constitutional validation + isolated live 7-axis rotation preview, zero host path leaks)
+    - `PATCH /api/channels/{channel_id}/dna` (partial DNA customization with fail-loud HTTP `400` on Yellow white-on-yellow ink, Orange `breathe_allowed=True`, non-LOT `lot_beliefs_allowed=True`, `max_european_share > 0.50`, `max_works_per_artist > 3`, out-of-envelope `kelvin_range`, or unsafe ledger paths; persists to `style_json["dna_profile"]` and broadcasts `channel.updated`).
+  - Hardened `PATCH /api/channels/{channel_id}` against non-LOT `prompt_pack` smuggling and stale cross-seal DNA on seal switch.
+  - Enriched `GET /api/channels/{channel_id}/rotation` to preserve all legacy 4-axis keys (fixing empty-dict drop from `film_log.__getattr__`) AND attach live isolated `axes_7` 7-axis rotation contract.
+- `apps/juju-lite/test_channel_dna_server_141.py`
+
+## Verification (Measured, `$0.00` Local)
+- `pytest test_channel_dna_server_141.py test_w6_final_privacy_and_cleanup_126.py test_morning_3channel_multiuser_126.py test_v140_poteto_layered_prompts.py test_compound_brain_core_141.py -q`: **159 passed**
+- `pytest test_channel_dna_unit_141.py -q`: **25 passed**
+- `pytest test_jlr_wire_bench.py -q`: **6 passed** (run together with `test_channel_dna_server_141.py`: 13/13 passed)
+- `pytest test_seal_desk_engine_126.py -k test_post_timeline_candidates_end_to_end_with_real_engine -q`: **1 passed**
+- `pytest test_ui_text_economy_126.py -q` (post-commit): **7 passed**
+- `python3 scripts/juju_law_lint.py`: **8/8 passed**
+- `git merge-tree --write-tree origin/main HEAD`: clean (`c99c213481159bcddb0ac255d4dfe3ae5f8f3c73`)
+
+## 212. feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos
+
+## Summary
+Closes all 4 REAV visual craft gaps in pure Rust (`crates/juju-potion-fast/`) + adds a 10,000-trial deterministic Rust Visual Chaos Suite, verified by independent Adversarial Critic (`VERDICT: PASS (0 blockers)` on `4b0798ba` after closing all 4 blockers `[B1]`–`[B4]` + `[N1]`/`[N2]`):
+
+- **Gap 1 (Head-Box Crop Lock & Intimate Face Grammar):** Upper-third `0.26` portrait crop anchor on `400x1200` tall portraits; 100% `face_safe_crop_bbox` enclosure across `1.00->1.045` push-ins with 1-ULP `lo <= hi` panic guard (`[B1]`); cinema desk-lamp vignette.
+- **Gap 2 (Three Pillars Progressive Stage Builds + Selective Spotlight Blur + Anti-Overlap):** Staggered `open_t` triptychs reveal smoothly over living Gaussian-blurred `beat.backdrop` (zero `#000000` voids); eased `focus_timeline` spotlight shifts; spatial anti-overlap eliminates `ch1_s08` scroll-over-cutout collision (`185,428px -> 0px`).
+- **Gap 3 (Soft-Card Matte, Luma Floor >= 65, Baked ×0.68 Dimmed Title Plate & Strict Hygiene):** Targeted `resolve_window_luma_policy` preserves Rembrandt obsidian blacks & all 3 NEON fast paths (`[B2]`) while lifting dark etchings/shredded dark robes to `>= 65` luma; cached un-faded monotonic `center_title` `×0.68` plate dim with zero mid-fade flash (`[B3]`); hard `floor(0.82*H)` descender+shadow clip (`[B4]`); `pure_bw_only` zero-color lock; UTF-8 safe Unicode titlebar truncation.
+- **Gap 4 (Bygone Verbatim Folio Word-Sync + Crimson Accent + Jade Mint Ban):** `FolioWordTiming` / `start_s` / `end_s` lock highlight sweep to `words.json`; `crimson_verbatim` (`#CC2222`) preserves `#050608` ink; fail-closed Jade Mint (`#B7E5BA`/`#299675`) ban in Folio & Manifest.
+- **10,000-Trial Rust Visual Chaos Suite:** `visual_chaos_10k.rs` passes `10,000/10,000` trials (`20.53s`, `< 100 MB` RSS) + `1080p` spot checks + `122/122` Rust tests green.
+
+## 211. feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI
+
+## Summary
+- Upgrades **Settings › Studio Memory**, **Settings › Craft & Laws › Style Guide**, and **Settings › Craft & Laws › Quality Checks** in plain creator English (zero JSON keys, DB column names, `T1..T5`/`M1..M7` codes, or gate numbers):
+  - Active Hit Carry (Echo Decay 90%/70%/50%) banner, Learned Rules & Memory list with friendly trust/stage pills, `Checked in code` badge, contradiction warnings, and 1-click **Pin / Retire / Revert**.
+  - "What Your Winners Did Differently" (Shadow Sieve) & "Model Reliability" plain-English cards.
+  - 1-click **Revert last style update** on Style Guide and **Undo / Revert rule** after saving a rule in Quality Checks.
+  - Bumps `web/sw.js` cache version to `juju-lite-v126-gold-11`, keeps `_setAutoLoad.reset(` count == 13, 0 inline onclick/onerror, `app.css` untouched.
+  - Updates `docs/JUJU-LITE-UX-ARCHITECTURE.md` and adds `apps/juju-lite/test_compound_brain_ui_141.py`.
+
+## Verification
+- Bar pytest (7 suites): **124 passed, 0 failed**.
+- Adjacent UI tests: **12 passed**.
+- `node --check` 4/4, `juju_law_lint.py` 8/8, markdown audit 99/100, live Brave 390x844 & 1440x900 0px overflow.
+
+## 210. docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70
+
+1-line doc update per Ambi: updates Inworld 20m film cost note in `docs/OVERLORD_POTETO_PROTOCOL.md` from `~$1.30–$1.50` to `~$0.60–$0.70`.
+
+## 209. fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load
+
+Post-merge empirical canary on primary `main` (`2dd4d914`) caught `offline_vault_integrity` hashing 74 real vault PNGs in `75.54s` under 7-fleet M1 CPU load (`load 74.8`), tripping the initial `45s` `C5_SEALS_DOCTOR` timeout (worktrees skip gitignored vault PNGs so they ran in `8–14s`). Calibrates `C5` timeout to `120s`, `O6` smoke timeout to `135s`, and `O9` high-load total wall bound to `155s` while keeping pure in-process chaos `cpu_s < 5.0s` & `peak_rss_mb < 200.0 MB` unchanged.
+
+## 208. feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon
+
+## Summary
+Fuses Poteto Autopilot rules (R1..R13) with Overlord Meta-Formula v3.0 (1.4.2+, PR #192-#203) into executable zero-drift tooling, updated canon docs, and a 2,500-trial planted-fault chaos suite.
+
+### What Changed (7 Strictly Disjoint Files, 0 Tier-0 Protected Files Touched)
+- `scripts/overlord_snapshot.py`: Auto-extracts live Ground-Truth Snapshot (git SHA, merged PRs, active peer worktree disjoint fences, 3-path Rust binary SHA-256 parity, live `:4800` & `cloudflared` PIDs, free disk GiB, live `MUMU_MAX_USD_PER_VIDEO` spend policy, AST-read `BASE_BUNDLE`/`SUPERVISOR_CAP`) + deterministic Overlord v3.0 prompt formula linter (`--lint-prompt`, `--lint-suite`).
+- `scripts/overlord_canary.py`: 60-second mid-run empirical canary (`C1` Tier-0 protected guard, `C2` 3-path binary parity, `C3` `juju_law_lint`, `C4` `pins-check`, `C5` `redseal doctor` with full 18/18 functional `seal_recolor` fallback & 48/50 `lock_primitives` gate, `C6` disk floor, `C7` live `:4800` health, `C8` real 1080p30 Ch1 render + cut-flash + `motionqa`).
+- `scripts/overlord_critic_packet.py`: Automated Independent Adversarial Critic (`R6`) review packet with Tier-0 guard, peer-worktree collision intersection, test-contract landmines, and 9-domain Self-Yelling Craft Lexicon & Rat-Strategy checklists.
+- `scripts/test_overlord_harness_142.py`: 2,500-trial in-process chaos & planted-fault test suite proving invariants `O1..O9` + Critic `[B1]-[B4]` regressions (`$0.00`, `< 200 MB` RSS, AST `stdin=subprocess.DEVNULL` proof).
+- `docs/OVERLORD_POTETO_PROTOCOL.md`: Canonical Poteto x Overlord v3.0 protocol replacing retired `docs/poteto/*` references.
+- `crates/juju-skills/packs/juju-poteto-autopilot/SKILL.md` (v0.3.0) & `crates/juju-skills/packs/ask-juju/SKILL.md` (v0.9.0): Updated to 1.4.2+ canon with zero `skill.json` or `pins.txt` edits.
+
+### Adversarial Critic (R6) & Empirical Proof
+- **Round 1 Critic:** `VERDICT: BLOCKED (5 blockers, 6 nits)` — caught `C5` `seal_recolor` & `lock_primitives` gate-softening bypasses, `C5` clean-recovery false-fail, prompt linter `2.24` FPs/bypasses + `mockups/v5/*.html`, and `O9` load-flake.
+- **Round 2 Critic:** `VERDICT: PASS (0 blockers)` on `193d1921` after closing all 5 blockers + 6 nits with permanent planted-fault regressions.
+- **Empirical Verification (M):** `pytest scripts/test_overlord_harness_142.py -v` **10/10 PASSED** (`14.03s`); `overlord_canary.py --fast --branch-only --check-live` **CANARY: PASS** (`14.15s`, `:4800` HTTP 200); real `C8 --render-ch1` 1080p30 canary **PASS** (`cuts=9, flashes=0, motionqa rc=0`); `overlord_snapshot.py --lint-suite` **8/8 PASSED (0 violations)**; `juju_law_lint.py` **8/8 PASSED**.
+
+## 207. feat(script-overlord): 6 adaptive spines/openings, 7 rat-killers, folio verifier & slop repair
+
+## Summary
+Wave 1 of Script Engine Overlord (`02_SCRIPT_ENGINE_REAV_PLUS_OVERLORD.md`):
+- **Adaptive 6-Spine & 6-Opening Anti-Template Rotation (`apps/juju-lite/anti_template_memory.py`):** Added 6 distinct rotatable narrative spines (`BYGONE_VERDICT_LADDER`, `THREE_PILLARS_HELD_PROMISE`, `INNER_ROOM_AUTOPSY`, `POWER_ROOM_DECONSTRUCTION`, `PERCEPTION_GLITCH_TRIAL`, `TWO_MIRROR_CONVERGENCE`) and 6 opening archetypes with 4-film LRU non-repetition per Seal (`SPINE_BAN_LAST=4`, `SCRIPT_OPENING_BAN_LAST=4`, `SCRIPT_ROTATION_N=6`), wired into `compute_novelty_contract` and `fingerprint_from_timeline`.
+- **Craft Polisher Rat-Killers, Planted-Poison Shield & Slop Repair (`apps/juju-lite/craft_polisher.py`):**
+  - Tightened opt-in `_CARD_ROWS["script"]` (`<= 1400 B`, `0` em-dashes, RedSeal Nilotic ground strictly optional background, zero cross-stage leaks).
+  - Hardened `score_script_craft` against all 7 rat strategies (Fake-Anchor, Pseudo-Rhythm, Premature-Payoff, Unvisualizable-Monologue, Silent-Concept-Drift, Weak-Model Word-Count/Padding Bloat, Forced-Kemet + Cross-Seal Kemetic Leak), 50+ pseudo-poetic clones, disguised `Not X. It's Y.`, exclamation marks, subscribe begs, artwork pointing, LLM meta-chatter, and OCR Folio verification against `powers/folio/quotes.json`.
+  - Added quote-safe, fixpoint-idempotent `repair_script_slop`.
+
+## Verification
+- Independent Adversarial Critic (`3b048211`): **VERDICT: PASS (0 blockers)** (all 10 Round-1 blockers B1–B10 + NB1/NB4/NB5 closed).
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS**; `python3 -m jstack status`: **17/17 clean**.
+- Pytest: **191/191 PASS** across `test_v140_poteto_layered_prompts`, `test_p5_autopolish_prompts_skills_137`, `test_overlord_reav_weakmodel_141`, `test_no_vanity_dossier_intro_126`, `test_overlord_chaos_swarm_140`, `test_overlord_fit_hygiene_141`, `test_overlord_batch_and_qc_141` + 8/8 novelty tests in `test_deepseek_live_vigor_126`.
+- Zero Tier-0 protected files touched; default prompt bundles byte-identical; `KEMETIC_PROSE` 100/100; 0 FPs on 7,283 words of real Bygone + Three Pillars transcripts.
+
+## 206. ui(setup): live VERSION on /setup/{user}, auto-update browser CTA & quiet on-update 1-line notice
+
+- Adds `Open in browser (auto-updates)` secondary CTA on `/setup/{user}`.
+- Exposes single-line `app_release_note` on `/api/health`.
+- Quietly shows `Version vX.Y.Z` in Account & Studio popover (click for 1-line what's new); update button + pill only appear when a newer studio version is available; auto-refresh shows `Updated to vX.Y.Z · <1-line change>`.
+- Bumps `sw.js` cache to `juju-lite-v126-gold-10`.
+- Verified: 37/37 tests (incl. `test_setup_version_and_autoupdate_141.py`, `test_ux_cohesion_126.py`, `test_w5_grill_ux_126.py`), 7/7 UI text economy, 8/8 law lint, `node --check` clean.
+
+## 205. feat(juju-lite): PR #1 Hard Channel DNA Constitution & 7-Axis Anti-Template Engine
+
+## Summary
+Delivers PR #1 of the Channel DNA & Anti-Template Overlord (`runs/prompts/overlord-suite/05_CHANNEL_DNA_ANTI_TEMPLATE_OVERLORD.md`) at `$0.00` local compute, strictly scoped to 3 owned files:
+
+1. **`apps/juju-lite/channel_dna.py` (NEW):**
+   - `CHANNEL_DNA_SCHEMA = "juju.channel_dna.v1"` & `SEAL_DNA_PROFILES` (`redseal`, `orangeseal`, `yellowseal`) locking palette/Kelvin envelopes, folio tints, accents, thumbnail ink physics (`#0A0D0E` ONLY on Yellow `#FFD000`), grain, Breathe rules (`0` on Orange), OS-window shares, face floors, timepiece laws (`act_5_max_1` on Yellow), banned tropes, and voice registers.
+   - Cultural/regional & artist classifiers (`classify_cultural_region`, `is_european_work`, `extract_artist_key`, `canonical_artwork_key`, `audit_cultural_and_artist_diversity`) enforcing `<= 50%` European cap and `<= 3` works/artist/film (Rat #2 + D3/D4).
+   - Blind Picture-Off text classifier (`classify_seal_from_text`), Blind Sound-Off frames classifier (`classify_seal_from_frames`), Nilotic topic gate (`topic_invites_nilotic_notes`), token/breathe detectors, and Seal-Cosplay purity auditor (`audit_script_seal_purity`, Rat #3 + D2/D5).
+
+2. **`apps/juju-lite/anti_template_memory.py` (MODIFY):**
+   - Upgraded from 4 axes to full enforced **7-Axis Anti-Template Engine** while preserving 100% backward compatibility with `chapter_swarm_director.py` and `test_deepseek_live_vigor_126.py`:
+     - Axis 1: 6 visual openings (`folio_manuscript_open` added, `ROTATION_N = 6`).
+     - Axis 2: 6 canonical `NARRATIVE_SPINES`, never repeating within 4 films (`pick_narrative_spine`).
+     - Axis 3: `pick_set_piece_placement` rotating triptych, progressive build, chromatic exhale, and 2 folio reading chapters (backward-compatible `contract["triptych"]`).
+     - Axis 4: `validate_approved_tracks` (rejects classical/unlisted) + rich deterministic `rotate_music` permutations maximizing Kendall-tau with 0 consecutive opening/climax/closing/full-order collisions.
+     - Axis 5: `pick_cultural_diversity_target` rotating global non-European museum traditions under `<= 50%` European and `<= 3`/artist caps.
+     - Axis 6: `pick_color_temp_arc` rotating 5 tonal variations clamped strictly inside each Seal's matrix Kelvin envelope.
+     - Axis 7: `pick_pacing_signature` rotating 5 profiles inside craft band (`text_free` `[0.76, 0.88]`, `mean_shot_s` `[4.4, 5.4]`).
+   - Distance metrics & Rat #1 defense: `template_ngrams`, `template_ngram_jaccard_distance`, `music_kendall_tau_distance`, `era_l1_distance`, `pairwise_structural_distance`, `check_template_distance_floor` (`TEMPLATE_NGRAM_DISTANCE_FLOOR = 0.25`).
+   - Channel-scoped `FingerprintLedger.history(..., channel_id=...)`, full 7-axis `fingerprint_from_timeline`, cross-history `banned_artwork_keys` in `contract["visual_ban"]`, and crisp path/money-free `pod_brief_lines`.
+
+3. **`apps/juju-lite/test_channel_dna_unit_141.py` (NEW):**
+   - 20 `$0.00` in-process unit & adversarial tests covering all new APIs, Rat #1–#4 defenses, blind sound-off/picture-off classification, channel ledger isolation, and a 50-film × 3-Seal (150-film) sequential non-cloning proof.
+
+## Verification (Measured, Post-Final-Edit)
+- `python3 -m py_compile apps/juju-lite/channel_dna.py apps/juju-lite/anti_template_memory.py apps/juju-lite/test_channel_dna_unit_141.py`: PASS (3/3)
+- `python3 scripts/juju_law_lint.py`: **8/8 passed** (46.89 ms)
+- `python3 -m pytest apps/juju-lite/test_channel_dna_unit_141.py apps/juju-lite/test_deepseek_live_vigor_126.py apps/juju-lite/test_v140_poteto_layered_prompts.py -q`:
+  - **94 passed, 1 failed** (20/20 `test_channel_dna_unit_141.py`, 36/36 `test_v140_poteto_layered_prompts.py`, 38/39 `test_deepseek_live_vigor_126.py` — the single failure `test_audit_catches_every_planted_pick_fault` is a pre-existing `origin/main` failure in untouched `chapter_swarm_director.py`, measured identically on untouched baseline before edits: 74 passed, 1 failed).
+
+## 204. feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7)
+
+## Summary
+- Adds unified `zsh.00`-deterministic 4-loop Compound Brain engine (`apps/juju-lite/compound_brain.py`):
+  - **Loop 1:** Human correction -> 4-field Poteto Lesson (`case, wrong, rule, caught_by`), contradiction detection, code-gate promotion, optional Ambi-only `AMBI-EAR.md` sync, atomic rollback snapshots.
+  - **Loop 2:** Critic-repair harvesting & Model Reliability Ledger (`repeat_defects >= 2` auto-tightens stage hints & emits `T4` lessons).
+  - **Loop 3:** Real YouTube outcome loop (Outlier `>= 2.5x` Golden Exemplar + Echo Decay `90% -> 70% -> 50%`, Underperformer `<= 0.5x` Winner-vs-Flop Shadow Sieve, Anti-Overfit sample floor).
+  - **Loop 4:** Anti-bloat distillation (`T1..T5` believability monotonicity, half-life decay, code-promoted prose deduplication, bounded `<= 5` / `<= 1200 B` injection, 1-click Pin/Retire/Revert).
+- Additive SQLite schema migrations in `apps/juju-lite/db.py`, surgical hooks in `anti_template_memory.py` & `enforcers.py`.
+- 76 new core + `M1..M7` invariant tests in `apps/juju-lite/test_compound_brain_core_141.py`.
+
+## Verification
+- `pytest apps/juju-lite/test_compound_brain_core_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py apps/juju-lite/test_w6_final_privacy_and_cleanup_126.py apps/juju-lite/test_p5_autopolish_prompts_skills_137.py -q`: **150 passed, 0 failed**.
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS**.
+- `python3 -m jstack status`: exit 0.
+
+## 203. 
+
+Closes Ambi's 13 Dec 2026 standalone batch, money-gate, and lightning-fast self-healing order:
+
+
+2. **Tier 2 Lightning-Fast Museum Auto-Rescue:**
+   - `apps/juju-lite/chapter_swarm_director.py` (`tier2_museum_rescue`): when Tier 1 menu-swap leaves 1..18 failing fit/junk/dark-cutout shots, runs ONE bounded museum-only rescue harvest (`met_museum`, `cleveland_museum`, `wikimedia`, `va_museum`) under `BatchVisualClaimLedger` + film-wide SHA/dHash=24 guards, persists `candidate_packs.json`, re-stitches once, and re-audits.
+
+   - `apps/juju-lite/pipeline.py`: atomic `batch_state.json` checkpoints; crash/sleep resume skips finished films, seeds their pictures into `BatchVisualClaimLedger`, and resumes unfinished films from saved `script_swarm_input.json` + query-verified harvest cache.
+   - `apps/juju-lite/web/js/api.js` + `web/js/views/ideas.js`: `+ Batch` toggle on Seal cards, Batch Queue bar (`Make Batch`, `Continue Batch`), account-switch privacy wipe, and plain creator English copy.
+
+### Verification
+- 199/199 targeted pytest tests + 11/11 UI text economy & UX tests + 8/8 `juju_law_lint.py` PASS.
+- 0 Tier-0 protected files touched.
+- Independent Adversarial Critic audited twice; all 9 blockers + 2 recheck findings fixed with permanent regression tests.
+
+## 202. feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview
+
+## Summary
+Delivers **PR #2 of the Channel DNA & Anti-Template Overlord** across strictly the two owned UI files:
+
+- **`apps/juju-lite/web/js/views/settings.js`**
+  - Rendered compact 4-cell **Channel DNA Profile Cards** (`class="jlv-dna-profile-card"`, `data-channel-dna-card`, `data-dna-seal`) right below each channel's Brain Hub in **Settings › Channels**:
+    1. **Palette & Ink** (Folio/Accent/Ink swatch chips + Kelvin LUT + ink physics + grain)
+    2. **Voice & Rituals** (register + Breathe/timepiece/zero-Kemetic laws; explicit LOT vs isolated custom RedSeal distinction)
+    3. **Anti-Template Floor** (`7-Axis Rotation`, `<= 50% European`, `<= 3/artist`, `OS-Window 20%` on Orange, Seal face floors)
+    4. **Isolation & Scope** (plain-English `Own artwork ledger · Own memory scope · 0 shared artworks`, zero raw filesystem paths)
+  - Preserved `renderReloadSealsButtonHtml()`, all existing channel controls/IDs, `1.2.6` parity, and `app.css` untouched.
+
+- **`apps/juju-lite/web/js/modals.js`**
+  - Added pure exported helpers `buildNewChannelDnaPreview(seal)` and `renderNewChannelDnaPreviewHtml(seal)` plus `NEW_CHANNEL_ISOLATION_BADGE`.
+  - Wired a live **Isolated Channel DNA Preview** box (`#nc-dna-preview`, `data-nc-dna-preview`) into `openNewChannelModal()` that appears when RedSeal, OrangeSeal, or YellowSeal is picked, displaying palette/folio/ink physics, Breathe/ritual rule, `<= 50% European` + `<= 3/artist` caps, and the explicit badge `"Auto-isolated: own artwork ledger, own memory scope, zero LOT prompt bleed"`.
+  - Passed `isolate_dna: true` in the `POST /api/channels` payload while preserving every existing modal ID and the 3-click no-default-Seal flow.
+
+## Verification (Measured)
+- `node --check apps/juju-lite/web/js/views/settings.js` & `modals.js`: exit `0`
+- Required pytest suite (`test_w2_settings_numbers_gold_126.py`, `test_fd3_autosense_standalone_137.py`, `test_v140_launch_ui.py`, `test_ui_text_economy_126.py`): **69 passed** (`15.06s`)
+- `python3 scripts/juju_law_lint.py`: **8/8 passed** (`33.1 ms`)
+- Owned files check (`git diff --name-only main...HEAD`): ONLY `apps/juju-lite/web/js/views/settings.js` and `apps/juju-lite/web/js/modals.js`.
 
 ## 201. fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33)
 
@@ -374,90 +609,3 @@ Aligns Juju Lite's Thumbnail Manager, Packaging Team bot specs, channel prompts,
 ## 156. perf(juju): Loop #2 — Brotli + safe static minify + slim bootstrap (-85% cold wire bytes), 143.7 fps Potion (4.59m/22m master, SSIM 0.9946) & -73.7% stitch (W5-GRILL-TECH)
 
 Cuts /api/bootstrap -61.5% br (-91.5% vs raw -> 62.2 KB) and combined cold load to 562.2 KB br (-85.0% vs raw) via safe mtime-cached in-memory JS/CSS minify + Brotli q10/q5 + compact bootstrap (enabled skills & pending approvals 100% intact); pushes Rust Potion to 143.7 fps (4.59m projected per 22m 1080p30 master, 11.38x raster vs Dec 11, SSIM 0.9946 / PSNR 50.25 dB vs libx264); cuts formula_stitch stages -73.7% (54.0s -> 14.2s) and still-qa raster -36.1%. Tests: 103 Rust + 53 pytest + 8/8 law lint.
-
-## 155. perf(juju-lite): GZip + SHA-256 ETag 304 + API dedupe (-81.5% cold API, -100% steady poll, -58.9% session / -91.1% vs raw) (W4-HALF-BYTES)
-
-Adds GZipMiddleware, weak ETag/304 across all hot API & static routes, client-side ETag cache + mutation invalidation + in-flight GET dedupe + hidden-tab poll pause in api.js, compact /api/overview, dynamic apps/juju-lite/VERSION reader, and sw.js gold-3 bump. Measured: -81.5% cold target APIs, -100% 5-cycle polling (35/35 HTTP 304), -58.9% session bytes vs prior HEAD (-91.1% vs raw). Tests: 96/96 passed, law lint 8/8.
-
-## 154. perf(potion): 8.62x Rust raster + NEON YUV420p pipe + VideoToolbox (-74.2% render time -> 5.86m/22m master, SSIM 0.9867) (W4-RUST-TURBO)
-
-Cuts 1080p30 steady render+encode time -74.2% vs libx264 (29.0 -> 112.7 FPS; projected 22m master 22.73m -> 5.86m) and -65.1% vs prior VideoToolbox while IMPROVING VideoToolbox quality (SSIM 0.9749 -> 0.9867, PSNR 39.74 -> 43.25 dB). Single-thread raster 8.62x faster (123.94 -> 14.38 ms/frame), pipe traffic -62.5% (NEON YUV420p), zero-barrier ring pipeline, peak RSS 681.7 MB, runtime fallback to libx264. Tests: 101+2 Rust + 4/4 pytest + 8/8 law lint.
-
-## 153. feat(juju-lite): single-source 1.3.6 VERSION, live DB 3:18 AM screenshot cleanup & 3-channel multi-user morning proof (W4-VERSION-3CH)
-
-
-
-## 152. fix(juju-lite): W3-GOLD visual gauntlet (254/254 browser checks, 563/563 pytest), archive privacy, per-user theme & UX Mermaid doc
-
-
-
-## 151. perf(formula): parallel 7-pod multi-API engine (DeepSeek/OpenRouter/Gemini/Claude), -55.7%/-60.3% LLM wire bytes & -70%..-85% stage latency (W4-PARALLEL-PIPELINE)
-
-Measures -55.7% raw (-60.3% cached) LLM wire bytes on 137-shot RedSeal script (98,972 B -> 43,824 B / 39,288 B) with 100/100 readiness & 0 duplicates; cuts 7-pod swarm wall time -70.1%, 7-act script engine -82.7%, critic repair -85.2%, bounded voice -73.6%; unblocks DeepSeek Direct, OpenRouter, Gemini 2.5/3/4, and Claude with prompt caching & <think> stripping. Tests: 162+40 passed, law lint 8/8.
-
-## 150. feat(formula): structurally block vanity Dossier/Presentation/channel-name intros across all 4 layers (W3-NO-DOSSIER)
-
-Adds shared find_vanity_brand_leak guard across longform_script_engine, chapter_swarm_director, formula_stitch, and seal_desk_engine compile_direct_v2_manifest; strips dossier/presentation credit-card prompts from blueprints & skills while preserving 100% of LOT Kemetic worldview & channel voice. Tests: 74 new + 229 across 7 suites, law lint 8/8, text economy 7/7.
-
-## 149. feat(seals-1.3.5): divider-free blueprints, bottom_monument, mixed_media_collage & verified_approved gate
-
-Rebuilds JUJU SEALS 1.3.5 engine & blueprints per Ambi's audit:
-- Removes all vertical divider lines from `asymmetric_right_type` (`packaging/nb3_seal_engine.py`) and `bp_04`/`bp_05` (`packaging/nb3_sketch_blueprints.py`).
-- Adds `bottom_monument` and `mixed_media_collage` (top/bottom/left/right/top_left/top_right anchors, opt-in `clean_negative_space`, Hard Yellow Physics) + full-fidelity 100% full-bleed `occluded_monument` with optional pixel-registered `registered_fg` cutouts.
-- Restores canonical 12-blueprint generator (`packaging/nb3_sketch_blueprints.py`) at 1.3.5.
-- Gates `TNs Juju-seal/06_SEALS_1.3.5*` indexing in `apps/juju-lite/seals_bridge.py` on explicit `"verified_approved": true` in `manifest.json`.
-- Verified: `python3 scripts/juju_law_lint.py` (8/8 PASS) and `pytest packaging/test_seals_13_engine.py apps/juju-lite/test_seals_packaging_bridge_126.py` (57/57 PASS).
-
-## 148. feat(seals-1.3.5): merge Formula museum harvester + BiRefNet authority-character cropper & wire Juju Lite 1.3.5
-
-### Summary
-Evolves JUJU SEALS to **1.3.5** — uniting present-tense **YOU-first** packaging with **real ancient authority figures & museum paintings** cropped cleanly onto tactile Red / Orange / Yellow Seal grounds at `$0.00`:
-
-- **Unified Multi-Source Seals 1.3.5 Harvester (`packaging/seals_135_harvester.py`):** Merges Formula Harvest zero-CAPTCHA museum IIIF & open-web connectors (`web_crawl_connector.py`: Met Museum CC0, Cleveland Museum of Art 3400px, V&A, Wikimedia Commons, `ddgs` + `LocalVisualIndex`) with Zero-Browser Pinterest Rabbit-Hole (`packaging/pinterest_harvester.py`) under a thread-safe `SealsAirgapLedger` (`sha256` + `dHash > 10` cross-concept dedup & air-gap against all 469 film visuals). Zero CAPTCHA/Cloudflare bypassing, zero paid API keys.
-- **BiRefNet Authority-Character Cropper (`packaging/seals_135_cropper.py`):** Single-session local `birefnet-lite.onnx` batch extractor (`powers/cut/.venv/bin/python`, worktree-safe) with connected-component dust removal, smart `hero_bust`/`half_body` portrait framing for 168px readability, edge defringing, and 3 gallery tonal modes (`monochrome_stone`, `museum_oil`, `ink_woodcut`).
-- **Engine & Juju Lite 1.3.5 Wiring (`packaging/nb3_seal_engine.py`, `packaging/seal_coherence_gate.py`, `apps/juju-lite/seals_bridge.py`):**
-  - Upgrades `SEALS_VERSION` / `SEALS_NB3_VERSION` to `"1.3.5"` and `PACKAGING_SCHEMA` to `"juju-seal-packaging/1.3.5"`.
-  - Adds `forge_seal_135_local` with `pre_cutout_rgba`, `hero_bust_crop`, `tonal_mode`, and `authority_shadow`.
-  - Hooks `seals_135_harvester` directly into `seals_bridge.py:_default_pinterest_harvest` and indexes `TNs Juju-seal/06_SEALS_1.3.5_*` at Priority 0.
-- **Proof & Tests:** Added unit tests for `seals_135_cropper` & `SealsAirgapLedger` (`packaging/test_seals_13_engine.py`); forged & visually audited **75 unique 1.3.5 masters** (25 Red + 25 Orange + 25 Yellow) + 75 editable 5-layer SVGs + 9 contact boards.
-
-### Verification
-- `python3 scripts/juju_law_lint.py` — 8/8 PASS
-- `python3 -m pytest packaging/test_seals_13_engine.py apps/juju-lite/test_seals_packaging_bridge_126.py apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_ui_text_economy_126.py apps/juju-lite/test_6bot_handoff_126.py apps/juju-lite/test_bench_coherence.py apps/juju-lite/test_jlr_wire_bench.py -q` — 89/89 PASS
-- Zero Protected Files touched; `$0.00` compute.
-
-## 147. feat(juju-lite): Studio Pulse feed, fixed Universal Search + LOT archive, CmdK 13 destinations, Chat/Guide polish & 44px phone CSS (W2-4)
-
-Adds signal-only Studio Pulse feed, fixes broken flat/grouped live Search + Memory filter + Old LOT videos ('Not made here'), wires 13 CmdK destinations, aligns Studio Director chat labels + markdown-free previews + 1-row 390px composer, raises phone tap targets to 44px, fixes clipping/scroll hints, bumps SW cache to gold-2. Tests: 15/15 new, law lint 8/8.
-
-## 146. feat(juju-lite): eliminate 309 Ideas CSP errors, upgrade Approvals Money Gate, real Mac RAM in Computer & master guards in Videos (W2-3)
-
-Replaces inline onerror handlers with CSP-safe listeners (309->0 console errors at 1440x900 & 390x844), unifies Ideas Make Film CTA & cleans lightbox/badges, adds Approvals Money Gate + Clear Test Videos confirm + deduplicated Needs Fix toast + Remote link, removes fake 16GB log in Computer, and guards finished masters in Videos. Tests: 46/46, law lint 8/8.
-
-## 145. feat(juju-lite): kill 225Hz Numbers & 382-req pairing loops, consolidate Settings 15->8 & upgrade Numbers scorecard (W2-2)
-
-Drops Numbers idle redraws from 3,964->0 (desktop) & 3,376->0 (phone), drops pair-code storm from 392->1, consolidates Settings 15->8 while keeping all 21 legacy tab IDs, polishes Craft & Laws sub-tabs, and upgrades Numbers to real velocity + unit economics + calm count-up spend. Tests: 107/107, law lint 8/8.
-
-## 144. feat(juju-lite): fix backend P0s (Files/Scenes/SVG/Skills/Theme), auto-repair Style Guide & add Pulse/Search/Velocity APIs (W2-1)
-
-Fixes Computer->Files 500, Steps->Scenes 500, sandboxed .svg 200, graceful local skills discovery, per-user theme toggle, Style Guide heading-strip + auto-repair, /api/pulse, unified /api/search + LOT archive, real Mac RAM on /api/health, measured velocity/unit economics, brainstorm topic routing, supervisor Seal skill, and soft UI monthly-cap removal (real meter/purse untouched). Tests: 78/78 + 16/16, law lint 8/8.
-
-## 143. feat(seals-1.3): exterior floodfill cutout, full-bleed asymmetric & deduped 1.3 catalog
-
-### Summary
-Polishes JUJU SEALS 1.3 local cutout/composition engine and Juju Lite 1.3 catalog indexing after visual verification of the 9-thumbnail 3x3 launch boards:
-
-- **Exterior border-connected floodfill cutout (`packaging/nb3_seal_engine.py`):** Uses fast `scipy.ndimage.label` connected components (with RGB floodfill fallback) seeded only from top/left/right borders + bottom corners so enclosed interior bone-white face/hand highlights and collars stay 100% opaque while outer white backgrounds lift cleanly with zero halo. Widens slender standing-figure guard (`>= w // 16`).
-- **Signal Terracotta bone-white ink (`#F4F1EA`):** Aligns default OrangeSeal Signal Terracotta typography with proven bone-white Anton contrast.
-- **Full-bleed asymmetric + customizable torn-paper strip (`packaging/nb3_seal_engine.py`):** Allows `asymmetric_right_type` / `asymmetric_left_type` to composite seamless 16:9 OAuth plates (`full_bleed_bg=True`) and `torn_paper_relic` to accept `strip_ground` (e.g., `crimson_velvet` on warm bone-cream prints).
-- **Deduped 1.3 pack indexing (`apps/juju-lite/seals_bridge.py`):** Deduplicates `(row_id, slot)` across `TNs Juju-seal/05_SEALS_1.3_*` and `runs/longform-20m/*/packaging/` and skips loose mirror scans when a manifest already indexed a directory.
-- **Tests (`packaging/test_seals_13_engine.py`):** Adds unit tests for interior bone-white highlight preservation during cutout, full-bleed asymmetric composition, and Signal Terracotta bone-white ink.
-
-### Verification
-- `python3 scripts/juju_law_lint.py` — 8/8 PASS
-- `python3 -m pytest packaging/test_seals_13_engine.py apps/juju-lite/test_seals_packaging_bridge_126.py apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_ui_text_economy_126.py apps/juju-lite/test_6bot_handoff_126.py apps/juju-lite/test_bench_coherence.py apps/juju-lite/test_jlr_wire_bench.py -q` — 88/88 PASS
-- Zero Protected Files touched; zero paid `GEMINI_API_KEY` calls (`$0.00` local/OAuth).
-
-## 142. feat(juju-lite): gold obsidian tokens, phone PWA sheet ergonomics, calm API errors & SW cache bump (R5)
-
-Refines tokens.css elevation/motion/tabular numerals, responsive.css phone bottom sheets & safe-area, removes budget cap from state.js, adds 13 palette destinations & plain-English API errors, bumps sw.js to juju-lite-v126-gold-1.
