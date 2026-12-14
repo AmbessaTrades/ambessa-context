@@ -1,5 +1,5 @@
 {
- "as_of": "02:35 EAT, Mon 14 Dec 2026",
+ "as_of": "04:37 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -917,7 +917,7 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "601 kept, 77 reverted, 52 inconclusive",
+ "attempts": "618 kept, 77 reverted, 52 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  16,
-  11,
-  7
+  12,
+  8,
+  8
  ],
  "sheet_written": true
 }

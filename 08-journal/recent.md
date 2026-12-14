@@ -1,6 +1,90 @@
 # Juju day log, newest first
 
-Rebuilt 02:35 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 04:37 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 493f7bf1)
+- Done: closed two new leak doors (settings keys and skill detail), tightened the file-route folders, and blocked saving scrubbed settings back. Added 8 new tests.
+- Verified: all 34 privacy tests pass at the final head. The 8 new tests fail on the base commit, and the guards pass. The probe at the head shows no leaks in the plain and id sweeps.
+- Open: final photo walks and both test sets are still running at 564fed8c (about 30-60 min). LOOKED.md and the final report are not yet written.
+- Files changed: ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/test_privacy_wall_w2.py; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/LOOKED.md
+- Status: in-progress — code and 34 tests done at head; final photo walks and test runs still running at 564fed8c
+
+---
+
+## 2026-12-14 04:28 EAT — TEHUTI — Juju Activity owner Details fold: banned 'polish check' wording renamed to 'look check' and verified in live probe
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Activity owner Details fold: banned 'polish check' wording renamed to 'look check' and verified in live probe
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 34df9ab3)
+- Deep UI walk reran with the film-open state moved last, because opening a film alone passed but failed inside the full sequence. Every state I own opens at all four sizes and both people.
+- Activity's owner Details fold said 'Polish check', which is on the banned list. Renamed it to 'Look check' and added the Details fold to the banned-word test surfaces, which went red before the fix and green after.
+- Open: the shortcuts sheet still shows 'Behind the curtain' and 'Feed' and lives in modals.js, which is not in this scope. The Watch-row probe for acceptance line 5 is written but not yet run.
+- Proof chain (lints, inventory, deep walk, audit, both probes, S03 viewer runs, studio tests) was still running at commit 8bf73f58 when this part ended. Two old pins on the merged Feed badge and pills are known.
+- Files changed: apps/juju-lite/web/js/app.js; apps/juju-lite/test_ui_banned_words_w2.py; apps/juju-lite/web/index.html; apps/juju-lite/web/js/state.js; apps/juju-lite/web/js/guide.js; runs/overlord-143/ui_2026_proof/wave2/U1-shell-kit/LOOKED.md
+- Status: in-progress — the Details fix is committed and verified live, but the full proof chain and the line 5 Watch-row probe had not finished.
+
+---
+
+## 2026-12-14 04:06 EAT — TEHUTI — Juju-lite privacy wall: yellow-seal pictures fixed, UI walks and test re-run in progress
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju-lite privacy wall: yellow-seal pictures fixed, UI walks and test re-run in progress
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 493f7bf1)
+- Deep UI walk after the fix shows 76 client errors vs 36 at base; the exhaustive screen audit shows 7 vs 9 at base. The agent was still comparing the two error lists.
+- Re-shot both photo walks on the fixed code (f2e65aa3). A full test set (pytest on 9 suites plus test_privacy_wall_w2.py) was started; its pass/fail lines were not read in this part.
+- Still open: the privacy-wall test re-run at the final head, the photo-walk results, the screen notes, and the report.
+- Files changed: ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/test_privacy_wall_w2.py
+- Status: in-progress — fix is in and photo walks re-shot; final test results and the report are still pending
+
+---
+
+## 2026-12-14 03:03 EAT — TEHUTI — Juju Lite W2-U1 shell kit: shared UI kit, merged Activity drawer and tests built; deep walk still running
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite W2-U1 shell kit: shared UI kit, merged Activity drawer and tests built; deep walk still running
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 34df9ab3)
+- Built the W2-U1 shell base: new shared kit web/js/ui_kit.js, one attention count, and the Feed and Behind-the-curtain screens merged into one #activity-drawer, with tour and tips copy fixed.
+- Inventory diff exits 0 with lost_handler at 0 after inlining the curtain click handler (the closest?.( call was hidden from the inventory). 18 intentional removals logged with reasons; no veto removed.
+- Studio test set matches the base run: 86 pass, 1 known timing failure. Two old pins (Feed badge, separate curtain and Online pills) fail because the unit merges those pieces; to be named in the report.
+- Still open: the deep-state walk on the worktree copy and a clean base web-test run (rerun from commit 2999bbe7 export) were in the background when this part ended; no final exit-predicate report yet.
+- Files changed: ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/web/js/ui_kit.js; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/web/js/app.js; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/web/js/state.js; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/web/js/tips.js; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/web/js/guide.js; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/web/styles/v2_shell.css; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/test_shell_kit_w2_u1.py; ~/.t3/worktrees/juju/t3-150c476b-3c2b169367115a5a/apps/juju-lite/test_ui_banned_words_w2.py
+- Status: in-progress — code and inventory diff done; deep walk and clean base web-test run still running, exit predicate not yet reported.
+
+---
+
+## 2026-12-14 02:38 EAT — TEHUTI — Juju Lite: privacy fix on #238 reviewed clean, pop-up walker fixed, Wave 2 builders started
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite: privacy fix on #238 reviewed clean, pop-up walker fixed, Wave 2 builders started
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a8a8b71b)
+- Ambi asked that each button and screen be understood by what it is for before any redesign. The control inventory now links about 90% of Chat's buttons to their code and runs across the whole app.
+- Fixed the pop-up photo walker: each call now sends a fresh copy of its arguments, since dialogs were failing after the first sign-in. Walker tests added and committed.
+- Added a 'removed on purpose' list to the button check so the redesign can drop fake buttons without hiding accidental losses. #239 reviews are clean; the next-items notes are committed.
+- Wave 2 started: the shell kit and privacy-wall builders are running in their own app copies. Still open: remaining screen builders, re-photographing all 145 screens, offline cache update, and merge, which still needs approvals.
+- Files changed: ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/scripts/juju_ui_inventory.py; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/scripts/juju_ui_deep_states.py; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/scripts/juju_ui_deep_states.json; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/test_ui_inventory_143.py; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/test_ui_deep_states_143.py; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/runs/pr/NEXT.md
+- Status: in-progress — Wave 2 builders running; re-photo, review and merge still ahead, and #238/#239 await approvals.
+
+---
+
+## 2026-12-14 02:36 EAT — TEHUTI — Juju Lite: privacy fix passed two clean reviews, Wave 2 builders started
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), T3 thread a3889d3e (Juju Lite total UI/UX overlord).
+- Changed: Wave 2 batch 1 launched as two Opus 5.5 medium builders in their own worktrees from feat/juju-2026-design-system-50-keywords (2999bbe7): U1 shared screen kit (port 4896) and U6a server privacy wall (ports 4898/4899). New helper seed_media.sh gives a fresh worktree the untracked pictures and films by APFS clone in ~9 s.
+- Changed: feature branch 14ff2357 (runs/pr/NEXT.md: next items from #238 and #239 reviews, billing block) and 7e23ce49 (pop-up walker reads per-unit overlay files so parallel units never edit one list; 7 tests pass).
+- Why/verdict: Ambi asked (14 Dec) for every screen redesigned from what it is for; the purpose atlas is done; the BEFORE set (159 pop-up states, 145 screens) was looked at by eye and every error assigned to a unit.
+- Status/open: #238 and #239 each hold two CLEAN reviews but cannot merge: GitHub checks are skipped because the AmbessaTrades account's the account is at its limit or its spending limit is too low. Batch 2 (Chat, Ideas, Videos, review dialogs, admin screens) waits on U1; briefs are generated from one template.
+- Related: runs/overlord-143/ui_2026_proof/{before_w2/LOOKED.md,pr_evidence/,purpose_atlas/synthesis.json,scratch/seed_media.sh}; PR #238, #239.
 
 ---
 
