@@ -1,789 +1,8 @@
 {
- "as_of": "07:00 EAT, Mon 14 Dec 2026",
+ "as_of": "08:46 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
- "pull_requests": [
-  {
-   "number": 240,
-   "title": "feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T23:17:12Z",
-   "merged": "2026-12-13T23:20:18Z",
-   "added": 69,
-   "removed": 1
-  },
-  {
-   "number": 239,
-   "title": "fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync",
-   "state": "OPEN",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T22:00:09Z",
-   "merged": null,
-   "added": 127,
-   "removed": 7
-  },
-  {
-   "number": 238,
-   "title": "",
-   "state": "OPEN",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T21:59:51Z",
-   "merged": null,
-   "added": 507,
-   "removed": 24
-  },
-  {
-   "number": 237,
-   "title": "feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T21:39:06Z",
-   "merged": "2026-12-13T21:39:34Z",
-   "added": 4269,
-   "removed": 167
-  },
-  {
-   "number": 236,
-   "title": "feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T20:25:06Z",
-   "merged": "2026-12-13T20:25:10Z",
-   "added": 471,
-   "removed": 51
-  },
-  {
-   "number": 235,
-   "title": "feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T20:00:59Z",
-   "merged": "2026-12-13T20:01:04Z",
-   "added": 852,
-   "removed": 11
-  },
-  {
-   "number": 234,
-   "title": "fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T19:40:50Z",
-   "merged": "2026-12-13T19:40:55Z",
-   "added": 604,
-   "removed": 163
-  },
-  {
-   "number": 233,
-   "title": "chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T19:31:27Z",
-   "merged": "2026-12-13T19:31:55Z",
-   "added": 265,
-   "removed": 53
-  },
-  {
-   "number": 232,
-   "title": "feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T18:42:51Z",
-   "merged": "2026-12-13T18:44:02Z",
-   "added": 8806,
-   "removed": 88
-  },
-  {
-   "number": 231,
-   "title": "fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T18:36:45Z",
-   "merged": "2026-12-13T18:38:05Z",
-   "added": 47,
-   "removed": 2
-  },
-  {
-   "number": 230,
-   "title": "feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T17:32:44Z",
-   "merged": "2026-12-13T17:34:52Z",
-   "added": 2869,
-   "removed": 97
-  },
-  {
-   "number": 229,
-   "title": "feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T16:48:06Z",
-   "merged": "2026-12-13T17:35:44Z",
-   "added": 5593,
-   "removed": 43
-  },
-  {
-   "number": 228,
-   "title": "feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T16:21:38Z",
-   "merged": "2026-12-13T16:22:30Z",
-   "added": 1893,
-   "removed": 98
-  },
-  {
-   "number": 227,
-   "title": "fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T15:20:02Z",
-   "merged": "2026-12-13T15:38:22Z",
-   "added": 147,
-   "removed": 17
-  },
-  {
-   "number": 226,
-   "title": "fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:59:20Z",
-   "merged": "2026-12-13T14:59:57Z",
-   "added": 35,
-   "removed": 15
-  },
-  {
-   "number": 225,
-   "title": "feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:58:54Z",
-   "merged": "2026-12-13T14:59:27Z",
-   "added": 2605,
-   "removed": 201
-  },
-  {
-   "number": 224,
-   "title": "feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:43:44Z",
-   "merged": "2026-12-13T14:45:10Z",
-   "added": 246,
-   "removed": 60
-  },
-  {
-   "number": 223,
-   "title": "feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:31:35Z",
-   "merged": "2026-12-13T14:32:06Z",
-   "added": 1122,
-   "removed": 212
-  },
-  {
-   "number": 222,
-   "title": "feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:00:59Z",
-   "merged": "2026-12-13T14:40:23Z",
-   "added": 3416,
-   "removed": 10
-  },
-  {
-   "number": 221,
-   "title": "feat(juju-lite): mobile-first Calendar, Ideas, Steps, List, bottom sheets & 5000-trial chaos suite (PR3)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T13:44:09Z",
-   "merged": "2026-12-13T13:44:45Z",
-   "added": 1519,
-   "removed": 117
-  },
-  {
-   "number": 220,
-   "title": "feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T13:27:21Z",
-   "merged": "2026-12-13T13:27:42Z",
-   "added": 4705,
-   "removed": 5041
-  },
-  {
-   "number": 219,
-   "title": "test(dna): PR #5 — 150-film Monte Carlo chaos, Rat #1–#4 & D1–D7 Overlord proof suite",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T13:11:42Z",
-   "merged": "2026-12-13T13:17:20Z",
-   "added": 2987,
-   "removed": 0
-  },
-  {
-   "number": 218,
-   "title": "feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, 3-tab Studio & Phone, unified approval counts",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T12:51:54Z",
-   "merged": "2026-12-13T12:51:58Z",
-   "added": 675,
-   "removed": 994
-  },
-  {
-   "number": 217,
-   "title": "feat(mobile-apk): PR #1 — bulletproof Android APK v1.4.2, dual-endpoint failover, 1-scan pairing & Windows setup fix",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T12:19:03Z",
-   "merged": "2026-12-13T12:19:21Z",
-   "added": 2702,
-   "removed": 530
-  },
-  {
-   "number": 216,
-   "title": "feat(visual-cinema): REAV Beyond Directors, Head-Box Lock, Progressive Spotlight, Rat Hunter, V1..V8 & 10k Chaos",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T11:29:50Z",
-   "merged": "2026-12-13T11:30:41Z",
-   "added": 5080,
-   "removed": 182
-  },
-  {
-   "number": 215,
-   "title": "feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T11:12:01Z",
-   "merged": "2026-12-13T12:13:27Z",
-   "added": 3139,
-   "removed": 204
-  },
-  {
-   "number": 214,
-   "title": "feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T11:00:50Z",
-   "merged": "2026-12-13T11:33:16Z",
-   "added": 2312,
-   "removed": 38
-  },
-  {
-   "number": 213,
-   "title": "feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:59:32Z",
-   "merged": "2026-12-13T11:29:08Z",
-   "added": 1763,
-   "removed": 36
-  },
-  {
-   "number": 212,
-   "title": "feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:56:48Z",
-   "merged": "2026-12-13T10:57:12Z",
-   "added": 3727,
-   "removed": 207
-  },
-  {
-   "number": 211,
-   "title": "feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:50:03Z",
-   "merged": "2026-12-13T11:18:51Z",
-   "added": 1682,
-   "removed": 59
-  },
-  {
-   "number": 210,
-   "title": "docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:45:06Z",
-   "merged": "2026-12-13T10:45:35Z",
-   "added": 1,
-   "removed": 1
-  },
-  {
-   "number": 209,
-   "title": "fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:27:15Z",
-   "merged": "2026-12-13T10:27:41Z",
-   "added": 3,
-   "removed": 3
-  },
-  {
-   "number": 208,
-   "title": "feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:21:48Z",
-   "merged": "2026-12-13T10:22:15Z",
-   "added": 4077,
-   "removed": 53
-  },
-  {
-   "number": 207,
-   "title": "feat(script-overlord): 6 adaptive spines/openings, 7 rat-killers, folio verifier & slop repair",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:19:04Z",
-   "merged": "2026-12-13T10:19:23Z",
-   "added": 1311,
-   "removed": 72
-  },
-  {
-   "number": 206,
-   "title": "ui(setup): live VERSION on /setup/{user}, auto-update browser CTA & quiet on-update 1-line notice",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:17:45Z",
-   "merged": "2026-12-13T10:17:49Z",
-   "added": 260,
-   "removed": 12
-  },
-  {
-   "number": 205,
-   "title": "feat(juju-lite): PR #1 Hard Channel DNA Constitution & 7-Axis Anti-Template Engine",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:10:01Z",
-   "merged": "2026-12-13T10:37:17Z",
-   "added": 3804,
-   "removed": 111
-  },
-  {
-   "number": 204,
-   "title": "feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T09:59:06Z",
-   "merged": "2026-12-13T10:29:34Z",
-   "added": 5154,
-   "removed": 14
-  },
-  {
-   "number": 203,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T09:54:52Z",
-   "merged": "2026-12-13T09:59:31Z",
-   "added": 1917,
-   "removed": 124
-  },
-  {
-   "number": 202,
-   "title": "feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T09:53:40Z",
-   "merged": "2026-12-13T10:04:50Z",
-   "added": 435,
-   "removed": 2
-  },
-  {
-   "number": 201,
-   "title": "fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T04:46:38Z",
-   "merged": "2026-12-13T04:46:59Z",
-   "added": 1853,
-   "removed": 471
-  },
-  {
-   "number": 200,
-   "title": "fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T02:44:27Z",
-   "merged": "2026-12-13T02:45:09Z",
-   "added": 250,
-   "removed": 17
-  },
-  {
-   "number": 199,
-   "title": "fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T01:57:49Z",
-   "merged": "2026-12-13T01:58:17Z",
-   "added": 57,
-   "removed": 1
-  },
-  {
-   "number": 198,
-   "title": "fix(qc_engine): distinguish monotonic fade_in/out ramps from spoken-text fallback flashes (PR #198)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T01:38:28Z",
-   "merged": "2026-12-13T01:39:03Z",
-   "added": 42,
-   "removed": 3
-  },
-  {
-   "number": 197,
-   "title": "fix(qc_engine): prevent ffmpeg SIGTTIN hang & stop decode at last cut frame in cut-flash scanner (PR #197)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T01:30:55Z",
-   "merged": "2026-12-13T01:31:28Z",
-   "added": 7,
-   "removed": 6
-  },
-  {
-   "number": 196,
-   "title": "feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T01:13:52Z",
-   "merged": "2026-12-13T01:14:27Z",
-   "added": 1161,
-   "removed": 39
-  },
-  {
-   "number": 195,
-   "title": "feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T00:40:35Z",
-   "merged": "2026-12-13T00:41:02Z",
-   "added": 361,
-   "removed": 395
-  },
-  {
-   "number": 194,
-   "title": "feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T00:25:59Z",
-   "merged": "2026-12-13T00:26:16Z",
-   "added": 966,
-   "removed": 2
-  },
-  {
-   "number": 193,
-   "title": "feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T00:10:57Z",
-   "merged": "2026-12-13T00:11:13Z",
-   "added": 765,
-   "removed": 30
-  },
-  {
-   "number": 192,
-   "title": "feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T23:52:06Z",
-   "merged": "2026-12-12T23:52:22Z",
-   "added": 2071,
-   "removed": 132
-  },
-  {
-   "number": 191,
-   "title": "swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T22:57:21Z",
-   "merged": "2026-12-12T22:57:25Z",
-   "added": 597,
-   "removed": 18
-  },
-  {
-   "number": 190,
-   "title": "rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T22:44:24Z",
-   "merged": "2026-12-12T22:44:28Z",
-   "added": 101,
-   "removed": 15
-  },
-  {
-   "number": 189,
-   "title": "harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T22:25:53Z",
-   "merged": "2026-12-12T22:25:58Z",
-   "added": 289,
-   "removed": 21
-  },
-  {
-   "number": 188,
-   "title": "engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T21:58:47Z",
-   "merged": "2026-12-12T21:58:50Z",
-   "added": 563,
-   "removed": 64
-  },
-  {
-   "number": 187,
-   "title": "seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T21:39:23Z",
-   "merged": "2026-12-12T21:39:27Z",
-   "added": 69,
-   "removed": 6
-  },
-  {
-   "number": 186,
-   "title": "fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T16:29:41Z",
-   "merged": "2026-12-12T16:29:45Z",
-   "added": 101,
-   "removed": 2
-  },
-  {
-   "number": 185,
-   "title": "fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T15:21:24Z",
-   "merged": "2026-12-12T15:21:28Z",
-   "added": 112,
-   "removed": 19
-  },
-  {
-   "number": 184,
-   "title": "feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T14:59:13Z",
-   "merged": "2026-12-12T14:59:17Z",
-   "added": 124,
-   "removed": 50
-  },
-  {
-   "number": 183,
-   "title": "feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T14:34:25Z",
-   "merged": "2026-12-12T14:34:29Z",
-   "added": 2190,
-   "removed": 74
-  },
-  {
-   "number": 182,
-   "title": "feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T14:32:39Z",
-   "merged": "2026-12-12T14:32:42Z",
-   "added": 1525,
-   "removed": 42
-  },
-  {
-   "number": 181,
-   "title": "feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T13:37:32Z",
-   "merged": "2026-12-12T13:37:36Z",
-   "added": 1250,
-   "removed": 32
-  }
- ],
+ "pull_requests": null,
  "ledger": {
   "calls": 15079,
   "usd_total": 44.5136,
@@ -902,29 +121,145 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "1a391fc0 14 Dec 00:39 Merge pull request #237 from AmbessaTrades/t3/cinema-foundation-color-pacing",
-  "db15249b 14 Dec 00:38 feat(cinema): unified 1.4.3+ foundation — full-color revival, Star+Vintage 0.35, layered OS/folio/triptych pacing & Resolve Word Highlight",
-  "eb9a42ac 13 Dec 23:25 Merge pull request #236 from AmbessaTrades/feat/overlord-ui-100x-visual-craft",
-  "bb852316 13 Dec 23:24 feat(juju-lite): 100x visual taste & UX overhaul — obsidian surface ladder, specular cards, floating glass composer, 1-CTA discipline, thumb-zone Approvals & 18-panel Settings audit",
-  "e2a0bfbe 13 Dec 23:01 Merge pull request #235 from AmbessaTrades/feat/overlord-ui-pr2-core-overhaul",
-  "77dee5c1 13 Dec 23:00 feat(juju-lite): TASTE_SPEC_143 desktop+mobile visual overhaul, Videos mobile stage stack, SVG avatar monogram, Emil hover gate & 145-screen audit spider",
-  "8f1d3015 13 Dec 22:40 Merge pull request #234 from AmbessaTrades/t3/overlord-ui-pr1-chat-persistence",
-  "d3c5bd72 13 Dec 22:39 fix(juju-lite): PR #1 P0 chat unblocker, Film Mode default OFF, kill Save-as-Rule trap, top-safe toasts, Android dictation dedup & T3 chat persistence",
-  "4b81d381 13 Dec 22:31 Merge pull request #233 from AmbessaTrades/feat/dynamic-version-143-sync",
-  "f596bb1b 13 Dec 22:30 chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)",
-  "4bf508fb 13 Dec 21:44 Merge pull request #232 from AmbessaTrades/feat/overlord-seals-141-packaging-engine",
-  "1af7c549 13 Dec 21:31 fix(seals-143): resolve N1/N2 critic blockers, S3 lower badge clearance & unskippable title engine"
+  "d37a10c9 14 Dec 07:51 Merge pull request #241 from AmbessaTrades/feat/juju-2026-design-system-50-keywords",
+  "fcedd8a4 14 Dec 07:48 feat(juju-lite): put Platinum Seals 1.4.3 packs first on Ideas, kill borrowed thumbnails & keep bent breakouts in Breakouts",
+  "e76e49e4 14 Dec 07:37 fix(juju-lite): keep single primary CTA on Channels, stop sidebar version pill clip, bump sw.js gold-24",
+  "08263484 14 Dec 07:36 Merge branch 'w2/visual-numbers-studio-settings' into feat/juju-2026-design-system-50-keywords",
+  "daf130d9 14 Dec 07:36 fix(juju-lite): load design_system_2026.css after responsive/mobile_remote, pure-CSS chevrons, Seal-tinted rail badges",
+  "91baa8dc 14 Dec 07:31 fix(juju-lite): W2-U6b no user yet is never a creator; the Numbers banner is the one import button",
+  "4ebf6eab 14 Dec 07:31 Merge branch 'w2/visual-shell-chat' into feat/juju-2026-design-system-50-keywords",
+  "d4ff0023 14 Dec 07:30 fix(juju-lite): cover switch revives a hidden cover, 44px phone targets, folio under Breakouts thumbnails",
+  "6028efac 14 Dec 07:26 fix(juju-lite): phone decision dock sticks above the tab bar; Approve + Needs Fix first; header never clips + New",
+  "4b13054e 14 Dec 07:26 fix(juju-lite): W2-U6b settings rows become hairline groups, no API keys row for a creator, phone banner dot inline",
+  "cb412615 14 Dec 07:26 feat(juju-lite): 2026 obsidian shell, calm Director chat, Ideas folio poster (W2 Builder A)",
+  "ea9d47c9 14 Dec 07:22 feat(juju-lite): W2-U6b Numbers bento, Studio & Phone and Settings 2026 skin, creator-clean admin"
  ],
- "finish_check": "not read",
+ "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "625 kept, 77 reverted, 54 inconclusive",
- "clauses": [],
+ "attempts": "626 kept, 77 reverted, 55 inconclusive",
+ "clauses": [
+  {
+   "clause": "trunk.no_open_prs",
+   "ok": false,
+   "detail": "5 open pull requests"
+  },
+  {
+   "clause": "trunk.main_is_origin_and_clean",
+   "ok": false,
+   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 4"
+  },
+  {
+   "clause": "trunk.gate_open_at_head",
+   "ok": false,
+   "detail": "no receipt; make it: scripts/exit-predicate gate"
+  },
+  {
+   "clause": "app.server_answers",
+   "ok": true,
+   "detail": "/api/health (local page) gave {\"ok\":true} 200"
+  },
+  {
+   "clause": "app.core_rooms_walked_live_both_sizes",
+   "ok": false,
+   "detail": "0 of 22 room and size pairs pressed; no walk yet; make it: scripts/exit-predicate walk"
+  },
+  {
+   "clause": "app.zero_dead_controls",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_layout_faults",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_page_errors",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.soon_marks_at_most_two",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_sample_tags",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.receipt_is_of_this_head",
+   "ok": false,
+   "detail": "walk made at None with None uncommitted files, now d37a10c with 4, no-paid None"
+  },
+  {
+   "clause": "film.exists_10_to_20_min_with_picture_and_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "film.loudness_minus_14_lufs",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "money.ledger_within_cap",
+   "ok": false,
+   "detail": "44.5136 spent and 0.0000 held of 10.00 US over 15079 rows (cap file 50.0, Ambi's ceiling 10.0)"
+  },
+  {
+   "clause": "film.voice_is_inworld_real_calls",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the voice"
+  },
+  {
+   "clause": "film.wavespeed_thumbnail_real",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the thumbnail"
+  },
+  {
+   "clause": "film.render_at_most_1_0_s_per_film_s",
+   "ok": false,
+   "detail": "could not be read: ValueError: render.json is missing or empty"
+  },
+  {
+   "clause": "film.earshot_heard_it_real_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: earshot.json is missing or empty"
+  },
+  {
+   "clause": "film.timing_laws_measured",
+   "ok": false,
+   "detail": "could not be read: ValueError: timing.json is missing or empty"
+  },
+  {
+   "clause": "film.zero_visual_faults_by_code",
+   "ok": false,
+   "detail": "could not be read: ValueError: faults.json is missing or empty"
+  },
+  {
+   "clause": "film.blind_sheet_passes",
+   "ok": false,
+   "detail": "could not be read: ValueError: blind.json is missing or empty"
+  },
+  {
+   "clause": "film.lead_pass",
+   "ok": false,
+   "detail": "could not be read: ValueError: LEAD-PASS.json is missing or empty"
+  },
+  {
+   "clause": "film.root_countersign",
+   "ok": false,
+   "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
+  }
+ ],
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  70,
-  57,
-  45
+  24,
+  43,
+  35
  ],
- "sheet_written": false
+ "sheet_written": true
 }

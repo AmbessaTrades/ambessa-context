@@ -1,6 +1,83 @@
 # Juju day log, newest first
 
-Rebuilt 07:00 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 08:46 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), builder C. Branch w2/visual-numbers-studio-settings, head 91baa8dc (3 commits, not pushed).
+
+---
+
+## 2026-12-14 07:30 EAT — TEHUTI — Juju visual shell and chat redesigned to 2026 obsidian style, committed on w2/visual-shell-chat
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju visual shell and chat redesigned to 2026 obsidian style, committed on w2/visual-shell-chat
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 3a1618ff)
+- Ambi's brief: fix the 2024 look so the redesign shows a clear 0.5-second visual leap. Builder A restyled the shell, Chat and Ideas views, and the Breakouts thumbnails.
+- Chat: the floating New film pill became a header button, helper chips and the curtain moved under one Details toggle, and the sidebar footer was cut to one line.
+- Ideas: coverless and failed-image cards now show a folio poster instead of an empty black box. A hidden cover clears on C1/C2 switch, and phone targets are 44px.
+- Verified: 88 tests green in test_visual_shell_chat_2026.py. Before/after screenshots at 1440x900 and 390x844 were viewed. Three neighbouring chat tests fail the same way on the base branch, so they predate this change.
+- Open: design_system_2026.css still loads after responsive.css, because the design lint pins that order (scripts/juju_ui_design_lint.py:189-191). Moving it needs a lint change in the same PR. Nothing is pushed and no PR is open.
+- Files changed: ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/web/index.html; ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/web/js/views/chat.js; ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/web/styles/v2_shell.css; ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/web/styles/v2_chat.css; ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/web/styles/v2_ideas.css; ~/.t3/worktrees/juju/t3-df93e878-aa0f9b826b6dbd91/apps/juju-lite/test_visual_shell_chat_2026.py
+- Status: complete — committed as cb412615 and d4ff0023 on w2/visual-shell-chat, not pushed, no PR; stylesheet order decision left to Ambi
+
+---
+
+## 2026-12-14 07:27 EAT — TEHUTI — Juju W2-U4/U5: Videos screening room + Approvals review deck committed
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-opus-5-5), Builder B, branch w2/visual-videos-approvals at 6028efac (not pushed).
+- Changed: 3-zone Board cards, Steps screening stage (step rail + 16:9 stage), obsidian thumbnail folio, From Vault on phone, Approvals stops guessing approval-sheet URLs, tab count = getWaitingCount, bug report sends description + channel_id, frosted dock + modals.
+- Verified (Measured): 55 targeted tests pass, design + law lint OK; 6 photos on scratch :4914 show 0 console/http/page errors, 0 overflow, Approve 44px at y635-679 on 390x844. :4914 stopped.
+- Open: Ideas/Chat tests (other lanes) fail on base; index.html load order is Builder A.
+
+---
+
+## 2026-12-14 07:27 EAT — TEHUTI — Juju Videos and Approvals redesigned in the obsidian look; committed locally, not pushed
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Videos and Approvals redesigned in the obsidian look; committed locally, not pushed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session f58625c8)
+- Brief: redesign the Videos and Approvals views in the 2026 obsidian cinema style, with one primary action per card and no files outside the assigned scope.
+- Board cards now have three parts: seal and title, the 7-step line, and one 'Run next step' action. Extra detail sits behind Details.
+- Approvals: removed the guessed sheet address that caused 404s, fixed the bug-report fields and the waiting count, and made the phone Approve dock sticky and one row.
+- Verified: node --check passes on the three JS files, lints pass, 55 pytest tests pass, and 6 screens on a scratch server show 0 console errors and no sideways scroll.
+- Open: commits 35065273 and 6028efac are on w2/visual-videos-approvals only. Nothing pushed, no PR opened. Two failing tests belong to other builders' Ideas and Chat files.
+- Files changed: ~/.t3/worktrees/juju/t3-96c6b3a4-41f2dc5c3b16922b/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-96c6b3a4-41f2dc5c3b16922b/apps/juju-lite/web/js/views/approvals.js; ~/.t3/worktrees/juju/t3-96c6b3a4-41f2dc5c3b16922b/apps/juju-lite/web/js/modals.js; ~/.t3/worktrees/juju/t3-96c6b3a4-41f2dc5c3b16922b/apps/juju-lite/web/styles/v2_videos.css; ~/.t3/worktrees/juju/t3-96c6b3a4-41f2dc5c3b16922b/apps/juju-lite/web/styles/v2_review.css; ~/.t3/worktrees/juju/t3-96c6b3a4-41f2dc5c3b16922b/apps/juju-lite/test_visual_videos_approvals_2026.py
+- Status: complete — redesign and fixes committed on w2/visual-videos-approvals; not pushed, no PR opened
+
+---
+
+## %Y-%m-%d %H:%M EAT — TEHUTI — Juju W2 Builder A: 2026 obsidian shell, calm Director chat, Ideas folio poster
+- Harness: Claude Code (claude-opus-5-5), branch w2/visual-shell-chat, commits cb412615 + d4ff0023 (not pushed).
+- Changed: obsidian palette + glass phone dock in v2_shell.css; Chat New film moved to header, chain/next moves/curtain behind one Details fold, sidebar footer one line, glass composer; Ideas cards and Breakouts never show an empty black box (folio poster).
+- Verified: 88 targeted tests green, design + law lint OK, 4 shots + Details-open + Breakouts looked at on :4912 (stopped). 3 neighbour failures exist at base too.
+- Open: kickoff asked design_system_2026.css after responsive.css but scripts/juju_ui_design_lint.py:189-191 forbids it; kept the lint order, authority lives in the v2 sheets. Coordinator decides.
+
+---
+
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 493f7bf1)
+- Still open: POST /api/channels lets a creator add a channel, and POST /api/reav/{id}/pilot has no viewer check (it reads only a stub). Commits are local only: not pushed, no PR opened.
+- Files changed: runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/LOOKED.md; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/skipped_templates_closed.txt; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/write_routes_unguarded.txt
+- Status: complete — exit predicate TRUE at 9f48b238 on w2/U6a-privacy-wall; not pushed, two write routes listed but not fixed
+
+---
+
+## 2026-12-14 07:06 EAT — TEHUTI — Juju W2-U6a: cadence, skipped routes and write routes checked; report sent
+<!-- type: event -->
+**From:** TEHUTI
+- Harness: Claude Code (claude-opus-5-5). Head still 9f48b238, no new code.
+- Open: POST /api/channels (creator can add a channel) and POST /api/reav/{id}/pilot (no viewer check, stub data) are listed for the lead; the channel modal shows the full Mac save path (U6b).
+- Related: LOOKED.md rewritten (25 lines), decision.tsv 760-761.
 
 ---
 

@@ -1,38 +1,45 @@
 # Juju now
 
-As of 06:39 EAT, Mon 14 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 08:46 EAT, Mon 14 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 06:39 EAT, Mon 14 Dec 2026. Last sheet: 04:37 EAT, same day.
+As of 08:46 EAT, Mon 14 Dec 2026. Last sheet: 06:39 EAT, same day.
 
-- Main is unchanged: head 1a391fc0. Pull requests: 2 open, 58 merged, 0 closed.
+- Pull requests: GitHub did not answer, so the count is unknown. The last sheet said 2 open, 58 merged. Main commits since then: #241 merged at 07:51 (design system, 50 keywords), and commits up to d37a10c9. The head at 06:39 was 1a391fc0, which is not in this list.
 - Spend is unchanged: $44.5136 over 15,079 calls.
-- Logged attempts: 625 kept, 77 reverted, 54 inconclusive (was 618 kept, 52 inconclusive).
-- Mac load 70, 50, 39 (was 12, 8, 8). Cause not on record.
-- Finish check: not read (was 1 of 23).
-- Lead, 06:06 to 06:18 EAT, 32 messages: picture tiles rejected as modern photographs, watermarks or text banners. About 165 tiles in all, by count. The messages carry no date; read as 14 Dec.
-- Privacy wall: the 76 client errors at 04:06 are corrected. At 05:08 the deep walk showed 39 against 36 at base. Privacy tests are 42 of 42 (was 34).
-- Undated note after 05:08: privacy wall at head 9f48b238. Door-7 desk guard red proof passes there. Photo walks and test sets were still running.
-- W2-U1 shell kit committed locally (branch w2/U1-shell-kit, not pushed). Exit predicate printed TRUE (05:00).
-- W2-U3 Ideas rebuilt as one ranked gallery (06:06). Click proof done. Tests and phone check pending. Nothing committed.
+- Logged attempts: 626 kept, 77 reverted, 55 inconclusive (was 625 kept, 54 inconclusive).
+- Mac load 24, 43, 35 (was 70, 50, 39).
+- Finish check: 1 of 23 clauses true, so not done (was not read).
+- Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer, so running agents are unknown.
+- Privacy wall (U6a): final at 9f48b238, exit predicate TRUE (07:06). Two write routes still open: POST /api/channels and POST /api/reav/{id}/pilot. Not pushed.
+- W2-U1 shell kit: committed locally on w2/U1-shell-kit (81d55cd0, 8bf73f58). Not pushed.
+- W2-U2 Chat: committed locally on w2/U2-chat (2a2226f4). Not pushed. Reported 06:58.
+- W2-U3 Ideas: reported as a gallery at 06:06. Later, a commit series on main (ea9d47c9 to d37a10c9, 07:22 to 07:51) carries Juju Lite work. Which of these is the Ideas gallery is not on record.
+- Videos and Approvals redesign (W2-U4/U5): committed locally on w2/visual-videos-approvals (35065273, 6028efac). Not pushed. Reported 07:27.
+- Visual shell and chat (Builder A): committed on w2/visual-shell-chat (cb412615, d4ff0023). Not pushed. Reported 07:30. Stylesheet load order left to Ambi.
+- Numbers, Studio and Settings (Builder C): head 91baa8dc on w2/visual-numbers-studio-settings, not pushed. Reported 07:30.
+- Correction, 06:58 (U6a): the id-route sweep covered 31 of 36 templates, not 36.
 
 ## What worked and what failed
 
 Judged by whoever is named.
 
 **Worked**
-- Privacy wall: TEHUTI reports 42 of 42 privacy tests pass. The 8 new tests fail on base and pass after. Full studio set: 128 pass, same one timeout as base. Law lint 8 of 8 (05:08). Not judged by Ambi.
-- Shell kit: TEHUTI reports the rail badge and Activity read one waiting count, equal to Approvals on 2 channels. Inventory diff exit 0, no lost handlers.
-- Ideas gallery: TEHUTI reports each Make Film carries pick C2 and the own-recording path. Batch bar shows "2 selected" (06:06).
+- Privacy wall at 9f48b238: TEHUTI reports 42 of 42 privacy tests pass, 8 new tests fail on base and pass after. Law lint 8 of 8. Not judged by Ambi.
+- Shell kit: TEHUTI reports the rail badge and Activity read one waiting count, equal to Approvals on 2 channels. Exit predicate TRUE (05:00).
+- Videos and Approvals: TEHUTI reports 55 targeted tests pass, and 6 screens on a scratch server show 0 console errors (07:27).
+- Visual shell: TEHUTI reports 88 tests green and before/after screenshots viewed (07:30). Viewed by the builder, not Ambi.
 - Older, still standing: Attempt 1 films stitched at readiness 100 (lead's own checks). Voice: 405 lines reused, $0.00 (lead). Control inventory: 1,407 controls (TEHUTI).
 
 **Failed or open**
-- Deep UI walk: 39 client errors against 36 at base. The +3 is not explained. A second base walk was running to measure noise. No result on record.
+- Privacy wall UI walk: 39 client errors against 36 at base. The +3 is not explained (05:08). No later result on record.
+- Two write routes unguarded: POST /api/channels (a creator can add a channel) and POST /api/reav/{id}/pilot (no viewer check). Listed, not fixed (07:06).
 - Attempt 2 stopped before render with 0 masters (lead, 06:50, 13 Dec). Unresolved.
+- Lead's tile rejections (06:06 to 06:18, undated, read as 14 Dec): about 165 tiles, most as modern photographs shown as historical art, plus watermarks and text banners. Lead's judgement, not Ambi's.
 - Yellow's 35 picture flags (lead): loose matches, wrong work or era, one dark face.
 - Five tiles failed two reviewers on cut-out faults. Said fixed; not verified.
-- Lead's tile rejections (06:06 to 06:18): most are modern photographs shown as historical art. Lead's judgement, not Ambi's.
+- Two failing tests belong to other builders' Ideas and Chat files (TEHUTI, 07:27). Three neighbour chat tests fail at base too (TEHUTI, 07:27 and 07:30).
 
 **Ambi's refusals** (his sense, not softened)
 - 24 Nov: code-drawn frames "garbage". Script line "What kind of slop is that?". Dot strip "the worst looking thing ive ever seen".
@@ -45,7 +52,7 @@ Judged by whoever is named.
 
 ## App engine and films
 
-- Finish check: not read. Not done.
+- Finish check: 1 of 23 clauses true. Not done.
 - Whole-film runs on disk: none. The lead reported three 20½-minute films in Approvals (06:50, 13 Dec). None are on disk. Red and Orange were dismissed (MUNGURA, 11:45, 13 Dec), no reason on record. Yellow is pending.
 - Attempt 1 took 8 h 36 min for three films. Attempt 2 ran 2 h 03 min and made 0 masters. No frozen-frame, flash, loudness or black-frame result exists for it.
 - Batch 2: title-bar credits not rendered. Red and Yellow end with one frozen second. Fixing means re-encoding.
@@ -57,12 +64,12 @@ Judged by whoever is named.
 
 - Rooms drawn: 0. Re-photo of the 145 screens: not done.
 - Ambi's decision (13 Dec, about 23:40, via TEHUTI): the fleet learns what each screen is for before any redesign. The purpose atlas followed it. All 145 screens and 159 pop-up states were looked at by eye, and every error was given to a unit (02:36).
-- Wave 1 (e0eb0d9e) is committed on a feature branch, not merged.
-- Wave 2: U1 shell kit committed locally, not pushed. U6a privacy wall at 9f48b238 (undated note). U3 Ideas: click proof done, not committed.
-- Batch 2 (Chat, Videos, review dialogs, admin screens): no start on record.
+- Wave 2 status: U1 shell kit, U2 Chat, U3 Ideas, U4/U5 Videos and Approvals, U6a privacy wall, and Builder A and C visual passes are all committed locally, none pushed. U6b Numbers and Settings reached main through #241 at 07:51.
+- Main head d37a10c9 (07:51). Batch 2 (review dialogs, admin screens) has no start on record.
 - Shortcuts sheet still shows "Behind the curtain" and "Feed". That file is outside U1's scope.
 - "Polish check" is banned. Renamed to "look check" and checked live (04:28).
 - Watch-row probe (acceptance line 5): written, not run.
+- Stylesheet order: design_system_2026.css still loads after responsive.css. The design lint pins that order (scripts/juju_ui_design_lint.py). Ambi to decide.
 - Whether the live server runs the newest code is not on record.
 - Juju Lite shelf: 15 tiles live. The harvester enforces a 50% European cap (PR 187).
 
@@ -76,9 +83,9 @@ Judged by whoever is named.
 
 ## Agents running now
 
-- The live agent page did not answer at 06:39. Running agents are unknown beyond the entries below.
-- TEHUTI: W2-U3 Ideas builder. Last report 06:06 on 14 Dec, in progress. Tests and phone check pending.
-- Privacy-wall walks and test sets: running at the undated note's head. No result on record.
+- The live agent page did not answer at 08:46. Running agents are unknown.
+- TEHUTI: last reports 07:30 (Builder A and C). No later report. Status of U3 Ideas gallery not on record after 06:06.
+- Privacy-wall walks: final photo walks reported done (06:58). No deep-walk result on record.
 - Lead: newest message 06:18 (tile rejections). Attempt 2 stop reported 06:50 on 13 Dec.
 - Worker: stopped thumbnail work 01:56 on 13 Dec. T3 sign-in lost 01:43. Blocked.
 - Gemini fleet: took the thumbnail thread 00:56 on 13 Dec. Status not on record.
@@ -86,24 +93,24 @@ Judged by whoever is named.
 
 ## Money spent on services
 
-Total $44.5136 over 15,079 calls. Unchanged since 04:37.
+Total $44.5136 over 15,079 calls. Unchanged since 06:39.
 - DeepSeek $11.1549 (7,340 ok; last ok 11 Dec 23:50 EAT).
 - OpenRouter $12.368 (5,574 ok; last ok 28 Nov 18:45 EAT).
 - Google $11.7224 (170 ok; last ok 09 Dec 10:35 EAT). Balance −CA$4.67, read 09 Dec, not re-read.
 - Inworld $8.8437 (1,881 ok; last ok 14 Dec 01:08 EAT).
-- WaveSpeed $0.288 (last ok 25 Nov). Unsettled $0.1365 (9 failed). Lead-test $0.00.
+- WaveSpeed $0.288 (6 ok; last ok 25 Nov 11:24 EAT). Unsettled $0.1365 (9 failed). Lead-test $0.00 (3 failed).
 - Nano Banana: no billing record, outside the ledger. Wave 2 ran on it from 20:51 on 12 Dec.
 - Caps: the worker says the pipeline pauses at $50 workspace and $25 channel. Not reconciled with the ledger.
 
 ## Broken, blocked or open
 
-- Blocked: #238 and #239 cannot merge. Both have two clean reviews. GitHub checks are skipped because the account is at its limit. Cause not confirmed.
-- Every PR listed shows checks FAILURE and SKIPPED.
+- Blocked: #238 and #239 cannot merge. Both have two clean reviews. GitHub checks are skipped because the account is at its limit. Cause not confirmed. GitHub did not answer at 08:46, so current PR state is unknown.
+- Every PR listed shows checks FAILURE and SKIPPED (last sheet).
 - Blocked: the worker's T3 sign-in. The 19-picture cut-out order is built and not sent.
 - Yellow holds lost: Y-20, Y-11, Y-25, Y-31. Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.
 - Nothing approved or published since Red and Orange were dismissed.
 - Engine: batch crash and defects 19 to 30 logged. Attempt 2 stop unresolved.
-- Privacy wall: 39 client errors against 36 at base. The +3 is unexplained.
+- Privacy wall: 39 client errors against 36 at base. The +3 is unexplained. Two write routes unguarded (see above).
 - Main tests: five failed on clean main (13 Dec, 14:28). Not re-run. Audit 94, below 95.
 - RedSeal quotes: 5 of 6 do not match the named edition (lead, earlier report).
 - Picture pool: about 165 tiles rejected in the 06:06 to 06:18 window. No re-sourcing on record.
@@ -127,19 +134,21 @@ Total $44.5136 over 15,079 calls. Unchanged since 04:37.
 13. The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.
 14. Merging with failing checks on every recent PR: no decision on record.
 15. GitHub account limit that skips checks: no decision on record.
-16. Pushing the local Wave 2 branches: no decision on record.
+16. Pushing the local Wave 2 branches (U1, U2, U4/U5, U6a, Builder A and C): no decision on record.
+17. Stylesheet load order (design_system_2026.css after responsive.css): the lint pins the old order. Decide, and change the lint in the same PR if needed.
+18. Two unguarded write routes (POST /api/channels, POST /api/reav/{id}/pilot): fix or accept.
 
 ## Counted by code
 
-- Pull requests: 2 open, 58 merged, 0 closed
+- Pull requests: GitHub did not answer
 - Paid calls in the test ledger: 15079, $44.5136 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 8.8437, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1881 ok, 6 refused or failed, last ok 14 Dec 01:08 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
 - Rust: 52,346 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
-- Finish check: not read
+- Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
-- Logged attempts: 625 kept, 77 reverted, 54 inconclusive
-- Mac load (1, 5, 15 min): [70, 50, 39]
+- Logged attempts: 626 kept, 77 reverted, 55 inconclusive
+- Mac load (1, 5, 15 min): [24, 43, 35]
 - The live agent page did not answer, so running agents are unknown
