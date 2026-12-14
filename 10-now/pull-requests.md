@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 14:51 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 16:53 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 251 | merged | failure, skipped | feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD | +990 -92 |
+| 250 | merged | failure, skipped | feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) | +15052 -859 |
 | 249 | merged | failure, skipped | feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor | +3299 -267 |
 | 248 | merged | failure, skipped | feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite | +982 -2 |
 | 247 | merged | failure, skipped | feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync | +7464 -701 |
@@ -63,8 +65,40 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 194 | merged | failure, skipped | feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1) | +966 -2 |
 | 193 | merged | failure, skipped | feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1) | +765 -30 |
 | 192 | merged | failure, skipped | feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1) | +2071 -132 |
-| 191 | merged | failure, skipped | swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit | +597 -18 |
-| 190 | merged | failure, skipped | rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes) | +101 -15 |
+
+## 251. feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD
+
+## Summary
+Follow-up visual polish & 9x3 Live Swarm HUD on top of PR #250:
+- **A1 Strict Beat-Locked Entity Cutouts**: `NAMED_FIGURE` emits `locked_entity_name` + `strict_entity_beat_lock=True` and never borrows another named person's portrait onto a different beat.
+- **A2 Negative-Lock & Slop Guard**: bans Tibetan/thangka/fencing/tricorn/parked-car/street/neon/spiral-notebook/wall-canvas leaks on South Indian Tamil & emotion beats.
+- **A3 Flat Grey Gradient Guard**: fast Pillow central-60% crop (`center_std < 12.0`) rejects blank/flat gradients before entering any pool + deterministic `flat_gradient_frame` gate in `cinema_sync_gate.py` & `reav_self_watch.py`.
+- **A4 Primary Translated Verse Folio**: maps verse-number narrator intros (Tirumandiram 725, Chandogya 8.1.3, Gover 1871, Sherrington 1906, Medici 1435, Kybalion) to their authentic translated primary verse maxim with monotonic word-box sync.
+- **A5 Contrast Halo on Light-Bg Word Highlights**: lowers `dim_plate_factor=0.42` and adds `contrast_halo` / `scrim_alpha` / `shadow_alpha` on bright / `EMOTION_BW_LINEART` frames.
+- **B1/B2 9x3=27 Swarm Architecture & Always-Visible Live Swarm HUD**: atomic 9-agent `swarm_state.json` + `GET /api/swarms/live` + responsive pinned Live Swarm Pill & Expandable Drawer (zero `cloudflared` touch).
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
+- Cinema + Seals pytest suite: **117/117 PASS**
+- `node --check apps/juju-lite/web/js/app.js`: **PASS**
+
+## 250. feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor)
+
+## Summary
+Unifies Juju Lite UI (`apps/juju-lite/pipeline.py` + `specialist_brains.py`) and T3 CLI (`apps/juju-lite/formula_cinema_runner.py`) onto ONE canonical cinema engine (`apps/juju-lite/cinema_foundation.py`) across all 3 Seals (RedSeal, OrangeSeal, YellowSeal):
+
+- **Exact 0.0s Word-Clock Sync** (`cinema_word_clock.py`): locks every beat and split strictly to `words_tight.json` sentence/clause boundaries (deletes `dur / n_parts` forever).
+- **True `WORD_PICTURE_BOND` Sentence Director** (`cinema_bond_director.py`): zero `% 4` modulo math, Dynamic Tradition -> Specialist Archive Atlas, 3-Seal Regional Negative-Lock, 80/20 `SEAL_DIRECTOR_LEXICON`, ~35-45% layered cutout/roster staging starting inside `0:00–1:30`.
+- **Tiered Entity & Archive Harvester** (`cinema_entity_harvester.py` + `scripts/formula_harvest.py`): Tier-1 0.5s Wikipedia/Wikimedia portrait priority, Pinterest B&W editorial line art for emotions, Wellcome somatic anatomy, Himalayan Art / Gallica / IA IIIF, Cooldown Ledger (`packaging/image_cooldown.py`), cross-slot dedup, universal slop ban, zero silent cross-world borrowing.
+- **100% Auto-Folio Engine** (`cinema_auto_folio.py`): checks real pre-1929 plates first, else auto-typesets museum-grade aged parchment letterpress page synced to `words_tight.json` for Rust `folio_page_live`.
+- **Turbo Pre-Render REAV & Zero-Anthropic Vision** (`reav_self_watch.py`, `vision_decision_gate.py`, `cinema_sync_gate.py`): `0.84s` Rust `still-qa` pre-render audit with side-by-side reference sheets (`assets/formula_reference_frames/`), `1.21s` `-skip_frame nokey` motion scan (106x faster), fail-loud non-Anthropic Vision cascade + `--vision-mode swarm-native`.
+- **Unified UI/CLI + Cross-Platform Portability**: `--canary-150s`, `--batch`, `--codec auto` (macOS VideoToolbox / Windows NVENC/MF / x264), zero hardcoded user paths, live `cinema_events.jsonl` visibility, and One-Sentence Full-Suite Trigger (zero `cloudflared` touch).
+- **Seals 1.4.3+ Region Lock** (`packaging/seals_142_archive_harvester.py`) + upgraded 1.4.3 canonical docs & `docs/JUJU-FORMULA-PLAYBOOK-143.md`.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
+- Cinema + Seals pytest suite: **110/110 PASS**
+- `--canary-150s` (`R-143-A1`, `0:00–2:30`): **PASS** (`0.0s` early-cut drift, `0.84s` `still-qa`, `1.21s` `nokey` scan, `38.89%` layered cutouts, both Chandogya Upanishad & Tirumandiram Verse 725 zoomed folios verified visually on dense 2-second contact sheet, zero leaks, zero Anthropic calls).
 
 ## 249. feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor
 
@@ -1122,26 +1156,3 @@ Wires Ambi's Seals 1.3.8 thumbnail ideation concept briefs end-to-end across Juj
 - `pytest test_overlord_fit_hygiene_141.py test_batch2_engine_defects_140.py test_chapter_swarm_deepseek_126.py harvester/test_deep_harvester.py test_ui_text_economy_126.py`: **142 passed**
 - `scripts/juju_law_lint.py`: **8/8 passed**
 - Tier-0 protected files: **0 modified**
-
-## 191. swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit
-
-Closes remaining Batch 2 director defects (Defects 6-16, Lessons 11-19) and Ambi's Minute-1 visual catches:
-- Word-clock synced `quote_blocks.show_t` (`_phrase_time_local - 0.18s`) in `seal_desk_engine.py` (kills 0:00-0:03 early quote popup).
-- Persisting `blur_stage_composite` opens at `<=0.15s` vs `0.55s` on fresh stages.
-- Per-picture `derive_picture_titlebar` on `os_window_over_stage` (kills chapter-wide 'PAPYRUS SPELL 30B' labels) + stale `micro_credit` strip on mismatch.
-- Expanded `candidate_ban` (Batch-2 junk + unrequested amulet/figurine trinkets), museum-first backdrop/anchor sorting, and `enforce_face_floor` ban guard.
-- `darken_quote_backdrops` updates `quote_dim_source` on swapped non-`quote_dim` images (no resurrection).
-- Overlapped Voice + Harvest in `run_chapter_swarm` + native `audit_film_pictures` / `audit_batch_pictures` emitting `swarm/pre_render_audit.json` and `swarm/stages_and_cutouts_review.json`.
-- Verified: law lint 8/8, 152/152 focused swarm+defect+parallel+vanity tests, 7/7 UI text economy.
-
-## 190. rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes)
-
-Root-causes and permanently fixes the 33-100ms spoken-text + red-bar glitch flashes Ambi caught at ~23.97s, ~41.9s, ~49.1s, and ~56.7s in Batch 2:
-
-- **Root Cause**: `build_scene_groups` rounds `t1 * fps` (e.g. `24.0112 * 30 = 720.34 -> 720`), so the next cached scene starts at `t = 720/30 = 24.000 < t1`. Inside `encode_frame_range_with_codec`, global `manifest.beat_index_at(t)` wandered back to the clean uncached previous beat, missed `caches.os_beats`, and silently fell through to `scenes.rs`, flashing a black card with the full spoken paragraph + red bar for 1-2 frames.
-- **Fix**:
-  1. Added `resolve_beat_index(manifest, allowed_beats, t)` clamping cached segment frame lookups strictly to `group.beat_indices`.
-  2. Added fail-loud guard in `render_dynamic_frame_into_raw` refusing silent `scenes.rs` fallback on `seal_desk_os`/`seal_desk_folio` beats.
-  3. Bumped scene cache schema tag to `clamped-beat-v2` so no previously flashed cached segments are ever reused.
-  4. Added unit regression test `cached_scene_boundary_rounding_never_strays_to_neighbor_beat_or_flashes_fallback`.
-- **Verified**: 104/104 non-asset cargo tests pass in worktree (106/106 verified on main), release binary rebuilt & installed to `bin/juju-potion-fast`, `juju_law_lint` 8/8.

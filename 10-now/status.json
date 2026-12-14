@@ -1,8 +1,34 @@
 {
- "as_of": "14:51 EAT, Mon 14 Dec 2026",
+ "as_of": "16:53 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 251,
+   "title": "feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T12:22:48Z",
+   "merged": "2026-12-14T12:22:52Z",
+   "added": 990,
+   "removed": 92
+  },
+  {
+   "number": 250,
+   "title": "feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T12:14:41Z",
+   "merged": "2026-12-14T12:14:57Z",
+   "added": 15052,
+   "removed": 859
+  },
   {
    "number": 249,
    "title": "feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor",
@@ -756,32 +782,6 @@
    "merged": "2026-12-12T23:52:22Z",
    "added": 2071,
    "removed": 132
-  },
-  {
-   "number": 191,
-   "title": "swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T22:57:21Z",
-   "merged": "2026-12-12T22:57:25Z",
-   "added": 597,
-   "removed": 18
-  },
-  {
-   "number": 190,
-   "title": "rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T22:44:24Z",
-   "merged": "2026-12-12T22:44:28Z",
-   "added": 101,
-   "removed": 15
   }
  ],
  "ledger": {
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 19,
-   "lines": 36069
+   "lines": 36171
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 52346,
+ "rust_lines": 52448,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,6 +902,9 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "b8f87040 14 Dec 15:22 feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD (#251)",
+  "c015a502 14 Dec 15:14 feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) (#250)",
+  "45e50d20 14 Dec 13:44 feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor (#249)",
   "9ac1bcf6 14 Dec 13:35 feat(packaging): shared cross-seal Image Cooldown Ledger (0d C1-C3, 7d video, 14d thumb, 30d cross-seal) (#248)",
   "4641f8a1 14 Dec 11:44 feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync (#247)",
   "898388aa 14 Dec 10:40 feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear (#246)",
@@ -910,10 +913,7 @@
   "cbd8423c 14 Dec 08:49 feat(juju-lite): human Director chat, pinned live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack (#243)",
   "3f9415a1 14 Dec 08:23 feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup (#242)",
   "d37a10c9 14 Dec 07:51 Merge pull request #241 from AmbessaTrades/feat/juju-2026-design-system-50-keywords",
-  "fcedd8a4 14 Dec 07:48 feat(juju-lite): put Platinum Seals 1.4.3 packs first on Ideas, kill borrowed thumbnails & keep bent breakouts in Breakouts",
-  "e76e49e4 14 Dec 07:37 fix(juju-lite): keep single primary CTA on Channels, stop sidebar version pill clip, bump sw.js gold-24",
-  "08263484 14 Dec 07:36 Merge branch 'w2/visual-numbers-studio-settings' into feat/juju-2026-design-system-50-keywords",
-  "daf130d9 14 Dec 07:36 fix(juju-lite): load design_system_2026.css after responsive/mobile_remote, pure-CSS chevrons, Seal-tinted rail badges"
+  "fcedd8a4 14 Dec 07:48 feat(juju-lite): put Platinum Seals 1.4.3 packs first on Ideas, kill borrowed thumbnails & keep bent breakouts in Breakouts"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 8"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 8"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9ac1bcf with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now b8f8704 with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  2,
   4,
-  4
+  5,
+  5
  ],
  "sheet_written": true
 }
