@@ -55,16 +55,16 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 23:01 EAT, Mon 14 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 01:03 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 23:01 EAT, Mon 14 Dec 2026. Last sheet: 20:59 EAT, same day.
+As of 01:03 EAT, Tue 15 Dec 2026. Last sheet: 23:01 EAT, Mon 14 Dec.
 
-- PR #253, "JUJU SEAL CADENCE V5 (1.4.3+)", is in the PR list. Opened 22:00 EAT, merged 22:01 EAT. Checks FAILURE and SKIPPED. Claimed by title only. Not tested. It has no commit in the commit list. The PR count still reads 58 merged, so the count and the list are not reconciled.
-- Main head is still 56be492e (20:06). No new commit since the last sheet.
-- Mac load: 23, 15, 13 at 23:01 (was 4, 4, 5 at 20:59). Cause not on record.
+- Mac load fell to 2, 1, 1 (was 23, 15, 13 at 23:01). Cause not on record.
 - No new message, worker report or day-log entry. The day log reads none.
+- No new commit. Main head is still 56be492e (20:06, 14 Dec).
+- PR list unchanged: 0 open, 58 merged, 2 closed. PR #253 still shows checks FAILURE and SKIPPED. Claimed by title only. Not tested.
 - Unchanged: spend, logged attempts, finish check, film count, skills, rooms, decisions, APK count, Rust line count, design libraries.
 
 ## What worked and what failed
@@ -78,7 +78,7 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 - PRs #248 to #253, d324a57c and 56be492e: titles only. Not tested.
 
 **Failed or open**
-- Privacy wall: 39 client errors against 36 at base. Unexplained. TEHUTI still calls it complete. Its id-route sweep covered 31 of 36 templates. Open security items remain; details withheld.
+- Privacy wall: 39 client errors against 36 at base. Unexplained. TEHUTI still calls it complete. Its id-route sweep covered 31 of 36 templates. Open items remain; details withheld.
 - Lead's tile rejections (about 165): mostly modern photographs shown as old art, plus watermarks and text banners.
 - Five tiles failed two reviewers on cut-out faults. Said fixed; not verified.
 
@@ -121,13 +121,13 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 ## Agents running now
 
-- The agent page did not answer at 23:01. Running agents are unknown. Agent transcripts written in the last 10 minutes: 0.
+- The agent page did not answer at 23:01 or at 01:03. Running agents are unknown. Agent transcripts written in the last 10 minutes: 0.
 - MUNGURA: last entry 12:22, 14 Dec. TEHUTI: last report 07:31, 14 Dec (Builder C). Lead: newest message 06:18, 14 Dec.
 - Worker: stopped thumbnail work 01:56, 13 Dec. T3 sign-in lost 01:43. Blocked.
 
 ## Money spent on services
 
-Total $44.5136 over 15,079 calls. Unchanged since 16:53, and still at 23:01.
+Total $44.5136 over 15,079 calls. Unchanged since 16:53, and at 01:03.
 
 - DeepSeek $11.1549 (7,340 ok; last 11 Dec 23:50 EAT). OpenRouter $12.368 (5,574 ok; last 28 Nov 18:45 EAT). Google $11.7224 (170 ok; last 09 Dec 10:35 EAT; balance −CA$4.67, read 09 Dec). Inworld $8.8437 (1,881 ok; last 14 Dec 01:08 EAT).
 - WaveSpeed $0.288 (6 ok). Unsettled $0.1365 (9 failed). Lead-test $0.00 (3 failed).
@@ -179,5 +179,5 @@ Total $44.5136 over 15,079 calls. Unchanged since 16:53, and still at 23:01.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 626 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [23, 15, 13]
+- Mac load (1, 5, 15 min): [2, 1, 1]
 - The live agent page did not answer, so running agents are unknown
