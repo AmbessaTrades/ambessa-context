@@ -1,18 +1,17 @@
 # Juju now
 
-As of 16:53 EAT, Mon 14 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 18:55 EAT, Mon 14 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 16:53 EAT, Mon 14 Dec 2026. Last sheet: 14:51 EAT, same day.
+As of 18:55 EAT, Mon 14 Dec 2026. Last sheet: 16:53 EAT, same day.
 
-- Main head is now b8f87040 (15:22). The last sheet had 9ac1bcf6 (13:35).
-- New on main: #249 (45e50d20, 13:44), #250 (c015a502, 15:14), #251 (b8f87040, 15:22). #249 now appears on the commit list.
-- PR list times are UTC. #247 merged 08:44 UTC, which is 11:44 EAT and matches the commit list. #248 and #249 are 13:35 and 13:44 EAT. The last sheet's 10:35 and 10:44 were UTC. The 12:22 in the last sheet is a log entry, not a merge time.
-- PR count line unchanged: 0 open, 58 merged, 2 closed. The PR list shows #250 and #251 merged. Not reconciled.
-- Mac load at 16:53: 4, 5, 5 (was 2, 4, 4).
-- Rust: 52,448 lines in 10 crates (was 52,346).
-- Unchanged: spend, logged attempts, finish check, film count, rooms, decisions.
+- Main head is now d324a57c (18:12). The last sheet had b8f87040 (15:22).
+- New on main: #252 (8d9ddc4c, 17:32 EAT). Title: cinema cadence V2/V3, search craft, 12x3 crew. Also d324a57c (18:12), with no PR number in the list. Title: search craft V4, 6-facet broadening. Both claimed by title only. Not tested.
+- PR list shows 0 open, 58 merged, 2 closed. The list now includes #252 as merged. Not reconciled.
+- Mac load at 18:55: 16, 15, 15 (was 4, 5, 5). Cause not on record.
+- Rust: 53,267 lines in 10 crates (was 52,448).
+- Unchanged: spend, logged attempts, finish check, film count, skills, rooms, decisions, APK count, agent page.
 - No new message or worker report. Newest day-log entry: MUNGURA, 12:22.
 
 ## What worked and what failed
@@ -23,10 +22,10 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 - PR #247: QA 39 of 39, pytest 76 of 76 (MUNGURA, 12:22). Read from a receipt, not re-run.
 - Privacy wall: 42 of 42 privacy tests (TEHUTI, 07:06). Not in the main commit list.
 - Videos and Approvals: 55 targeted tests pass; 0 console errors on 6 screens (TEHUTI, 07:27).
-- PRs #248 to #251: titles only. Checks FAILURE and SKIPPED. Not tested.
+- PRs #248 to #252 and d324a57c: titles only. Not tested.
 
 **Failed or open**
-- Privacy wall: 39 client errors against 36 at base. Unexplained. TEHUTI still calls it complete. Its id-route sweep covered 31 of 36 templates (correction, 06:58). One open security item, details withheld.
+- Privacy wall: 39 client errors against 36 at base. Unexplained. TEHUTI still calls it complete. Its id-route sweep covered 31 of 36 templates. Open security items remain; details withheld.
 - Lead's tile rejections (about 165): mostly modern photographs shown as old art, plus watermarks and text banners.
 - Five tiles failed two reviewers on cut-out faults. Said fixed; not verified.
 
@@ -42,18 +41,18 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- Whole-film runs on disk: none. The lead reports three 20½-minute films in Approvals (13 Dec, 06:50). None are on disk.
+- Whole-film runs on disk: none. The lead reports three 20½-minute films in Approvals (13 Dec, 06:50). None are on disk. No film run is listed as newest.
 - Red and Orange dismissed (MUNGURA, 13 Dec, 11:45). No reason on record. Yellow pending.
 - Batch 2: title-bar credits not rendered; Red and Yellow end on one frozen second. Fixing means re-encoding.
 - 724 pictures held back from the unfinished films. No decision on record.
-- Main claims the Seals 1.4.3 engine, the calm Cold Open with 100% vision gate (#246), the Turbo Conveyor (#249) and the word-clock foundation (#250). Claimed by titles; not tested on a film.
+- Main claims: Seals 1.4.3 engine, calm Cold Open with 100% vision gate (#246), Turbo Conveyor (#249), word-clock foundation (#250), cadence V2/V3 (#252). Claimed by titles; not tested on a film.
 - Logged attempts: 626 kept, 77 reverted, 55 inconclusive. Skills: 60. Decisions: 0.
 
 ## Web app and rooms
 
 - Rooms drawn: 0. Re-photo of the 145 screens: not done.
 - Ambi's decision (13 Dec, about 23:40, via TEHUTI): the fleet learns what each screen is for before any redesign. All 145 screens and 159 pop-up states were looked at by eye; errors went to units (02:36).
-- Wave 2: U6b reached main through #241 (07:51). Main commits from 07:36 to 07:48 touch Channels, Ideas and stylesheet order. Claimed by titles.
+- Wave 2: U6b reached main through #241 (07:51). Claimed by titles.
 - Still local, not pushed: U1 shell kit, U2 Chat, U3 Ideas (not committed), U4/U5 Videos and Approvals, U6a privacy wall, Builders A and C. Whether any is on main: not on record.
 - Stylesheet order: daf130d9 loads the design sheet after responsive. The design lint pins the old order (TEHUTI, 07:30). Not decided.
 - Shortcuts still show "Behind the curtain" and "Feed". Juju Lite shelf: 15 tiles live; the harvester enforces a 50% European cap (PR 187).
@@ -67,13 +66,13 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 ## Agents running now
 
-- The agent page did not answer at 16:53. Running agents are unknown. Agent transcripts written in the last 10 minutes: 0.
+- The agent page did not answer at 18:55. Running agents are unknown. Agent transcripts written in the last 10 minutes: 0.
 - MUNGURA: last entry 12:22, 14 Dec. TEHUTI: last report 07:31, 14 Dec (Builder C). Lead: newest message 06:18, 14 Dec.
 - Worker: stopped thumbnail work 01:56, 13 Dec. T3 sign-in lost 01:43. Blocked.
 
 ## Money spent on services
 
-Total $44.5136 over 15,079 calls. Unchanged since 14:51.
+Total $44.5136 over 15,079 calls. Unchanged since 16:53.
 - DeepSeek $11.1549 (7,340 ok; last 11 Dec 23:50 EAT). OpenRouter $12.368 (5,574 ok; last 28 Nov 18:45 EAT). Google $11.7224 (170 ok; last 09 Dec 10:35 EAT; balance −CA$4.67, read 09 Dec). Inworld $8.8437 (1,881 ok; last 14 Dec 01:08 EAT).
 - WaveSpeed $0.288 (6 ok). Unsettled $0.1365 (9 failed). Lead-test $0.00 (3 failed).
 - Nano Banana: no billing record, outside the ledger.
@@ -81,7 +80,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 14:51.
 
 ## Broken, blocked or open
 
-- Every PR shows checks FAILURE and SKIPPED, #247 to #251 included. The GitHub account is at its limit, which skips checks. Cause not confirmed.
+- Every PR shows checks FAILURE and SKIPPED, #247 to #252 included. The GitHub account is at its limit, which skips checks. Cause not confirmed.
 - MUNGURA's local clone: c601aa0d with a dirty working tree (12:22). Not on record since.
 - Blocked: the T3 sign-in. The 19-picture cut-out order is built and not sent.
 - Yellow lost Y-20, Y-11, Y-25, Y-31; Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.
@@ -106,7 +105,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 14:51.
 10. Blackout tail: approve a re-encode, or accept the grey tail.
 11. Formula migration, live server restart, five failing tests (lead decision).
 12. The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.
-13. Merging with failing checks on #247 to #251: no decision on record.
+13. Merging with failing checks on #247 to #252 and d324a57c: no decision on record.
 14. GitHub account limit that skips checks: no decision.
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
@@ -117,12 +116,12 @@ Total $44.5136 over 15,079 calls. Unchanged since 14:51.
 - Pull requests: 0 open, 58 merged, 2 closed
 - Paid calls in the test ledger: 15079, $44.5136 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 8.8437, unsettled: 0.1365, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1881 ok, 6 refused or failed, last ok 14 Dec 01:08 EAT; unsettled 0 ok, 9 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
-- Rust: 52,448 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
+- Rust: 53,267 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 626 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [4, 5, 5]
+- Mac load (1, 5, 15 min): [16, 15, 15]
 - The live agent page did not answer, so running agents are unknown

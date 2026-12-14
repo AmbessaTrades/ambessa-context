@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 16:53 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 18:55 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 252 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew | +12925 -981 |
 | 251 | merged | failure, skipped | feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD | +990 -92 |
 | 250 | merged | failure, skipped | feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) | +15052 -859 |
 | 249 | merged | failure, skipped | feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor | +3299 -267 |
@@ -64,7 +65,39 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 195 | merged | failure, skipped | feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1) | +361 -395 |
 | 194 | merged | failure, skipped | feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1) | +966 -2 |
 | 193 | merged | failure, skipped | feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1) | +765 -30 |
-| 192 | merged | failure, skipped | feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1) | +2071 -132 |
+
+## 252. feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew
+
+## Summary
+
+Delivers **Overlord 23 — JUJU SEAL CADENCE V2/V3** + the **Harvest-Boosted `12×3` (`36`-agent) Zero-Idle Lifecycle** cleanly on top of `origin/main` (`b8f87040`):
+
+1. **Zero Intra-Chapter Black Flashes + True `0.45s` Direct Cross-Dissolves (Rust + Python):**
+   - `crates/juju-potion-fast/src/{manifest.rs,render.rs,seal_desk_os.rs}`: Full-bleed hero windows locked to `enter_style="instant"`, `open_dur=0.0`, `fade_in_s=0.0`, `fade_out_s=0.0` on all intra-chapter beats; true `0.45s` smoothstep direct beat-to-beat cross-dissolve (`PrevTailCache` + `blend_rgba_cross_dissolve`); stationary `continuous_chain` anchors; `fade_black` reserved strictly for intentional `thesis_black` chapter breaths.
+2. **Crisp `0–3px` Focal-Point-Aware Art + Zero Opaque Stickers + Stage Rotation:**
+   - `apps/juju-lite/cinema_focal_layout.py`: `<3 ms` OpenCV/NumPy saliency & edge-energy focal detector (`left`/`right`/`center`), opposite negative-space placement, `is_true_transparent_cutout` alpha verifier, `bg_blur_px <= 3.0` (`0.0px` default; `0.12..0.18` scrim only when multi-window OS or centered text needs contrast).
+   - `apps/juju-lite/cinema_bond_director.py` & `apps/juju-lite/cinema_foundation.py`: `max_beats_per_stage = 3` across the entire film & zero cross-chapter stage reuse; zero opaque rectangular stickers over stage backgrounds (promoting non-transparent overlays cleanly to `full_bleed_cinema` while preserving Ch 2–6 framed Linux OS windows); single-named-figure discipline.
+3. **Museum-First Search Craft Engine + Pixel Gates (`search_craft_v3_museum`):**
+   - `apps/juju-lite/cinema_search_lexicons.py`, `docs/JUJU-SEARCH-CRAFT-143.md`, `apps/juju-lite/cinema_entity_harvester.py`, `apps/juju-lite/harvester/pinterest_connector.py`, `packaging/seals_142_archive_harvester.py`: Hard-blocks Pinterest on `SOMATIC_ANATOMY` (Wellcome IIIF + Wikimedia + Gallica ONLY); retires Pinterest-first doodle buckets in favor of tradition-coherent Museum-First `era_mood` / `emotion_mirror` + `continuation` / `text_is_the_picture`; adds deterministic pixel gates (`periodic_checkerboard_tile`, `flat_cartoon_doodle`, `blank_dark_grey_frame`) and `HARVEST_CACHE_VERSION = "search_craft_v3_museum"`.
+4. **Day-Over-Day Cadence Variation Memory:**
+   - `apps/juju-lite/cinema_cadence_rotation.py`: WAL SQLite ledger (`runs/cadence_rotation_ledger.sqlite`, resolved via `git --git-common-dir`) rotating Opening (`O1–O3`), Mid-Act (`M1–M3`), Closer (`C1–C3`), and OS Density (`12%/15%/18%`, `0%` in `0:00–0:35`).
+5. **Harvest-Boosted 3-Phase Zero-Idle `12×3` (`36`-Agent) Lifecycle + 2.89× Faster Harvest:**
+   - 5 sharded harvester lanes (`a4..a8`) + live `a9` Harvest Overseer + memoized pixel/dHash checks (`scripts/formula_harvest.py`, `cinema_entity_harvester.py`, `cinema_foundation.py`, `pipeline.py`, `server.py`, `web/js/app.js`, `GET /api/swarms/live` with `max_agents: 36`).
+6. **Fail-Closed QA Gates & Sovereign Canon Docs:**
+   - `scripts/cinema_sync_gate.py`, `scripts/reav_self_watch.py` (`--vision-mode swarm-native`, zero external Vision keys, zero Anthropic fallback), `scripts/test_cinema_sync_gate_v2.py`, and all 4 sovereign `docs/JUJU-*-143.md` canon docs (zero external donor names, zero `~/` hardcodes, `--codec auto`).
+
+## Verification
+
+- **Law Lint (`python3 scripts/juju_law_lint.py`):** `8/8 passed` in `35.7 ms` (all 10 Tier-0 protected files untouched)
+- **Full 16-file Python pytest suite:** `266 passed, 0 failed` in `55.53s`
+- **Rust renderer (`scripts/heavy cargo test` & `cargo build --release`):** `134 passed`, release binary built cleanly
+- **Live Canary Proof (`R-143-A1`, `0:00–2:30`, `1080p@24fps`, `--codec auto`, `--vision-mode swarm-native`):**
+  - Harvest wall time: **`48.96s`** (down from `141.34s` — **`2.89×` faster**)
+  - Rust `1080p@24fps` render: **`68.55s`** | Post-motion scan: **`1.35s`**
+  - `black_flash_count = 0` (`min_intra_cut_yavg = 43.31` vs `22.0` floor, `18` cuts audited, `3` whitelisted)
+  - `blur_violation_count = 0` (`max_blur_px_seen = 3.0`), `focal_collision_count = 0`, `opaque_sticker_violation_count = 0`, `stage_bg_over_reuse_count = 0`, `duplicate_window_dhash_count = 0`, `opening_35s_os_window_count = 0`, `os_window_beats = 2` (`11.11%`), `lufs = -14.2`, `gray_pct = 6.25%`, `blue_pct = 0.0%`
+  - `reav_self_watch --vision-mode swarm-native`: **`ok = true`, `reav_blockers = 0`**
+  - Direct visual eyeball on `qa_sheet_01..03.jpg` + `cut_transitions_strip.jpg`: approved clean.
 
 ## 251. feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD
 
@@ -1142,17 +1175,5 @@ Wires Ambi's Seals 1.3.8 thumbnail ideation concept briefs end-to-end across Juj
 - `pytest test_overlord_reav_weakmodel_141.py test_v140_poteto_layered_prompts.py test_overlord_fit_hygiene_141.py test_batch2_engine_defects_140.py scripts/potion_flow/test_os_director_wave8.py`: **111 passed**
 - `pytest test_ui_text_economy_126.py`: **passed**
 - `cargo test invariant_i1_10000`: **10,000 fractional boundaries passed (0.29s)**
-- `scripts/juju_law_lint.py`: **8/8 passed**
-- Tier-0 protected files: **0 modified**
-
-## 192. feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1)
-
-## Summary
-- Implements Bakeoff A winner (`A3_4PlaneForensics`, 100% accuracy on 48 real Batch-2 bad + Bygone golden cases) in `chapter_swarm_director.verify_line_picture_fit`.
-- Enforces every-surface hygiene (`image_path`, `quote_dim_source`, `portrait_crop_source`, `evidence_image`, `os_windows`, `panels`, `overlays` including `cutout_path`, `anchor_cutouts`, `backdrop`) with foreground luma >= 65 and `build_stages_and_cutouts_sheet` + `build_quarter_crop_sheets`.
-- Closes all rat strategies & critic findings (F1-F10 + B1-B5): `quote_dim` metadata resolution, pixel-critic rebuild pre-audit re-run gating `ready`, `auto_repair_pre_audit` film-wide dedupe, union-find cross-film artwork clustering + 256-bit dHash, `local_cache` provider resolution, `claim_cache` / `_ClaimedOnlyIndex` luma+res floors, `HARD_NEVER_EXEMPT_BAN_RE`, `owner_video_id` cache isolation, and `formula_stitch.atomic_swap_surface` single choke point.
-
-## Verification (Measured)
-- `pytest test_overlord_fit_hygiene_141.py test_batch2_engine_defects_140.py test_chapter_swarm_deepseek_126.py harvester/test_deep_harvester.py test_ui_text_economy_126.py`: **142 passed**
 - `scripts/juju_law_lint.py`: **8/8 passed**
 - Tier-0 protected files: **0 modified**

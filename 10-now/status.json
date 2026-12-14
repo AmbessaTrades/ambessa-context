@@ -1,8 +1,21 @@
 {
- "as_of": "16:53 EAT, Mon 14 Dec 2026",
+ "as_of": "18:55 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 252,
+   "title": "feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T14:31:41Z",
+   "merged": "2026-12-14T14:32:53Z",
+   "added": 12925,
+   "removed": 981
+  },
   {
    "number": 251,
    "title": "feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T00:11:13Z",
    "added": 765,
    "removed": 30
-  },
-  {
-   "number": 192,
-   "title": "feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T23:52:06Z",
-   "merged": "2026-12-12T23:52:22Z",
-   "added": 2071,
-   "removed": 132
   }
  ],
  "ledger": {
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 19,
-   "lines": 36171
+   "lines": 36990
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 52448,
+ "rust_lines": 53267,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,6 +902,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "d324a57c 14 Dec 18:12 feat(search-craft): V4 6-facet horizontal broadening, zero raw spoken queries, zero European parlor fallbacks & full 12x3 docs alignment",
+  "8d9ddc4c 14 Dec 17:32 feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Harvest-Boosted Crew (#252)",
   "b8f87040 14 Dec 15:22 feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD (#251)",
   "c015a502 14 Dec 15:14 feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) (#250)",
   "45e50d20 14 Dec 13:44 feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor (#249)",
@@ -911,9 +913,7 @@
   "c601aa0d 14 Dec 09:09 feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains (#245)",
   "4f332e54 14 Dec 09:06 feat(juju-lite): Wave 2 super harness — zero-lag channel switch, 23-tool Specialist Brains, Raycast / palette & live Numbers telemetry (#244)",
   "cbd8423c 14 Dec 08:49 feat(juju-lite): human Director chat, pinned live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack (#243)",
-  "3f9415a1 14 Dec 08:23 feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup (#242)",
-  "d37a10c9 14 Dec 07:51 Merge pull request #241 from AmbessaTrades/feat/juju-2026-design-system-50-keywords",
-  "fcedd8a4 14 Dec 07:48 feat(juju-lite): put Platinum Seals 1.4.3 packs first on Ideas, kill borrowed thumbnails & keep bent breakouts in Breakouts"
+  "3f9415a1 14 Dec 08:23 feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup (#242)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now b8f8704 with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now d324a57 with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  4,
-  5,
-  5
+  16,
+  15,
+  15
  ],
  "sheet_written": true
 }
