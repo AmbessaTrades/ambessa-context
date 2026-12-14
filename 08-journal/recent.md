@@ -1,6 +1,71 @@
 # Juju day log, newest first
 
-Rebuilt 04:37 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 06:39 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-14 06:06 EAT — TEHUTI — Juju Lite Ideas rebuilt as one ranked gallery (W2-U3); click proof done, tests and phone check pending
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite Ideas rebuilt as one ranked gallery (W2-U3); click proof done, tests and phone check pending
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 2d408734)
+- Asked to redesign every screen 'from what it is FOR'. Ideas is now one ranked gallery of title and thumbnail cards, with Ideas and Breakouts tabs, one Make Film per card and one Find more ideas.
+- Click proof: each Make Film carries pick C2 and the own-recording path, the batch bar shows '2 selected', and Bend adds a card (8 to 9).
+- Fixed during the run: old hidden packs swallowed run ideas (9 to 5 cards), Breakouts showed 'In Ideas' for angles not in the gallery, and a Bend run hid the found ideas.
+- Inventory diff exited 0 across 5 runs. Pop-up opener overlay added at scripts/juju_ui_deep_states.d/w2-u3.json. Nothing committed; branch w2/U3-ideas.
+- Files changed: ~/.t3/worktrees/juju/t3-7c891193-fa804aa2b8fec7b7/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-7c891193-fa804aa2b8fec7b7/apps/juju-lite/web/styles/v2_ideas.css; ~/.t3/worktrees/juju/t3-7c891193-fa804aa2b8fec7b7/apps/juju-lite/test_ideas_gallery_w2_u3.py; ~/.t3/worktrees/juju/t3-7c891193-fa804aa2b8fec7b7/scripts/juju_ui_deep_states.d/w2-u3.json
+
+---
+
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 493f7bf1)
+- Committed fixes: cost-per-film now counts only videos the studio knows, and the shared g4_samples voice folder is refused to creators (Library of Tehuti voices stay guarded).
+- Door-7 desk guard red proof and the privacy probe pass at 9f48b238; the new cases fail at the previous head, as the proof requires.
+- Still running when the transcript ends: photo walks and both test sets. Not yet verified.
+- Files changed: ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/test_privacy_wall_w2.py
+- Status: in-progress — fixes committed at 9f48b238; walks and test suites still running, exit predicate not yet TRUE
+
+---
+
+
+- Harness: Claude Code (claude-opus-5-5), Wave 2 builder, kickoff from T3 thread a3889d3e. Branch w2/U6a-privacy-wall, head 564fed8c, not pushed.
+- Changed: server privacy wall for creators — files deny by default outside her folders and her own seal; per-person shared files; channel browsers 403 for other channels; export, bootstrap, settings, skills, agents, bench, replies scrubbed; settings keys own-only; cadence/Numbers/ketchup count only her bugs (Numbers overdue field fixed); cost per film from one de-duplicated, channel-filtered reader; /api/auth/me public fields through the tunnel.
+- Why-verdict: probe on a fresh live-DB copy went from 10 leaking routes to 0, plus 0 over 36 id routes; Ambi answers equal to base except cost_per_film and the overdue fix; 42/42 privacy tests (red on base kept); studio set 128 pass, same 1 timeout as base; law lint 8/8.
+- Related: runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/ (LOOKED.md, probe_after, parity_diff.json, test_*.txt)
+
+---
+
+## 2026-12-14 05:08 EAT — TEHUTI — Juju privacy wall (U6a) verified at 564fed8c: tests green, UI walk count still open
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju privacy wall (U6a) verified at 564fed8c: tests green, UI walk count still open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 493f7bf1)
+- Ran the full test set at 564fed8c: 128 passed, with the same one timeout as the base. The privacy tests passed 42 of 42.
+- Law lint passed 8 of 8 at the head commit.
+- Deep UI walk after the fix showed 39 client errors against 36 at base. Both are the same two missing approval sheets; the +3 is not yet explained.
+- Open: a second base deep walk on port 4899 is running to measure noise in the 39-vs-36 count before calling it fixed.
+- Files changed: runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/pytest_after.txt; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/test_green_final.txt; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/deep_after.log; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/audit_after.log; ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/test_privacy_wall_w2.py
+- Status: in-progress — tests and lint green at 564fed8c; the 39-vs-36 client-error count is still being checked against a second base walk
+
+---
+
+## 2026-12-14 05:00 EAT — TEHUTI — Juju Lite W2-U1 shell kit committed: one waiting count, one Activity drawer, clean sign-in
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite W2-U1 shell kit committed: one waiting count, one Activity drawer, clean sign-in
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 34df9ab3)
+- Built the shared shell kit (ui_kit.js plus six v2 CSS sheets, only v2_shell.css has rules). The rail badge and Activity both read getWaitingCount(), measured equal to Approvals on 2 channels.
+- Replaced the Feed and Behind the curtain views with one Activity drawer. Sign-in cards show name and role only, the tour has 5 steps, and tips have no close button.
+- Fixed three problems found in the photos: Activity said Offline beside Live from your Mac, Recent showed the raw chapter_swarm_director code name, and the Details fold used the banned word polish.
+- Committed as 81d55cd0 and 8bf73f58 on w2/U1-shell-kit, not pushed. Exit predicate printed TRUE. Acceptance lines 3 and 5 are partial as the kickoff allowed.
+- Two old pin tests in files not owned by this wave now fail by design. One extra web-test failure passes in the worktree and errors only in the base export, so it is environmental.
+- Files changed: runs/overlord-143/ui_2026_proof/wave2/U1-shell-kit/LOOKED.md
+- Status: complete — W2-U1 committed locally on w2/U1-shell-kit (81d55cd0, 8bf73f58), not pushed; two acceptance lines partial by design.
 
 ---
 
@@ -13,6 +78,15 @@ Rebuilt 04:37 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times a
 - Open: final photo walks and both test sets are still running at 564fed8c (about 30-60 min). LOOKED.md and the final report are not yet written.
 - Files changed: ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-f67fa965-90ef8a43cff80d20/apps/juju-lite/test_privacy_wall_w2.py; runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/LOOKED.md
 - Status: in-progress — code and 34 tests done at head; final photo walks and test runs still running at 564fed8c
+
+---
+
+## %Y-%m-%d %H:%M EAT — TEHUTI — Juju Lite W2-U1 shell kit committed: one count, one Activity drawer, clean sign-in
+
+- Harness: Claude Code (claude-opus-5-5), W2-U1 builder in worktree t3-150c476b, branch w2/U1-shell-kit, commits 81d55cd0 + 8bf73f58 (not pushed).
+- Changed: shared ui_kit.js + 6 v2 stylesheets; Feed and Behind the curtain merged into one Activity drawer behind one rail dot; one waiting count in state.js; sign-in cards show name and role only; role-aware tour; tips lose close/turn-off.
+- Status/open: lines 3 and 5 partial (approvals.js must call getWaitingCount; film page route is a later unit). modals.js still says Studio Pulse / Behind the curtain / Feed. Two old test pins fail by design.
+- Related: runs/overlord-143/ui_2026_proof/wave2/U1-shell-kit/acceptance_receipts.txt
 
 ---
 
