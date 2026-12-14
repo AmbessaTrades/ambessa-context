@@ -1,8 +1,21 @@
 {
- "as_of": "20:59 EAT, Mon 14 Dec 2026",
+ "as_of": "23:01 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 253,
+   "title": "feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T19:00:44Z",
+   "merged": "2026-12-14T19:01:20Z",
+   "added": 8613,
+   "removed": 558
+  },
   {
    "number": 252,
    "title": "feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T00:26:16Z",
    "added": 966,
    "removed": 2
-  },
-  {
-   "number": 193,
-   "title": "feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T00:10:57Z",
-   "merged": "2026-12-13T00:11:13Z",
-   "added": 765,
-   "removed": 30
   }
  ],
  "ledger": {
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 8"
+   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 8"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  4,
-  4,
-  5
+  23,
+  15,
+  13
  ],
  "sheet_written": true
 }

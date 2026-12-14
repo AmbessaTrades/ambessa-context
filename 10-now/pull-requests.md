@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 20:59 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 23:01 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 253 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate | +8613 -558 |
 | 252 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew | +12925 -981 |
 | 251 | merged | failure, skipped | feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD | +990 -92 |
 | 250 | merged | failure, skipped | feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) | +15052 -859 |
@@ -64,7 +65,47 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 196 | merged | failure, skipped | feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196) | +1161 -39 |
 | 195 | merged | failure, skipped | feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1) | +361 -395 |
 | 194 | merged | failure, skipped | feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1) | +966 -2 |
-| 193 | merged | failure, skipped | feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1) | +765 -30 |
+
+## 253. feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate
+
+## What it adds
+
+Permanent **JUJU SEAL CADENCE V5 (1.4.3+)** upgrades across focal framing, voice breathing, Linux OS window calm cadence, unreadable manuscript capping, strictly verbatim folios, fail-closed whole-film coherence gating, Rust renderer hardening, and 4 aligned doctrine docs:
+
+- **FIX 1 — `<10 ms` Focal BBox + Tall-Image `16:9` Guard + Rust Renderer Verification (`apps/juju-lite/cinema_focal_layout.py`, `crates/juju-potion-fast/src/seal_desk_os.rs`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/seal_desk_engine.py`):**
+  - Added cached `<10 ms` `compute_face_safe_crop_bbox` (Haar face/upper-body with crown headroom → Sobel/Laplacian saliency fallback → safe fallback), `get_image_aspect`, `is_tall_portrait_for_fullbleed` (`natural_aspect < 0.95`), and `select_landscape_candidate` (`>= 1.15` preferred).
+  - Emits `face_safe_crop_bbox` on 100% of `full_bleed_cinema`, `blur_stage_composite` backdrops, and `os_window_over_stage` windows; rejects tall vertical portraits from `full_bleed_cinema`.
+  - Updated Rust `seal_desk_os.rs` to accept both `NormRect {x, y, w, h}` and `[fx0, fy0, fx1, fy1]`, wire `OsBackdropSpec.face_safe_crop_bbox` into `OsStageCache`, and keep faces enclosed throughout Ken Burns zoom (`scale_from -> scale_to`).
+- **FIX 2 — Broadcast-Grade Voice Breathing `0.5s–1.0s` (`apps/juju-lite/cinema_word_clock.py`, `powers/voice/voice_engine.py`, `apps/juju-lite/longform_script_engine.py`, `apps/juju-lite/cinema_foundation.py`):**
+  - Inline `[PAUSE 500ms]` / `[PAUSE 800ms]` / `[PAUSE 1000ms]` tag stripping & clamping (`<= 1.0s`) across all voice providers + `apply_cinematic_breath_pauses(...)` post-splice on pre-voiced masters via `powers/voice/pause_wedge.py` (`-56.8 dBFS` warm 48 kHz room air, zero-crossing snap, `< 0.35s` existing-silence guard, `0.0s` drift shifted `words_tight.json`).
+  - Wired into `prep_unified_film` ahead of Spiritual Ear mixing and manifest compilation, propagating `voice_pauses_spliced` & `voice_pause_splice` metadata.
+- **FIX 3 — Commanding Linux OS Windows + Calm Three Pillars Pacing + Unique Titlebars (`apps/juju-lite/seal_desk_engine.py`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/cinema_bond_director.py`):**
+  - Sized OS windows to `w = 0.50–0.62`, `h = 0.62–0.76`; enforced `<7.5s` max 1 window, `7.5–12.5s` max 2 (`>= 4.0s` gap), `>= 13.0s` max 3 (`>= 4.2s` gap); enforced 100% unique disambiguated titlebars per beat.
+- **FIX 4 — Hard Cap on Unreadable Foreign-Language Manuscripts (`apps/juju-lite/cinema_search_lexicons.py`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/seal_desk_engine.py`):**
+  - Rebalanced `HORIZONTAL_FACET_BANKS[*]["written_record_maps"]` and related banks away from dense foreign-script text walls toward illustrated vignettes/miniatures, antique maps/star charts, carved stone reliefs, and painted friezes.
+  - Added single-source-of-truth `is_unreadable_manuscript_plate` & `beat_explicitly_names_manuscript` enforcing `<= 8%` film cap (max 1/chapter) and `0` in `os_window_over_stage` unless explicitly named.
+- **FIX 5 — Strictly Verbatim `>= 5`-Word Folios Only (`apps/juju-lite/cinema_bond_director.py`, `apps/juju-lite/cinema_auto_folio.py`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/seal_desk_engine.py`):**
+  - Deleted `quote_passage or text` fallback; plain narrator book mentions and 2–4 word scare-quotes never route to `ROLE_QUOTED_TEXT_FOLIO` / `folio_page_live`.
+  - Mixed beats extract, print, and highlight ONLY the exact verbatim text inside quotation marks.
+- **Step 6 — 8-Point Fail-Closed Whole-Film V5 Coherence Gate & Canon Docs (`scripts/cinema_sync_gate.py`, `docs/JUJU-*-143.md`):**
+  - Enforces `fake_narrator_folio_count == 0`, `missing_face_bbox_count == 0`, `tall_portrait_fullbleed_count == 0`, `rapid_os_stack_count == 0`, `small_os_window_count == 0`, `duplicate_os_title_count == 0`, `unreadable_manuscript_ratio <= 0.10` (`manuscript_in_os_window_count == 0`), and `voice_pauses_spliced == True`.
+  - Aligned all 4 JUJU 143 doctrine docs (`JUJU-WORD-PICTURE-BOND-143.md`, `JUJU-3SEAL-7CHAPTER-ATLAS-143.md`, `JUJU-SEARCH-CRAFT-143.md`, `JUJU-FORMULA-PLAYBOOK-143.md`).
+
+## How it was checked
+
+| Gate / Suite | Result |
+| --- | --- |
+| `python3 scripts/juju_law_lint.py` | **8/8 PASS** (35.36 ms) |
+| `.github/scripts/gate_checks.py diff --base origin/main` | **PASS** (`8613 added lines, no key shapes`) |
+| V5 + Cinema + Sync Gate final sweep (`test_v5_{focal_bbox,pause_wedge,strict_folios,os_manuscript_cap,lexicons_rebalance,coherence_gate}.py`, `test_seal_desk_engine_126.py::test_unified_cinema_143_os_cascade_titlebar_resolve_and_grammar_gate`, `test_cinema_foundation_v2.py`, `test_cinema_core_5x_143.py`, `scripts/test_cinema_sync_gate_v2.py`) | **147 passed, 0 failed** (42.71s) |
+| Extended Studio + Cinema + Voice + Seal pytest suite (28 files + `test_script_overlord_141`, `test_seals_138_engine`, `test_channel_dna_wiring_141`) | **525+ passed, 0 V5 regressions** (3 unrelated pre-existing baseline failures in untouched `test_ui_text_economy_126.py`, `test_bench_coherence.py` 30s subprocess timeout, and `harvester/local_ms_index.py`) |
+| Rust `crates/juju-potion-fast` (`./scripts/heavy cargo test` + `--release` rebuild) | **138 passed, 0 failed** (`136` unit + `1` `cli_help` + `1` `still_qa`); release binary rebuilt cleanly |
+| Protected files & portability audit | **0 protected files touched**, **0 added hardcoded user paths**, **0 donor channel leaks** |
+
+## Not verified
+
+- End-to-end 24fps Rust movie re-exports for `R-143-A1`, `R-143-A2`, and `R-143-A3` (scheduled immediately post-merge on `main` via the V5 re-export pipeline).
+- 2 worktree-excluded Rust tests requiring untracked large media assets (`law6_dark_room_highlight_rolloff_and_zero_panic_render`, `test_seal_index_live_repo_counts_and_outside_cwd`).
 
 ## 252. feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew
 
@@ -1160,20 +1201,5 @@ Wires Ambi's Seals 1.3.8 thumbnail ideation concept briefs end-to-end across Juj
 
 ## Verification (Measured)
 - `pytest test_ui_text_economy_126.py`: **7 passed**
-- `scripts/juju_law_lint.py`: **8/8 passed**
-- Tier-0 protected files: **0 modified**
-
-## 193. feat(juju-lite,potion): REAV emotional_feel, breath cuts, Poteto cards & Rust I1 10k-boundary proof (Overlord 1.4.1)
-
-## Summary
-- Implements Bakeoff C winner (`C2b_Balanced`) wiring `emotional_feel` + verdict face-feel ranking into `os_director._select_image` and `chapter_swarm_director.enforce_face_floor` (closes `WORD_PICTURE_BOND.md` §11 gap).
-- Stamps verifiable `bond_link`, `trigger_word`, and `emotional_feel` across ALL shots (including `ctx.locked` `folio_page_live -> folio_verbatim`), adds `align_shots_to_speech_breath` (cut-on-the-breath + 1.4-1.7s trigger-word lead), and blocks 0% narrator artwork pointing.
-- Upgrades opt-in Poteto stage craft cards (`craft_polisher._CARD_ROWS`) within strict `test_v140_poteto_layered_prompts.py` caps (byte-identical default prefixes, <=1400 B/card, 0 em-dashes, 0 cross-stage leaks, Kemetic strictly RedSeal-only), upgrades `score_script_craft` (anchored `Not X. It's Y.` with zero FP on primary quotes + narrator pointing), and wires Three Pillars `held_promise` into `longform_script_engine`.
-- Rust `juju-potion-fast`: upper-clamps `local_t` to `[0.0, beat.duration()]`, fixes cached keyframe `resolve_beat_index` clamp, and adds a 10,000-trial multi-beat fractional-boundary property test proving Invariant I1.
-
-## Verification (Measured)
-- `pytest test_overlord_reav_weakmodel_141.py test_v140_poteto_layered_prompts.py test_overlord_fit_hygiene_141.py test_batch2_engine_defects_140.py scripts/potion_flow/test_os_director_wave8.py`: **111 passed**
-- `pytest test_ui_text_economy_126.py`: **passed**
-- `cargo test invariant_i1_10000`: **10,000 fractional boundaries passed (0.29s)**
 - `scripts/juju_law_lint.py`: **8/8 passed**
 - Tier-0 protected files: **0 modified**
