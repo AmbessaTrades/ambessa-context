@@ -1,6 +1,16 @@
 # Juju day log, newest first
 
-Rebuilt 10:49 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:50 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-14 12:22 EAT — MUNGURA — Juju Lite "Living Harness 2.0" merged on origin/main as PR #247 (4641f8a1); QA 39/39, pytest 76/76
+
+
+
+**Status open.** Local clone is still on main at c601aa0d and has not been pulled to 4641f8a1; working tree is dirty (modified .agents/skills/{orange,red,yellow}seal/SKILL.md, apps/juju-lite/powers_state.json, juju-motion/skills/style-sampling/SKILL.md, runs/decision.tsv, runs/meter/cap.json, runs/meter/ledger.jsonl; untracked SealChannels/, bin/juju-potion-fast, the 3 docs, scripts/kickoff-line.py). PR #246/#247 verification is read from the receipt and qa_report.json, not re-run here.
+
+**Related.** github.com/AmbessaTrades/juju/pull/247, #246, #245, #244, #243, #242; runs/overlord-143/JUJU_ALIVE_20_RECEIPT.md; runs/overlord-143/qa_shots_alive20/; ~/AUH/AMBESSA/context-repo commits 568d448, b433bd4.
 
 ---
 

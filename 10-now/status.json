@@ -1,8 +1,21 @@
 {
- "as_of": "10:49 EAT, Mon 14 Dec 2026",
+ "as_of": "12:50 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 247,
+   "title": "feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T08:43:43Z",
+   "merged": "2026-12-14T08:44:43Z",
+   "added": 7464,
+   "removed": 701
+  },
   {
    "number": 246,
    "title": "feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear",
@@ -769,19 +782,6 @@
    "merged": "2026-12-12T21:58:50Z",
    "added": 563,
    "removed": 64
-  },
-  {
-   "number": 187,
-   "title": "seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T21:39:23Z",
-   "merged": "2026-12-12T21:39:27Z",
-   "added": 69,
-   "removed": 6
   }
  ],
  "ledger": {
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 11"
+   "detail": "branch main, ahead 0, behind 2, uncommitted files outside runs/ 11"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1039,8 +1039,8 @@
  "live_agents": 0,
  "load": [
   3,
-  6,
-  10
+  9,
+  12
  ],
  "sheet_written": true
 }

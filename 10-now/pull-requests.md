@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 10:49 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 12:50 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 247 | merged | failure, skipped | feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync | +7464 -701 |
 | 246 | merged | failure, skipped | feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear | +3049 -485 |
 | 245 | merged | failure, skipped | feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains | +48 -6 |
 | 244 | merged | failure, skipped | feat(juju-lite): Wave 2 super harness — zero-lag channel switch, Specialist Brains, Raycast / palette & live Numbers telemetry | +4350 -85 |
@@ -64,7 +65,36 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 190 | merged | failure, skipped | rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes) | +101 -15 |
 | 189 | merged | failure, skipped | harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill | +289 -21 |
 | 188 | merged | failure, skipped | engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa) | +563 -64 |
-| 187 | merged | failure, skipped | seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media | +69 -6 |
+
+## 247. feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync
+
+## Summary
+Delivers Juju Lite **Living Harness 2.0** cleanly on top of `origin/main` (`c601aa0d`, PRs `#241–#245`):
+
+### 1. Ghost Purge, Fuzzy `/` Palette & Viewer-Scoped Composer Hotkeys
+- Wiped `"Catch up"` (`/ketchup`, `/catchup`, `#btn-stage-ketchup`, `Shift+K`) across header, slash palette, tips & backend registry.
+- Purged legacy ghosts (`Seals 1.2.1`, `Chrono-Atlas Parchment Maps`, `Juju Potion (SFE-KING)`) across `tools_config`, `skills`, `/` drawer, Connected Tools, and Settings › Skills; surfaced active `1.4.3+` stack (`Formula Cinema Core`, `Seals 1.4.3 Forge`, `REAV Self-Watch`, `Pinterest Rabbit Hole`, `TubeLab Outlier Radar`, `Spiritual Ear`, `Studio Vault`, `YouTube Auto-Sync`).
+- Added instant fuzzy subsequence + alias ranking in `/` (`/r7`, `/o7`, `/y7`, `/film`, `/dog`, `/hook`, `/num`, `/watch`) and 6 category tabs + instant search-as-you-type in Settings › Skills.
+
+### 2. Living Harness 2.0 Architecture, Sidebar V2 Timers, Chat↔Steps Fusion & Auto-Sync
+- Added durable SQLite `job_events` table + WS broadcasts (`job.activity`, `job.sprite`, `job.heartbeat`, `seals.updated`) and viewer-scoped endpoints `GET /api/harness/live`, `GET /api/videos/{id}/events`, `POST /api/videos/sweep-empty-drafts`, `POST /api/videos/{id}/schedule`, `POST /api/videos/{id}/reav-watch`, `GET /api/ideas/thumblytics-neighbors`.
+- Added T3-style Sidebar V2 live ticking `Working MMm SSs` clocks + pulsing status rings + mobile top live pill + Autopilot live status strip.
+- Added inline expandable **Live Steps + Sprite Filmstrip Drawer** right inside Chat + **Sitting Unapproved Film Check-In Strip** (with Director room-reading instinct in `specialist_brains.py` & `llm_bridge.py` + 1-click `Schedule tomorrow · Fix a beat · Trash (Dog Pound) · Start fresh`).
+- Replaced nagging `Last sync failed: YouTube is not answering` errors with silent exponential-backoff background auto-sync + live `TNs Juju-seal` hot-reload watcher.
+
+### 3. Native Thumblytics-Grade YouTube Feed Mockup + 100% Real Seals Cards + `Make Film` Wiring
+- Fixed nested pack cache signatures + worktree fallback in `seals_bridge.py` and `_is_blocked_private_media_path` in `server.py` so all 21 Red, 21 Orange (`O-143-W1..W7`), and 21 Yellow (`Y-143-W1..W7`) JPEGs render crisp with zero placeholders.
+- Added native YouTube Feed Previewer (Desktop Home Grid, Mobile `168px` blind-squint test, Up-Next Sidebar, YT Dark/Light, real local outlier vault neighbors + Shuffle, `21:08`/`30:14` duration badge collision check, `68`-char title truncation check, `C1/C2/C3` switch, and 1-click `Lock Winner & Make Film`).
+
+### 4. Desktop + Mobile Calendar, Sweep Empty Drafts, Executive Approvals Deck & Native `reav-self-watch`
+- Fixed `Videos › Steps` so it never defaults to an abandoned `Untitled Seal Desk Study` void; added docked inline Director Chat bar + **Deep Watch QC (REAV)** button.
+- Upgraded Desktop Calendar (7d/14d/4w grid, Seal pigment chips, 1-click `+ Schedule` popover) and Mobile (`390px`) vertical day agenda (zero horizontal overflow).
+- Added 1-click **Sweep Empty Drafts** in `Videos › List` & `Board`, upgraded Approvals into an Executive Screening Deck (`Approve & Copy 90s Upload Pack`, `1-Line Fix`, `Deep Watch QC (REAV)`, `Dog Pound`), and installed built-in `apps/juju-lite/skills/reav-self-watch/SKILL.md` + `/watch`.
+- Bumped `sw.js` cache to `juju-lite-v126-gold-27`.
+
+## Verification
+- **Pytest Regression Suites** (`test_living_harness_20_143.py` + 5 core suites): **76/76 PASSED**.
+- **Syntax & Lints:** `node --check` (all JS + `sw.js`), `py_compile`, `juju_law_lint.py` (8/8), `juju_ui_design_lint.py` (OK).
 
 ## 246. feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear
 
@@ -1098,12 +1128,3 @@ Fixes HANDOFF_DEFECTS.md items 1, 2, 3, 9, 14, 16, 17, 18 + motionqa trailing-EO
 - **apps/juju-lite/seal_desk_engine.py**: load-adaptive cutout timeout `180-300s` (Defect 9) + `make_soft_card_cutout_png` feathered soft-card fallback for painting crops that tear under matte keying (Defect 17).
 - **apps/juju-lite/longform_script_engine.py**: derive `build_topdown_episode_skeleton` top-down from custom title/topic and calibrate `TOPDOWN_TARGET_WPM = 160.0` (~3,350w for 20.5m, Defect 2).
 - **Verified**: `juju_law_lint` 8/8, `motionqa --selftest` PASS, 75/75 pytest passed, `test_ui_text_economy_126` 7/7.
-
-## 187. seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media
-
-Follows up on Ambi's Pack 07 direction relayed from the thumbnails thread:
-
-- **.agents/skills/{red,orange,yellow}seal/SKILL.md**: adds the <=50% European painting/print shelf cap and viewer+winner-first rule; updates Law 2 fresh-harvest guidance for global visual variety.
-- **packaging/fresh_seal_harvester.py**: adds `MAX_EUROPEAN_SHELF_SHARE = 0.50`, `EUROPEAN_FAMILY_LABELS`, and `check_european_shelf_cap()`.
-- **apps/juju-lite/server.py**: adds `Cache-Control: no-cache` to `_media_response_headers()` so browsers still use fast ETag/304 validation while picking up in-place Pack 07 pixel updates immediately without stale heuristic caching.
-- **Verified**: `juju_law_lint.py` 8/8, 114/114 passed (`test_v140_launch_backend`, `test_seals_138_engine`, `test_p5_autopolish_prompts_skills_137`), `test_ui_text_economy_126` 7/7.
