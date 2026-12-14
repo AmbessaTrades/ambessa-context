@@ -1,13 +1,19 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 10:49 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 246 | merged | failure, skipped | feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear | +3049 -485 |
+| 245 | merged | failure, skipped | feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains | +48 -6 |
+| 244 | merged | failure, skipped | feat(juju-lite): Wave 2 super harness — zero-lag channel switch, Specialist Brains, Raycast / palette & live Numbers telemetry | +4350 -85 |
+| 243 | merged | failure, skipped | feat(juju-lite): human Director chat, live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack | +1475 -93 |
+| 242 | merged | failure, skipped | feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup | +1365 -179 |
+| 241 | merged | failure, skipped |  | +11634 -2187 |
 | 240 | merged | failure, skipped | feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test | +69 -1 |
-| 239 | open | failure, skipped | fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync | +127 -7 |
-| 238 | open | failure, skipped |  | +507 -24 |
+| 239 | closed | failure, skipped | fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync | +127 -7 |
+| 238 | closed | failure, skipped |  | +507 -24 |
 | 237 | merged | failure, skipped | feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight | +4269 -167 |
 | 236 | merged | failure, skipped | feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG) | +471 -51 |
 | 235 | merged | failure, skipped | feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit | +852 -11 |
@@ -59,12 +65,113 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 189 | merged | failure, skipped | harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill | +289 -21 |
 | 188 | merged | failure, skipped | engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa) | +563 -64 |
 | 187 | merged | failure, skipped | seals(1.3.8): <=50% European shelf cap in skills/harvester + instant ETag revalidation on media | +69 -6 |
-| 186 | merged | failure, skipped | fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument | +101 -2 |
-| 185 | merged | failure, skipped | fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill | +112 -19 |
-| 184 | merged | failure, skipped | feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins | +124 -50 |
-| 183 | merged | failure, skipped | feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump | +2190 -74 |
-| 182 | merged | failure, skipped | feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker | +1525 -42 |
-| 181 | merged | failure, skipped | feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish | +1250 -32 |
+
+## 246. feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear
+
+## Summary
+Locks Juju's **1.4.3+ Formula Cinema Core** canon permanently inside `apps/juju-lite/`, `powers/ear/`, `scripts/cinema_sync_gate.py`, `scripts/formula_harvest.py`, and `docs/` (zero throwaway `stage3b` scripts).
+
+### 1. Canonical Master Docs Committed to `docs/`
+- `docs/JUJU-WORD-PICTURE-BOND-143.md`
+- `docs/JUJU-3SEAL-7CHAPTER-ATLAS-143.md`
+- `docs/JUJU-TOP-DOWN-MASTER-PLAN-143.md`
+- Wired directly into `apps/juju-lite/reav_bridge.py` and `apps/juju-lite/prompt_compiler.py`.
+
+### 2. All 5 Permanent Formula Cinema Engine Fixes
+1. **Calm Full-Bleed Cold Open (`0:00–0:35`) + True `WORD_PICTURE_BOND` Pacing:**
+   - Removed hyperactive panic quotas (`opening_20s_visual_events >= 5`, `events/min >= 20`, `multi_win >= 50%`, `full_bleed <= 45%`) across `chapter_swarm_director.py`, `storyboard_director.py`, `reav_bridge.py`, `seal_desk_engine.py`, `visual_cinema_invariants.py`, and `scripts/cinema_sync_gate.py`.
+   - Enforced `opening_35s_os_window_count == 0` (`4.5–8.5s` calm full-bleed `1.00->1.045x` push-in), selective 90s Linux OS windows (`12–18%`, Ch 2–6 only, distinct 2–3 word `Switzer-Bold` titlebars, `-36 dBFS` clicks), persistent blurred stages + worktree-aware BiRefNet cutouts, and Ch 7 stillness close.
+2. **Postage-Stamp Ban (`postage_stamp_window_count == 0`):**
+   - Enforced `w >= 0.30` and `h >= 0.30` on every non-backdrop window/panel/cutout in `seal_desk_engine.py`, `visual_cinema_invariants.py`, and `scripts/cinema_sync_gate.py`.
+3. **100% Vision-Verified Lock (`unverified_image_count == 0`) + Full-Film SHA/dHash64 Dedup:**
+   - Added batched `verify_candidate_pool_batch` (`batch_size=16`, `max_workers=4`, `reasoning_effort="low"`, persistent `pool_verdicts.json` cache) rejecting modern people, gallery visitors, folding tables, watermarks, modern signs, and Baroque filler.
+   - Fixed `vision_decision_gate.py` so rejected candidates never receive `vision_verified=True`.
+   - Enforced full-film SHA-256 + grayscale `dHash64` (`hamming > 10`) uniqueness across all windows and beats.
+4. **Melanated & Global Mystic Visual Bias (Eurocentric Fallback Purge):**
+   - Purged default `Rembrandt` / `Caravaggio` / `Vermeer` / `Hammershoi` / `Goya` / `Greek marble bust` / `Dutch chiaroscuro` fallbacks from `craft_polisher.py`, `prompt_compiler.py`, `harvester/query_architect.py`, and `scripts/formula_harvest.py`.
+5. **Protected Juju Signatures & Spiritual Ear 3-Seal Arcs:**
+   - Permanently banned `"mysterious_lights"` across `powers/ear/juju_ear_v2.py`, `scripts/potion_flow/os_director.py`, `director_engine.py`, `juju_veve_director.py`, `beat_contract.py`, `design_system_gallery.py`, and `visual_cinema_invariants.py`.
+   - Added exact Red / Orange / Yellow 7-chapter music arcs (`SEAL_7CH_MUSIC_ARCS`), `tonal_grade: "natural"`, `Star + Vintage 0.35`, clean complete `Switzer-Bold` fleeting chapter titles, complete-clause verbatim `Palatino Bold` Resolve Word Highlights (`#DCF4ED`/`#D5F0EA`/`#CC2222`), real spoken-synced `folio_page_live` only, and permanent `apps/juju-lite/formula_cinema_runner.py`.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **8/8 PASSED** (`39.38 ms`)
+- `pytest apps/juju-lite/test_cinema_core_5x_143.py apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_wave2_super_harness_143.py apps/juju-lite/test_overlord_fit_hygiene_141.py apps/juju-lite/harvester/test_deep_harvester.py -q`: **110/110 PASSED** (`33.61 s`)
+- **Eye-Verified Full 1080p30 Proof (`R-143-A1`, `877.53s` / `14.6m`, `1.92x RT` via `scripts/heavy juju-potion-fast`):**
+  - Pre & Post-Render `scripts/cinema_sync_gate.py`: **100% GREEN** (`unverified=0`, `opening_35s_os=0`, `postage_stamp=0`, `quote_mismatch=0`, `folio_mismatch=0`, `dhash_dup=0`, `dup_os_titlebar=0`, `eurocentric_leak=0`, `os_share=14.43%`, `rwh=9.0%`, `gray=0.0%`, `blue=0.0%`, `-14.3 LUFS`, `ambient_bongos` Ch 1 -> full 7-ch RedSeal arc).
+  - Visually inspected both `0:00–0:45` 22-frame strip and `Ch 2–7` 20-frame filmstrip.
+
+## 245. feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains
+
+Wires `docs/JUJU-WORD-PICTURE-BOND-143.md`, `docs/JUJU-3SEAL-7CHAPTER-ATLAS-143.md`, and `docs/JUJU-TOP-DOWN-MASTER-PLAN-143.md` into `specialist_brains.py` (`Director`, `Scriptwriter`, `VO & Ear`, `Storyboarder & Cinema`) with Melanated & Global Mystic bias, zero Rembrandt/Caravaggio spam, and zero Eurocentric fallback bias. Verified with `pytest apps/juju-lite/test_wave2_super_harness_143.py` (5/5) + `juju_law_lint.py` (8/8).
+
+## 244. feat(juju-lite): Wave 2 super harness — zero-lag channel switch, Specialist Brains, Raycast / palette & live Numbers telemetry
+
+### Summary
+1. **Instant Zero-Lag Channel Switching (`state.js`, `app.js`, `ideas.js`, `numbers.js`)**: Fixed the live `Ideas` channel-switch focus-guard bug, added monotonic `channelSwitchSeq` + `_ideasReqSeq` / `_numbersReqSeq` out-of-order response protection, synchronous `'channel'` + `'all'` emission, instant Seal pigment/accent sync, and obsidian shimmer placeholders while fetching.
+3. **Raycast-Style `/` Slash Command Palette & Rich Specialist Cards (`chat.js`, `v2_chat.css`)**: Added keyboard-navigable obsidian `/` palette (`/film`, `/seals7`, `/script`, `/hook`, `/audition`, `/frames`, `/numbers`, `/status`, `/dogpound`, `/audit`), top Specialist Switcher Strip, and inline specialist audio/frame/pack/dogpound action cards.
+4. **Live `Numbers` YouTube Telemetry & RPM Scoreboard (`numbers.js`, `v2_admin.css`, `server.py`)**: Added viewer-scoped `GET /api/numbers/telemetry` and `POST /api/numbers/sync`, 1-click `Sync YouTube Now`, instant channel-switch reactivity, and truthful OAuth setup prompt for unconnected channels. Bumped `sw.js` to `gold-26`.
+
+### Verification
+- `node --check` on all edited JS files: PASS
+- `pytest apps/juju-lite/test_wave2_super_harness_143.py apps/juju-lite/test_human_chat_dogpound_harness_143.py -v`: 10/10 PASS
+- `juju_law_lint.py` (8/8) & `juju_ui_design_lint.py`: PASS
+- 4 authenticated Wave 2 Desktop (1440×900) + Mobile (390×844) screenshots on ephemeral port 4916 inspected visually.
+
+## 243. feat(juju-lite): human Director chat, live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack
+
+### Summary
+1. **Human-First Director Chat**: Killed `Show full` 2-line auto-truncation, fake `258w · 7 chapters` pills, empty `Supervisor (All my channels)` card, `DETAILS ^` / 4-button clutter stack, `Plain words`, and false `Make a 21-minute film about this?` popups on greetings/status checks. Upgraded Studio Director voice prompt with live Seals 1.4.3, film floor, Vault, and spend headroom grounding.
+2. **Dog Pound Decline & Delete**: Added `POST /api/videos/{video_id}/decline-delete` (and `DELETE /api/videos/{video_id}?purge_files=1`) with strict path containment (`runs/juju-lite/videos/<video_id>`), job cancellation, disk reclamation (`freed_mb`), and `403` cross-channel isolation. Wired 1-tap confirm buttons in Approvals & Videos.
+3. **Pinned Live Film Heartbeat Card in Chat**: Streams canonical `video.heartbeat` / `chapter.ready` WS updates into ONE obsidian live card inside Chat with ticking `MM:SS` elapsed, ETA, ``, 7-chapter pills, contact sheet strip, inline hook preview player, `Queued · Next Up` guard, and browser notification opt-in.
+4. **90-Second YouTube Upload Pack**: Auto-chapters + pinned comment in `/api/videos/{video_id}/upload-pack` + collapsible 1-click Copy Title / Download Thumbnail JPEG / Copy Description + Chapters + Pinned Comment card in Approvals & Videos. Bumped `sw.js` to `gold-25`.
+
+### Verification
+- `node --check` on all edited JS files: PASS
+- `pytest apps/juju-lite/test_human_chat_dogpound_harness_143.py -v`: 5/5 PASS
+- `juju_law_lint.py` (8/8) & `juju_ui_design_lint.py`: PASS
+- 4 authenticated Desktop (1440×900) + Mobile (390×844) screenshots on ephemeral port 4915 inspected visually.
+
+## 242. feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup
+
+Permanent Cinema Core + Spiritual Ear + 5x Speedup (Overlord Directive 18):
+
+- **Fix 1 (Spoken-Sync Law):** Hard-enforces >=85% verbatim token overlap on quote_blocks and scripture-cited matching on folio_page_live (kills fake per-chapter folio quota).
+- **Fix 2 (8x8 Grayscale dHash64 Dedup):** Blocks sepia/B&W twin images (hamming <= 10) across same-beat windows, adjacent beats, and pre-Jury harvest; forbids duplicate OS titlebars in one beat.
+- **Fix 3 (Three Pillars Layering & Fast Opening Hook):** Replaces 218B reav_bridge.py stub with lexicon_three_pillars.json loader, 36/37 asymmetric staging, overlapping OS slap-over cascades, and 2-4s opening hook velocity.
+- **Fix 4 (Spiritual Awakening / Tabla Ear):** Permanently bans mysterious_lights; 7-chapter arc opens on ambient_bongos -> ancient_rite -> aquatic_city_vanished -> blacksmith -> ancient_rite -> aquarium -> eye_of_forgiveness.
+- **Fix 5 (164 WPM Clock):** Calibrates 21m -> 3,450 words, 30m -> 4,900 words; preserves Red/Orange/Yellow Seal isolation.
+- **Fix 6 (5x Faster Harvest & Batched Vision Jury):** Pre-filters stock/modern domains + dHash64 locally before Jury; raises batch_size=14, max_workers=4, reasoning_effort=low.
+- **Gate A Proof:** R-143-A1 0:00-1:30 rendered in 83.2s (1.08x realtime), cinema_sync_gate.py 100% green (0 quote mismatches, 0 fake folios, 0 dHash dups, 9 opening-20s events, 4 overlapping OS cascades, ambient_bongos/ancient_rite, -14.3 LUFS, 0% gray/blue), 30-frame eye-check verified.
+
+## 241. 
+
+## Summary
+
+### What Shipped
+- **Programmatic 2026 Design System & Cascade Authority (`index.html`, `tokens.css`, `design_system_2026.css`, `v2_*.css`, `docs/JUJU-DESIGN-SYSTEM-2026.md`, `scripts/juju_ui_design_lint.py`):**
+  - Bundled foundry fonts served via `/api/fonts/` (`Switzer`, `Satoshi`, `Playfair Display`, `Space Mono` tabular numerals).
+  - Obsidian surface ladder (`#09090B` void, `#111114` panel, `#18181C` elevated cards with `1px` specular catchlight), `#F3EFE6` warm archival ivory primary CTAs, surgical Seals 1.4.3 pigments (`#DC141A` / `#FF4D00` / `#FFD000` with `#0A0D0E` obsidian ink on Yellow), and subtle Web Audio studio foley (`sound.js`) + Settings toggle.
+  - `design_system_2026.css` and all six `v2_*.css` sheets now load **last** after `responsive.css` and `mobile_remote.css` (locked by `juju_ui_design_lint.py`).
+  - Pure-CSS chevrons replacing missing-glyph dots, active Seal-tinted rail/tab badges, frosted glass mobile dock, and `sw.js` bumped to `juju-lite-v126-gold-24`.
+- **Global Shell & Director Chat (`ui_kit.js`, `app.js`, `state.js`, `chat.js`, `v2_shell.css`, `v2_chat.css`):**
+  - Unified `getWaitingCount()` / `getWaitingApprovals()` across rail, Activity drawer, Chat, and Approvals.
+  - Merged Feed + Behind the curtain into one **Activity** drawer.
+  - Removed orphan floating green `New film` pill above composer, collapsed helper chains / 4-pill clutter behind one quiet `Details` fold, quiet 1-line sidebar footer, borderless editorial assistant prose, and floating obsidian glass single-row mobile composer.
+- **Ideas — Platinum Seals 1.4.3 Hero Gallery (`ideas.js`, `v2_ideas.css`):**
+  - Real **Platinum Seals 1.4.3 Packs** (`C1 / C2 / C3` + their real matching titles, including PR `#240` 7-Day RedSeal packs) lead straight at the top of Ideas.
+  - Killed `"Ranked Concepts"` and deleted all `sealPreviews[...]` thumbnail-borrowing fallbacks — zero unrelated thumbnails slapped onto text concepts or breakouts.
+  - Kept bent breakouts cleanly inside the `Breakouts` sub-tab, and added an obsidian folio poster fallback so zero cards ever render an empty black box.
+- **Videos Screening Room & Approvals Review Deck (`videos.js`, `approvals.js`, `modals.js`, `v2_videos.css`, `v2_review.css`):**
+  - Compact 3-zone Board cards (`Details` disclosure), 2-column Cinema Screening Room (300px plain-word 7-step rail + 16:9 dark stage, zero red-striped boxes), unclipped mobile `+ New` and 44px `From Vault`.
+  - Removed guessed `/approval-sheet` 404 requests (`0` console/HTTP errors), dot-rail step indicators, and 44px warm ivory mobile `Approve` + `Needs Fix` decision dock cleanly above the tab bar.
+  - Quiet `—` unmeasured tiles + single `"Bring numbers in"` banner (8 buttons → 1), de-duplicated cost-per-film reader, hairline Settings rows, unclipped sidebar version pill, single primary CTA on Channels.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` — **8/8 passed**
+- `python3 scripts/juju_ui_design_lint.py` — **OK**
+- `node --check` on all 14 touched JS files — **14/14 OK**; `_setAutoLoad.reset(` count = **13**
+- Unified `pytest` (`11` test suites covering PR #1, persistence, shell kit, chat, ideas, 10-door privacy wall, all 3 visual suites, Emil motion craft, banned words) — **183 passed (0 failed)** + **22/22 passed** on final Ideas steer commit
+- Live `:4800` and `cloudflared` were never restarted or touched.
 
 ## 240. feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test
 
@@ -1000,32 +1107,3 @@ Follows up on Ambi's Pack 07 direction relayed from the thumbnails thread:
 - **packaging/fresh_seal_harvester.py**: adds `MAX_EUROPEAN_SHELF_SHARE = 0.50`, `EUROPEAN_FAMILY_LABELS`, and `check_european_shelf_cap()`.
 - **apps/juju-lite/server.py**: adds `Cache-Control: no-cache` to `_media_response_headers()` so browsers still use fast ETag/304 validation while picking up in-place Pack 07 pixel updates immediately without stale heuristic caching.
 - **Verified**: `juju_law_lint.py` 8/8, 114/114 passed (`test_v140_launch_backend`, `test_seals_138_engine`, `test_p5_autopolish_prompts_skills_137`), `test_ui_text_economy_126` 7/7.
-
-## 186. fix(seals 1.3.8): em-dash SVG media headers & registered_fg bg/fg sync in occluded_monument
-
-Fixes the two bugs reported by the Seals 1.3.8 packaging thread (c33b197d):
-1. `apps/juju-lite/server.py` (`_media_response_headers`): RFC 5987 `filename` ASCII fallback + `filename*=UTF-8''` so em-dash (`—`) SVG filenames from pack 06 return 200 instead of Latin-1 400.
-2. `packaging/nb3_seal_engine.py` (`occluded_monument`, `registered_fg=True`): when the glyph-occlusion guard nudges `fy > 0`, shift `fitted_bg` (and SVG bg image) down by the exact same `fy` pixels so no doubled outline or ghost rim appears behind text.
-
-## 185. fix(juju-lite 1.4.0): distinct C1/C2/C3 upload-pack slots, clean markdown SEO tags & Formula 1.4 pill
-
-Fixes two visual defects caught during live 1.4.0 screenshot inspection:
-- Distinct C1/C2/C3 slots in `/api/videos/{id}/upload-pack` so active cover `thumbnail.jpg` (e.g. C2 `not a word.`) never overwrites C1 (`STAY QUIET`), plus `chosen_slot` surfaced to highlight the true Active cover pill.
-- Strip markdown rank labels (`#1 Recommended:**`) and editorial char notes (`(44 chars, Law 6...)`) in `_parse_upload_pack_markdown` so YouTube SEO tags stay clean.
-- Update Settings header pill (`Formula 1.4`) and setup button (`Open 2-Step Setup`).
-
-## 184. feat(juju-lite 1.4.0 Guide): Update first-time welcome tour & in-app ? guide to 1.4.0 flow + align 5 test pins
-
-
-
-## 183. feat(juju-lite 1.4.0 Backend): Live OpenRouter/DeepSeek API, 3-Tier Effort, Top-Down Packaging + SEO Tags, FC6 500 Fix & 1.4.0 Bump
-
-V140-CLOSER-BACKEND (Fable 5.2 Med): Adds GET /api/models/live-catalog, DeepSeek arbitrary pass-through, 3-tier High/Med/Low reasoning_effort defaults, FC6 plain-sentence 500 fix & per-user Colab isolation, chosen_slot C1/C2/C3 cover switcher, 15-20 SEO Tags (<=500 chars) + top-down packaging-first prompts, Seals 1.3.8 include_legacy/ambi_approved/forge-batch + Masterwork 2-step primary recipe, THRESHOLD CHANGE allowing <=2-word digit plate anchors ('24 HOURS'), VERSION 1.4.0. Verified: 48/48 new tests, 8/8 law lint, Polish Bench 97.5/100 worktree (100/100 main).
-
-## 182. feat(juju-lite 1.4.0 UI): Honest 1.3.8+ Seals floor, Lightbox Link/Switch, In-App Cover Switcher, SEO Tags & Live OpenRouter Picker
-
-V140-CLOSER-UI (Fable 5.2 Med): Removes aliasSealsVersion lie, adds >=1.3.8 default floor + archive toggle + 1-option pack grace + Reviewed candidate badge + Lightbox Link to Existing Video & locked-row cover switch; replaces blank-tab clicks with in-app C1/C2/C3 cover switching in Videos -> Steps -> Seal Packaging + SEO Tags Box (Copy All Tags + /500 meter); adds Live OpenRouter & DeepSeek searchable model picker + High/Med/Low effort toggles in Settings; folds remaining FC6 fixes + sw.js gold-9. Verified: 25/25 new tests, 9/9 planted faults, 8/8 law lint.
-
-## 181. feat(juju-lite 1.4.0): Guided Pick-Video-to-Replace-Packaging mode, unify Thumbnail Designer->Packaging Strategist & FC6 CSS/Chat polish
-
-V140 Link & Cleanup (Fable 5.2 Med): Adds window.JujuStartLinkPackagingMode across Videos (excluding Past LOT), retires paused Thumbnail Designer sidebar noise into Packaging Strategist, strips Curtain markdown, fixes rail pill & Ideas button CSS. Verified: 21/21 new + 114 suite tests, 8/8 law lint.
