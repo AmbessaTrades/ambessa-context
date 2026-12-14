@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 12:50 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 14:51 EAT, Mon 14 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 249 | merged | failure, skipped | feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor | +3299 -267 |
+| 248 | merged | failure, skipped | feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite | +982 -2 |
 | 247 | merged | failure, skipped | feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync | +7464 -701 |
 | 246 | merged | failure, skipped | feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear | +3049 -485 |
 | 245 | merged | failure, skipped | feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains | +48 -6 |
@@ -63,8 +65,43 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 192 | merged | failure, skipped | feat(juju-lite): 4-Plane line-picture fit, every-surface hygiene & atomic swaps (Overlord 1.4.1) | +2071 -132 |
 | 191 | merged | failure, skipped | swarm(1.4.0): word-clock quote sync, per-picture window labels, overlapped voice+harvest & film/batch picture audit | +597 -18 |
 | 190 | merged | failure, skipped | rust(potion-fast): clamp cached scene-group beat lookup & fail loud (kills 33-100ms spoken-text flashes) | +101 -15 |
-| 189 | merged | failure, skipped | harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill | +289 -21 |
-| 188 | merged | failure, skipped | engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa) | +563 -64 |
+
+## 249. feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor
+
+## Summary
+Permanent Dual-Lane Harvester + Wide-Cutout Edge-Square Fix + Stage 5B REAV Self-Watch + **80% Turbo Cinema Upgrade** built cleanly on top of PR #246 & PR #248 (`packaging.image_cooldown`).
+
+### Craft & Canon Upgrades (Verified on Locked `R-143-A1` Master)
+- **Dual-Lane Pinterest Rabbit-Hole + Wellcome + Museum Harvester:** Wired `apps/juju-lite/harvester/pinterest_connector.py` (`pinterest_anatomy`, `pinterest_modern`, `pinterest_ideas`), `web_crawl_connector.py`, and `scripts/formula_harvest.py` (`DOMAIN_SOURCE_ROUTING`) with 4-domain `(prev_2s, current, next_2s)` beat classification (`energetic_anatomy`, `modern_human`, `named_figure_or_text`, `ancient_mythic_lineage`), strict 2-way domain isolation, `manuscript_spam_60s_max <= 2`, `mean_luma >= 28`, and `center_std >= 15`.
+- **Wide-Cutout Right-Edge Floating Square Fix (Rust + Python):** Fixed `crates/juju-potion-fast/src/seal_desk_os.rs` (`resolve_fullbleed_mode` no longer inflates `cutout_alpha` anchors to `WideAtmosphericBleed` or squishes `< 30%` right-edge evidence squares) and `apps/juju-lite/seal_desk_engine.py`, plus `wide_cutout_edge_square_count == 0` enforcement in `scripts/cinema_sync_gate.py`.
+- **Stage 5B REAV Self-Watch (`scripts/reav_self_watch.py` & `apps/juju-lite/reav_deconstructor.py`):** 7-chapter parallel rapid-fire Vision watcher fleet + deterministic gate defects + automatic targeted single-beat auto-patch.
+- **Canonical Docs Synced:** Updated `docs/JUJU-WORD-PICTURE-BOND-143.md` and `docs/JUJU-TOP-DOWN-MASTER-PLAN-143.md`.
+
+### 6 Turbo Cinema Speed Wins (~80% Runtime Cut, ZERO Quality Regressions)
+1. **Pre-Render `still-qa` REAV Self-Watch FIRST (`2.5–3.5s` Rust sheets):** Runs `juju-potion-fast still-qa` + 7-ch REAV Self-Watch BEFORE MP4 encode; auto-patches blocker beats -> re-runs `still-qa` (`2.5s`) + Vision re-check ONLY on patched chapters -> **ONLY THEN runs 1 single final MP4 encode**.
+2. **Rust Closed-GOP Segment Cache (`--cache-dir`):** Passes `--cache-dir <out>/potion/.juju_scene_cache` to `juju-potion-fast render` (activates closed-GOP segment caching + `<1s` splice in `render.rs`).
+3. **28× Faster FFmpeg Motion Scan (`128.8s -> 4.53s`):** Uses `-discard nokey -skip_frame nokey -hwaccel videotoolbox` at `160x90` ONCE post-render; skips FFmpeg scan completely during Pre-Render `still-qa` REAV.
+4. **Native `24fps` + Explicit `--codec videotoolbox`:** Matches native `star_vintage_720p24.mp4` (`-20%` encode time, cleaner motion).
+5. **Unified 1-Pass Harvest (`workers=18`, `count=2`, `timeout=4.5s`) + Fixed `cache_hits` + Shared `sha256` Vision Cache + Live `packaging.image_cooldown` Binding + Overlapped Audio/BiRefNet:** Fixes worktree `open_index` fallback to populated 6,264-asset `visual_cache`, domain-hygiene cache claims (`0.23s`/slot!), cross-film `vision_verdicts_sha256.json`, live `packaging.image_cooldown` filtering & recording, and overlapped `juju_ear_v2` audio mix + `CUT_WORKERS=2` BiRefNet pre-warm.
+6. **`--canary-60s` + `--batch` Assembly-Line Conveyor:** Parallel prep across films (`<1.5GB RAM`) followed by strictly serialized 1-by-1 M1 VideoToolbox `scripts/heavy` renders with explicit wall-clock stopwatch.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` -> **8/8 PASSED** (`37.55ms`)
+- `pytest apps/juju-lite/test_cinema_core_5x_143.py apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_wave2_super_harness_143.py apps/juju-lite/test_overlord_fit_hygiene_141.py apps/juju-lite/harvester/test_deep_harvester.py packaging/test_image_cooldown.py -q` -> **121/121 PASSED**
+- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml blur_stage_composite` -> **2/2 PASSED**
+- Live `--canary-60s` end-to-end verified: `0.30–0.44s` Rust `still-qa`, `17` visual_cache hits, `7` sha256 Vision hits, `26.1s` 1080p24 VideoToolbox render (`27` `.juju_scene_cache` files), `0.67s` keyframe FFmpeg scan (`4.53s` on full 15m `R-143-A1` master).
+
+## 248. feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite
+
+## Summary
+- Adds shared WAL-mode SQLite Image Cooldown Ledger (`packaging/image_cooldown.py`, resolved via `git --git-common-dir` so Red, Orange, Yellow, Juju Lite, and all worktrees share `runs/media_cooldown_ledger.sqlite`).
+- Rules: `0d` within one title (`project_key` C1/C2/C3), `7d` same-seal video beats, `14d` same-seal thumbnails, `30d` cross-seal air-gap — matching normalized URLs (Wikimedia/IIIF/Pinterest size variants), `sha256`, and perceptual `dhash64` (Hamming <= 10), auto-expiring once the cooldown window elapses.
+- Hooks `packaging/seals_142_archive_harvester.py` (`search_all_6_doors`), `packaging/seals_142_lineage_antidupe.py` (`audit_3axis_antidupe_142`), and Juju Lite API (`/api/media/cooldown/{stats,backfill,clear}` with owner-only guards on mutations).
+- Backfilled `917` live records across `10..13_SEALS_1.4.3` packs + Formula manifests.
+
+## Verification
+- `pytest packaging/test_image_cooldown.py` + studio suite + `test_living_harness_20_143.py`: PASS
+- `python3 scripts/juju_law_lint.py`: 8/8 PASS
 
 ## 247. feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync
 
@@ -1108,23 +1145,3 @@ Root-causes and permanently fixes the 33-100ms spoken-text + red-bar glitch flas
   3. Bumped scene cache schema tag to `clamped-beat-v2` so no previously flashed cached segments are ever reused.
   4. Added unit regression test `cached_scene_boundary_rounding_never_strays_to_neighbor_beat_or_flashes_fallback`.
 - **Verified**: 104/104 non-asset cargo tests pass in worktree (106/106 verified on main), release binary rebuilt & installed to `bin/juju-potion-fast`, `juju_law_lint` 8/8.
-
-## 189. harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill
-
-Fixes HANDOFF_DEFECTS.md items 4, 6, 7, 11, 13, 15 + kills the Batch 2 Sudanese Amulet / figurine / 65-min harvest bottleneck:
-
-- **apps/juju-lite/harvester/local_ms_index.py**: whole-word distinctive token matching (no 5-char prefix collisions like `georg->George Michael`), require title token overlap, and screen out Batch-2 junk titles.
-- **apps/juju-lite/harvester/web_crawl_connector.py**: museum/Commons sources first in `CANDIDATE_SOURCES` + Tier-1 Museum-First short-circuit for named artworks/historical queries; integrates Batch-2 junk-title ban pre-download; adds `amulet/figurine/statuette/scarab/shabti/talisman` to `_DECORATIVE_OBJECT_RE`; adds `is_offtopic_museum_mismatch()` rejecting 0-overlap museum results like 'Sudanese amulet' for 'electrotherapy induction coil'.
-- **scripts/formula_harvest.py**: `DEFAULT_HARVEST_WORKERS = 12` (2x concurrency) + refills every empty slot even without ledger collision (Defect 4).
-- **Verified**: `juju_law_lint` 8/8, all new & regression harvester/formula/seal_desk tests green, `test_ui_text_economy_126` 7/7.
-
-## 188. engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa)
-
-Fixes HANDOFF_DEFECTS.md items 1, 2, 3, 9, 14, 16, 17, 18 + motionqa trailing-EOF bucket:
-
-- **scripts/motionqa.py**: clamp flat-second window to `[i, min(i + 1, dur)]` so planned end-blackouts ending before the next integer second never trigger a false fault.
-- **scripts/formula_stitch.py**: skip `shutil.copy2` on same resolved path (Defect 1), auto-head-crop tall portraits for 16:9 full-bleed (Defect 18), add `swap_shot_picture` syncing abs paths, `quote_dim_source`, `micro_credit`, and OS window titlebar (Defects 12/14/16), expose `quote_source` in `shot_images`.
-- **powers/voice/voice_engine.py**: cross-process 5-slot `fcntl.flock` Inworld concurrency lock + bounded HTTP 429 retry (Defect 3).
-- **apps/juju-lite/seal_desk_engine.py**: load-adaptive cutout timeout `180-300s` (Defect 9) + `make_soft_card_cutout_png` feathered soft-card fallback for painting crops that tear under matte keying (Defect 17).
-- **apps/juju-lite/longform_script_engine.py**: derive `build_topdown_episode_skeleton` top-down from custom title/topic and calibrate `TOPDOWN_TARGET_WPM = 160.0` (~3,350w for 20.5m, Defect 2).
-- **Verified**: `juju_law_lint` 8/8, `motionqa --selftest` PASS, 75/75 pytest passed, `test_ui_text_economy_126` 7/7.

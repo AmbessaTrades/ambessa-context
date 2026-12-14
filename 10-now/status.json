@@ -1,8 +1,34 @@
 {
- "as_of": "12:50 EAT, Mon 14 Dec 2026",
+ "as_of": "14:51 EAT, Mon 14 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 249,
+   "title": "feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T10:43:51Z",
+   "merged": "2026-12-14T10:44:24Z",
+   "added": 3299,
+   "removed": 267
+  },
+  {
+   "number": 248,
+   "title": "feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T10:35:12Z",
+   "merged": "2026-12-14T10:35:44Z",
+   "added": 982,
+   "removed": 2
+  },
   {
    "number": 247,
    "title": "feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync",
@@ -756,32 +782,6 @@
    "merged": "2026-12-12T22:44:28Z",
    "added": 101,
    "removed": 15
-  },
-  {
-   "number": 189,
-   "title": "harvest(1.4.0): 12-worker turbo, museum-first routing, whole-word cache, junk/amulet/offtopic ban & empty refill",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T22:25:53Z",
-   "merged": "2026-12-12T22:25:58Z",
-   "added": 289,
-   "removed": 21
-  },
-  {
-   "number": 188,
-   "title": "engine(1.4.0): fix Batch 2 core defects (stitch, Inworld 5-slot lock, 160wpm skeleton, cutouts, head-crop, motionqa)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-12T21:58:47Z",
-   "merged": "2026-12-12T21:58:50Z",
-   "added": 563,
-   "removed": 64
   }
  ],
  "ledger": {
@@ -902,6 +902,9 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "9ac1bcf6 14 Dec 13:35 feat(packaging): shared cross-seal Image Cooldown Ledger (0d C1-C3, 7d video, 14d thumb, 30d cross-seal) (#248)",
+  "4641f8a1 14 Dec 11:44 feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync (#247)",
+  "898388aa 14 Dec 10:40 feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear (#246)",
   "c601aa0d 14 Dec 09:09 feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains (#245)",
   "4f332e54 14 Dec 09:06 feat(juju-lite): Wave 2 super harness — zero-lag channel switch, 23-tool Specialist Brains, Raycast / palette & live Numbers telemetry (#244)",
   "cbd8423c 14 Dec 08:49 feat(juju-lite): human Director chat, pinned live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack (#243)",
@@ -910,10 +913,7 @@
   "fcedd8a4 14 Dec 07:48 feat(juju-lite): put Platinum Seals 1.4.3 packs first on Ideas, kill borrowed thumbnails & keep bent breakouts in Breakouts",
   "e76e49e4 14 Dec 07:37 fix(juju-lite): keep single primary CTA on Channels, stop sidebar version pill clip, bump sw.js gold-24",
   "08263484 14 Dec 07:36 Merge branch 'w2/visual-numbers-studio-settings' into feat/juju-2026-design-system-50-keywords",
-  "daf130d9 14 Dec 07:36 fix(juju-lite): load design_system_2026.css after responsive/mobile_remote, pure-CSS chevrons, Seal-tinted rail badges",
-  "91baa8dc 14 Dec 07:31 fix(juju-lite): W2-U6b no user yet is never a creator; the Numbers banner is the one import button",
-  "4ebf6eab 14 Dec 07:31 Merge branch 'w2/visual-shell-chat' into feat/juju-2026-design-system-50-keywords",
-  "d4ff0023 14 Dec 07:30 fix(juju-lite): cover switch revives a hidden cover, 44px phone targets, folio under Breakouts thumbnails"
+  "daf130d9 14 Dec 07:36 fix(juju-lite): load design_system_2026.css after responsive/mobile_remote, pure-CSS chevrons, Seal-tinted rail badges"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 2, uncommitted files outside runs/ 11"
+   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 8"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now c601aa0 with 11, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9ac1bcf with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,9 +1038,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  3,
-  9,
-  12
+  2,
+  4,
+  4
  ],
  "sheet_written": true
 }
