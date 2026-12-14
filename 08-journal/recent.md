@@ -1,6 +1,24 @@
 # Juju day log, newest first
 
-Rebuilt 06:39 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Mon 14 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-14 06:58 EAT — TEHUTI — Juju W2-U6a privacy wall final at 9f48b238: all checks green, photos looked
+<!-- type: event -->
+**From:** TEHUTI
+- Harness: Claude Code (claude-opus-5-5), Wave 2 builder, branch w2/U6a-privacy-wall, head 9f48b238, not pushed.
+- Correction to 05:12: the id-route sweep covered 31 of 36 templates, not 36. Skipped: fonts, reav x2, render-jobs, voice jobs. Non-GET routes were not swept.
+- Related: runs/overlord-143/ui_2026_proof/wave2/U6a-privacy-wall/, decision.tsv rows 756-759.
+
+---
+
+## 2026-12-14 06:58 EAT — TEHUTI — Juju Lite W2-U2 Chat redesign committed: one waiting line, kit run card, panel closed, attach without paths
+
+- Harness: Claude Code (claude-opus-5-5), Wave 2 builder, branch w2/U2-chat, commit 2a2226f4, not pushed.
+- Changed: chat.js, v2_chat.css, deep-state overlays w2-u2.json, 14 purpose tests (red 14 at base, green now).
+- Why/verdict: Chat is one column with the Director; Film Mode kept; no guessed approval-sheet URL; no repo path or LOT words in attach for anyone.
+- Open: older test_w2_shell pins the removed helper tool pills; state.js/app.js reopen the panel; seed.py seeds tiles. Evidence: runs/overlord-143/ui_2026_proof/wave2/U2-chat
 
 ---
 
