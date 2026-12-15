@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 00:35 EAT, Wed 16 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 760 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 02:37 EAT, Wed 16 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 761 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 12-15 23:05 | yellowseal-w5-lead | pre-render gate faults are plan/picture faults, not gate faults; D16: folio lead-ins, cutout move, ch3 stage swap, 2 fresh Goddard-city plates | pre_render ok=false (folio 1, named 3, focal 2) | pre_render ok=true (all 0) | kept |
 | 12-14 04:06 | w2-u6a | final rerun of privacy tests at 9f48b238; none (measurement) | pending | 46/46 passed; studio set 128 passed + 1 base timeout; lint 8/8 | kept |
 | 12-14 03:02 | w2-u6a | correction: id-route sweep coverage claim at 564fed8c; report corrected: 31 of 36 GET id templates filled; 5 (render-jobs, voice jobs, reav x2, fonts) and non-GET routes not swept | claimed 36/36 | 31/36 swept, 0 leaks | inconclusive |
 | 12-14 03:02 | w2-u6a | owner cost per film counted seal pilot runs as films; 463cde1a: meter rows count only for video ids the studio knows | fixture owner films 3 | owner films 2, $2.50 | kept |
@@ -146,4 +147,3 @@ As of 00:35 EAT, Wed 16 Dec 2026. One row for each change a worker measured (one
 | 11-29 02:57 | map-qa-fix | held views and keyed moves freeze while the voice and the year run; fit.rs hold_push 1.56 %/s on same resolved keys + scene.rs one-speed moves on one subject (with the x264 fix) | zz-debt-r5 1080: 19.5 s unplanned frozen (15 stretches) | 0.0 s unplanned frozen; odds check 0 faults; -13.8 LUFS -1.5 dBTP | kept |
 | 11-29 02:54 | script-checks | F5's 40 s floor refuses winners; refit it from the training winners' spread; floor = lower quartile of training winners' median question gaps (15 s), live from scripts.json coded.fitted | floor 40 s: 3 of 10 training winners clear it (Measured) | floor 15 s: 8 of 10 clear it; F5 held out still 1/3 vs 1/7 because 6 of 10 winners break the fixed 120 s clause (Measured) | kept |
 | 11-29 02:54 | script-checks | F13 and F14 separate hits from flops once format and fitting are removed; 61 films in one ASR caption format (37 fetched at $0), blind labels, a third held out before fitting; use field per check | round 1: F13 12/21 vs 0/5, F14 18/21 vs 0/5, fitted on the same 5 flops (Measured) | held out (6 hits, 14 flops): F13 1/6 vs 6/14, F14 5/6 vs 11/14; 0 gates, cut F4 F6 F7 F9 F12, warn the rest (Measured) | kept |
-| 11-29 02:47 | relic | layer fill under whole soft edge plus narrow parallax gains removes the doubled-edge ghost; fill under alpha>0.02, gains 0.92/1.0/1.08 | film b round 1: doubled column edge visible, 6 frozen s | round 2: freeze gone, laws 0 faults, motionqa ok; ghost still visible -> round 3 gains narrowed (render pending) | kept |

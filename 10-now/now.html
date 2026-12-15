@@ -1,26 +1,27 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 00:35 EAT, Wed 16 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 02:37 EAT, Wed 16 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 00:35 EAT, Wed 16 Dec 2026. Last sheet: 22:34 EAT, Tue 15 Dec.</p>
+<p>As of 02:37 EAT, Wed 16 Dec 2026. Last sheet: 00:35 EAT, same day.</p>
 <ul>
-<li><b>Main head:</b> still 9391f42f (22:06). No new commit on main. The worker reports <code>/reframe</code> as commit ee88b9bfee in the tubeloop repo. Not checked.</li>
-<li><b>PRs:</b> unchanged. 0 open, 58 merged, 2 closed.</li>
-<li><b>Spend:</b> unchanged at $50.9953 over 15,413 calls. Still over the $50 workspace pause. Whether the pause fired is not on record.</li>
-<li><b>Correction:</b> the last sheet named the lead as the one who saved <code>/reframe</code>. The worker reports saving it (21:26 and 21:32), with the wording unchanged.</li>
-<li><b>Load (1, 5, 15 min):</b> 22, 17, 20. Last sheet: 4, 4, 4.</li>
-<li><b>Agent transcripts written in last 10 min:</b> 13. Last sheet: 14.</li>
-<li><b>Rebuild:</b> the last sheet called it Batch-3 W4 and W5 on RedSeal. The worker's messages from 22:28 to 00:23 describe a Yellow Seal rebuild (Y-143). Phase 1 is reported done and Phase 2a is running. The two descriptions are not reconciled.</li>
-<li><b>Unchanged:</b> finish check 1 of 23; no whole-film run on disk; 0 rooms drawn; 1 APK; 53,530 lines of Rust in 10 crates; 60 skills; 626 kept, 77 reverted, 55 inconclusive attempts.</li>
+<li><b>Yellow rebuild, render:</b> the worker reported a render started at 02:07 and about 7 of 135 beats done at 02:09. <b>Corrected at 02:26: the film is not rendered yet.</b> The chapter 3 and 4 planner was still filling 19 empty beats.</li>
+<li><b>Picture pool:</b> 254 pictures (worker, 02:25). The Wikimedia block reported at 23:49 is <b>corrected</b>: Commons images are reachable again (worker, 01:32).</li>
+<li><b>Beat count:</b> the worker reports 153 beats cast (01:31). The lead reports 133 beats (01:32). Not reconciled.</li>
+<li><b>Pre-render gate:</b> green, all faults 0 (worker, 02:05). Final audio mix at -14.4 LUFS and -1.9 dBTP (worker, 02:07). Reported only.</li>
+<li><b>Load (1, 5, 15 min):</b> 46, 32, 29. Last sheet: 22, 17, 20.</li>
+<li><b>Agent transcripts written in last 10 min:</b> 3. Last sheet: 13.</li>
+<li><b>Logged attempts:</b> 627 kept (last sheet 626), 77 reverted, 55 inconclusive.</li>
+<li><b>Unchanged:</b> 0 PRs open, 58 merged, 2 closed. Spend $50.9953 over 15,413 calls. Main head 9391f42f (15 Dec 22:06). Finish check 1 of 23. Whole-film runs on disk: none. Rooms drawn: 0. APK built: 1. Rust: 53,530 lines in 10 crates. Skills: 60. Decisions recorded: 0. The worker reports <code>/reframe</code> as commit ee88b9bfee in the tubeloop repo. Not checked; main is still 9391f42f.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>Judged by whoever is named. "Reported" means not judged by Ambi.</p>
 <p><b>Worked</b></p>
 <ul>
-<li><code>/reframe</code> produces output. The worker checked only that the file was written and the output made. Not tested here.</li>
-<li>The lead reports that 7 of 8 of 15 Dec faults were system faults, not picture faults. Reported only.</li>
-<li>The worker reports Phase 1 done (23:49): 153 beats with 0 faults, 12 quote pages, audio at -14.3 LUFS, paid voice unchanged (correlation 0.9994), voice files hash-locked. Reported only.</li>
-<li>The worker reports 117 full-screen and 101 window plates pass its image check (00:19). Reported only.</li>
+<li>Yellow rebuild Phase 1: 153 beats with 0 faults, 12 quote pages, paid voice unchanged (correlation 0.9994), voice files hash-locked. Reported (worker, 23:49).</li>
+<li>Hermes quote typeset with an "after Mead" credit. Reported (worker, 23:55).</li>
+<li>Harvest: 117 full-screen and 101 window plates pass the image check (worker, 00:19). Reported only.</li>
+<li>Pre-render gate green (worker, 02:05). Reported only.</li>
+<li><code>/reframe</code> writes its file and produces output. Not tested here. The lead reports 7 of 8 faults were system faults, not picture faults. Reported only.</li>
 </ul>
 <p><b>Not tested</b></p>
 <ul>
@@ -31,10 +32,10 @@
 <p><b>Failed or open</b></p>
 <ul>
 <li>Private backup blocked by the size guard. Not fixed.</li>
-<li>Wikimedia blocked image downloads for everyone on this connection (worker, 23:49). Picture pool at about 75% of target.</li>
-<li>Code still sets Orange and Yellow to Fish Drama 3 in three places. Ambi's 15 Dec order: all seals on abv_v9. Not fixed; not handed to the builder.</li>
+<li>Code still defaults Orange and Yellow to Fish Drama 3 in three places. Ambi's 15 Dec order: all seals on abv_v9. Not fixed; not handed to the builder.</li>
 <li>About 165 tile rejections (lead): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.</li>
 <li>Five tiles failed two reviewers on cut-out faults. Reported fixed; not verified.</li>
+<li>Thumbnails C1 to C3 are from an earlier batch and show art no longer in the film. The worker flagged C1's top-left figure as nude. Not edited.</li>
 </ul>
 <p><b>Ambi's refusals (his sense, not softened)</b></p>
 <ul>
@@ -49,15 +50,17 @@
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none.</li>
-<li>Yellow Seal rebuild, per the worker:</li>
-<li>Hermes quote typeset with an "after Mead" credit (23:55).</li>
-<li>8 cutouts of named people, each identified by the archive's title (00:06).</li>
+<li>Yellow rebuild, per the worker:</li>
+<li>Eight cutouts of named people, each identified by the archive's title (00:06).</li>
 <li>Goddard's 7 beats get pre-1929 New York pictures, no portrait. Captions say the picture does not show him (00:09).</li>
-<li>12 new plates for chapters 4 and 5 (00:19).</li>
-<li>Still pending at 00:23: Flammarion and spectrum plates (a4); acoustic window stacks (a9, at stack 12).</li>
-<li>The opening has pictures for 2 of 8 shots (00:06).</li>
-<li>Not started: panel directors, compile, sync gate, still check, render.</li>
-<li>Rulings made by the worker, not Ambi: no Goddard portrait; no lecture scene with another lecturer on a Tyndall line; resting-woman paintings kept off sleep lines and out of the opening; one Safavid painting dropped.</li>
+<li>Harvest complete (00:37). Pool was 228 approved, then 254 (02:25).</li>
+<li>Chapter 3 and 4 planner fills 19 empty beats and fixes six cross-chapter rows (02:26).</li>
+<li>Fludd: no landscape picture free of cooldown, so his scene is his own engraved memory theatre, full-screen, no cutout.</li>
+<li>The spectrum plate in the opening has black bands the build rejects; a sunburst plate replaces it.</li>
+<li>Opening pictures: 2 of 8 shots at 00:06. No later count on record.</li>
+<li>Audio: 27 window clicks, voice sync checked, voice file untouched (02:07).</li>
+<li>Left after the render: test build and checks, picture check by eye, 48 sample frames, upload pack. The worker estimates the render at 1 to 2 hours.</li>
+<li>Rulings made by the worker, not Ambi: no Goddard portrait; no lecture scene with another lecturer on a Tyndall line; resting-woman paintings kept off sleep lines and out of the opening; one Safavid painting dropped; Fludd and sunburst as above. All are in the rebuild's ruling file.</li>
 <li>724 pictures held back from the unfinished films. No decision on record.</li>
 <li>Engine: batch crash; defects 19 to 30 logged. Attempt 2 stop unresolved.</li>
 <li>Batch-2 films carried a phase-vocoder warning. Rubber Band ban not tested.</li>
@@ -74,15 +77,14 @@
 <ul>
 <li>One APK built. Nothing has run on a real phone.</li>
 <li>No Mac app build shipped. Which version ships is not on record.</li>
-<li>Always-on macOS LaunchAgent (#261, reported by title). Not tested here.</li>
+<li>Always-on macOS LaunchAgent (#261, merged; reported by title). Not tested here.</li>
 <li>Rust: 53,530 lines in 10 crates. Design-system libraries on disk: 17 entries, unchanged.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
 <li>The live agent page did not answer. Running agents are not confirmed.</li>
-<li>Worker reports 12 Phase-1 agents at high effort. Its 22:33 message said medium; its 22:34 message said high, so high is taken as newer. Phase 1 is done.</li>
-<li>Phase 2a: six lanes. At 00:23 the worker reports two still running: a4 (Flammarion and spectrum) and a9 (acoustic window stacks). Not confirmed on disk.</li>
-<li>Mac load 22, 17, 20. Transcripts in the last 10 minutes: 13, all Claude work on this Mac. The cause of the load rise is not on record.</li>
+<li>Worker: Phase 1 is done. Phase 2a lanes reported done by 00:37. The chapter 3 and 4 planner was running at 02:26. Not confirmed on disk.</li>
+<li>Mac load 46, 32, 29. Three transcripts in the last 10 minutes, all Claude work on this Mac. Cause of the load rise is not on record.</li>
 </ul>
 <h2>Money spent on services</h2>
 <p>Total $50.9953 over 15,413 calls. Unchanged.</p>
@@ -108,14 +110,15 @@
 <li>Yellow lost Y-20, Y-11, Y-25, Y-31; Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.</li>
 <li>Nothing approved or published since Red and Orange were dismissed.</li>
 <li>RedSeal quotes: 5 of 6 do not match the named edition (lead, earlier). About 165 tiles rejected.</li>
-<li>Rebuild: opening short of pictures; picture pool about 75% of target; Wikimedia blocked.</li>
-<li>Conflicts: "no more image generation" against the Nano Banana cut-outs; no whole-film runs on disk against films said to be in Approvals; ledger over the $50 pause; Red or Yellow naming for the rebuild.</li>
+<li>Rebuild: render not started; 19 beats open in chapters 3 and 4; the Wikimedia block is gone.</li>
+<li>Conflicts: "no more image generation" against the Nano Banana cut-outs; no whole-film runs on disk against films said to be in Approvals; ledger over the $50 pause; Red or Yellow naming, and W4 (lead) against Y-143 (worker); 133 against 153 beats.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
 <li>"Send it": the lead asks to hand the voice fix to the builder before Orange launches. Confirm the 15 Dec order (all seals abv_v9).</li>
 <li>"Fix backup": the worker asks to add one exclude line so private saves run. Not confirmed.</li>
-<li>The Yellow rebuild's rulings (Goddard, Safavid, Tyndall line, resting women) have no Ambi check on record.</li>
+<li>The Yellow rebuild's rulings (Goddard, Safavid, Tyndall line, resting women, Fludd, sunburst plate) have no Ambi check on record.</li>
+<li>Thumbnail C1: flagged for nudity by the worker; C1 to C3 show art no longer in the film. Decide.</li>
 <li>#238 and #239 closed unmerged: confirm or reopen. Which version ships: no decision on record.</li>
 <li>Yellow's film in Approvals (none on disk): approve or reject. Say whether the Red and Orange dismissals stand.</li>
 <li>Y-26 "STILL AWAKE": yes or no. Y-20 "WHO'S IN THERE?": flagged for nudity by a worker (13 Dec). Only Ambi can clear it.</li>
@@ -125,11 +128,10 @@
 <li>Google balance, voice cap, the $25 channel pause, ledger over $50: no decision on record.</li>
 <li>Blackout tail: approve a re-encode, or accept the grey tail.</li>
 <li>Formula migration, live server restart, five failing tests: lead decision.</li>
-<li>The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.</li>
-<li>PRs #247 to #261 and commits through 9391f42f merged with failing or missing checks: no decision.</li>
+<li>The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line. The 724 held-back pictures: no decision.</li>
+<li>PRs #247 to #261 merged with failing or missing checks: no decision.</li>
 <li>GitHub account limit that skips checks; pushing the local Wave 2 branches: no decision.</li>
-<li>Stylesheet order: confirm; change the lint in the same PR if needed.</li>
-<li>Privacy wall: decide on the open items (details withheld).</li>
+<li>Stylesheet order: confirm; change the lint in the same PR if needed. Privacy wall: decide on the open items (details withheld).</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
@@ -141,9 +143,9 @@
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none</li>
 <li>Newest film runs:</li>
-<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 13</li>
-<li>Logged attempts: 626 kept, 77 reverted, 55 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [22, 17, 20]</li>
+<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 3</li>
+<li>Logged attempts: 627 kept, 77 reverted, 55 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [46, 32, 29]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
