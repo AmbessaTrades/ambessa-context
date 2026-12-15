@@ -1,14 +1,15 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 09:07 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 11:09 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 09:07 EAT, Tue 15 Dec 2026. Last sheet: 07:07 EAT, same day.</p>
+<p>As of 11:09 EAT, Tue 15 Dec 2026. Last sheet: 09:07 EAT, same day.</p>
 <ul>
-<li>Mac load (1, 5, 15 min): 2, 2, 2. Last sheet: 3, 5, 4.</li>
-<li>Main head is still b84bcc50 (15 Dec 05:25 EAT). No new commit is listed.</li>
-<li>PR count now matches the list: 58 merged, 0 open, 2 closed. #254 is one of the 58. The conflict at 07:07 is cleared. #254's checks still show FAILURE and SKIPPED.</li>
-<li>No new message, worker report or day-log entry. No new film run.</li>
-<li>Unchanged: 15,205 paid calls for $47.0286; Inworld last ok 15 Dec 04:42 EAT; Rust 53,530 lines; finish check 1 of 23; no whole-film run on disk; 60 skills; 0 rooms drawn; 0 decisions; 1 APK file; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes.</li>
+<li><b>Main head moved</b> to 0276bdbc (15 Dec 09:27 EAT). The commit message says it bans the Rubber Band phase vocoder, adds a flat-card cutout guard and adds six-template folio diversity. The lead wrote the message. Not tested. No checks on record.</li>
+<li><b>Mac load (1, 5, 15 min):</b> 57, 66, 78. Last sheet: 2, 2, 2. Cause not on record.</li>
+<li><b>Inworld:</b> 2,055 ok (was 1,984), last ok 15 Dec 10:30 EAT (was 04:42). Total spend $48.5779 over 15,277 calls (was $47.0286 over 15,205).</li>
+<li><b>Finish check:</b> not read this time. Last sheet: 1 of 23.</li>
+<li><b>Pull requests:</b> unchanged. 58 merged, 0 open, 2 closed. No new PR. Checks still show FAILURE and SKIPPED on every PR.</li>
+<li><b>Unchanged:</b> no whole-film run on disk; 0 rooms drawn; 0 decisions; 1 APK; 53,530 lines of Rust; 60 skills; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes; the live agent page did not answer.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>Judged by whoever is named. "Reported" means not judged by Ambi.</p>
@@ -18,12 +19,12 @@
 </ul>
 <p><b>Not tested</b></p>
 <ul>
-<li>PRs #248 to #254 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50. This covers the cadence V2 to V6, the cutout guard and the slop guard. No test result is on record.</li>
+<li>PRs #248 to #254. Commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50 and 0276bdbc. No test result is on record.</li>
 </ul>
 <p><b>Failed or open</b></p>
 <ul>
 <li>About 165 lead tile rejections: mostly modern photographs shown as old art, plus watermarks and text banners.</li>
-<li>Five tiles failed two reviewers on cut-out faults. Said fixed; not verified.</li>
+<li>Five tiles failed two reviewers on cut-out faults. Reported fixed; not verified.</li>
 <li>Privacy wall: open items remain; details withheld.</li>
 </ul>
 <p><b>Ambi's refusals (his sense, not softened)</b></p>
@@ -37,7 +38,7 @@
 </ul>
 <h2>App engine and films</h2>
 <ul>
-<li>Finish check: 1 of 23 clauses true. Not done.</li>
+<li>Finish check: last read 1 of 23 clauses true. Not done.</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none. Films said to be in Approvals: none on disk.</li>
 <li>724 pictures held back from the unfinished films. No decision on record.</li>
 <li>Engine: batch crash; defects 19 to 30 logged. Attempt 2 stop unresolved.</li>
@@ -46,7 +47,7 @@
 <ul>
 <li>Rooms drawn: 0. Re-photo of the 145 screens: not done.</li>
 <li>Ambi's decision (13 Dec, about 23:40, via TEHUTI): the fleet learns what each screen is for before any redesign. All 145 screens and 159 pop-up states were looked at by eye; errors went to units.</li>
-<li>Still local, not pushed: U1 shell kit, U2 Chat, U3 Ideas (not committed), U4/U5 Videos and Approvals, U6a privacy wall, Builders A and C. U6b is on main.</li>
+<li>Still local, not pushed: U1 shell kit, U2 Chat, U3 Ideas (not committed), U4 and U5 Videos and Approvals, U6a privacy wall, Builders A and C. U6b is on main.</li>
 <li>Stylesheet order: the design sheet loads after responsive on main. The design lint pins the old order (TEHUTI, 14 Dec 07:30). Not decided.</li>
 <li>Shortcuts still show "Behind the curtain" and "Feed". Watch-row probe written, not run.</li>
 </ul>
@@ -54,25 +55,30 @@
 <ul>
 <li>One APK built. Nothing has run on a real phone.</li>
 <li>No Mac app build shipped. Which version ships is not on record.</li>
-<li>Rust: 53,530 lines in 10 crates. Design-system libraries on disk: 17 entries, unchanged.</li>
+<li>Rust: 53,530 lines in 10 crates.</li>
+<li>Design-system libraries on disk: 17 entries, unchanged.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>Unknown. The live agent page did not answer at 23:01, 01:03, 03:04, 05:05, 07:07 or 09:07.</li>
+<li>Unknown. The live agent page did not answer at 23:01, 01:03, 03:04, 05:05, 07:07, 09:07 or 11:09.</li>
 <li>No agent is confirmed running. Agent transcripts written in the last 10 minutes: 0.</li>
 </ul>
 <h2>Money spent on services</h2>
-<p>Total $47.0286 over 15,205 calls. Unchanged since 07:07.</p>
+<p>Total $48.5779 over 15,277 calls. Ledger totals, as of 11:09 EAT:</p>
 <ul>
-<li>DeepSeek $11.1549 (7,340 ok; last ok 11 Dec 23:50 EAT). OpenRouter $12.368 (5,574 ok; last ok 28 Nov 18:45 EAT). Google $11.7224 (170 ok; last ok 9 Dec 10:35 EAT; balance −CA$4.67, read 9 Dec).</li>
-<li>Inworld $10.777 (1,984 ok; last ok 15 Dec 04:42 EAT). WaveSpeed $0.288 (6 ok; last ok 25 Nov 11:24 EAT). Unsettled $0.7183 (24 failed, none ok). Lead-test $0.00 (3 failed).</li>
+<li>DeepSeek $11.1549 (7,340 ok; last ok 11 Dec 23:50 EAT).</li>
+<li>OpenRouter $12.368 (5,574 ok; last ok 28 Nov 18:45 EAT).</li>
+<li>Google $11.7224 (170 ok; last ok 9 Dec 10:35 EAT; balance −CA$4.67, read 9 Dec).</li>
+<li>Inworld $12.3263 (2,055 ok; last ok 15 Dec 10:30 EAT).</li>
+<li>WaveSpeed $0.288 (6 ok; last ok 25 Nov 11:24 EAT).</li>
+<li>Unsettled $0.7183 (24 failed, none ok). Lead-test $0.00 (3 failed).</li>
 <li>Nano Banana: no billing record, outside the ledger.</li>
 <li>Caps: the worker says the pipeline pauses at $50 workspace and $25 channel. Not reconciled with the ledger.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>PR checks show FAILURE and SKIPPED on every PR, including #254. The GitHub account is at its limit, which skips checks. Cause not confirmed. Checks for 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50: not on record.</li>
-<li>Mac load 15-minute average: 2 now, 4 at 07:07. Cause not on record.</li>
+<li>PR checks show FAILURE and SKIPPED on every PR. The GitHub account is at its limit, which skips checks. Cause not confirmed.</li>
+<li>Mac load 15-minute average: 78. Cause not on record.</li>
 <li>Blocked: T3 sign-in. The 19-picture cut-out order is built and not sent.</li>
 <li>Yellow lost Y-20, Y-11, Y-25 and Y-31; Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.</li>
 <li>Nothing approved or published since Red and Orange were dismissed.</li>
@@ -94,7 +100,7 @@
 <li>Blackout tail: approve a re-encode, or accept the grey tail.</li>
 <li>Formula migration, live server restart, five failing tests: lead decision.</li>
 <li>The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.</li>
-<li>#247 to #254 were merged with failing checks, as were commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50: no decision on record.</li>
+<li>PRs #247 to #254 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50 and 0276bdbc were merged with failing or missing checks: no decision on record.</li>
 <li>GitHub account limit that skips checks: no decision.</li>
 <li>Pushing the local Wave 2 branches: no decision.</li>
 <li>Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.</li>
@@ -103,16 +109,16 @@
 <h2>Counted by code</h2>
 <ul>
 <li>Pull requests: 0 open, 58 merged, 2 closed</li>
-<li>Paid calls in the test ledger: 15205, $47.0286 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 10.777, unsettled: 0.7183, lead-test: 0.0, wavespeed: 0.288}</li>
-<li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 1984 ok, 14 refused or failed, last ok 15 Dec 04:42 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
+<li>Paid calls in the test ledger: 15277, $48.5779 in all {deepseek: 11.1549, openrouter: 12.368, google: 11.7224, inworld: 12.3263, unsettled: 0.7183, lead-test: 0.0, wavespeed: 0.288}</li>
+<li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2055 ok, 15 refused or failed, last ok 15 Dec 10:30 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 53,530 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
-<li>Finish check: 1 of 23 clauses true, so not done</li>
+<li>Finish check: not read</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none</li>
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 626 kept, 77 reverted, 55 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [2, 2, 2]</li>
+<li>Mac load (1, 5, 15 min): [57, 66, 78]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
