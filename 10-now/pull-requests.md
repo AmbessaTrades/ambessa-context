@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 05:05 EAT, Tue 15 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:00 EAT, Tue 15 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 254 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control | +16260 -1028 |
 | 253 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate | +8613 -558 |
 | 252 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew | +12925 -981 |
 | 251 | merged | failure, skipped | feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD | +990 -92 |
@@ -64,7 +65,23 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 197 | merged | failure, skipped | fix(qc_engine): prevent ffmpeg SIGTTIN hang & stop decode at last cut frame in cut-flash scanner (PR #197) | +7 -6 |
 | 196 | merged | failure, skipped | feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196) | +1161 -39 |
 | 195 | merged | failure, skipped | feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1) | +361 -395 |
-| 194 | merged | failure, skipped | feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1) | +966 -2 |
+
+## 254. feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control
+
+## Summary — Juju Lite 1.4.3 Cinema OS
+
+
+- **Pillar 0 — Single Unified Version (`1.4.3`) SSOT:** Every backend & web surface (`apps/juju-lite/VERSION`, `__init__.py`, `db.py`, `server.py`, `seals_bridge.py`, `cinema_foundation.py`, `pipeline.py`, `specialist_brains.py`, `llm_bridge.py`, `web/js/state.js`, `web/js/app.js`, `web/index.html`, `web/manifest.webmanifest`, `web/sw.js` `juju-lite-v1.4.3-gold-29`, and `scripts/juju_law_lint.py`) now flows dynamically from `apps/juju-lite/VERSION` (`1.4.3`), eliminating competing user-facing version strings.
+- **Pillar 1 — Production Film Vault Auto-Ingestor & DB Hygiene (`film_vault_sync.py`, `db.py`, `server.py`):** Portable Mac + Windows scanner automatically discovers finished masters (`R-143-A1`, `R-143-A2`, `R-143-A3`, plus future Red/Orange/Yellow batches), upgrades scheduled drafts with real `final.mp4`, `UPLOAD_PACK.md`, `C1/C2/C3` covers & REAV sheets, retires stale duplicate test clutter, releases stale `seal_reservations`, posts an idempotent Studio Director vault brief, and overhauls the Calendar `+ Schedule` picker with rich studio film cards.
+- **Pillar 2 — One-Click Creator Upload Cockpit (`upload_cockpit.js`, `v2_cockpit.css`):** Inline HTML5 `final.mp4` player, clickable REAV Visual Filmstrip + capture-safe Lightbox, Juju 1.4.3 Quality Telemetry bar, `C1/C2/C3` Packaging Deck with `168px` Mobile Dark Feed squint preview, live-parsed `UPLOAD_PACK.md` Copy Station (Title + Alts, Description + Chapters, Tags, Pinned Comment, Copy All), and Sticky Action Dock (`Reveal in Finder` localhost-guarded, `Approve & Schedule`, `Mark Posted + Link YouTube`, `Dog Pound`).
+- **Pillar 3 — Closed-Loop Content Empire Lifecycle (`ideas.js`, `numbers.js`, `seals_bridge.py`, `state.js`):** Automatic Idea graduation across `Ready to Make` / `In Production / Scheduled` (including live overnight swarm `Rendering · %` + `Watch Live Swarm` CTA) / `Posted & Tracked`, `Pick 3 / 6 / 9` batch launch (`POST /api/videos/batch-launch`), `Posted Studio Films & RPM Tracker` shelf in Numbers, and instant reactive channel switching across every view.
+- **Pillar 5 — Juju 1.4.3 Cinema Laws & Natural Human Voice (`pipeline.py`, `specialist_brains.py`, `llm_bridge.py`):** Embeds the Juju 1.4.3 quality laws, natural human co-founder voice, `scripts/heavy`-safe batch launches, and auto Vault registration on render completion.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **8/8 PASS** (`1.4.3 unified VERSION parity verified across 6 files`, all 10 protected files intact)
+- `python3 scripts/juju_ui_design_lint.py`: **OK (0 faults)**
+- `node --check` (+ strict ESM) across all `apps/juju-lite/web/js/*.js` + `sw.js`: **PASS**
+- Pytest (10 suites including new `test_living_harness_30_cinema_os.py` 10/10 + `test_unified_version_143_ssot` + Pillar 0 version suites): **111/111 PASSED**
 
 ## 253. feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate
 
@@ -1189,17 +1206,5 @@ Wires Ambi's Seals 1.3.8 thumbnail ideation concept briefs end-to-end across Juj
 ## Verification (Measured)
 - `pytest test_overlord_chaos_swarm_140.py`: **5/5 passed (26,000+ assertions, 2.3s, ~96 MB RSS)**
 - `pytest test_overlord_* test_v140_poteto_layered_prompts test_ux_standalone_126 test_ui_text_economy_126 test_6bot_handoff_126 test_jlr_wire_bench harvester/test_deep_harvester`: **100% passed**
-- `scripts/juju_law_lint.py`: **8/8 passed**
-- Tier-0 protected files: **0 modified**
-
-## 194. feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1)
-
-## Summary
-- Adds batched FFmpeg 4-frame cut-boundary flash scanner (`qc_engine.scan_mp4_cut_boundary_flashes`) detecting 1-frame and 2-frame (33-67ms) unintended black or foreign/fallback seam flashes while exempting planned blackouts & seam fades, with fail-closed ffprobe/frame-count checks, plus `generate_whole_film_review_pack`.
-- Implements Bakeoff B winner (`B3_PipelinedDAG`) in `pipeline.BatchVisualClaimLedger` + `pipeline.run_batch_formula_films`: process-global <= 2 heavy Rust render cap (M1 16GB safe), <= 3 overlapped prep lanes, `stage_clock.tsv` telemetry, DB/run_dir chapter resolution, and fail-closed cross-film `audit_batch_pictures`.
-- Upgrades `finish_formula_film` to run `scan_mp4_cut_boundary_flashes` on `potion_path`/`manifest_path` and fail closed (`needs_attention=1`, `ok=False`) on any flash.
-
-## Verification (Measured)
-- `pytest test_ui_text_economy_126.py`: **7 passed**
 - `scripts/juju_law_lint.py`: **8/8 passed**
 - Tier-0 protected files: **0 modified**

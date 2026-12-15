@@ -1,8 +1,21 @@
 {
- "as_of": "05:05 EAT, Tue 15 Dec 2026",
+ "as_of": "07:00 EAT, Tue 15 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 254,
+   "title": "feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T02:24:16Z",
+   "merged": "2026-12-15T02:25:52Z",
+   "added": 16260,
+   "removed": 1028
+  },
   {
    "number": 253,
    "title": "feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T00:41:02Z",
    "added": 361,
    "removed": 395
-  },
-  {
-   "number": 194,
-   "title": "feat(juju-lite): 3-film pipelined batch runner, 4-frame cut-flash scanner & standalone batch API (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T00:25:59Z",
-   "merged": "2026-12-13T00:26:16Z",
-   "added": 966,
-   "removed": 2
   }
  ],
  "ledger": {
@@ -902,6 +902,7 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "b84bcc50 15 Dec 05:25 feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit, Closed-Loop Ideas/Numbers & Live Swarm Mission Control (#254)",
   "b3a1e4a0 15 Dec 03:46 feat(cinema): JUJU SEAL CADENCE V6 REAV Hardening — Hero-Figure Cutout Guard, Pixel Slop Rejector, Clean Film-Wide OS Titles, Zero Boilerplate Folios, Pool-Starvation Resilience & V6 Master Map",
   "2a1f3ac9 14 Dec 22:01 feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate (#253)",
   "56be492e 14 Dec 20:06 fix(harvester): kill raw refill spoken-word pot queries, disambiguate Friedrich Max Muller & ban factory nameplates/cookware",
@@ -912,8 +913,7 @@
   "45e50d20 14 Dec 13:44 feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor (#249)",
   "9ac1bcf6 14 Dec 13:35 feat(packaging): shared cross-seal Image Cooldown Ledger (0d C1-C3, 7d video, 14d thumb, 30d cross-seal) (#248)",
   "4641f8a1 14 Dec 11:44 feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync (#247)",
-  "898388aa 14 Dec 10:40 feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear (#246)",
-  "c601aa0d 14 Dec 09:09 feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains (#245)"
+  "898388aa 14 Dec 10:40 feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear (#246)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now b3a1e4a with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now b84bcc5 with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1039,8 +1039,8 @@
  "live_agents": 0,
  "load": [
   2,
-  3,
-  5
+  2,
+  2
  ],
- "sheet_written": true
+ "sheet_written": false
 }
