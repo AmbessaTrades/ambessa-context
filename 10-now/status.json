@@ -1,5 +1,5 @@
 {
- "as_of": "03:04 EAT, Tue 15 Dec 2026",
+ "as_of": "05:05 EAT, Tue 15 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -785,14 +785,14 @@
   }
  ],
  "ledger": {
-  "calls": 15079,
-  "usd_total": 44.5136,
+  "calls": 15205,
+  "usd_total": 47.0286,
   "usd_by_service": {
    "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 8.8437,
-   "unsettled": 0.1365,
+   "inworld": 10.777,
+   "unsettled": 0.7183,
    "lead-test": 0.0,
    "wavespeed": 0.288
   }
@@ -814,13 +814,13 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 1881,
-   "refused_or_failed": 6,
-   "last_ok": "14 Dec 01:08 EAT"
+   "ok": 1984,
+   "refused_or_failed": 14,
+   "last_ok": "15 Dec 04:42 EAT"
   },
   "unsettled": {
    "ok": 0,
-   "refused_or_failed": 9,
+   "refused_or_failed": 24,
    "last_ok": null
   },
   "lead-test": {
@@ -854,7 +854,7 @@
   },
   "juju-potion-fast": {
    "files": 19,
-   "lines": 36990
+   "lines": 37253
   },
   "juju-reliquary": {
    "files": 12,
@@ -877,7 +877,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 53267,
+ "rust_lines": 53530,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,6 +902,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "b3a1e4a0 15 Dec 03:46 feat(cinema): JUJU SEAL CADENCE V6 REAV Hardening — Hero-Figure Cutout Guard, Pixel Slop Rejector, Clean Film-Wide OS Titles, Zero Boilerplate Folios, Pool-Starvation Resilience & V6 Master Map",
+  "2a1f3ac9 14 Dec 22:01 feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate (#253)",
   "56be492e 14 Dec 20:06 fix(harvester): kill raw refill spoken-word pot queries, disambiguate Friedrich Max Muller & ban factory nameplates/cookware",
   "d324a57c 14 Dec 18:12 feat(search-craft): V4 6-facet horizontal broadening, zero raw spoken queries, zero European parlor fallbacks & full 12x3 docs alignment",
   "8d9ddc4c 14 Dec 17:32 feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Harvest-Boosted Crew (#252)",
@@ -911,9 +913,7 @@
   "9ac1bcf6 14 Dec 13:35 feat(packaging): shared cross-seal Image Cooldown Ledger (0d C1-C3, 7d video, 14d thumb, 30d cross-seal) (#248)",
   "4641f8a1 14 Dec 11:44 feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync (#247)",
   "898388aa 14 Dec 10:40 feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear (#246)",
-  "c601aa0d 14 Dec 09:09 feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains (#245)",
-  "4f332e54 14 Dec 09:06 feat(juju-lite): Wave 2 super harness — zero-lag channel switch, 23-tool Specialist Brains, Raycast / palette & live Numbers telemetry (#244)",
-  "cbd8423c 14 Dec 08:49 feat(juju-lite): human Director chat, pinned live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack (#243)"
+  "c601aa0d 14 Dec 09:09 feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains (#245)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 1, uncommitted files outside runs/ 8"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 8"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 56be492 with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now b3a1e4a with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -987,7 +987,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "44.5136 spent and 0.0000 held of 10.00 US over 15079 rows (cap file 50.0, Ambi's ceiling 10.0)"
+   "detail": "47.0286 spent and 0.0000 held of 10.00 US over 15205 rows (cap file 50.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1039,8 +1039,8 @@
  "live_agents": 0,
  "load": [
   2,
-  2,
-  1
+  3,
+  5
  ],
  "sheet_written": true
 }
