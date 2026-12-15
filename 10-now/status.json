@@ -1,8 +1,34 @@
 {
- "as_of": "11:09 EAT, Tue 15 Dec 2026",
+ "as_of": "13:15 EAT, Tue 15 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 256,
+   "title": "fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T10:01:10Z",
+   "merged": "2026-12-15T10:01:32Z",
+   "added": 400,
+   "removed": 31
+  },
+  {
+   "number": 255,
+   "title": "feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T09:07:28Z",
+   "merged": "2026-12-15T09:08:43Z",
+   "added": 19487,
+   "removed": 920
+  },
   {
    "number": 254,
    "title": "feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control",
@@ -756,32 +782,6 @@
    "merged": "2026-12-13T01:31:28Z",
    "added": 7,
    "removed": 6
-  },
-  {
-   "number": 196,
-   "title": "feat(juju-lite): wire Seals 1.3.8 thumbnail concept briefs across Ideas, Make Film, Link Video & Scriptwriter (PR #196)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T01:13:52Z",
-   "merged": "2026-12-13T01:14:27Z",
-   "added": 1161,
-   "removed": 39
-  },
-  {
-   "number": 195,
-   "title": "feat(juju-lite): 10,000-trial chaos swarm, Night Watch fix & 393 LOC dead-code prune (Overlord 1.4.1)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T00:40:35Z",
-   "merged": "2026-12-13T00:41:02Z",
-   "added": 361,
-   "removed": 395
   }
  ],
  "ledger": {
@@ -902,6 +902,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "3620b294 15 Dec 13:01 fix(juju-lite 1.4.3): recursive nested work mtime, 45m active window & PHASE_3_REAV swarm visibility (#256)",
+  "820efb5a 15 Dec 12:08 feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Autonomous Launch Drawer, Cmd+K Palette, Cross-Seal Runway, Auto-Scheduler & Multi-Seal Hygiene (#255)",
   "0276bdbc 15 Dec 09:27 fix(cinema): Juju 1.4.3 batch-2 REAV & audio forensics hardening — ban Rubber Band phase vocoder (native 1.05x voice), flat-card cutout guard, 6-template folio diversity & post-render REAV vault priority",
   "b84bcc50 15 Dec 05:25 feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit, Closed-Loop Ideas/Numbers & Live Swarm Mission Control (#254)",
   "b3a1e4a0 15 Dec 03:46 feat(cinema): JUJU SEAL CADENCE V6 REAV Hardening — Hero-Figure Cutout Guard, Pixel Slop Rejector, Clean Film-Wide OS Titles, Zero Boilerplate Folios, Pool-Starvation Resilience & V6 Master Map",
@@ -911,20 +913,134 @@
   "8d9ddc4c 14 Dec 17:32 feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Harvest-Boosted Crew (#252)",
   "b8f87040 14 Dec 15:22 feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD (#251)",
   "c015a502 14 Dec 15:14 feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) (#250)",
-  "45e50d20 14 Dec 13:44 feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor (#249)",
-  "9ac1bcf6 14 Dec 13:35 feat(packaging): shared cross-seal Image Cooldown Ledger (0d C1-C3, 7d video, 14d thumb, 30d cross-seal) (#248)",
-  "4641f8a1 14 Dec 11:44 feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync (#247)"
+  "45e50d20 14 Dec 13:44 feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor (#249)"
  ],
- "finish_check": "not read",
+ "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
  "attempts": "626 kept, 77 reverted, 55 inconclusive",
- "clauses": [],
+ "clauses": [
+  {
+   "clause": "trunk.no_open_prs",
+   "ok": false,
+   "detail": "5 open pull requests"
+  },
+  {
+   "clause": "trunk.main_is_origin_and_clean",
+   "ok": false,
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 8"
+  },
+  {
+   "clause": "trunk.gate_open_at_head",
+   "ok": false,
+   "detail": "no receipt; make it: scripts/exit-predicate gate"
+  },
+  {
+   "clause": "app.server_answers",
+   "ok": true,
+   "detail": "/api/health (local page) gave {\"ok\":true} 200"
+  },
+  {
+   "clause": "app.core_rooms_walked_live_both_sizes",
+   "ok": false,
+   "detail": "0 of 22 room and size pairs pressed; no walk yet; make it: scripts/exit-predicate walk"
+  },
+  {
+   "clause": "app.zero_dead_controls",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_layout_faults",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_page_errors",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.soon_marks_at_most_two",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_sample_tags",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.receipt_is_of_this_head",
+   "ok": false,
+   "detail": "walk made at None with None uncommitted files, now 3620b29 with 8, no-paid None"
+  },
+  {
+   "clause": "film.exists_10_to_20_min_with_picture_and_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "film.loudness_minus_14_lufs",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "money.ledger_within_cap",
+   "ok": false,
+   "detail": "48.5779 spent and 0.0000 held of 10.00 US over 15277 rows (cap file 50.0, Ambi's ceiling 10.0)"
+  },
+  {
+   "clause": "film.voice_is_inworld_real_calls",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the voice"
+  },
+  {
+   "clause": "film.wavespeed_thumbnail_real",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the thumbnail"
+  },
+  {
+   "clause": "film.render_at_most_1_0_s_per_film_s",
+   "ok": false,
+   "detail": "could not be read: ValueError: render.json is missing or empty"
+  },
+  {
+   "clause": "film.earshot_heard_it_real_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: earshot.json is missing or empty"
+  },
+  {
+   "clause": "film.timing_laws_measured",
+   "ok": false,
+   "detail": "could not be read: ValueError: timing.json is missing or empty"
+  },
+  {
+   "clause": "film.zero_visual_faults_by_code",
+   "ok": false,
+   "detail": "could not be read: ValueError: faults.json is missing or empty"
+  },
+  {
+   "clause": "film.blind_sheet_passes",
+   "ok": false,
+   "detail": "could not be read: ValueError: blind.json is missing or empty"
+  },
+  {
+   "clause": "film.lead_pass",
+   "ok": false,
+   "detail": "could not be read: ValueError: LEAD-PASS.json is missing or empty"
+  },
+  {
+   "clause": "film.root_countersign",
+   "ok": false,
+   "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
+  }
+ ],
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  57,
-  66,
-  78
+  3,
+  4,
+  7
  ],
  "sheet_written": true
 }

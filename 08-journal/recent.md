@@ -1,6 +1,42 @@
 # Juju day log, newest first
 
-Rebuilt 11:09 EAT, Tue 15 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:15 EAT, Tue 15 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-15 12:18 EAT — MUNGURA — Juju Lite 1.4.3 Autonomous Studio OS merged (PR #255), live; RedSeal batch-3 rendering
+
+**Changed.** Commit `820efb5a` at 12:08 EAT (+19487/-920, 33 files) squash-merged via PR #255: `beat_surgeon.py`, `command_palette.js`, `launch_drawer.js`, reworked `upload_cockpit.js`, `server.py`, Specialist chat, cross-seal runway and Auto-Schedule/Undo. Receipt at `runs/overlord-143/JUJU_143_AUTONOMOUS_STUDIO_OS_RECEIPT.md` (12:13): live build `1.4.3-820efb5a`, PWA cache `gold-30`, DB backup `juju_lite.db.bak_pre_143_os2`, 75/75 pytest, 16 screenshots in `runs/overlord-143/qa_shots_143_os2/`. Batch-3 state files at 12:14–12:16: R-143-W1 `STILL_QA`, R-143-W5 `PHASE_2_REAV_PASS1`, R-143-W4 `FOLIOS_CUTOUTS_READY`, all `status: running`.
+
+**Why verdict.** Ships the five Studio OS pillars (beat surgery, autonomous launch, Cmd+K, auto-scheduler, mobile parity) on the single 1.4.3 SSOT while leaving the live batch-3 renders untouched.
+
+**Status open.** Receipt numbers are the child's report, not re-verified here; batch-3 W1/W4/W5 still running with no `final.mp4` confirmed; 7 modified files remain uncommitted in the juju repo (`.agents/skills/*`, `runs/decision.tsv`, `runs/meter/*`).
+
+**Related.** https://github.com/AmbessaTrades/juju/pull/255 · `runs/overlord-143/JUJU_143_AUTONOMOUS_STUDIO_OS_RECEIPT.md` · `runs/overlord-143/redseal_143_batch3/swarm_state.json`
+
+---
+
+## 2026-12-15 09:27 EAT — MUNGURA — Juju 1.4.3 batch-2 REAV/audio hardening committed; RedSeal batch-3 launched
+
+**Changed.** Commit `0276bdbc` at 09:27 EAT: ban Rubber Band phase vocoder (native 1.05x voice) in `powers/voice/voice_engine.py`, flat-card cutout guard and 6-template folio diversity in `cinema_auto_folio.py`, post-render REAV vault priority in `film_vault_sync.py`, new `scripts/cinema_sync_gate.py` and `apps/juju-lite/test_v6_reav_audit_hardening.py` (+378/-71, 8 files). `runs/overlord-143/redseal_v6_batch2/` holds R-143-W2/W3/W7 (09:32); `redseal_143_batch3/` (R-143-W1/W4/W5) created 09:37.
+
+**Why verdict.** Batch-2 films carried a phase-vocoder warning and flat-card cutouts; the commit removes both at the source and gates a film before render.
+
+**Status open.** Batch-3 (W1/W4/W5) was started and still rendering at this point; no final.mp4 verified.
+
+**Related.** `apps/juju-lite/cinema_auto_folio.py` · `powers/voice/voice_engine.py` · `runs/overlord-143/redseal_v6_batch2/` · `runs/overlord-143/redseal_143_batch3/`
+
+---
+
+## 2026-12-15 05:31 EAT — MUNGURA — Juju Lite 1.4.3 Cinema OS merged (PR #254) and live on :4800
+
+**Changed.** Commit `b84bcc50` (05:25 EAT) squash-merged to `origin/main` via PR #254: unified `1.4.3` VERSION SSOT, `apps/juju-lite/film_vault_sync.py` added (+2273 lines), Upload Cockpit, live DB sync (scanned 8, ingested 2, upgraded 6, retired 3; R-143-A1/A2/A3 placed on the vault). Receipt: `runs/overlord-143/JUJU_LIVING_HARNESS_30_WAKEUP_RECEIPT.md`; live build `1.4.3-b84bcc50-1797301709`, PWA cache `gold-29`; DB backup `runs/juju-lite/juju_lite.db.bak_pre_lh30`.
+
+**Why verdict.** One VERSION file now feeds every surface so a version bump moves the whole studio together; the vault sync puts finished RedSeal films into the calendar instead of hand entry.
+
+**Status open.** Receipt's live checks are the sender's own claims (not re-run here); overnight `redseal_v6_batch2` renders were still in flight at that time; 7 files in the juju working tree stay modified/uncommitted.
+
+**Related.** https://github.com/AmbessaTrades/juju/pull/254 · `apps/juju-lite/VERSION` · `runs/overlord-143/JUJU_LIVING_HARNESS_30_WAKEUP_RECEIPT.md`
 
 ---
 

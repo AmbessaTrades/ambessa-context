@@ -1,25 +1,26 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 11:09 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 13:15 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 11:09 EAT, Tue 15 Dec 2026. Last sheet: 09:07 EAT, same day.</p>
+<p>As of 13:15 EAT, Tue 15 Dec 2026. Last sheet: 11:09 EAT, same day.</p>
 <ul>
-<li><b>Main head moved</b> to 0276bdbc (15 Dec 09:27 EAT). The commit message says it bans the Rubber Band phase vocoder, adds a flat-card cutout guard and adds six-template folio diversity. The lead wrote the message. Not tested. No checks on record.</li>
-<li><b>Mac load (1, 5, 15 min):</b> 57, 66, 78. Last sheet: 2, 2, 2. Cause not on record.</li>
-<li><b>Inworld:</b> 2,055 ok (was 1,984), last ok 15 Dec 10:30 EAT (was 04:42). Total spend $48.5779 over 15,277 calls (was $47.0286 over 15,205).</li>
-<li><b>Finish check:</b> not read this time. Last sheet: 1 of 23.</li>
-<li><b>Pull requests:</b> unchanged. 58 merged, 0 open, 2 closed. No new PR. Checks still show FAILURE and SKIPPED on every PR.</li>
-<li><b>Unchanged:</b> no whole-film run on disk; 0 rooms drawn; 0 decisions; 1 APK; 53,530 lines of Rust; 60 skills; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes; the live agent page did not answer.</li>
+<li><b>Main head moved</b> to 3620b294 (15 Dec 13:01). Commits since the last sheet: 820efb5a (12:08, PR #255, Juju Lite 1.4.3 Autonomous Studio OS, +19487/-920) and 3620b294 (13:01, PR #256, live swarm visibility). The lead wrote the messages. The day log says 820efb5a had 75/75 pytest in its receipt; that is the child's report, not re-verified. Not tested by this sheet.</li>
+<li><b>PRs:</b> 256 and 255 merged today, plus 254 (05:25). Last sheet: 58 merged, 0 open, 2 closed. Now: 0 open, 58 merged, 2 closed in FACTS. The FACTS list shows 256 and 255 as MERGED, so the merged count in FACTS (58) and the PR list do not agree. Not reconciled. Every PR shows FAILURE and SKIPPED checks.</li>
+<li><b>Mac load (1, 5, 15 min):</b> 3, 4, 7. Last sheet: 57, 66, 78. The load has fallen.</li>
+<li><b>Inworld:</b> 2,055 ok, last ok 15 Dec 10:30 EAT. Unchanged since the last sheet. Total spend $48.5779 over 15,277 calls, unchanged.</li>
+<li><b>Finish check:</b> 1 of 23 clauses true. Last sheet: not read.</li>
+<li><b>Unchanged:</b> no whole-film run on disk; 0 rooms drawn; 0 decisions; 1 APK; 53,530 lines of Rust in 10 crates; 60 skills; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes; the live agent page did not answer.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>Judged by whoever is named. "Reported" means not judged by Ambi.</p>
 <p><b>Worked</b></p>
 <ul>
-<li>Nothing in the last 18 hours is marked worked.</li>
+<li>Reported by the lead (day log, 12:18): 820efb5a ships five Studio OS pillars on one 1.4.3 version file. Receipt says 75/75 pytest and 16 screenshots. Not judged by Ambi. Not verified here.</li>
 </ul>
 <p><b>Not tested</b></p>
 <ul>
-<li>PRs #248 to #254. Commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50 and 0276bdbc. No test result is on record.</li>
+<li>PRs #248 to #256 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50, 0276bdbc, 820efb5a, 3620b294. No passing check is on record for any of them. Checks show FAILURE and SKIPPED.</li>
+<li>RedSeal batch-3 (R-143-W1, W4, W5): reported still running at 12:16. No final file confirmed.</li>
 </ul>
 <p><b>Failed or open</b></p>
 <ul>
@@ -38,10 +39,11 @@
 </ul>
 <h2>App engine and films</h2>
 <ul>
-<li>Finish check: last read 1 of 23 clauses true. Not done.</li>
+<li>Finish check: 1 of 23 clauses true. Not done.</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none. Films said to be in Approvals: none on disk.</li>
 <li>724 pictures held back from the unfinished films. No decision on record.</li>
 <li>Engine: batch crash; defects 19 to 30 logged. Attempt 2 stop unresolved.</li>
+<li>RedSeal batch-3 is rendering (reported). Batch-2 films carried a phase-vocoder warning; 0276bdbc bans the Rubber Band vocoder (not tested).</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
@@ -50,6 +52,7 @@
 <li>Still local, not pushed: U1 shell kit, U2 Chat, U3 Ideas (not committed), U4 and U5 Videos and Approvals, U6a privacy wall, Builders A and C. U6b is on main.</li>
 <li>Stylesheet order: the design sheet loads after responsive on main. The design lint pins the old order (TEHUTI, 14 Dec 07:30). Not decided.</li>
 <li>Shortcuts still show "Behind the curtain" and "Feed". Watch-row probe written, not run.</li>
+<li>Juju Lite 1.4.3 (820efb5a, reported): Cmd+K palette, launch drawer, auto-scheduler, mobile parity. Not judged; not tested here.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
@@ -60,11 +63,12 @@
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>Unknown. The live agent page did not answer at 23:01, 01:03, 03:04, 05:05, 07:07, 09:07 or 11:09.</li>
+<li>Unknown. The live agent page did not answer, at this sheet or the last seven.</li>
 <li>No agent is confirmed running. Agent transcripts written in the last 10 minutes: 0.</li>
+<li>Lead reports (12:16) that RedSeal batch-3 workers were running. Not confirmed on disk.</li>
 </ul>
 <h2>Money spent on services</h2>
-<p>Total $48.5779 over 15,277 calls. Ledger totals, as of 11:09 EAT:</p>
+<p>Total $48.5779 over 15,277 calls. Ledger totals, as of 13:15 EAT:</p>
 <ul>
 <li>DeepSeek $11.1549 (7,340 ok; last ok 11 Dec 23:50 EAT).</li>
 <li>OpenRouter $12.368 (5,574 ok; last ok 28 Nov 18:45 EAT).</li>
@@ -78,11 +82,13 @@
 <h2>Broken, blocked or open</h2>
 <ul>
 <li>PR checks show FAILURE and SKIPPED on every PR. The GitHub account is at its limit, which skips checks. Cause not confirmed.</li>
-<li>Mac load 15-minute average: 78. Cause not on record.</li>
+<li>Merged count disagrees: FACTS says 58 merged; the PR list shows 256 and 255 merged today. Not reconciled.</li>
+<li>Main tests: five failing, last run 13 Dec 14:28, not re-run. Audit 94, below 95.</li>
+<li>Live server restart and the 1.4.3 live build: reported only. The lead said the receipt's checks were the sender's own claims.</li>
+<li>Seven juju working-tree files modified and uncommitted (<code>.agents/skills/*</code>, <code>runs/decision.tsv</code>, <code>runs/meter/*</code>), reported 12:18.</li>
 <li>Blocked: T3 sign-in. The 19-picture cut-out order is built and not sent.</li>
 <li>Yellow lost Y-20, Y-11, Y-25 and Y-31; Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.</li>
 <li>Nothing approved or published since Red and Orange were dismissed.</li>
-<li>Main tests: five failing, last run 13 Dec 14:28, not re-run. Audit 94, below 95.</li>
 <li>RedSeal quotes: 5 of 6 do not match the named edition (lead, earlier report). About 165 tiles rejected; no re-sourcing on record.</li>
 <li>Conflicts: "no more image generation" against the Nano Banana cut-outs; the local-cutter rejection (lead, 12 Dec) against "whatever tools"; no whole-film runs on disk against films said to be in Approvals.</li>
 </ul>
@@ -100,7 +106,7 @@
 <li>Blackout tail: approve a re-encode, or accept the grey tail.</li>
 <li>Formula migration, live server restart, five failing tests: lead decision.</li>
 <li>The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.</li>
-<li>PRs #247 to #254 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50 and 0276bdbc were merged with failing or missing checks: no decision on record.</li>
+<li>PRs #247 to #256 and commits d324a57c through 3620b294 were merged with failing or missing checks: no decision on record.</li>
 <li>GitHub account limit that skips checks: no decision.</li>
 <li>Pushing the local Wave 2 branches: no decision.</li>
 <li>Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.</li>
@@ -113,12 +119,12 @@
 <li>Paid services answering: deepseek 7340 ok, 23 refused or failed, last ok 11 Dec 23:50 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2055 ok, 15 refused or failed, last ok 15 Dec 10:30 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 53,530 lines in 10 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
 <li>Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography</li>
-<li>Finish check: not read</li>
+<li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none</li>
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 626 kept, 77 reverted, 55 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [57, 66, 78]</li>
+<li>Mac load (1, 5, 15 min): [3, 4, 7]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
