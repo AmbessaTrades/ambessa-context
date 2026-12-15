@@ -1,6 +1,6 @@
 # Juju day log, newest first
 
-Rebuilt 22:34 EAT, Tue 15 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:35 EAT, Wed 16 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
 
 ---
 
@@ -1563,59 +1563,3 @@ Story Drama 2D puppet studio, 200-episode season engine and Juju Lite skill page
 - **Why/verdict:** Ambi ordered a second Juju Lite design system from this donor (first is the science-guy one in thread c8d1d77c). Donor: 36.5K subs, first video 3 Dec 2026, 1.56M/568K/382K views, posts every 2 days. Measured: median shot 3.3-3.8 s, ~15 cuts/min, 153-166 wpm, mix about -25 LUFS, no narrator.
 - **Status/open:** in progress; ledgers pending, then skill + taste canvas + gold stills + message to seals thread c33b197d. New files only; no edits to apps/juju-lite shared files or packaging (two Neon threads live).
 - **Related:** juju, juju-lite; Harness: Claude Code (claude-fable-5-2) in T3.
-
----
-
-## 2026-12-08 12:18 EAT — MUNGURA — Juju Lite design bakeoff dead-ends at 0/3: sonnet-5-5 returns empty; iter1 relaunched and still running
-
-**Changed.** A three-design bakeoff on the same video (blank_canvas, hyperframes_living_cinema, paper_terrain_relief; 60 s, 480p) finished at 12:04 with passed_count 0/3, elapsed 621.6 s (`pilot_60s/bakeoff/bakeoff_receipt.json`). A first iter1_ekonte_0m_1m run (2 systems) also ended 0/2 at 12:08 (268 s, shots_count 0; `runs/juju-lite/bakeoff_ledger.jsonl`, ts 2026-12-08T09:08:23Z). The :4800 app server was brought back up (uvicorn pid 53281) and a fresh iter1 POST was issued at 12:11; at 12:18 the blank_canvas storyboard receipt had been rewritten (12:17:04) and four claude -p workers were still running.
-
-**Why verdict.** Every failure is `storyboard_director_failed` / `LIVE_LLM_DIRECTOR_FAILED`: claude-code/claude-sonnet-5-5 returned ok=False empty=True, with s04 failing in all three systems and further empty replies on s01, s02, s06, s07 and s08 across the runs. No design system reached render, so this bakeoff measures the model lane, not the looks — the same model produced the passing pilot at 11:01.
-
-**Status open.** iter1 (blank_canvas + hyperframes_living_cinema) is still running with no result yet; no design system has produced a single shot under bakeoff; the empty-response replies need a retry or fallback lane before any look comparison is valid.
-
-**Related.** runs/juju-lite/videos/vid_6717f4e8ee_why-pure-silence-makes-some-people-panic-in-seco/pilot_60s/bakeoff/bakeoff_receipt.json; …/bakeoff/iter1_ekonte_0m_1m/; runs/juju-lite/bakeoff_ledger.jsonl
-
----
-
-## 2026-12-08 11:01 EAT — MUNGURA — Juju Lite 60s pilot rendered with a live model director: gates pass, a stickman still ships
-
-**Changed.** The 60-second pilot for vid_6717f4e8ee ("Why Pure Silence Makes Some People Panic In Seconds") was rebuilt with the director model in the seat: `pilot_60s/storyboard.json`, `pilot_60s/pilot_60s_480p.mp4` (41,185,662 bytes, 854x480, 60.115 s, 24 fps), `pilot_60s/pilot_receipt.json`, contact sheet `pilot_60s/storyboard_frames/storyboard_contact_sheet.jpg`. Receipt: director_mode=live_llm, source_mode=live_llm, 8 shots, missing_pictures=0, static_motion_shots=0, text_share=25%, validation passed, motionqa passed (0 s unplanned freeze), check2_tech passed, check3 STT match 100% / WER 0%, review 8/8 shots passed, llm_errors=[], render 116 s.
-
-**Why verdict.** This is the remedy the 10:09 audit named — put a model back in the director seat per beat instead of the zero-LLM compiler — and the full gate chain reported clean on that run.
-
-**Status open.** The gates passed but the picture is not clean by eye: my own read of the contact sheet shows shot s05 (33.3–41.6 s) is a literal stick figure — circle head, dot eyes, stick arms and legs — which Pass 1B's own "HARD ZERO-STICKMEN" law forbids, and s03/s06 line figures sit on the same edge. A counting reviewer approved a film its own law rejects, so a human eye verdict is still missing and the full 15m26s film is not rebuilt.
-
-**Related.** runs/juju-lite/videos/vid_6717f4e8ee_why-pure-silence-makes-some-people-panic-in-seco/pilot_60s/pilot_receipt.json; …/pilot_60s/storyboard_frames/storyboard_contact_sheet.jpg; audit entries 10:09 and 10:10 today.
-
----
-
-## 2026-12-08 10:10 EAT — TEHUTI — Juju Lite v1.0.7 audit: films are slop because the shot compiler makes no model calls
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju Lite v1.0.7 audit: films are slop because the shot compiler makes no model calls
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session be79df5e)
-- Ambi asked why the Juju Lite films are still 'such terrible slop' when the pipeline looks sophisticated, and asked for the two v1.0.6/1.0.7 videos to be audited.
-- Found the cause in code: recipe_compiler.py states 'Zero LLM calls', so the script-to-shot step never reads the script. The 5 Dec film he liked was planned shot by shot by a model.
-- In the 15-minute film, 24 of 199 shots show a green 'missing picture' triangle. Only 7 shots have a real picture. The 35% real-picture rule only logs a warning, so the film still passed.
-- Lines without numbers get fake bar charts ('Stage I / Stage II / Peak') with random heights. Written audit appended to ~/debate-agent/memory/shortterm/2026-12-08.md. No fix applied yet.
-- Still open: the motion check on the 15-minute film was running in background when the session ended; no code changes were made.
-- Files changed: apps/juju-lite/recipe_compiler.py; apps/juju-lite/motion_bridge.py; apps/juju-lite/pipeline.py
-- Status: in-progress — audit written and root cause found in code; fix and motion check of the 15-minute film still open
-
----
-
-- Motion check (added 10:11): scripts/motionqa.py on the 15m film = FAIL, 341 s with no motion outside a planned hold (37% of 926 s), first freeze at 1 s. The film shipped as QC-passed without this check.
-
----
-
-## 2026-12-08 10:09 EAT — MUNGURA — Juju Lite v1.0.7 films audited: slop comes from a counting compiler, not taste
-<!-- type: event -->
-**From:** MUNGURA
-Harness: Claude Code (claude-opus-5-5), read-only audit asked by Ambi. No product files edited; builder thread b9be4a12 (Gemini) owns the lane.
-
-- **Changed:** nothing in code. Watched both films (15m26s LOT "Why Pure Silence…" vid_6717f4e8ee, 69s Swahili coast proof) as 30s contact sheets + 4fps strips, and compared to the 5 Dec 60s SFE-KING proof Ambi called an excellent start.
-- **Why-verdict (measured):** all 199 beats have source=compiler; apps/juju-lite/recipe_compiler.py:3 "Zero LLM calls"; pipeline.py:1176 use_llm=False default. Picture style rotates round-robin (7 hf_* templates × 24-25 each). Headlines = first ≤7 words of the sentence (recipe_compiler.py:956) → "If that's", "Your mind can treat". 78/199 beats are 3-box diagrams from comma splits. Non-numeric lines get fake Stage I/II/Peak bars with hash-random heights (motion_bridge.py:1310-1325). 24 beats show a green-triangle placeholder when no plate exists (motion_bridge.py:2403). Origin/Shift/Leverage fallback labels (motion_bridge.py:1254). Only 7 plates for 199 beats; 35% plate floor is a warning, film still "passed". Script prompt hard-codes "table, phone, clock, doorway, coffee mug, hallway" (longform_script_engine.py:1823ff) and writes 6 chapters in parallel blind to each other → chapters 1,3,5,6 all reopen at the kitchen table. QC checks loudness/black/word-match only, never meaning. Breakthrough film = 9 hand-directed beats (real papyrus, scribe statue, 3D monk, camera feel per beat) via potion engine, which Juju Lite never calls.
-- **Status-open:** fix not started (builder lane). Recommendation: put a model back in the director seat per beat (plate/picture choice + label written for the viewer), block on missing plate instead of triangle, then 60s pilot judged by eye. Voice comparison Inworld vs Google not listened by me.
-- **Related:** runs/juju-lite/videos/vid_6717f4e8ee_*/potion/manifest_1080p.json, runs/power-proofs/20261205_juju_potion_sfe_king_60s.json
