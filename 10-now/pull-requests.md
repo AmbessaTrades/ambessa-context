@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 15:15 EAT, Tue 15 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:31 EAT, Tue 15 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 261 | merged | failure, skipped | fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot | +790 -29 |
+| 260 | merged | failure, skipped | fix(juju-lite): migrate preexisting SQLite DBs cleanly before creating idx_channels_joint_code (1.4.3) | +56 -1 |
+| 259 | merged | failure, skipped |  | +4199 -109 |
+| 258 | merged | failure, skipped | feat(juju-lite 1.4.3): persistent C1/C2/C3/custom cover swap & Calendar YouTube visibility states (zero strikethrough) | +981 -75 |
+| 257 | merged | failure, skipped | fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates | +801 -51 |
 | 256 | merged | failure, skipped | fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard) | +400 -31 |
 | 255 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler | +19487 -920 |
 | 254 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control | +16260 -1028 |
@@ -60,11 +65,134 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 204 | merged | failure, skipped | feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7) | +5154 -14 |
 | 203 | merged | failure, skipped |  | +1917 -124 |
 | 202 | merged | failure, skipped | feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview | +435 -2 |
-| 201 | merged | failure, skipped | fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33) | +1853 -471 |
-| 200 | merged | failure, skipped | fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200) | +250 -17 |
-| 199 | merged | failure, skipped | fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199) | +57 -1 |
-| 198 | merged | failure, skipped | fix(qc_engine): distinguish monotonic fade_in/out ramps from spoken-text fallback flashes (PR #198) | +42 -3 |
-| 197 | merged | failure, skipped | fix(qc_engine): prevent ffmpeg SIGTTIN hang & stop decode at last cut frame in cut-flash scanner (PR #197) | +7 -6 |
+
+## 261. fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot
+
+## Summary
+
+1. **Always-On macOS Service (`com.auh.juju-lite`)**:
+   - Added `scripts/juju-lite-daemon` (auto-resolves verified Python with FastAPI/uvicorn, loads optional `~/.juju-lite/remote.env` for permanent Cloudflare Named Tunnel tokens, writes `runs/juju-lite/server.pid`, and `exec`s `server.py` directly).
+   - Added `./scripts/juju-lite install-service`, `service-status`, and `uninstall-service`, plus `launchd`-aware `start`/`restart` so `com.auh.juju-lite` runs with `RunAtLoad=true`, `KeepAlive=true`, and `ThrottleInterval=3`.
+2. **Self-Healing Auto-Reconnecting Frontend (`apps/juju-lite/web/js/app.js`)**:
+   - Silently retries transient offline/503 boot errors (4 backoff retries over ~7.5s) while displaying a calm waking state, then polls `/api/health` every 3 seconds (plus on `focus`/`visibilitychange`/`online`) and auto-opens straight into Juju Lite the instant the server responds — zero manual clicks or jargon.
+   - Guards one-time shell listener setup so retries never duplicate listeners or store subscriptions.
+3. **Fast Remote Tunnel Recovery (`apps/juju-lite/server.py`)**:
+   - Cuts the initial post-reboot tunnel recovery wait in `_remote_guard_loop` from `30s` down to `2s`.
+4. **Windows Auto-Reconnect (`apps/juju-lite-win/launcher.ps1`, `offline.html`)**:
+   - Passes candidate studio URLs into `offline.html`, which automatically polls `/api/health` every 4s and jumps straight into Juju Lite once reachable.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: 8/8 PASS
+- `python3 scripts/juju_ui_design_lint.py`: OK
+- `python3 -m pytest apps/juju-lite/test_v143_always_on_service_and_boot_heal.py apps/juju-lite/test_ui_banned_words_w2.py -q`: 9/9 PASS
+
+## 260. fix(juju-lite): migrate preexisting SQLite DBs cleanly before creating idx_channels_joint_code (1.4.3)
+
+## Summary
+- Remove duplicate premature `CREATE INDEX IF NOT EXISTS idx_channels_joint_code ON channels(joint_code)` from `SCHEMA_SQL` in `apps/juju-lite/db.py`, because preexisting live SQLite DBs created before PR #259 do not have `channels.joint_code` yet during `executescript(SCHEMA_SQL)`.
+- `ensure_joint_channel_schema(conn)` already creates `idx_channels_joint_code` right after `_ensure_column` adds the 5 joint columns on both fresh and existing DBs.
+- Add regression test `test_init_db_migrates_preexisting_db_without_joint_columns` in `apps/juju-lite/test_v143_channel_isolation_and_joint_channels.py` reproducing an exact pre-PR #259 SQLite schema and verifying clean migration + owner backfill.
+
+## Verification
+- `python3 -m py_compile apps/juju-lite/db.py`: PASS
+- `python3 scripts/juju_law_lint.py`: 8/8 PASS
+- `python3 scripts/juju_ui_design_lint.py`: OK
+- `python3 -m pytest apps/juju-lite/test_v143_channel_isolation_and_joint_channels.py -q`: 5/5 PASS
+
+## 259. 
+
+## Summary
+Ships **Juju Lite `1.4.3`** Strict Multi-Channel Isolation + Bidirectional Passcode-Gated Joint Channels (unified `1.4.3` SSOT, zero Tier-0 protected edits):
+
+### Pillar 1 — Zero Cross-Channel Bleed (Even on Same Seal!)
+- **Channel-ID Ownership on Swarms & Vault Sync (`cinema_foundation.py`, `film_vault_sync.py`, `server.py`):**
+  - `collect_live_swarms_snapshot` resolves explicit `channel_id`, `channel_name`, and `seal` on every active & completed swarm (explicit metadata → SQLite `videos.channel_id` → canonical Seal→Channel resolver mapping `yellowseal_143_batch1/Y-143-W{1,4,5}` cleanly to `ch_795706b3f2`).
+  - `GET /api/swarms/live` accepts `channel_id` + `scope=channel|all`, enforces `scope.require_channel` (404 on out-of-scope private channels) and strict `viewer.channel_ids` membership FIRST, and returns `scope`, `channel_id`, `all_active_count`, `all_completed_count`, plus filtered counts/cards.
+  - Hardened `/api/swarms/{film_id}/control`, `/api/swarms/preview`, `/api/seals/catalog`, and WebSocket `ConnectionManager` scope refreshes.
+- **Mission Control, Seal-Aware Chat Chips & Scoped Rail Badges (`swarm_hud.js`, `state.js`, `api.js`, `views/chat.js`, `app.js`):**
+  - Mission Control defaults strictly to **`This channel`** with a **`This channel | All my channels`** segmented header toggle and instant pill/drawer refresh on channel switch.
+  - Chat composer quick-action chips dynamically match the active channel's seal (`Yellow 7×3` inside Yellow Seal; zero Red/Orange bleed).
+  - Left-rail `Chat` & `Approvals` badges scope strictly to `activeChannelId`.
+
+- **Schema & Single-Chokepoint Scope (`db.py`, `scope.py`):**
+  - Added `channel_members` table + index and `channels.{is_joint,joint_code,joint_passcode_hash,joint_role_default,joint_updated_at}` with idempotent owner backfill and salted `scrypt` + constant-time `hmac.compare_digest` passcode verification (NEVER returning plaintext or hashes).
+  - Upgraded `scope.resolve_viewer` so `viewer.channel_ids` is the union of owned channels + `channel_members` rows, keeping strict HTTP 404 on private non-member channels and dynamically updating allowed seals & WebSocket scopes.
+- **Joint Channel APIs (`server.py`):**
+  - `POST /api/channels/{channel_id}/joint` (owner/admin only, min 4-char passcode)
+  - `GET /api/channels/joint-discoverable` (`is_joint=1` channels only — zero private channels or hashes)
+  - `POST /api/channels/join` (5-attempt / 300s rate limit → 429 `Retry-After`, 404 on private/missing, 403 on wrong passcode)
+  - `DELETE /api/channels/{channel_id}/members/{user_id}` (owner revoke or self-leave, 400 on last owner)
+  - `GET /api/channels/{channel_id}/joint-link-card` (portable Studio/LAN invite card — never embeds plaintext passcode)
+- **Channel Switcher & Settings → Joint Channels UI (`app.js`, `modals.js`, `views/settings.js`, `v2_shell.css`, `v2_admin.css`, `sw.js`):**
+  - Subtle `Joint` pill on shared channels + `+ Join Existing Channel` modal in switcher dropdown/mobile sheet.
+  - Bidirectional `Settings → Joint Channels` panel for toggling Joint status, rotating passcodes, copying Invite Cards, managing live Members (Remove / Leave), and joining with passcode.
+
+### Verification (64/64 Pytest + All Lints)
+- `python3 -m py_compile` (5 backend files) & `node --check` (8 frontend JS files) — **PASS**
+- `python3 scripts/juju_law_lint.py` — **8/8 PASS**
+- `python3 scripts/juju_ui_design_lint.py` — **OK**
+- `pytest` (**64/64 PASS**):
+  - `test_v143_channel_isolation_and_joint_channels.py` (**4/4**)
+  - `test_living_harness_30_cinema_os.py` (**10/10**)
+  - `test_living_harness_20_143.py` + `test_visual_admin_2026.py` (**19/19**)
+  - `test_bugs_owner_scope_143.py` + `test_juju_143_autonomous_studio_os.py` (**31/31**)
+
+## 258. feat(juju-lite 1.4.3): persistent C1/C2/C3/custom cover swap & Calendar YouTube visibility states (zero strikethrough)
+
+## Summary
+Closes two live **Juju Lite `1.4.3`** UX defects caught while scheduling Batch-3 films (`R-143-W4`, `R-143-W5`):
+
+### 1. Persistent `C1 / C2 / C3 / Custom` Thumbnail Swap (Any Stage!)
+- **Backend (`apps/juju-lite/server.py`, `film_vault_sync.py`, `web/sw.js`):**
+  - Added `POST /api/videos/{video_id}/cover` and extended `PATCH /api/videos/{video_id}` (`cover_slot`, `thumbnail_url`, `custom_cover_data_url`) working in **EVERY stage** (`Ready to Post`, `Scheduled`, `Posted`, `Live`).
+  - Persists `is_lead: true` / `user_selected_lead: true` into `videos.thumbnails_json`, syncs `lead_thumbnail_url` & `lead_slot` onto linked `approvals`, prioritizes `thumbnails_json` lead inside `_attach_formula_truth()`, and preserves user-chosen & custom covers across background `sync_production_vault()` runs.
+  - Supports custom thumbnail cover uploads (`JPEG`/`PNG`/`WebP`, `<= 8 MB`) saved under `runs/juju-lite/custom_covers/`.
+- **Upload Cockpit (`apps/juju-lite/web/js/upload_cockpit.js`, `v2_cockpit.css`):**
+  - Clicking any cover card or its `Set Active` pill immediately persists via `/api/videos/{id}/cover`, moves the `Lead` badge, updates the player poster + 168px Dark Preview + `Download Cover + Copy Pack`, and refreshes Calendar/Board/Approvals live.
+  - Added `Upload Cover` button in the Packaging Deck header for custom YouTube Studio swaps.
+
+### 2. Calendar Card Polish + Distinct YouTube Visibility States (ZERO Strikethrough!)
+- **Eliminated strikethrough & dimming (`apps/juju-lite/web/js/views/videos.js`, `app.css`):** Removed `text-decoration: line-through` and dimmed `opacity` on `.jl-posted-row` across Calendar, Board, and List cards — titles stay full-contrast and crisp.
+- **Fixed `Beats` / checkmark collision (`apps/juju-lite/web/styles/v2_videos.css`):** Allowed `.j26-cal-chip-foot` and `.j26-cal-chip-foot-left` to wrap cleanly with `margin-left: auto` on `.j26-cal-chip-foot-right`.
+- **Distinct YouTube Visibility States (`db.py`, `server.py`, `film_vault_sync.py`, `upload_cockpit.js`, `videos.js`):**
+  - Added idempotent `youtube_visibility` column (`scheduled` | `private` | `unlisted` | `public`).
+  - Upload Cockpit's Link YouTube bar includes a 4-state visibility picker defaulting smartly to **`Scheduled on YT`** for future scheduled dates (or **`Public / Live`** for today/past), editable anytime later.
+  - Desktop & Mobile Calendar cards render truthful color-coded status pills: **`YT Scheduled`**, **`Private`**, **`Unlisted`**, **`Live`**, or **`Scheduled`**.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` — **8/8 PASS** (unified `1.4.3` SSOT intact)
+- `python3 scripts/juju_ui_design_lint.py` — **OK**
+- `py_compile` & `node --check` — **PASS**
+- `pytest apps/juju-lite/test_juju_143_autonomous_studio_os.py apps/juju-lite/test_living_harness_30_cinema_os.py apps/juju-lite/test_visual_videos_approvals_2026.py -q` — **35 passed**
+
+## 257. fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates
+
+## Summary
+Atomic **Juju `1.4.3`** harness upgrade closing 6 live production findings right ahead of the YellowSeal & OrangeSeal `12-swarm` launches:
+
+1. **Upload Pack Timestamp-Colon Title Parser & Pending Approval Healing (`apps/juju-lite/film_vault_sync.py`)**
+   - `_extract_inline_after_label_colon()` ignores pure label lines ending in `:**`/`:` and never splits colons inside `(...)` or `` `...` `` (permanently curing the `12\` Runtime):` bug triggered by `22:12` in `R-143-W1/UPLOAD_PACK.md`).
+   - Fenced blocks under `mode == "primary"` cleanly populate/override `primary_title`; `- **Locked Title:** \`...\`` metadata header serves as explicit fallback; `_is_garbage_title_fragment()` blocks broken fragments.
+   - `_ensure_final_qc_approval()` refreshes stale/broken titles, subtitles, and `payload_json` on existing pending approvals during `sync_production_vault(force=True)`.
+2. **Live Approvals Auto-Sync & 20s Visibility-Aware Auto-Refresh (`apps/juju-lite/server.py`, `apps/juju-lite/web/js/views/approvals.js`)**
+   - `GET /api/swarms/live` invokes `_maybe_lazy_vault_sync(ttl_s=15.0)` whenever a swarm hits `done`/`completed`/`SHIPPED`/`COMPLETE` with `final_mp4_ready=True`.
+   - Approvals view polls every `20s` (when `!document.hidden`), updates nav badge counts immediately, and re-renders cleanly only when approval/video fingerprints change and no drawer/modal/input is open.
+3. **YellowSeal Channel Routing (`apps/juju-lite/film_vault_sync.py`)**
+4. **Batch-3 Cutout Visual Hardening (`scripts/cinema_sync_gate.py`)**
+   - Added fail-closed `duplicate_cutout_reuse_count == 0` (`max_uses=1`, allowing adjacent `continuous_chain` shots) and `opening_35s_cutout_count == 0` (enforced on full-length `>= 180s` manifests) across `audit_manifest_coherence_v5()` and `evaluate_cinema_sync_gate()`.
+5. **DeepSeek `V4.1-Flash-1214` Multimodal Vision + OpenRouter FP8 Sticky-Cache Pinning (`seed.py`, `llm_bridge.py`, `live_models.py`, `orchestrator_flow.py`)**
+   - OpenRouter default → `deepseek/deepseek-v4.1-flash-1214` (first in `FALLBACK_OPENROUTER_MODELS`, `PURSE_DEFAULT_MODELS["openrouter"]`, `_VISION_DEFAULT_MODELS_BY_PROVIDER["openrouter"]`).
+   - DeepSeek default → `deepseek-v4.1-flash` (`FALLBACK_DEEPSEEK_MODELS` unchanged; `seed._migrate_lot_core_and_routing()` migrates `deepseek-v4-pro` → `deepseek-v4.1-flash` and `anthropic/claude-sonnet-5-5` → `deepseek/deepseek-v4.1-flash-1214` without reverting).
+   - Fixed `_VISION_TEXT_ONLY_MODEL_RE` so `deepseek-v4.1-flash` / `deepseek-v4.1-flash-1214` are recognized as native multimodal vision while keeping `deepseek-v4-pro` & `deepseek-v4.1` text-only.
+   - `build_provider_http_request()` auto-attaches `provider: {order: ["StepFun", "Pareto Inference", "Inferact vLLM"], allow_fallbacks: True}` for OpenRouter `deepseek-v4.1-flash*` calls.
+6. **YellowSeal & OrangeSeal Cinema Craft Isolation (`seal_desk_engine.py`, `cinema_auto_folio.py`)**
+   - Seal-aware `DIRECT_SEAL_ACCENT_HEXES` (`#CC2222` / `#FF4D00` / `#FFD000`) and `DIRECT_SEAL_EMPHASIS_INK_HEXES` (`#CC2222` / `#E86A24` / `#E5B82E`) propagated through `_build_stage_text()`, `os_spec`, and folio payloads so YellowSeal never renders RedSeal crimson `#CC2222`.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` — **8/8 PASS**
+- `python3 scripts/juju_ui_design_lint.py` — **OK**
+- `py_compile` & `node --check` — **PASS**
+- `pytest apps/juju-lite/test_juju_143_autonomous_studio_os.py apps/juju-lite/test_v140_live_models.py apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_cinema_auto_folio.py apps/juju-lite/test_living_harness_30_cinema_os.py -q` — **111 passed**
 
 ## 256. fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard)
 
@@ -1183,44 +1311,3 @@ Delivers **PR #2 of the Channel DNA & Anti-Template Overlord** across strictly t
 - Required pytest suite (`test_w2_settings_numbers_gold_126.py`, `test_fd3_autosense_standalone_137.py`, `test_v140_launch_ui.py`, `test_ui_text_economy_126.py`): **69 passed** (`15.06s`)
 - `python3 scripts/juju_law_lint.py`: **8/8 passed** (`33.1 ms`)
 - Owned files check (`git diff --name-only main...HEAD`): ONLY `apps/juju-lite/web/js/views/settings.js` and `apps/juju-lite/web/js/modals.js`.
-
-## 201. fix(overlord): PR #201 align pick/audit fit, atomic cross-film ledger, dHash=24 & failed-film index release (Defects #24-#33)
-
-## Summary
-Closes Batch 2 Attempt 2 Defects #24-#33 + all 6 independent Adversarial Critic blockers:
-- **Defect #31 (Single Choke Point Pick = Audit):** `PodContext` prunes `fit_hard_fail` slop and dark (`<65`) anchors BEFORE the model chooses; `validate_picks`, `fallback_pick`, `substitute_compliant`, `enforce_face_floor`, and `auto_repair_pre_audit` enforce the exact same `verify_line_picture_fit` gate; fixed FP1 (`classify_shot_bond_link` / `verify_line_picture_fit` only classify `named_artifact` from the spoken line, not exploratory harvest queries) and FP2 (strict verified museum/master provenance without trusting commercial/modern web slop or rejecting museum API records); supporting triptych panels evaluate `bond_link='auto'`.
-- **Defect #32 (Atomic Cross-Film Claim Ledger at Pick Time):** Added `BatchVisualClaimLedger.swap_shot` + `(realpath, mtime_ns)` hash cache + `release_film`, wired through `pipeline.run_batch_formula_films` -> `orchestrator_flow` -> `run_chapter_swarm` -> `PodContext` (atomic backdrop/anchor/plate claims, zero taken fallback), `CrossChapterClaimRegistry`, `_commit`, cross-round (including `panels[1:]`), `near_duplicate_swaps`, and all 3 `auto_repair_pre_audit` paths.
-- **Defect #30 (Unified dHash=24 + Cycle Guard + Concurrent Fetch):** Unified `DHASH_MAX_HAMMING == DHASH_NEAR == 24` with alpha-composite + `> 8` JPEG border trim across `formula_harvest`, `chapter_swarm_director`, and `formula_stitch`; added cycle guard to `near_duplicate_swaps` (including title-plate branch); refcount-locked `formula_harvest.ledger_fetch` for concurrent multi-film harvests.
-- **Defects #24, #25, #26, #27 (Harvest Hygiene & Exclusion):** Widened queries anchor on master artist or spoken subject nouns via museum-only sources first (zero interior-design bait); `run_harvest` passes novelty-contract banned SHAs + pre-owned ledger SHAs BEFORE `claim_cache`.
-- **Defects #28, #29, #33:** `make_formula_film` defaults `stitch_mode='full'` when non-offline and `stitch_film` passes `cutout_cache_dir=run_dir/'potion'` (no double `cutouts/cutouts/`); `fallback_pick` explicitly names `literal-object cap`; `LocalVisualIndex.release_video` automatically frees unrendered/failed film ownership locks.
-
-## Verification
-- Independent Adversarial Critic Recheck (`44914afe`): **VERDICT: PASS (0 blockers)**
-- Pytest: **98/98** (Overlord + Formula pipeline + launch backend), **7/7** `test_ui_text_economy_126`, **89/89** Overlord + deep harvester, **46/46** chaos swarm + deepseek swarm
-- Juju Law Lint: **8/8 PASS**; Tier-0 protected files: **0 touched**
-
-## 200. fix(harvest): close Defect 20 concurrent module-load race & Defect 4 automatic query-widening on empty refill (PR #200)
-
-Fixes both real-world blockers observed during Batch 2 Attempt 2's 3-film harvest:
-1. **Defect 20 (concurrent module-load race):** Guards `chapter_swarm_director._load_script_module` with `_SCRIPT_LOAD_LOCK` (and pops `sys.modules[key]` on exec failure) plus `_IMPORT_LOCK` in `scripts/formula_harvest.py`, eliminating `AttributeError: module '_juju_swarm_formula_harvest' has no attribute 'plan_jobs'` when 3 films launch simultaneously.
-2. **Defect 4 (empty slots on claimed single-work queries):** Adds deterministic `build_widened_queries(job, seal)` and an automatic widened refill pass inside `scripts/formula_harvest.py` when narrow refill still yields 0 usable pictures (Tier 1: sibling authentic museum works by the SAME named artist like Georges de La Tour, Vilhelm Hammershoi, Berthe Morisot; Tier 2: role/orientation/Seal-safe museum lanes). All ban, watermark, luma, resolution, and novelty-ledger guards remain strictly enforced; logs `[refill-widen]` and `report['widened_slots']`.
-3. Adds 16-thread race + widened-refill regression tests in `apps/juju-lite/test_overlord_fit_hygiene_141.py`.
-
-## 199. fix(juju-lite): accept fingerprint_ledger in batch orchestration & prefer pinned bin/juju-potion-fast (PR #199)
-
-Fixes two live bugs reported immediately at Batch 2 Attempt 2 startup:
-1. `orchestrator_flow.run_chapter_swarm_orchestration` now accepts `fingerprint_ledger: str | Path | None = None` and forwards it to `chapter_swarm_director.run_chapter_swarm`, unblocking `pipeline.run_batch_formula_films(batch_dir=...)` -> `make_formula_film` -> `/api/formula/batch` (previously raised `TypeError` on line 1).
-2. `seal_desk_engine._find_rust_potion_binary()` now prioritizes `JUJU_POTION_FAST_BIN` -> pinned `bin/juju-potion-fast` -> shared `target/release/juju-potion-fast` before `crates/juju-potion-fast/target/{release,debug}`, preventing stale crate-local builds (`0b07ea35`) from shadowing the pinned `78631f6b` binary.
-3. Adds non-mocked signature binding + binary resolution priority regression tests in `apps/juju-lite/test_overlord_batch_and_qc_141.py`.
-
-## 198. fix(qc_engine): distinguish monotonic fade_in/out ramps from spoken-text fallback flashes (PR #198)
-
-Empirical canary render proof catch: real `seal_desk` manifests declare `fade_in_s=0.1, fade_out_s=0.1` on every beat, so frames `k, k+1` form a smooth monotonic brightness ramp (`0.87 -> 6.31 -> 36.48`), whereas Batch 2's pre-PR-190 fallback card spiked to `max=234` (`mean=23.24 -> 6.31`) inside the fade seam.
-- Adds `_is_planned_fade_step` and `_is_planned_two_frame_fade` in `qc_engine.scan_mp4_cut_boundary_flashes`: clean monotonic fade ramps on declared fade seams pass (`0` false positives), while bright fallback text cards inside a fade seam are still caught (`ok=False`).
-- Adds permanent planted-fault regression tests in `apps/juju-lite/test_overlord_batch_and_qc_141.py`.
-
-## 197. fix(qc_engine): prevent ffmpeg SIGTTIN hang & stop decode at last cut frame in cut-flash scanner (PR #197)
-
-Empirical render-proof catch: running `scan_mp4_cut_boundary_flashes` inside a backgrounded runner hung ffmpeg in `TN` (SIGTTIN) without `-nostdin` / `stdin=DEVNULL`, and without `-frames:v len(chunk)` ffmpeg decoded past the last cut frame of a 20m video.
-- Adds `-nostdin`, `stdin=subprocess.DEVNULL`, and `-frames:v str(len(chunk))` in `qc_engine.py` (+ `id` fallback for beat IDs).
-- Verified `test_overlord_batch_and_qc_141.py` (8/8), `test_ui_text_economy_126.py` (7/7), `juju_law_lint.py` (8/8).
