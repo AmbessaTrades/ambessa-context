@@ -1,31 +1,30 @@
 # Juju now
 
-As of 13:15 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 15:15 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 13:15 EAT, Tue 15 Dec 2026. Last sheet: 11:09 EAT, same day.
+As of 15:15 EAT, Tue 15 Dec 2026. Last sheet: 13:15 EAT, same day.
 
-- **Main head moved** to 3620b294 (15 Dec 13:01). Commits since the last sheet: 820efb5a (12:08, PR #255, Juju Lite 1.4.3 Autonomous Studio OS, +19487/-920) and 3620b294 (13:01, PR #256, live swarm visibility). The lead wrote the messages. The day log says 820efb5a had 75/75 pytest in its receipt; that is the child's report, not re-verified. Not tested by this sheet.
-- **PRs:** 256 and 255 merged today, plus 254 (05:25). Last sheet: 58 merged, 0 open, 2 closed. Now: 0 open, 58 merged, 2 closed in FACTS. The FACTS list shows 256 and 255 as MERGED, so the merged count in FACTS (58) and the PR list do not agree. Not reconciled. Every PR shows FAILURE and SKIPPED checks.
-- **Mac load (1, 5, 15 min):** 3, 4, 7. Last sheet: 57, 66, 78. The load has fallen.
-- **Inworld:** 2,055 ok, last ok 15 Dec 10:30 EAT. Unchanged since the last sheet. Total spend $48.5779 over 15,277 calls, unchanged.
-- **Finish check:** 1 of 23 clauses true. Last sheet: not read.
-- **Unchanged:** no whole-film run on disk; 0 rooms drawn; 0 decisions; 1 APK; 53,530 lines of Rust in 10 crates; 60 skills; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes; the live agent page did not answer.
+- **Mac load (1, 5, 15 min):** 13, 8, 7. Last sheet: 3, 4, 7. The load went up.
+- **Merged count reconciled:** the last sheet said the merged count (58) and the PR list disagreed. Counted from the PR list now: 60 PRs, 58 merged, 2 closed (#238, #239). The 58 includes #255 and #256.
+- **No new messages or day-log entries** after the 12:18 EAT entry.
+- **Unchanged:** main head 3620b294 (15 Dec 13:01, PR #256); 0 open PRs; checks show FAILURE and SKIPPED on every PR; Inworld 2,055 ok, last ok 15 Dec 10:30 EAT; total spend $48.5779 over 15,277 calls; finish check 1 of 23 clauses; no whole-film run on disk; 0 rooms drawn; 0 decisions; 1 APK; 53,530 lines of Rust in 10 crates; 60 skills; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes; the live agent page did not answer.
 
 ## What worked and what failed
 
 Judged by whoever is named. "Reported" means not judged by Ambi.
 
 **Worked**
-- Reported by the lead (day log, 12:18): 820efb5a ships five Studio OS pillars on one 1.4.3 version file. Receipt says 75/75 pytest and 16 screenshots. Not judged by Ambi. Not verified here.
+- Reported by the lead (day log, 12:18): 820efb5a ships five Studio OS pillars on one 1.4.3 version. The receipt says 75/75 pytest and 16 screenshots. Not judged by Ambi. Not tested here.
 
 **Not tested**
-- PRs #248 to #256 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50, 0276bdbc, 820efb5a, 3620b294. No passing check is on record for any of them. Checks show FAILURE and SKIPPED.
-- RedSeal batch-3 (R-143-W1, W4, W5): reported still running at 12:16. No final file confirmed.
+- PRs #248 to #256 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0, b84bcc50, 0276bdbc, 820efb5a, 3620b294. No passing check is on record; checks show FAILURE and SKIPPED.
+- 0276bdbc (reported, 09:27): bans the Rubber Band phase vocoder and guards flat cut-outs. Not tested.
+- RedSeal batch-3 (R-143-W1, W4, W5): reported running at 12:16. No final file confirmed.
 
 **Failed or open**
-- About 165 lead tile rejections: mostly modern photographs shown as old art, plus watermarks and text banners.
+- About 165 tile rejections (lead): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.
 - Five tiles failed two reviewers on cut-out faults. Reported fixed; not verified.
 - Privacy wall: open items remain; details withheld.
 
@@ -40,10 +39,10 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- Whole-film runs of `juju make` on disk: none. Films said to be in Approvals: none on disk.
+- Whole-film runs of `juju make` on disk: none. Newest film runs: none listed. Films said to be in Approvals: none on disk.
 - 724 pictures held back from the unfinished films. No decision on record.
 - Engine: batch crash; defects 19 to 30 logged. Attempt 2 stop unresolved.
-- RedSeal batch-3 is rendering (reported). Batch-2 films carried a phase-vocoder warning; 0276bdbc bans the Rubber Band vocoder (not tested).
+- Batch-2 films carried a phase-vocoder warning. The Rubber Band ban is not tested.
 
 ## Web app and rooms
 
@@ -63,13 +62,13 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 ## Agents running now
 
-- Unknown. The live agent page did not answer, at this sheet or the last seven.
+- Unknown. The live agent page did not answer.
 - No agent is confirmed running. Agent transcripts written in the last 10 minutes: 0.
 - Lead reports (12:16) that RedSeal batch-3 workers were running. Not confirmed on disk.
 
 ## Money spent on services
 
-Total $48.5779 over 15,277 calls. Ledger totals, as of 13:15 EAT:
+Total $48.5779 over 15,277 calls. Ledger totals, as of 15:15 EAT:
 
 - DeepSeek $11.1549 (7,340 ok; last ok 11 Dec 23:50 EAT).
 - OpenRouter $12.368 (5,574 ok; last ok 28 Nov 18:45 EAT).
@@ -83,10 +82,9 @@ Total $48.5779 over 15,277 calls. Ledger totals, as of 13:15 EAT:
 ## Broken, blocked or open
 
 - PR checks show FAILURE and SKIPPED on every PR. The GitHub account is at its limit, which skips checks. Cause not confirmed.
-- Merged count disagrees: FACTS says 58 merged; the PR list shows 256 and 255 merged today. Not reconciled.
 - Main tests: five failing, last run 13 Dec 14:28, not re-run. Audit 94, below 95.
-- Live server restart and the 1.4.3 live build: reported only. The lead said the receipt's checks were the sender's own claims.
-- Seven juju working-tree files modified and uncommitted (`.agents/skills/*`, `runs/decision.tsv`, `runs/meter/*`), reported 12:18.
+- Live server restart and the 1.4.3 live build: reported only. The lead says the receipt's checks are its own claims, not re-run here.
+- Seven working-tree files modified and uncommitted (reported 12:18).
 - Blocked: T3 sign-in. The 19-picture cut-out order is built and not sent.
 - Yellow lost Y-20, Y-11, Y-25 and Y-31; Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.
 - Nothing approved or published since Red and Orange were dismissed.
@@ -110,7 +108,7 @@ Total $48.5779 over 15,277 calls. Ledger totals, as of 13:15 EAT:
 13. PRs #247 to #256 and commits d324a57c through 3620b294 were merged with failing or missing checks: no decision on record.
 14. GitHub account limit that skips checks: no decision.
 15. Pushing the local Wave 2 branches: no decision.
-16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
+16. Stylesheet order (on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
 
 ## Counted by code
@@ -125,5 +123,5 @@ Total $48.5779 over 15,277 calls. Ledger totals, as of 13:15 EAT:
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 626 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [3, 4, 7]
+- Mac load (1, 5, 15 min): [13, 8, 7]
 - The live agent page did not answer, so running agents are unknown
