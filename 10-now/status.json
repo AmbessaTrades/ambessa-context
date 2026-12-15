@@ -1,5 +1,5 @@
 {
- "as_of": "20:31 EAT, Tue 15 Dec 2026",
+ "as_of": "22:34 EAT, Tue 15 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -785,13 +785,13 @@
   }
  ],
  "ledger": {
-  "calls": 15408,
-  "usd_total": 50.8911,
+  "calls": 15413,
+  "usd_total": 50.9953,
   "usd_by_service": {
    "deepseek": 11.1549,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 14.6395,
+   "inworld": 14.7437,
    "unsettled": 0.7183,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 2186,
+   "ok": 2191,
    "refused_or_failed": 15,
-   "last_ok": "15 Dec 20:31 EAT"
+   "last_ok": "15 Dec 20:32 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -902,6 +902,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "9391f42f 15 Dec 22:06 docs(1.4.3): update Master Diagnostic Map with PR #255-#261, Batch-3 RedSeal & YellowSeal Batch-1 canon",
+  "59217872 15 Dec 21:58 YellowSeal 1.4.3: Batch-1 REAV craft bible, luminous lexicon & YellowSeal-only sync gates",
   "b5d29579 15 Dec 18:45 fix(juju-lite 1.4.3): always-on macOS LaunchAgent, self-healing boot & fast tunnel recovery (#261)",
   "8ad7bfa4 15 Dec 16:55 fix(juju-lite): defer idx_channels_joint_code until after ALTER TABLE on existing DBs (#260)",
   "f9c40b24 15 Dec 16:49 feat(juju-lite 1.4.3): strict multi-channel isolation & bidirectional passcode Joint Channels (#259)",
@@ -911,9 +913,7 @@
   "820efb5a 15 Dec 12:08 feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Autonomous Launch Drawer, Cmd+K Palette, Cross-Seal Runway, Auto-Scheduler & Multi-Seal Hygiene (#255)",
   "0276bdbc 15 Dec 09:27 fix(cinema): Juju 1.4.3 batch-2 REAV & audio forensics hardening — ban Rubber Band phase vocoder (native 1.05x voice), flat-card cutout guard, 6-template folio diversity & post-render REAV vault priority",
   "b84bcc50 15 Dec 05:25 feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit, Closed-Loop Ideas/Numbers & Live Swarm Mission Control (#254)",
-  "b3a1e4a0 15 Dec 03:46 feat(cinema): JUJU SEAL CADENCE V6 REAV Hardening — Hero-Figure Cutout Guard, Pixel Slop Rejector, Clean Film-Wide OS Titles, Zero Boilerplate Folios, Pool-Starvation Resilience & V6 Master Map",
-  "2a1f3ac9 14 Dec 22:01 feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate (#253)",
-  "56be492e 14 Dec 20:06 fix(harvester): kill raw refill spoken-word pot queries, disambiguate Friedrich Max Muller & ban factory nameplates/cookware"
+  "b3a1e4a0 15 Dec 03:46 feat(cinema): JUJU SEAL CADENCE V6 REAV Hardening — Hero-Figure Cutout Guard, Pixel Slop Rejector, Clean Film-Wide OS Titles, Zero Boilerplate Folios, Pool-Starvation Resilience & V6 Master Map"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now b5d2957 with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 9391f42 with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -987,7 +987,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "50.9183 spent and 0.0585 held of 10.00 US over 15409 rows (cap file 55.0, Ambi's ceiling 10.0)"
+   "detail": "50.9953 spent and 0.0000 held of 10.00 US over 15413 rows (cap file 55.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1036,11 +1036,11 @@
   }
  ],
  "newest_runs": "",
- "live_agents": 0,
+ "live_agents": 14,
  "load": [
   4,
   4,
-  6
+  4
  ],
  "sheet_written": true
 }

@@ -1,6 +1,35 @@
 # Juju day log, newest first
 
-Rebuilt 20:31 EAT, Tue 15 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:34 EAT, Tue 15 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-15 21:33 EAT — MUNGURA — Added a /reframe skill and ran it on Juju: 7 of 8 faults were system faults, not picture faults
+<!-- type: event -->
+**From:** MUNGURA
+
+Added a /reframe skill and ran it on Juju: 7 of 8 faults were system faults, not picture faults
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session f3a6cbbb)
+- Ambi's request: a skill that names the expert words for what the operator is building. Built it as /reframe at ~/.hermes/skills/reframe/SKILL.md, wording unchanged.
+- Registered reframe in the skills policy config so the sync keeps it (native_extra list in skills-policy.json).
+- Ran /reframe on Juju. Verdict: harness engineering. Of today's 8 faults, 7 were system faults; only 1 (a repeated cutout) was a picture fault.
+- Verified only that the skill file was written and the /reframe output was produced. The GitHub save was still running at handoff, so no commit id yet.
+- Still open: the retrieval-relevance problem (pictures vs spoken lines) stays unresolved in LESSONS.md; the GitHub commit id is pending.
+- Files changed: ~/.hermes/skills/reframe/SKILL.md; ~/.claude/auh/config/skills-policy.json
+- Status: in-progress — skill live and config updated; GitHub save and commit id still pending
+
+---
+- GitHub: tubeloop commit `ee88b9bfee` (reframe skill + policy). Companion tubeloop-private skipped: 2,993 MB of vault/.history over the 150 MB guard; needs an exclude in ~/.auh-git/projects/tubeloop-private/project.json.
+
+---
+
+## 2026-12-15 21:31 EAT — MUNGURA — /reframe skill added; Juju reframed as an agent harness problem
+
+**Changed.** New skill `~/.hermes/skills/reframe/SKILL.md` (Ambi's wording verbatim, disable-model-invocation), linked native in Claude Code, added to `skills-policy.json` native_extra. Ran /reframe on Juju: 10 expert terms with opened links, 3 neighbor fields (SRE, editorial interchange, chaos engineering).
+**Why-verdict.** Today's faults (approvals count, vanished titles, Yellow bleed, Curtis voice, 2-of-3 live, boot migration) are state/config faults, not taste: the problem is the harness, not the films.
+**Status-open.** `db.py:2197`, `server.py:4831` and the `run_chapter_swarm_director` tool text still default Orange/Yellow to Fish Drama 3, against Ambi's 15 Dec order (all seals abv_v9). Not handed to the builder yet.
+**Related.** juju, living-harness thread mcp:launch:2a4ee7b2.
+Harness: claude-code (claude-opus-5-5)
 
 ---
 
