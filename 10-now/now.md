@@ -1,27 +1,26 @@
 # Juju now
 
-As of 07:07 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 09:07 EAT, Tue 15 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 07:07 EAT, Tue 15 Dec 2026. Last sheet: 05:05 EAT, same day.
+As of 09:07 EAT, Tue 15 Dec 2026. Last sheet: 07:07 EAT, same day.
 
-- Main head is now b84bcc50 (15 Dec 05:25 EAT), PR #254, "Juju Lite 1.4.3 Cinema OS". The last sheet's head, b3a1e4a0 (03:46 EAT), is one commit back.
-- PR #254 is listed as merged. Its checks show FAILURE and SKIPPED. Not tested.
-- Conflict: the PR count still says 58 merged and 0 open. The PR list shows #254 as merged. Not reconciled.
-- Mac load (1, 5, 15 min): 3, 5, 4. Last sheet: 2, 3, 5.
-- No new message, worker report or day-log entry.
-- Unchanged: paid calls 15,205 for $47.0286; Inworld last ok 15 Dec 04:42 EAT; Rust 53,530 lines; finish check 1 of 23; no whole-film run on disk; skills 60; rooms drawn 0; decisions 0; APK files 1; logged attempts 626 kept, 77 reverted, 55 inconclusive.
+- Mac load (1, 5, 15 min): 2, 2, 2. Last sheet: 3, 5, 4.
+- Main head is still b84bcc50 (15 Dec 05:25 EAT). No new commit is listed.
+- PR count now matches the list: 58 merged, 0 open, 2 closed. #254 is one of the 58. The conflict at 07:07 is cleared. #254's checks still show FAILURE and SKIPPED.
+- No new message, worker report or day-log entry. No new film run.
+- Unchanged: 15,205 paid calls for $47.0286; Inworld last ok 15 Dec 04:42 EAT; Rust 53,530 lines; finish check 1 of 23; no whole-film run on disk; 60 skills; 0 rooms drawn; 0 decisions; 1 APK file; 626 attempts kept, 77 reverted, 55 inconclusive; 0 agent transcripts written in the last 10 minutes.
 
 ## What worked and what failed
 
 Judged by whoever is named. "Reported" means not judged by Ambi.
 
-**Worked (reported)**
-- PR #247: QA 39 of 39, pytest 76 of 76 (MUNGURA, 14 Dec 12:22). Read from a receipt, not re-run.
+**Worked**
+- Nothing in the last 18 hours is marked worked.
 
-**Not tested (titles only)**
-- PRs #248 to #254 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50. Includes the cadence V2 to V6, the cutout guard and the slop guard. No test result on record.
+**Not tested**
+- PRs #248 to #254 and commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50. This covers the cadence V2 to V6, the cutout guard and the slop guard. No test result is on record.
 
 **Failed or open**
 - About 165 lead tile rejections: mostly modern photographs shown as old art, plus watermarks and text banners.
@@ -34,15 +33,12 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 - 8 Dec, via lead: Juju Lite films "such terrible slop".
 - 9 Dec, via worker: teacup film "worst video I've ever seen".
 - 12 Dec, via TEHUTI: pictures did not match the spoken line in Red, Yellow and Orange. Marked fixed 22:09; not re-judged.
-- 12 Dec, via lead: local-cutter batch rejected; Y-25 and Y-31 rejected at midnight.
 - Undated, via lead: "no more image generation".
 
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- Whole-film runs on disk: none. The lead reports three 20½-minute films in Approvals (13 Dec, 06:50). None are on disk.
-- Red and Orange dismissed (MUNGURA, 13 Dec 11:45). No reason on record. Yellow pending.
-- Batch 2: title-bar credits not rendered; Red and Yellow end on one frozen second. Fixing means re-encoding.
+- Whole-film runs of `juju make` on disk: none. Films said to be in Approvals: none on disk.
 - 724 pictures held back from the unfinished films. No decision on record.
 - Engine: batch crash; defects 19 to 30 logged. Attempt 2 stop unresolved.
 
@@ -50,48 +46,44 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 - Rooms drawn: 0. Re-photo of the 145 screens: not done.
 - Ambi's decision (13 Dec, about 23:40, via TEHUTI): the fleet learns what each screen is for before any redesign. All 145 screens and 159 pop-up states were looked at by eye; errors went to units.
-- Wave 2: U6b reached main through #241 (14 Dec 04:51), claimed by title.
-- Still local, not pushed: U1 shell kit, U2 Chat, U3 Ideas (not committed), U4/U5 Videos and Approvals, U6a privacy wall, Builders A and C. Not on main: not on record.
+- Still local, not pushed: U1 shell kit, U2 Chat, U3 Ideas (not committed), U4/U5 Videos and Approvals, U6a privacy wall, Builders A and C. U6b is on main.
 - Stylesheet order: the design sheet loads after responsive on main. The design lint pins the old order (TEHUTI, 14 Dec 07:30). Not decided.
 - Shortcuts still show "Behind the curtain" and "Feed". Watch-row probe written, not run.
 
 ## Mac app and APK
 
 - One APK built. Nothing has run on a real phone.
-- PR 217 (one-scan pairing) merged 13 Dec. Claimed by title; not tested.
-- No Mac app build shipped. PR 233 claims one version source reading 1.4.3. PR 239 closed unmerged. Which version ships is not on record.
+- No Mac app build shipped. Which version ships is not on record.
 - Rust: 53,530 lines in 10 crates. Design-system libraries on disk: 17 entries, unchanged.
 
 ## Agents running now
 
-- Unknown. The live agent page did not answer at 23:01, 01:03, 03:04, 05:05 or 07:07. Agent transcripts written in the last 10 minutes: 0.
-- Last known: MUNGURA 14 Dec 12:22. TEHUTI 14 Dec 07:31 (Builder C). Lead's newest message 14 Dec 06:18.
-- Worker stopped thumbnail work 13 Dec 01:56. T3 sign-in lost 13 Dec 01:43. Blocked.
+- Unknown. The live agent page did not answer at 23:01, 01:03, 03:04, 05:05, 07:07 or 09:07.
+- No agent is confirmed running. Agent transcripts written in the last 10 minutes: 0.
 
 ## Money spent on services
 
-Total $47.0286 over 15,205 calls. Unchanged since 05:05.
+Total $47.0286 over 15,205 calls. Unchanged since 07:07.
 
 - DeepSeek $11.1549 (7,340 ok; last ok 11 Dec 23:50 EAT). OpenRouter $12.368 (5,574 ok; last ok 28 Nov 18:45 EAT). Google $11.7224 (170 ok; last ok 9 Dec 10:35 EAT; balance −CA$4.67, read 9 Dec).
-- Inworld $10.777 (1,984 ok; last ok 15 Dec 04:42 EAT). WaveSpeed $0.288 (6 ok; last ok 25 Nov 11:24 EAT). Unsettled $0.7183 (24 failed). Lead-test $0.00 (3 failed).
+- Inworld $10.777 (1,984 ok; last ok 15 Dec 04:42 EAT). WaveSpeed $0.288 (6 ok; last ok 25 Nov 11:24 EAT). Unsettled $0.7183 (24 failed, none ok). Lead-test $0.00 (3 failed).
 - Nano Banana: no billing record, outside the ledger.
 - Caps: the worker says the pipeline pauses at $50 workspace and $25 channel. Not reconciled with the ledger.
 
 ## Broken, blocked or open
 
-- PR checks show FAILURE and SKIPPED on every PR, now including #254. The GitHub account is at its limit, which skips checks. Cause not confirmed. Checks for 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50: not on record.
-- Mac load 15-minute average was 5 at 05:05 and is 4 now. Cause not on record.
-- MUNGURA's local clone at c601aa0d has a dirty working tree (14 Dec 12:22). Not on record since.
+- PR checks show FAILURE and SKIPPED on every PR, including #254. The GitHub account is at its limit, which skips checks. Cause not confirmed. Checks for 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50: not on record.
+- Mac load 15-minute average: 2 now, 4 at 07:07. Cause not on record.
 - Blocked: T3 sign-in. The 19-picture cut-out order is built and not sent.
 - Yellow lost Y-20, Y-11, Y-25 and Y-31; Y-26 pending. R-06 and six orange cut-outs moved aside, not restored.
 - Nothing approved or published since Red and Orange were dismissed.
-- Main tests: five failed on clean main (13 Dec 14:28), not re-run. Audit 94, below 95.
+- Main tests: five failing, last run 13 Dec 14:28, not re-run. Audit 94, below 95.
 - RedSeal quotes: 5 of 6 do not match the named edition (lead, earlier report). About 165 tiles rejected; no re-sourcing on record.
-- Conflicts: "no more image generation" against the Nano Banana cut-outs; the local-cutter rejection against "whatever tools"; no whole-film runs on disk against films said to be in Approvals; 58 merged in the count against #254 merged in the list.
+- Conflicts: "no more image generation" against the Nano Banana cut-outs; the local-cutter rejection (lead, 12 Dec) against "whatever tools"; no whole-film runs on disk against films said to be in Approvals.
 
 ## Waiting on Ambi
 
-1. #238 and #239 closed unmerged: confirm or reopen.
+1. #238 and #239 closed unmerged: confirm or reopen. Which version ships: no decision on record.
 2. Yellow's film in Approvals (none on disk): approve or reject. Say whether the Red and Orange dismissals stand.
 3. Y-26 "STILL AWAKE": yes or no.
 4. Y-20 "WHO'S IN THERE?": flagged for nudity by a worker (13 Dec 01:56). Only Ambi can clear it.
@@ -103,7 +95,7 @@ Total $47.0286 over 15,205 calls. Unchanged since 05:05.
 10. Blackout tail: approve a re-encode, or accept the grey tail.
 11. Formula migration, live server restart, five failing tests: lead decision.
 12. The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.
-13. Merging with failing checks on #247 to #254, d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50: no decision on record.
+13. #247 to #254 were merged with failing checks, as were commits d324a57c, 56be492e, 2a1f3ac9, b3a1e4a0 and b84bcc50: no decision on record.
 14. GitHub account limit that skips checks: no decision.
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
@@ -121,5 +113,5 @@ Total $47.0286 over 15,205 calls. Unchanged since 05:05.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 626 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [3, 5, 4]
+- Mac load (1, 5, 15 min): [2, 2, 2]
 - The live agent page did not answer, so running agents are unknown
