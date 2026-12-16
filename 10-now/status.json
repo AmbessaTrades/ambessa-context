@@ -1,5 +1,5 @@
 {
- "as_of": "07:00 EAT, Wed 16 Dec 2026",
+ "as_of": "08:40 EAT, Wed 16 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -1038,8 +1038,8 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  12,
-  8,
+  3,
+  4,
   6
  ],
  "sheet_written": false
