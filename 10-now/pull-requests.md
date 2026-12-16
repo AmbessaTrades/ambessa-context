@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 08:40 EAT, Wed 16 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 10:41 EAT, Wed 16 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 262 | merged | failure, skipped | fix(juju-lite 1.4.3): realtime Joint Channel sync for YellowSeal (covers, schedules, custom covers & T3 vault drops) | +424 -17 |
 | 261 | merged | failure, skipped | fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot | +790 -29 |
 | 260 | merged | failure, skipped | fix(juju-lite): migrate preexisting SQLite DBs cleanly before creating idx_channels_joint_code (1.4.3) | +56 -1 |
 | 259 | merged | failure, skipped |  | +4199 -109 |
@@ -64,7 +65,23 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 205 | merged | failure, skipped | feat(juju-lite): PR #1 Hard Channel DNA Constitution & 7-Axis Anti-Template Engine | +3804 -111 |
 | 204 | merged | failure, skipped | feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7) | +5154 -14 |
 | 203 | merged | failure, skipped |  | +1917 -124 |
-| 202 | merged | failure, skipped | feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview | +435 -2 |
+
+## 262. fix(juju-lite 1.4.3): realtime Joint Channel sync for YellowSeal (covers, schedules, custom covers & T3 vault drops)
+
+## Summary
+
+1. **Live Calendar Schedule Sync (`apps/juju-lite/server.py`)**: `POST /api/videos/{video_id}/schedule` now broadcasts the full hydrated `video` object + `channel_id` + `action: 'scheduled'` and writes a channel-scoped sync event so co-owners see scheduled dates live without refreshing.
+2. **Channel-Scoped T3 Vault Auto-Sync Broadcasts (`apps/juju-lite/server.py`)**: Added `_broadcast_vault_sync_changes()` emitting `vault.synced` + `seals.updated` per affected `channel_id` on startup/periodic 30s watch, lazy sync, and `POST /api/videos/sync-vault` so newly rendered T3 films appear live for co-owners only on channels they belong to.
+3. **Joint Custom Cover Read Access (`apps/juju-lite/server.py`)**: `_creator_may_read_file` now allows `runs/juju-lite/custom_covers/<video_id>_*` for any video inside `viewer.channel_ids` (owned OR joined), while keeping other owners' custom covers strictly `404`.
+4. **Instant Join Refresh & Live Cover/Schedule UI Sync (`apps/juju-lite/web/js/state.js`, `modals.js`)**:
+   - `joinChannelWithPasscode` refreshes full bootstrap (`'all'`, `force: true`) so all existing videos, thumbnails, approvals, and calendar slots appear immediately on join with zero reload.
+   - `video.updated` WS handler syncs updated lead thumbnails and scheduled dates onto matching `approvals` cards immediately.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: 8/8 PASS
+- `python3 scripts/juju_ui_design_lint.py`: OK
+- `node --check`: PASS
+- `python3 -m pytest apps/juju-lite/test_v143_joint_yellow_realtime_sync.py apps/juju-lite/test_v143_channel_isolation_and_joint_channels.py -q`: **6/6 PASS**
 
 ## 261. fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot
 
@@ -1287,27 +1304,3 @@ Closes Ambi's 13 Dec 2026 standalone batch, money-gate, and lightning-fast self-
 - 199/199 targeted pytest tests + 11/11 UI text economy & UX tests + 8/8 `juju_law_lint.py` PASS.
 - 0 Tier-0 protected files touched.
 - Independent Adversarial Critic audited twice; all 9 blockers + 2 recheck findings fixed with permanent regression tests.
-
-## 202. feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview
-
-## Summary
-Delivers **PR #2 of the Channel DNA & Anti-Template Overlord** across strictly the two owned UI files:
-
-- **`apps/juju-lite/web/js/views/settings.js`**
-  - Rendered compact 4-cell **Channel DNA Profile Cards** (`class="jlv-dna-profile-card"`, `data-channel-dna-card`, `data-dna-seal`) right below each channel's Brain Hub in **Settings › Channels**:
-    1. **Palette & Ink** (Folio/Accent/Ink swatch chips + Kelvin LUT + ink physics + grain)
-    2. **Voice & Rituals** (register + Breathe/timepiece/zero-Kemetic laws; explicit LOT vs isolated custom RedSeal distinction)
-    3. **Anti-Template Floor** (`7-Axis Rotation`, `<= 50% European`, `<= 3/artist`, `OS-Window 20%` on Orange, Seal face floors)
-    4. **Isolation & Scope** (plain-English `Own artwork ledger · Own memory scope · 0 shared artworks`, zero raw filesystem paths)
-  - Preserved `renderReloadSealsButtonHtml()`, all existing channel controls/IDs, `1.2.6` parity, and `app.css` untouched.
-
-- **`apps/juju-lite/web/js/modals.js`**
-  - Added pure exported helpers `buildNewChannelDnaPreview(seal)` and `renderNewChannelDnaPreviewHtml(seal)` plus `NEW_CHANNEL_ISOLATION_BADGE`.
-  - Wired a live **Isolated Channel DNA Preview** box (`#nc-dna-preview`, `data-nc-dna-preview`) into `openNewChannelModal()` that appears when RedSeal, OrangeSeal, or YellowSeal is picked, displaying palette/folio/ink physics, Breathe/ritual rule, `<= 50% European` + `<= 3/artist` caps, and the explicit badge `"Auto-isolated: own artwork ledger, own memory scope, zero LOT prompt bleed"`.
-  - Passed `isolate_dna: true` in the `POST /api/channels` payload while preserving every existing modal ID and the 3-click no-default-Seal flow.
-
-## Verification (Measured)
-- `node --check apps/juju-lite/web/js/views/settings.js` & `modals.js`: exit `0`
-- Required pytest suite (`test_w2_settings_numbers_gold_126.py`, `test_fd3_autosense_standalone_137.py`, `test_v140_launch_ui.py`, `test_ui_text_economy_126.py`): **69 passed** (`15.06s`)
-- `python3 scripts/juju_law_lint.py`: **8/8 passed** (`33.1 ms`)
-- Owned files check (`git diff --name-only main...HEAD`): ONLY `apps/juju-lite/web/js/views/settings.js` and `apps/juju-lite/web/js/modals.js`.

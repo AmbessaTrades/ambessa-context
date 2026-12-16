@@ -1,8 +1,21 @@
 {
- "as_of": "08:40 EAT, Wed 16 Dec 2026",
+ "as_of": "10:41 EAT, Wed 16 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 262,
+   "title": "fix(juju-lite 1.4.3): realtime Joint Channel sync for YellowSeal (covers, schedules, custom covers & T3 vault drops)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T07:15:42Z",
+   "merged": "2026-12-16T07:16:08Z",
+   "added": 424,
+   "removed": 17
+  },
   {
    "number": 261,
    "title": "fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T09:59:31Z",
    "added": 1917,
    "removed": 124
-  },
-  {
-   "number": 202,
-   "title": "feat(juju-lite): PR #2 Channel DNA Profile Cards & isolated new-channel DNA preview",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T09:53:40Z",
-   "merged": "2026-12-13T10:04:50Z",
-   "added": 435,
-   "removed": 2
   }
  ],
  "ledger": {
@@ -902,6 +902,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "6430a665 16 Dec 10:16 fix(juju-lite 1.4.3): realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262)",
+  "a1ab3e78 16 Dec 10:13 YellowSeal 1.4.3: Rebuild REAV autopsy (Laws 8-10), polychrome lexicon & YellowSeal-only RWH/gray/OS-text gates",
   "9391f42f 15 Dec 22:06 docs(1.4.3): update Master Diagnostic Map with PR #255-#261, Batch-3 RedSeal & YellowSeal Batch-1 canon",
   "59217872 15 Dec 21:58 YellowSeal 1.4.3: Batch-1 REAV craft bible, luminous lexicon & YellowSeal-only sync gates",
   "b5d29579 15 Dec 18:45 fix(juju-lite 1.4.3): always-on macOS LaunchAgent, self-healing boot & fast tunnel recovery (#261)",
@@ -911,9 +913,7 @@
   "e8c8d099 15 Dec 15:34 fix(juju 1.4.3): approvals title/auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates (#257)",
   "3620b294 15 Dec 13:01 fix(juju-lite 1.4.3): recursive nested work mtime, 45m active window & PHASE_3_REAV swarm visibility (#256)",
   "820efb5a 15 Dec 12:08 feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Autonomous Launch Drawer, Cmd+K Palette, Cross-Seal Runway, Auto-Scheduler & Multi-Seal Hygiene (#255)",
-  "0276bdbc 15 Dec 09:27 fix(cinema): Juju 1.4.3 batch-2 REAV & audio forensics hardening — ban Rubber Band phase vocoder (native 1.05x voice), flat-card cutout guard, 6-template folio diversity & post-render REAV vault priority",
-  "b84bcc50 15 Dec 05:25 feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit, Closed-Loop Ideas/Numbers & Live Swarm Mission Control (#254)",
-  "b3a1e4a0 15 Dec 03:46 feat(cinema): JUJU SEAL CADENCE V6 REAV Hardening — Hero-Figure Cutout Guard, Pixel Slop Rejector, Clean Film-Wide OS Titles, Zero Boilerplate Folios, Pool-Starvation Resilience & V6 Master Map"
+  "0276bdbc 15 Dec 09:27 fix(cinema): Juju 1.4.3 batch-2 REAV & audio forensics hardening — ban Rubber Band phase vocoder (native 1.05x voice), flat-card cutout guard, 6-template folio diversity & post-render REAV vault priority"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 9391f42 with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 6430a66 with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1039,8 +1039,8 @@
  "live_agents": 0,
  "load": [
   3,
-  4,
-  6
+  3,
+  3
  ],
  "sheet_written": false
 }
