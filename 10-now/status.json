@@ -1,8 +1,47 @@
 {
- "as_of": "16:42 EAT, Wed 16 Dec 2026",
+ "as_of": "18:43 EAT, Wed 16 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 267,
+   "title": "Hotfix 1.4.3: Fix stray template close in settings.js causing black screen",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T15:15:05Z",
+   "merged": "2026-12-16T15:15:20Z",
+   "added": 16,
+   "removed": 3
+  },
+  {
+   "number": 266,
+   "title": "Juju Lite 1.4.3: Unlock Creator Settings Suite + Cohere 2 Flash Dictation Parity",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T15:02:43Z",
+   "merged": "2026-12-16T15:03:20Z",
+   "added": 375,
+   "removed": 80
+  },
+  {
+   "number": 265,
+   "title": "fix(juju-lite 1.4.3): first-time password setup for paired users (no guessing factory default)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T14:32:33Z",
+   "merged": "2026-12-16T14:33:04Z",
+   "added": 36,
+   "removed": 18
+  },
   {
    "number": 264,
    "title": "fix(juju-lite 1.4.3): zero-zip 1-click Windows setup + single-file Desktop shortcut (no WinRAR)",
@@ -743,45 +782,6 @@
    "merged": "2026-12-13T10:22:15Z",
    "added": 4077,
    "removed": 53
-  },
-  {
-   "number": 207,
-   "title": "feat(script-overlord): 6 adaptive spines/openings, 7 rat-killers, folio verifier & slop repair",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:19:04Z",
-   "merged": "2026-12-13T10:19:23Z",
-   "added": 1311,
-   "removed": 72
-  },
-  {
-   "number": 206,
-   "title": "ui(setup): live VERSION on /setup/{user}, auto-update browser CTA & quiet on-update 1-line notice",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:17:45Z",
-   "merged": "2026-12-13T10:17:49Z",
-   "added": 260,
-   "removed": 12
-  },
-  {
-   "number": 205,
-   "title": "feat(juju-lite): PR #1 Hard Channel DNA Constitution & 7-Axis Anti-Template Engine",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:10:01Z",
-   "merged": "2026-12-13T10:37:17Z",
-   "added": 3804,
-   "removed": 111
   }
  ],
  "ledger": {
@@ -902,6 +902,9 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "ffc040c8 16 Dec 18:15 fix(juju-lite): fix stray template brace in settings.js causing black screen (1.4.3) (#267)",
+  "46a4435a 16 Dec 18:03 feat(juju-lite): unlock creator settings suite + Cohere 2 Flash dictation parity (1.4.3) (#266)",
+  "4ab9975c 16 Dec 17:33 fix(juju-lite 1.4.3): allow paired users on default password to set their first password cleanly (#265)",
   "f0f772c3 16 Dec 13:47 fix(juju-lite 1.4.3): zero-zip 1-click Windows setup & single-file desktop shortcut (.cmd) (#264)",
   "d833e8bf 16 Dec 11:56 feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263)",
   "6430a665 16 Dec 10:16 fix(juju-lite 1.4.3): realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262)",
@@ -910,10 +913,7 @@
   "59217872 15 Dec 21:58 YellowSeal 1.4.3: Batch-1 REAV craft bible, luminous lexicon & YellowSeal-only sync gates",
   "b5d29579 15 Dec 18:45 fix(juju-lite 1.4.3): always-on macOS LaunchAgent, self-healing boot & fast tunnel recovery (#261)",
   "8ad7bfa4 15 Dec 16:55 fix(juju-lite): defer idx_channels_joint_code until after ALTER TABLE on existing DBs (#260)",
-  "f9c40b24 15 Dec 16:49 feat(juju-lite 1.4.3): strict multi-channel isolation & bidirectional passcode Joint Channels (#259)",
-  "7b6016be 15 Dec 15:44 feat(juju-lite 1.4.3): persistent cover swap in any stage, YouTube visibility states & clean Calendar cards (#258)",
-  "e8c8d099 15 Dec 15:34 fix(juju 1.4.3): approvals title/auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates (#257)",
-  "3620b294 15 Dec 13:01 fix(juju-lite 1.4.3): recursive nested work mtime, 45m active window & PHASE_3_REAV swarm visibility (#256)"
+  "f9c40b24 15 Dec 16:49 feat(juju-lite 1.4.3): strict multi-channel isolation & bidirectional passcode Joint Channels (#259)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -927,7 +927,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 8"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 16"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now f0f772c with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now ffc040c with 16, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,8 +1038,8 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  6,
-  4,
+  3,
+  3,
   3
  ],
  "sheet_written": false
