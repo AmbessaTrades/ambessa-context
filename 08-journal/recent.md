@@ -1,6 +1,21 @@
 # Juju day log, newest first
 
-Rebuilt 02:37 EAT, Wed 16 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 04:39 EAT, Wed 16 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-16 04:23 EAT — TEHUTI — Juju Y-143 W1: 24:08 film rendered; post-verify blocked by Claude weekly limit
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Y-143 W1: 24:08 film rendered; post-verify blocked by Claude weekly limit
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session f5038497)
+- Compiled the full-film manifest: 153 beats, 24.5-minute target, 31 clicks, pre-gate green. Phase-2 audio mix finished at -14.3 LUFS, -1.5 dBTP, all 31 clicks placed, voice hashes unchanged.
+- Still QA on all 153 beats passed in two passes (0 blank, 0 dark, 0 repeats). After pass 1 the af Klint physicist-line pictures and the Siena floor were swapped, and the dry run was clean.
+- Rendered final.mp4 at 1920x1080, 24 fps, AAC audio, 24:08 long, 2.06 GB. Post-render grids were produced and viewed.
+- Open: post-verify (sync gate, stream and loudness audits) failed because the Claude weekly limit was hit (resets Dec 19). Per the harvester, only 3 of 8 chapter-4 lines got full-bleed plates and ch4_b020 has none.
+- Files changed: runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/final.mp4; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/potion/manifest.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/visual_plan_acts1_2.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/visual_plan_acts3_4.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/UPLOAD_PACK.md; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/swarm/render.log; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/swarm/postverify.log
+- Status: in-progress — render finished; post-verify and the chapter-4 picture gaps are still open, blocked by the weekly limit
 
 ---
 
