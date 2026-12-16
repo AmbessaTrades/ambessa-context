@@ -1,8 +1,21 @@
 {
- "as_of": "12:41 EAT, Wed 16 Dec 2026",
+ "as_of": "14:42 EAT, Wed 16 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 264,
+   "title": "fix(juju-lite 1.4.3): zero-zip 1-click Windows setup + single-file Desktop shortcut (no WinRAR)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T10:46:32Z",
+   "merged": "2026-12-16T10:47:07Z",
+   "added": 107,
+   "removed": 10
+  },
   {
    "number": 263,
    "title": "feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T10:37:17Z",
    "added": 3804,
    "removed": 111
-  },
-  {
-   "number": 204,
-   "title": "feat(juju-lite): PR #1 Compound Brain 1.4.1 core 4-loop learning engine (M1-M7)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T09:59:06Z",
-   "merged": "2026-12-13T10:29:34Z",
-   "added": 5154,
-   "removed": 14
   }
  ],
  "ledger": {
@@ -902,6 +902,7 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "f0f772c3 16 Dec 13:47 fix(juju-lite 1.4.3): zero-zip 1-click Windows setup & single-file desktop shortcut (.cmd) (#264)",
   "d833e8bf 16 Dec 11:56 feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263)",
   "6430a665 16 Dec 10:16 fix(juju-lite 1.4.3): realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262)",
   "a1ab3e78 16 Dec 10:13 YellowSeal 1.4.3: Rebuild REAV autopsy (Laws 8-10), polychrome lexicon & YellowSeal-only RWH/gray/OS-text gates",
@@ -912,8 +913,7 @@
   "f9c40b24 15 Dec 16:49 feat(juju-lite 1.4.3): strict multi-channel isolation & bidirectional passcode Joint Channels (#259)",
   "7b6016be 15 Dec 15:44 feat(juju-lite 1.4.3): persistent cover swap in any stage, YouTube visibility states & clean Calendar cards (#258)",
   "e8c8d099 15 Dec 15:34 fix(juju 1.4.3): approvals title/auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates (#257)",
-  "3620b294 15 Dec 13:01 fix(juju-lite 1.4.3): recursive nested work mtime, 45m active window & PHASE_3_REAV swarm visibility (#256)",
-  "820efb5a 15 Dec 12:08 feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Autonomous Launch Drawer, Cmd+K Palette, Cross-Seal Runway, Auto-Scheduler & Multi-Seal Hygiene (#255)"
+  "3620b294 15 Dec 13:01 fix(juju-lite 1.4.3): recursive nested work mtime, 45m active window & PHASE_3_REAV swarm visibility (#256)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +972,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now d833e8b with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now f0f772c with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,7 +1038,7 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  3,
+  4,
   3,
   3
  ],
