@@ -1,6 +1,18 @@
 # Juju day log, newest first
 
-Rebuilt 10:41 EAT, Wed 16 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:41 EAT, Wed 16 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-16 11:56 EAT — MUNGURA — juju-lite 1.4.3: three commits — REAV laws 8-10 gates, realtime Joint Channel sync, Studio Direct Vault + peer transfer
+
+**Changed.** ~/AUH/AMBESSA/intel/juju (main == origin/main): a1ab3e78 10:13 YellowSeal 1.4.3 rebuild REAV autopsy (Laws 8-10), polychrome lexicon, YellowSeal-only RWH/gray/OS-text gates (5 files, +222/-12; scripts/cinema_sync_gate.py +117, apps/juju-lite/cinema_search_lexicons.py +26, test_yellowseal_reav_batch1_hardening.py +46, 2 docs); 6430a665 10:16 fix(juju-lite 1.4.3) realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262; 4 files +424/-17; DB backup runs/juju-lite/juju_lite.db.bak_pre_yellow_joint at 10:16); d833e8bf 11:56 feat(juju-lite 1.4.3) Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263; 7 files +2939/-10; new apps/juju-lite/media_transfer.py 689 lines, server.py +580, test_v143_joint_media_transfer.py 740 lines). Live check: GET (local page) -> ok=true, app_version 1.4.3.
+
+**Why verdict.** Verified from git log/show --stat and the live health endpoint; three separate merges on main, none touching the film run folders.
+
+**Status open.** New tests were added but not re-run in this pass. Working tree still carries unrelated edits (.agents/skills/{orange,red,yellow}seal/SKILL.md, apps/juju-lite/powers_state.json, runs/decision.tsv, meter files) and untracked SealChannels/, bin/, scripts/kickoff-line.py.
+
+**Related.** ~/AUH/AMBESSA/intel/juju commits a1ab3e78, 6430a665, d833e8bf; PRs #262, #263; runs/juju-lite/remote_tunnel.json (trycloudflare tunnel, last probe ok).
 
 ---
 
