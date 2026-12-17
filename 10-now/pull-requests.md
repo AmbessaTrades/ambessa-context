@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 19:02 EAT, Thu 17 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 21:03 EAT, Thu 17 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 273 | merged | failure, skipped |  | +1527 -49 |
+| 272 | merged | failure, skipped | Juju Lite 1.4.3: permanent private tunnel behind the fixed address | +96 -16 |
 | 271 | merged | failure, skipped | Juju Lite 1.4.3: fix video file-handle leak that took the studio offline | +188 -11 |
 | 270 | merged | failure, skipped | Juju Lite 1.4.3: relay route store -> Durable Object (instant failover) | +78 -45 |
 | 269 | merged | failure, skipped | Juju Lite 1.4.3: permanent free studio address (Cloudflare Worker relay) | +320 -11 |
@@ -63,8 +65,37 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 216 | merged | failure, skipped | feat(visual-cinema): REAV Beyond Directors, Head-Box Lock, Progressive Spotlight, Rat Hunter, V1..V8 & 10k Chaos | +5080 -182 |
 | 215 | merged | failure, skipped | feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director | +3139 -204 |
 | 214 | merged | failure, skipped | feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm | +2312 -38 |
-| 213 | merged | failure, skipped | feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py | +1763 -36 |
-| 212 | merged | failure, skipped | feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos | +3727 -207 |
+
+## 273. 
+
+
+**Juju Lite Local** (`apps/juju-lite-local/juju_local_node.py`, stdlib-only Python) runs at (local page) on her PC:
+- Local SQLite copy of her channels, videos, approvals, calendar (from `/api/sync/snapshot`, viewer-scoped: no Red/Orange leak).
+- Pre-downloads every ready-to-post film: resumable 8 MB Range pieces of final.mp4 (SHA-256 recorded) + Upload Kit (covers, UPLOAD_PACK.md, YouTube copy).
+- Offline sign-in (PBKDF2 hash saved at first online sign-in), offline browse/download/approve/schedule/cover/mark-posted.
+- Durable outbox: edits made while the Mac is away replay in order when it wakes (401 keeps them queued; 5xx retries later).
+- Quiet status pill ("Mac Studio: synced 5 min ago" / "Mac asleep — working on this computer · N changes waiting"); desktop icon opens the full studio when the Mac is up, the local studio when it is not.
+- Localhost-only: Host + Origin checks, SameSite=Strict cookie; per-piece file handles; self-update from the relay.
+
+**Installer**: `/setup/<user>/Juju-Lite.cmd` now installs Juju Lite Local (official Windows embeddable Python from python.org, no admin), creates Desktop/Start Menu icons and a start-at-login sync entry. Served by the relay Worker from bundled text, so setup works even while the Mac is asleep; the Mac route serves the same template.
+
+**Relay**: copied links with stray `**`/`)`/quotes 301 to the clean path; non-GET bodies buffered for fallback; the Mac-asleep page links to the local studio. **Server**: HEAD on /api/health; Camoufox install stays owner-only.
+
+**Proof** (`test_v143_local_node_offline.py`): real server (uvicorn) + local node; sync and pre-cache a 20 MB film; hard-kill the server; offline sign-in, browse approvals/videos/guide, download byte-identical final.mp4 (SHA-256) and Upload Kit, queue schedule + cover; restart server; queued edits land, outbox empty. Plus Origin/Host refusal test.
+
+Tests: offline proof 2/2, fd/relay/fastboot/remote_mobile/privacy wall green. 3 APK tests in test_mobile_apk_overlord_142 fail identically on clean main (need a built APK in runs/). Law lint 8/8, UI lint OK. R2 is not enabled on the Cloudflare account (code 10042), so no cloud mirror; packs live on her PC.
+
+## 272. Juju Lite 1.4.3: permanent private tunnel behind the fixed address
+
+Free quick tunnels (*.trycloudflare.com) stopped resolving today, so the fixed relay address had nothing to forward to.
+
+- Relay Worker now reaches the Mac through a Workers VPC service bound to a named Cloudflare tunnel (juju-studio-lite -> (local page)). No public tunnel hostname, no domain needed. Quick tunnel stays only as fallback.
+- Mac runs the named tunnel via launchd agent com.auh.juju-studio-tunnel (KeepAlive); kill test: back in ~5s.
+- Relay always sets cf-connecting-ip/x-forwarded-for so relayed requests are remote (sign-in required). Verified: anon bootstrap unauthenticated, /api/videos 401, cross-site login 403.
+- Studio reports the fixed address (and setup links use it) whenever JUJU_STABLE_URL is set, even with the quick tunnel down.
+- Guard replaces a quick tunnel whose public path never comes alive.
+
+Tests: 29 pass. Law lint 8/8.
 
 ## 271. Juju Lite 1.4.3: fix video file-handle leak that took the studio offline
 
@@ -1253,40 +1284,3 @@ Pre-existing baseline failure on `main`: commit `65b54649` (PR #201) added singl
 - Bar pytest: **197 passed, 0 failed** (including **5,000/5,000 chaos trials**).
 - Adjacent regressions: **32 passed, 0 failed**.
 - `juju_law_lint.py`: **8/8 PASS**; `python3 -m jstack status`: exit 0.
-
-## 213. feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py
-
-## Summary
-
-## Changes (Strictly Owned Files Only)
-- `apps/juju-lite/server.py`
-  - Imported `channel_dna` and `anti_template_memory` cleanly at module level.
-  - Wired read-only in-memory `dna_profile` hydration into `_hydrate_channel` (preserving stored `style_json["dna_profile"]`, compatible with `settings.js::resolveChannelDnaCardData`, zero DB mutation on read).
-  - Wired Rat #4 / D6 zero-code isolated DNA auto-generation + fail-loud HTTP `400` validation into `POST /api/channels` (preserving full backward compatibility without `seal`, hard-locking `prompt_pack="default"`, `lot_beliefs_allowed=False`, `shared_with_lot=False`, and per-channel slug-scoped ledger & memory paths).
-  - Added viewer-scoped (`scope.require_channel` -> HTTP `404` cross-user isolation) endpoints:
-    - `GET /api/channels/{channel_id}`
-    - `GET /api/channels/{channel_id}/dna` (DNA profile + constitutional validation + isolated live 7-axis rotation preview, zero host path leaks)
-    - `PATCH /api/channels/{channel_id}/dna` (partial DNA customization with fail-loud HTTP `400` on Yellow white-on-yellow ink, Orange `breathe_allowed=True`, non-LOT `lot_beliefs_allowed=True`, `max_european_share > 0.50`, `max_works_per_artist > 3`, out-of-envelope `kelvin_range`, or unsafe ledger paths; persists to `style_json["dna_profile"]` and broadcasts `channel.updated`).
-  - Hardened `PATCH /api/channels/{channel_id}` against non-LOT `prompt_pack` smuggling and stale cross-seal DNA on seal switch.
-  - Enriched `GET /api/channels/{channel_id}/rotation` to preserve all legacy 4-axis keys (fixing empty-dict drop from `film_log.__getattr__`) AND attach live isolated `axes_7` 7-axis rotation contract.
-- `apps/juju-lite/test_channel_dna_server_141.py`
-
-## Verification (Measured, `$0.00` Local)
-- `pytest test_channel_dna_server_141.py test_w6_final_privacy_and_cleanup_126.py test_morning_3channel_multiuser_126.py test_v140_poteto_layered_prompts.py test_compound_brain_core_141.py -q`: **159 passed**
-- `pytest test_channel_dna_unit_141.py -q`: **25 passed**
-- `pytest test_jlr_wire_bench.py -q`: **6 passed** (run together with `test_channel_dna_server_141.py`: 13/13 passed)
-- `pytest test_seal_desk_engine_126.py -k test_post_timeline_candidates_end_to_end_with_real_engine -q`: **1 passed**
-- `pytest test_ui_text_economy_126.py -q` (post-commit): **7 passed**
-- `python3 scripts/juju_law_lint.py`: **8/8 passed**
-- `git merge-tree --write-tree origin/main HEAD`: clean (`c99c213481159bcddb0ac255d4dfe3ae5f8f3c73`)
-
-## 212. feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos
-
-## Summary
-Closes all 4 REAV visual craft gaps in pure Rust (`crates/juju-potion-fast/`) + adds a 10,000-trial deterministic Rust Visual Chaos Suite, verified by independent Adversarial Critic (`VERDICT: PASS (0 blockers)` on `4b0798ba` after closing all 4 blockers `[B1]`–`[B4]` + `[N1]`/`[N2]`):
-
-- **Gap 1 (Head-Box Crop Lock & Intimate Face Grammar):** Upper-third `0.26` portrait crop anchor on `400x1200` tall portraits; 100% `face_safe_crop_bbox` enclosure across `1.00->1.045` push-ins with 1-ULP `lo <= hi` panic guard (`[B1]`); cinema desk-lamp vignette.
-- **Gap 2 (Three Pillars Progressive Stage Builds + Selective Spotlight Blur + Anti-Overlap):** Staggered `open_t` triptychs reveal smoothly over living Gaussian-blurred `beat.backdrop` (zero `#000000` voids); eased `focus_timeline` spotlight shifts; spatial anti-overlap eliminates `ch1_s08` scroll-over-cutout collision (`185,428px -> 0px`).
-- **Gap 3 (Soft-Card Matte, Luma Floor >= 65, Baked ×0.68 Dimmed Title Plate & Strict Hygiene):** Targeted `resolve_window_luma_policy` preserves Rembrandt obsidian blacks & all 3 NEON fast paths (`[B2]`) while lifting dark etchings/shredded dark robes to `>= 65` luma; cached un-faded monotonic `center_title` `×0.68` plate dim with zero mid-fade flash (`[B3]`); hard `floor(0.82*H)` descender+shadow clip (`[B4]`); `pure_bw_only` zero-color lock; UTF-8 safe Unicode titlebar truncation.
-- **Gap 4 (Bygone Verbatim Folio Word-Sync + Crimson Accent + Jade Mint Ban):** `FolioWordTiming` / `start_s` / `end_s` lock highlight sweep to `words.json`; `crimson_verbatim` (`#CC2222`) preserves `#050608` ink; fail-closed Jade Mint (`#B7E5BA`/`#299675`) ban in Folio & Manifest.
-- **10,000-Trial Rust Visual Chaos Suite:** `visual_chaos_10k.rs` passes `10,000/10,000` trials (`20.53s`, `< 100 MB` RSS) + `1080p` spot checks + `122/122` Rust tests green.

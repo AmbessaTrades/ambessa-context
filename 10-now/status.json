@@ -1,8 +1,34 @@
 {
- "as_of": "19:02 EAT, Thu 17 Dec 2026",
+ "as_of": "21:03 EAT, Thu 17 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 273,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T16:53:23Z",
+   "merged": "2026-12-17T16:53:41Z",
+   "added": 1527,
+   "removed": 49
+  },
+  {
+   "number": 272,
+   "title": "Juju Lite 1.4.3: permanent private tunnel behind the fixed address",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T16:12:54Z",
+   "merged": "2026-12-17T16:13:30Z",
+   "added": 96,
+   "removed": 16
+  },
   {
    "number": 271,
    "title": "Juju Lite 1.4.3: fix video file-handle leak that took the studio offline",
@@ -756,32 +782,6 @@
    "merged": "2026-12-13T11:33:16Z",
    "added": 2312,
    "removed": 38
-  },
-  {
-   "number": 213,
-   "title": "feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:59:32Z",
-   "merged": "2026-12-13T11:29:08Z",
-   "added": 1763,
-   "removed": 36
-  },
-  {
-   "number": 212,
-   "title": "feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:56:48Z",
-   "merged": "2026-12-13T10:57:12Z",
-   "added": 3727,
-   "removed": 207
   }
  ],
  "ledger": {
@@ -906,6 +906,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)",
+  "1e0c6d98 17 Dec 19:13 feat(juju-lite): permanent private tunnel (Workers VPC + named tunnel), quick tunnel only as backup (1.4.3) (#272)",
   "dfdd796f 17 Dec 18:57 fix(juju-lite): stop video fd leak that took the studio offline; raise fd limit; watchdog; relay 502 grace (1.4.3) (#271)",
   "40956395 17 Dec 14:17 fix(juju-lite): relay uses strongly consistent Durable Object route + one-shot retry (1.4.3) (#270)",
   "7aee9e57 17 Dec 14:11 feat(juju-lite): permanent free studio address via Cloudflare Worker relay (1.4.3) (#269)",
@@ -915,9 +917,7 @@
   "46a4435a 16 Dec 18:03 feat(juju-lite): unlock creator settings suite + Cohere 2 Flash dictation parity (1.4.3) (#266)",
   "4ab9975c 16 Dec 17:33 fix(juju-lite 1.4.3): allow paired users on default password to set their first password cleanly (#265)",
   "f0f772c3 16 Dec 13:47 fix(juju-lite 1.4.3): zero-zip 1-click Windows setup & single-file desktop shortcut (.cmd) (#264)",
-  "d833e8bf 16 Dec 11:56 feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263)",
-  "6430a665 16 Dec 10:16 fix(juju-lite 1.4.3): realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262)",
-  "a1ab3e78 16 Dec 10:13 YellowSeal 1.4.3: Rebuild REAV autopsy (Laws 8-10), polychrome lexicon & YellowSeal-only RWH/gray/OS-text gates"
+  "d833e8bf 16 Dec 11:56 feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now dfdd796 with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 88d997c with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1042,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  5,
-  6,
-  7
+  4,
+  4,
+  4
  ],
  "sheet_written": false
 }
