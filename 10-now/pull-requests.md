@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 15:01 EAT, Thu 17 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 19:02 EAT, Thu 17 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 271 | merged | failure, skipped | Juju Lite 1.4.3: fix video file-handle leak that took the studio offline | +188 -11 |
 | 270 | merged | failure, skipped | Juju Lite 1.4.3: relay route store -> Durable Object (instant failover) | +78 -45 |
 | 269 | merged | failure, skipped | Juju Lite 1.4.3: permanent free studio address (Cloudflare Worker relay) | +320 -11 |
 | 268 | merged | failure, skipped |  | +1402 -57 |
@@ -64,7 +65,17 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 214 | merged | failure, skipped | feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm | +2312 -38 |
 | 213 | merged | failure, skipped | feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py | +1763 -36 |
 | 212 | merged | failure, skipped | feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos | +3727 -207 |
-| 211 | merged | failure, skipped | feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI | +1682 -59 |
+
+## 271. Juju Lite 1.4.3: fix video file-handle leak that took the studio offline
+
+
+- Video/audio ranged responses now open, read one 1 MiB chunk, and close per chunk: a handle can't outlive a read.
+- Raise RLIMIT_NOFILE from launchd's 256 toward 65536 at import.
+- fd watchdog: near the limit, exit cleanly so launchd restarts in ~2s (tunnel survives).
+- EMFILE / 'Failed to launch cloudflared' never clears the link's desired state.
+- Relay shows the auto-retrying waking page on Cloudflare 502/504 instead of the error page.
+
+Tests: new media/fd suite + relay + fastboot + remote_mobile, 31 pass. Law lint 8/8.
 
 ## 270. Juju Lite 1.4.3: relay route store -> Durable Object (instant failover)
 
@@ -1279,18 +1290,3 @@ Closes all 4 REAV visual craft gaps in pure Rust (`crates/juju-potion-fast/`) + 
 - **Gap 3 (Soft-Card Matte, Luma Floor >= 65, Baked ×0.68 Dimmed Title Plate & Strict Hygiene):** Targeted `resolve_window_luma_policy` preserves Rembrandt obsidian blacks & all 3 NEON fast paths (`[B2]`) while lifting dark etchings/shredded dark robes to `>= 65` luma; cached un-faded monotonic `center_title` `×0.68` plate dim with zero mid-fade flash (`[B3]`); hard `floor(0.82*H)` descender+shadow clip (`[B4]`); `pure_bw_only` zero-color lock; UTF-8 safe Unicode titlebar truncation.
 - **Gap 4 (Bygone Verbatim Folio Word-Sync + Crimson Accent + Jade Mint Ban):** `FolioWordTiming` / `start_s` / `end_s` lock highlight sweep to `words.json`; `crimson_verbatim` (`#CC2222`) preserves `#050608` ink; fail-closed Jade Mint (`#B7E5BA`/`#299675`) ban in Folio & Manifest.
 - **10,000-Trial Rust Visual Chaos Suite:** `visual_chaos_10k.rs` passes `10,000/10,000` trials (`20.53s`, `< 100 MB` RSS) + `1080p` spot checks + `122/122` Rust tests green.
-
-## 211. feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI
-
-## Summary
-- Upgrades **Settings › Studio Memory**, **Settings › Craft & Laws › Style Guide**, and **Settings › Craft & Laws › Quality Checks** in plain creator English (zero JSON keys, DB column names, `T1..T5`/`M1..M7` codes, or gate numbers):
-  - Active Hit Carry (Echo Decay 90%/70%/50%) banner, Learned Rules & Memory list with friendly trust/stage pills, `Checked in code` badge, contradiction warnings, and 1-click **Pin / Retire / Revert**.
-  - "What Your Winners Did Differently" (Shadow Sieve) & "Model Reliability" plain-English cards.
-  - 1-click **Revert last style update** on Style Guide and **Undo / Revert rule** after saving a rule in Quality Checks.
-  - Bumps `web/sw.js` cache version to `juju-lite-v126-gold-11`, keeps `_setAutoLoad.reset(` count == 13, 0 inline onclick/onerror, `app.css` untouched.
-  - Updates `docs/JUJU-LITE-UX-ARCHITECTURE.md` and adds `apps/juju-lite/test_compound_brain_ui_141.py`.
-
-## Verification
-- Bar pytest (7 suites): **124 passed, 0 failed**.
-- Adjacent UI tests: **12 passed**.
-- `node --check` 4/4, `juju_law_lint.py` 8/8, markdown audit 99/100, live Brave 390x844 & 1440x900 0px overflow.
