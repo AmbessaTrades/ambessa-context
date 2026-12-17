@@ -1,6 +1,6 @@
 # Juju day log, newest first
 
-Rebuilt 23:03 EAT, Thu 17 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 01:04 EAT, Fri 18 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
 
 ---
 
@@ -1513,38 +1513,3 @@ Juju Lite LAN cockpit: Range streaming, candidate picker, QA sheets, LAN health 
 - Open: the first commit went to feat/jlr-126-jujulite-lan-cockpit; push not confirmed in the transcript; a follow-up commit waits on the full test run.
 - Files changed: ~/.t3/worktrees/juju/t3-0a001b22-fcbb33531ee02d5b/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-0a001b22-fcbb33531ee02d5b/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-0a001b22-fcbb33531ee02d5b/apps/juju-lite/test_timeline_api_126.py
 - Status: in-progress — picker, Range streaming and LAN access verified live; full studio test run and follow-up commit still pending
-
----
-
-## 2026-12-10 17:57 EAT — TEHUTI — Juju 1.2.6: Claude took over the 3-seal coherence thread; root causes of word-picture drift found
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju 1.2.6: Claude took over the 3-seal coherence thread; root causes of word-picture drift found
-- Harness: Claude Code (claude-opus-5-5)
-- What happened: Changed: Claude Code (Opus 5.5) took over thread 13fdbd46 after the Antigravity provider failed to open ("gemini-4-neon" not accepted). Ambi's verdict on the three 1-minute seal tests: orange has zero coherence, red drifts after 1:00 (0:52 tree, 1:13, 1:25 wrong), yellow is the same; ban the Inworld voice Jonah; name things 1.2.6, not v2. Why-verdict: the cause is the system, not the films. (1) The storyboard says nothing: visual_note is a verbatim copy of the narration. (2) The query builder drops the nouns and adds mood formulas ("picture afternoon film noir power silence monochrome" for a budget-meeting line). (3) Two "Pinterest-first" sources are query-blind: Mode B /ideas/ graph and the Flickr tag feed. Live probe: "office meeting conference room" returned witchy bedrooms; Flickr returned "Solitude in Smoke" for every query, which is why the same smoking-man plate is in red AND orange. Anonymous Pinterest search returns 0. Wikimedia Commons with the connector UA does return literal meeting rooms. (4) Rejected images ship via curation_fallback (orange: 6 kept, 10 filled). (5) The compiler merged 3 sentences into ~20 s stacks, left spoken empty, titled windows with board names, and used 0 folio quotes. Status-open: fleet 1 workflow wf_5a698b41-319 (7 lanes) is tracing file:line causes, building a sentence-level ruler calibrated to Ambi's verdicts (PR jlr-1.2.6-sentence-ruler), scouting real-search sources, and auditing the Juju Lite app plus the 6-bot chain. Outputs: runs/jlr_1.2.6/fleet1/. Related: runs/jlr_x3_seals/, apps/juju-lite/harvester/.
-- Status: in-progress — fleet 1 diagnosing; build fleet follows
-
----
-
-## 2026-12-10 12:21 EAT — MUNGURA — Juju Lite: Camoufox installer, scroll fixes, wave-6 deep archival harvester
-
-**Changed.** Camoufox multi-browser auto-installer with per-channel profiles (#66, 09:02), installer progress bar/ETA/cancel (#68, 09:17), free open-source VPN card + resumable downloader (#69, 09:30) and direct native launch with Spotlight symlink (#70, 10:01); SW network-first and Standalone Browser card removed (#67, 09:09); exact scroll preserved on C1/C2/C3 concept clicks (#76 11:39, #78 11:45). Wave-6 harvester added as `apps/juju-lite/harvester/`: query_architect 1522 lines, vision_decision_gate 1463, museum_connectors 1254, longform_harvester 1139, pinterest_connector 851, used_ledger 502, zoom_regulator 330, plus `test_deep_harvester.py` 817 lines, wired into pipeline/orchestrator/server/storyboard_director and committed locally as 3d20cf14 12:21 — "wave 6 20-50m per-video deep archival harvester, global max_uses=1 ledger, zoom regulator & batched Gemini Vision gate" (20 files, 8,690 insertions). Context sheets synced five times to `~/AUH/AMBESSA/context-repo` (b749d12 05:17, d52caa9 07:01, a2ece88 07:18, c9d0071 09:19, 9335a03 11:22).
-
-**Why verdict.** Juju Lite gets its own browser profiles instead of driving Ambi's browser, and its own 20–50 m footage supply through a vision gate with a max-uses=1 ledger.
-
-**Status open.** No pytest run or harvester execution receipt found; the test file exists unrun and four Dec-09 docs remain untracked in the repo.
-
-**Related.** Commits 15f5eb93–3d20cf14, `apps/juju-lite/harvester/`, `~/AUH/AMBESSA/context-repo`.
-
----
-
-## 2026-12-10 12:14 EAT — MUNGURA — Juju voice lane: Fish Drama 3, 21 audited voices, ABV v9 LoRA; Colab notebook hardened through #80
-
-**Changed.** Commits 05:35–08:24 (#55–#65) wired Fish Audio Drama 3 Colab Ultra H100/A100, the JF-21 ABV v9 LOT-flagship 55.7m LoRA pipeline, an Ear acoustic audit of 21 philosophical/spiritual/meditative Fish voices, the 21-voice audition board with `/api/voice/fish/sample/{code}`, the `mediaFileUrl` playback fix, a 4-round 1800-step ABV v9 H100 trainer with bulk queue API, the voice-ear-pass skill + channel VO prompts for Drama 3, AST-verified TOP_21_VOICES booleans, and cross-device Fish sync with dead-tunnel Drive fallback + Colab VRAM guard. Then 11:09–12:14, eight of commits #71–#80 hardened the Colab notebook: vLLM `cumem.unmap_and_release` hot-patch, Python 3.12 sgl-omni[fishaudio] venv isolation, uv `--clear`/protobuf handling, `/usr/local/cuda/lib64` symlink for sglang JIT, stale GPU-proc kill + 900 s startup + live log stream, and `--tts_engine.factory.max_new_tokens 1024` for the 1434-frame vocoder on A100 40GB. Run dirs: `runs/colab-voice-queue` 05:23, `runs/voice-training/abv_v9_dataset` 06:01, `runs/training-3seals-20m` 12:09.
-
-**Why verdict.** Fish Drama 3 plus Juju's own ABV v9 LoRA is the production VO route, so each Colab crash was fixed in the notebook rather than swapping TTS engines.
-
-**Status open.** No A100 run receipt in this pass: the notebook fixes are committed, the end-to-end Colab render is not evidenced from this machine.
-
-**Related.** Commits 7e2817b1–f53f2057 and 85b24554–323813f8, `gpu_factory/juju_fish_drama3_colab_h100.ipynb`, `juju_fish_drama3_train_abv_v9_h100.ipynb`.
