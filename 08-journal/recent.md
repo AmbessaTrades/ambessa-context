@@ -1,6 +1,18 @@
 # Juju day log, newest first
 
-Rebuilt 13:04 EAT, Thu 17 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 15:01 EAT, Thu 17 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-17 13:11 EAT — MUNGURA — juju-lite 1.4.3: five more merges after the 11:56 note — Windows launcher, first-password fix, creator settings, settings.js hotfix, Camoufox + YouTube guide
+
+**Changed.** ~/AUH/AMBESSA/intel/juju (HEAD 0230df15, no commit after it): f0f772c3 16 Dec 13:47 #264 zero-zip 1-click Windows setup + single-file desktop shortcut (.cmd); 4ab9975c 17:33 #265 first-time password setup for paired users; 46a4435a 18:03 #266 creator settings suite + Cohere 2 Flash dictation parity (+375/-80); ffc040c8 18:15 #267 stray template brace in settings.js black-screen hotfix (+16/-3); 0230df15 18:57 Camoufox unlocked for Joint Channels, 1-click Windows/Mac launchers, 2026 YouTube Upload Academy with 6 animated GIFs (16 files, +4036/-42; powers/browser/camoufox_bridge.py, scripts/generate_yt_studio_guide_gifs.py, apps/juju-lite/web/js/views/yt_guide.js). camoufox_config.json written 18:25; camoufox_last_launch.log ends 21:16 after landing on accounts.google.com signin.
+
+**Why verdict.** Read from git log --since="2026-12-16 11:50", git show --stat and refs on disk; HEAD and latest commit are 0230df15.
+
+**Status open.** context-repo 10-now/status.json (as_of 13:04 EAT) records workshop "down" and merged PRs #262–#267 with checks ['FAILURE','SKIPPED']; working tree still carries the same unrelated edits (.agents/skills/{orange,red,yellow}seal/SKILL.md, apps/juju-lite/powers_state.json, runs/decision.tsv, runs/meter/*) and untracked SealChannels/, bin/, scripts/kickoff-line.py.
+
+**Related.** ~/AUH/AMBESSA/intel/juju commits f0f772c3, 4ab9975c, 46a4435a, ffc040c8, 0230df15; PRs #264–#267; ~/AUH/AMBESSA/context-repo commit c549eb4 (13:04 EAT sync, pull-requests.md +1281 lines).
 
 ---
 
@@ -1536,57 +1548,3 @@ Juju 1.2.6: Claude took over the 3-seal coherence thread; root causes of word-pi
 **Status open.** No A100 run receipt in this pass: the notebook fixes are committed, the end-to-end Colab render is not evidenced from this machine.
 
 **Related.** Commits 7e2817b1–f53f2057 and 85b24554–323813f8, `gpu_factory/juju_fish_drama3_colab_h100.ipynb`, `juju_fish_drama3_train_abv_v9_h100.ipynb`.
-
----
-
-## 2026-12-09 20:52 EAT — MUNGURA — Juju: 27-agent fleet read all 347 Ambi critiques — what is wrong and why
-
-**Changed.** 23 Haiku readers (one slice each of taste-bible PART-1..4, ledger, EAR, deep dives, bake-off, seals/4phy, Dec 8-9 day logs) + 1 Opus synthesis + 3 skeptics. Saved runs/research/what-is-wrong-20261209/ (fleet_result.json, synthesis_and_skeptics.txt).
-
-**Why/verdict.** Surviving causes in Ambi own words: plan/pacing/script-ideation (he named these himself Nov 25, Dec 3, Dec 6); picture not tied to the line; too much stacked text; bodies that come out broken (code-drawn, naked rigs, puppet compositing, one-image parallax; spirit-body demo still shows it); decoration with no purpose; agents forgetting taught rules; sound (about 9 days, missed by synthesis). Refuted: real-source as the common thread (he called museum plates boring Dec 8); every invented body fails (Dec 4 3D film 8.2/10); Dec 9 worst video = picture mismatch (he said: not the 4phy system). Possibly agent-pasted quotes: #563, #782.
-
-**Status/open.** Diagnosis only, nothing built. Ambi has a 3-hour deadline; blocking question = what ships.
-
-**Related.** juju, docs/taste-bible, docs/DEEP-DIVES-DEC09-ARCHITECTURE.md. Harness: Claude Code (Opus 5.5).
-
----
-
-## 2026-12-09 20:41 EAT — MUNGURA — Read Juju master docs, diagnosed the film bottleneck, opened round 1 of the grill interview
-<!-- type: event -->
-**From:** MUNGURA
-
-Read Juju master docs, diagnosed the film bottleneck, opened round 1 of the grill interview
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session fe2750ed)
-- Ambi asked for four master docs (Juju handoff, taste bible, deep dives, Kreelux production guide) to be read before any building. The agent read them plus the bake-off master results.
-- Agent checked the silence-panic film's voice folder (voice_mode.json, pilot_60s) to see which real voiceovers already had word timings.
-- Agent's hypothesis, not a decision: the bottleneck is the step from spoken line to picture (who decides each shot, and whether Ambi sees it first), not the renderer. Six bake-off rounds tested look, not meaning.
-- Agent found the 15-minute silence-panic script explains the Timothy Wilson study 5 times and restarts at 'kitchen table at night' 4 times. Proposed test: a line-by-line storyboard with an approved stills sheet.
-- Grill-with-docs interview started: round 1 questions with recommendations drafted. No answers from Ambi appear in this part of the transcript.
-- Status: in-progress — analysis delivered; interview round 1 awaits Ambi's answers, no files changed.
-
----
-
-## 2026-12-09 19:52 EAT — TEHUTI — Story Drama 2D puppet studio, 200-episode season engine and Juju Lite skill pages built
-<!-- type: event -->
-**From:** TEHUTI
-
-Story Drama 2D puppet studio, 200-episode season engine and Juju Lite skill pages built
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 16bec0c6)
-- Ambi asked to reverse-engineer the @Halfthemanstory channel into a second Juju Lite design system that bots can run from skills alone, with 200 episodes.
-- Built the puppet studio: seated poses cut into characters, rooms rebuilt at measured scale. Season engine rolls 200 uploads from 100 stories, 0 faults; it caught 9 of 9 planted faults.
-- Wrote the story-drama-2d-stage skill pages; linter passes. Two fresh workers built films from the skill alone. A grin fault and a frozen encoder were found and fixed.
-- Final films u001 and u004 checked by eye. The sound-track listening check was still running when the session stopped; two background shell tasks were marked stopped.
-- Side track: spirit-body-rig-demo SVG rig. An 8-second test film was rendering, and the frame-by-frame wobble check had not run yet.
-- Files changed: runs/reverse-story-drama-2d/studio/stage.py; runs/reverse-story-drama-2d/studio/season.py; runs/reverse-story-drama-2d/studio/board.py; runs/reverse-story-drama-2d/studio/cut_seat.py; apps/juju-lite/skills/departments/editing/story-drama-2d-stage/SKILL.md; taste/story-drama-2d/index.html; runs/spirit-body-rig-demo/rig.js
-- Status: in-progress — skill pages, season engine and two test films are done; sound listening check and the spirit rig wobble check are still open
-
----
-
-## 2026-12-09 08:46 EAT — MUNGURA — Juju Lite second design system started: Story Drama 2D reverse of a 3-film body-swap serial
-<!-- type: event -->
-**From:** MUNGURA
-
-- **Changed:** Ran Juju Lite rea_video_fork (file-writing parts only) on all 3 donor films (178/125/123 shots) into runs/reverse-story-drama-2d/; 10 Gemini 4 Neon Low workers launched via T3, one evidence ledger each (shots x4, script lines, ear cues, captions/UI, motion strips, packaging, Nano Banana docs).
-- **Why/verdict:** Ambi ordered a second Juju Lite design system from this donor (first is the science-guy one in thread c8d1d77c). Donor: 36.5K subs, first video 3 Dec 2026, 1.56M/568K/382K views, posts every 2 days. Measured: median shot 3.3-3.8 s, ~15 cuts/min, 153-166 wpm, mix about -25 LUFS, no narrator.
-- **Status/open:** in progress; ledgers pending, then skill + taste canvas + gold stills + message to seals thread c33b197d. New files only; no edits to apps/juju-lite shared files or packaging (two Neon threads live).
-- **Related:** juju, juju-lite; Harness: Claude Code (claude-fable-5-2) in T3.

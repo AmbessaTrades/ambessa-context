@@ -1,8 +1,47 @@
 {
- "as_of": "13:04 EAT, Thu 17 Dec 2026",
+ "as_of": "15:01 EAT, Thu 17 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 270,
+   "title": "Juju Lite 1.4.3: relay route store -> Durable Object (instant failover)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T11:17:11Z",
+   "merged": "2026-12-17T11:17:30Z",
+   "added": 78,
+   "removed": 45
+  },
+  {
+   "number": 269,
+   "title": "Juju Lite 1.4.3: permanent free studio address (Cloudflare Worker relay)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T11:11:28Z",
+   "merged": "2026-12-17T11:11:47Z",
+   "added": 320,
+   "removed": 11
+  },
+  {
+   "number": 268,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T10:48:41Z",
+   "merged": "2026-12-17T10:49:02Z",
+   "added": 1402,
+   "removed": 57
+  },
   {
    "number": 267,
    "title": "Hotfix 1.4.3: Fix stray template close in settings.js causing black screen",
@@ -743,45 +782,6 @@
    "merged": "2026-12-13T11:18:51Z",
    "added": 1682,
    "removed": 59
-  },
-  {
-   "number": 210,
-   "title": "docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:45:06Z",
-   "merged": "2026-12-13T10:45:35Z",
-   "added": 1,
-   "removed": 1
-  },
-  {
-   "number": 209,
-   "title": "fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:27:15Z",
-   "merged": "2026-12-13T10:27:41Z",
-   "added": 3,
-   "removed": 3
-  },
-  {
-   "number": 208,
-   "title": "feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T10:21:48Z",
-   "merged": "2026-12-13T10:22:15Z",
-   "added": 4077,
-   "removed": 53
   }
  ],
  "ledger": {
@@ -844,6 +844,10 @@
    "files": 5,
    "lines": 416
   },
+  "juju-lite-fastboot": {
+   "files": 1,
+   "lines": 463
+  },
   "juju-monolith": {
    "files": 0,
    "lines": 0
@@ -877,7 +881,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 53530,
+ "rust_lines": 53993,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -902,6 +906,9 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "40956395 17 Dec 14:17 fix(juju-lite): relay uses strongly consistent Durable Object route + one-shot retry (1.4.3) (#270)",
+  "7aee9e57 17 Dec 14:11 feat(juju-lite): permanent free studio address via Cloudflare Worker relay (1.4.3) (#269)",
+  "c67aa2b3 17 Dec 13:49 feat(juju-lite): fast-boot <15ms health, wake-before-WiFi tunnel self-heal, Rust fastboot, standalone peer sync & 1-click Camoucat (1.4.3) (#268)",
   "0230df15 16 Dec 18:57 feat(juju-lite 1.4.3): unlock Camoufox for Joint Channels, 1-click Windows/Mac launchers & 2026 YouTube Upload Academy with animated GIFs",
   "ffc040c8 16 Dec 18:15 fix(juju-lite): fix stray template brace in settings.js causing black screen (1.4.3) (#267)",
   "46a4435a 16 Dec 18:03 feat(juju-lite): unlock creator settings suite + Cohere 2 Flash dictation parity (1.4.3) (#266)",
@@ -910,10 +917,7 @@
   "d833e8bf 16 Dec 11:56 feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263)",
   "6430a665 16 Dec 10:16 fix(juju-lite 1.4.3): realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262)",
   "a1ab3e78 16 Dec 10:13 YellowSeal 1.4.3: Rebuild REAV autopsy (Laws 8-10), polychrome lexicon & YellowSeal-only RWH/gray/OS-text gates",
-  "9391f42f 15 Dec 22:06 docs(1.4.3): update Master Diagnostic Map with PR #255-#261, Batch-3 RedSeal & YellowSeal Batch-1 canon",
-  "59217872 15 Dec 21:58 YellowSeal 1.4.3: Batch-1 REAV craft bible, luminous lexicon & YellowSeal-only sync gates",
-  "b5d29579 15 Dec 18:45 fix(juju-lite 1.4.3): always-on macOS LaunchAgent, self-healing boot & fast tunnel recovery (#261)",
-  "8ad7bfa4 15 Dec 16:55 fix(juju-lite): defer idx_channels_joint_code until after ALTER TABLE on existing DBs (#260)"
+  "9391f42f 15 Dec 22:06 docs(1.4.3): update Master Diagnostic Map with PR #255-#261, Batch-3 RedSeal & YellowSeal Batch-1 canon"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -972,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 0230df1 with 8, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 4095639 with 8, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1038,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  17,
-  25,
-  13
+  6,
+  4,
+  4
  ],
  "sheet_written": false
 }

@@ -1,10 +1,13 @@
 # Pull requests on the private Juju repo
 
-As of 13:04 EAT, Thu 17 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 15:01 EAT, Thu 17 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 270 | merged | failure, skipped | Juju Lite 1.4.3: relay route store -> Durable Object (instant failover) | +78 -45 |
+| 269 | merged | failure, skipped | Juju Lite 1.4.3: permanent free studio address (Cloudflare Worker relay) | +320 -11 |
+| 268 | merged | failure, skipped |  | +1402 -57 |
 | 267 | merged | failure, skipped | Hotfix 1.4.3: Fix stray template close in settings.js causing black screen | +16 -3 |
 | 266 | merged | failure, skipped | Juju Lite 1.4.3: Unlock Creator Settings Suite + Cohere 2 Flash Dictation Parity | +375 -80 |
 | 265 | merged | failure, skipped | fix(juju-lite 1.4.3): first-time password setup for paired users (no guessing factory default) | +36 -18 |
@@ -62,9 +65,42 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 213 | merged | failure, skipped | feat(juju-lite): PR #4 wire Channel DNA profile contract and 7-axis rotation API into server.py | +1763 -36 |
 | 212 | merged | failure, skipped | feat(juju-potion-fast): Visual Cinema REAV Beyond — Head-Box Crop Lock, Progressive Spotlight Blur, Soft-Card Matte, Word-Synced Folios & 10k Chaos | +3727 -207 |
 | 211 | merged | failure, skipped | feat(juju-lite): PR #3 Compound Brain 1.4.1 plain-English Studio Memory & Quality Checks UI | +1682 -59 |
-| 210 | merged | failure, skipped | docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70 | +1 -1 |
-| 209 | merged | failure, skipped | fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load | +3 -3 |
-| 208 | merged | failure, skipped | feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon | +4077 -53 |
+
+## 270. Juju Lite 1.4.3: relay route store -> Durable Object (instant failover)
+
+KV reads are cached per location for ~60s, so after the Mac pushed a new tunnel address the relay kept hitting the dead one for a minute. Route now lives in a SQLite-backed Durable Object (free plan, strongly consistent), and a request that hits a dead tunnel re-reads the route and retries once. Already deployed; sleep test: same fixed address recovered automatically after a tunnel kill.
+
+## 269. Juju Lite 1.4.3: permanent free studio address (Cloudflare Worker relay)
+
+Adds a free Cloudflare Worker relay at a fixed `*.workers.dev` address (no domain needed) that forwards to the Mac's live quick tunnel, including WebSockets.
+
+- `apps/juju-lite-relay/`: Worker + wrangler config (KV route store, `ROUTE_KEY` secret). Shows a 'studio waking up' page while the Mac is asleep.
+- `scripts/juju_remote_tunnel.py`: `publish_stable_route()` pushes each new tunnel address to the relay (no-op without `JUJU_STABLE_URL`).
+- `server.py`: `/api/health` reports the fixed address as `remote_url` when a relay is configured so apps save it; re-publishes on boot and retries after wake. Response shape unchanged without a relay.
+- Security: route updates need the secret key; only same-origin requests get their Origin rewritten, so cross-site requests are still blocked by the studio's door (verified 403).
+
+Tests: `test_v143_stable_relay.py` + fastboot/peer-sync + remote_mobile: 26/26 pass. Law lint 8/8.
+
+## 268. 
+
+## Summary
+
+1. **Zero-Blocking `<15ms` `/api/health` + Instant Cold Boot (`apps/juju-lite/server.py`):**
+   - Added `_ttl_get_swr` (stale-while-revalidate background daemon thread) for system health, memory (`sysctl`/`vm_stat`), and disk probes + `mtime_ns`-keyed sub-ms remote status cache.
+   - Moved heavy `lifespan` cache warmups into a non-blocking async background task so uvicorn serves `/api/health` immediately with zero 106% CPU startup spin.
+2. **Wake-Before-WiFi Tunnel Self-Healing (`scripts/juju_remote_tunnel.py`, `apps/juju-lite/server.py`):**
+   - Transient wake-before-WiFi DNS/network errors (`lookup api.trycloudflare.com: no such host`) NEVER clear `desired: true` or trip the crash cap.
+   - Added `revive_if_wake_killed()` on boot + exponential backoff (`2s -> 4s -> 8s -> 15s -> 30s`) in `_remote_guard_loop()`.
+3. **Native Rust Fast-Boot Crate (`crates/juju-lite-fastboot/`):**
+   - Zero-dependency `std` Rust CLI providing `scan-vault` and multithreaded `probe` (`cargo test` 2/2 PASS).
+   - Strictly viewer-scoped `/api/sync/{snapshot,push,pull,status,config}` endpoints (zero RedSeal/OrangeSeal leak).
+   - Upgraded `launcher.ps1` & `offline.html` (5s probe timeout, mDNS `AMBES-M1-MAC-AIR.local:4800` fallback, automatic Local Standalone Windows Studio fallback) + `Juju-Lite-Standalone.cmd`.
+
+## Verification
+- `cargo test --manifest-path crates/juju-lite-fastboot/Cargo.toml` — 2/2 PASS
+- `python3 scripts/juju_law_lint.py` — 8/8 PASS
+- `python3 scripts/juju_ui_design_lint.py` — OK
+- `pytest apps/juju-lite/test_v143_fastboot_tunnel_peer_sync.py apps/juju-lite/test_remote_mobile_126.py` — 23/23 PASS
 
 ## 267. Hotfix 1.4.3: Fix stray template close in settings.js causing black screen
 
@@ -1258,29 +1294,3 @@ Closes all 4 REAV visual craft gaps in pure Rust (`crates/juju-potion-fast/`) + 
 - Bar pytest (7 suites): **124 passed, 0 failed**.
 - Adjacent UI tests: **12 passed**.
 - `node --check` 4/4, `juju_law_lint.py` 8/8, markdown audit 99/100, live Brave 390x844 & 1440x900 0px overflow.
-
-## 210. docs(overlord): update Inworld 20m film cost note to ~$0.60-$0.70
-
-1-line doc update per Ambi: updates Inworld 20m film cost note in `docs/OVERLORD_POTETO_PROTOCOL.md` from `~$1.30–$1.50` to `~$0.60–$0.70`.
-
-## 209. fix(overlord): calibrate C5 redseal doctor timeout for primary main vault hashing under M1 fleet load
-
-Post-merge empirical canary on primary `main` (`2dd4d914`) caught `offline_vault_integrity` hashing 74 real vault PNGs in `75.54s` under 7-fleet M1 CPU load (`load 74.8`), tripping the initial `45s` `C5_SEALS_DOCTOR` timeout (worktrees skip gitignored vault PNGs so they ran in `8–14s`). Calibrates `C5` timeout to `120s`, `O6` smoke timeout to `135s`, and `O9` high-load total wall bound to `155s` while keeping pure in-process chaos `cpu_s < 5.0s` & `peak_rss_mb < 200.0 MB` unchanged.
-
-## 208. feat(overlord): Poteto x Overlord v3.0 harness (snapshot, 60s canary, critic packet, 2500-trial chaos) & canon
-
-## Summary
-Fuses Poteto Autopilot rules (R1..R13) with Overlord Meta-Formula v3.0 (1.4.2+, PR #192-#203) into executable zero-drift tooling, updated canon docs, and a 2,500-trial planted-fault chaos suite.
-
-### What Changed (7 Strictly Disjoint Files, 0 Tier-0 Protected Files Touched)
-- `scripts/overlord_snapshot.py`: Auto-extracts live Ground-Truth Snapshot (git SHA, merged PRs, active peer worktree disjoint fences, 3-path Rust binary SHA-256 parity, live `:4800` & `cloudflared` PIDs, free disk GiB, live `MUMU_MAX_USD_PER_VIDEO` spend policy, AST-read `BASE_BUNDLE`/`SUPERVISOR_CAP`) + deterministic Overlord v3.0 prompt formula linter (`--lint-prompt`, `--lint-suite`).
-- `scripts/overlord_canary.py`: 60-second mid-run empirical canary (`C1` Tier-0 protected guard, `C2` 3-path binary parity, `C3` `juju_law_lint`, `C4` `pins-check`, `C5` `redseal doctor` with full 18/18 functional `seal_recolor` fallback & 48/50 `lock_primitives` gate, `C6` disk floor, `C7` live `:4800` health, `C8` real 1080p30 Ch1 render + cut-flash + `motionqa`).
-- `scripts/overlord_critic_packet.py`: Automated Independent Adversarial Critic (`R6`) review packet with Tier-0 guard, peer-worktree collision intersection, test-contract landmines, and 9-domain Self-Yelling Craft Lexicon & Rat-Strategy checklists.
-- `scripts/test_overlord_harness_142.py`: 2,500-trial in-process chaos & planted-fault test suite proving invariants `O1..O9` + Critic `[B1]-[B4]` regressions (`$0.00`, `< 200 MB` RSS, AST `stdin=subprocess.DEVNULL` proof).
-- `docs/OVERLORD_POTETO_PROTOCOL.md`: Canonical Poteto x Overlord v3.0 protocol replacing retired `docs/poteto/*` references.
-- `crates/juju-skills/packs/juju-poteto-autopilot/SKILL.md` (v0.3.0) & `crates/juju-skills/packs/ask-juju/SKILL.md` (v0.9.0): Updated to 1.4.2+ canon with zero `skill.json` or `pins.txt` edits.
-
-### Adversarial Critic (R6) & Empirical Proof
-- **Round 1 Critic:** `VERDICT: BLOCKED (5 blockers, 6 nits)` — caught `C5` `seal_recolor` & `lock_primitives` gate-softening bypasses, `C5` clean-recovery false-fail, prompt linter `2.24` FPs/bypasses + `mockups/v5/*.html`, and `O9` load-flake.
-- **Round 2 Critic:** `VERDICT: PASS (0 blockers)` on `193d1921` after closing all 5 blockers + 6 nits with permanent planted-fault regressions.
-- **Empirical Verification (M):** `pytest scripts/test_overlord_harness_142.py -v` **10/10 PASSED** (`14.03s`); `overlord_canary.py --fast --branch-only --check-live` **CANARY: PASS** (`14.15s`, `:4800` HTTP 200); real `C8 --render-ch1` 1080p30 canary **PASS** (`cuts=9, flashes=0, motionqa rc=0`); `overlord_snapshot.py --lint-suite` **8/8 PASSED (0 violations)**; `juju_law_lint.py` **8/8 PASSED**.
