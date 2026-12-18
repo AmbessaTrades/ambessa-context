@@ -1,6 +1,30 @@
 # Juju day log, newest first
 
-Rebuilt 11:07 EAT, Fri 18 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:07 EAT, Fri 18 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-18 09:59 EAT — MUNGURA — Juju Lite YouTube Guide overhaul: 27 annotated screenshots, 6 walkthrough GIFs, interactive player (#274, #275)
+
+**Changed.** Two commits on `main` in `~/AUH/AMBESSA/intel/juju`: `22df1f62` 09:52 `feat(juju-lite): overhaul YouTube Guide with 27 real annotated screenshots and 6 animated walkthroughs (#274)` — 42 files changed (+421/−455), adds `apps/juju-lite/web/assets/yt-guide/steps/` 27 JPGs and six new GIFs (`01_channel_setup` … `06_sync_back_juju`), deletes the six old GIFs, rewrites `web/js/views/yt_guide.js`, `v2_admin.css`, `sw.js`; `e5b36d41` 09:59 `fix(juju-lite): stop background auto-refresh scroll reset + upgrade YouTube Guide interactive player (#275)` — 4 files, +572/−214 (`app.js`, `yt_guide.js`, `v2_admin.css`, `sw.js`). Checked live: juju-lite server pid 1994 (launchd, port 4800, host 0.0.0.0) started ~09:52, `curl` 200 on `/`, on `/static/assets/yt-guide/01_channel_setup.gif` (425,783 B) and `steps/setup_01_not_for_kids.jpg` (87,666 B).
+
+**Why verdict.** The upload guide was text-only; Ambi's channel-upload flow needs click-by-click real screenshots, and the background auto-refresh was resetting scroll position while the page was being read.
+
+**Status open.** `apps/juju-lite/test_v143_mumu_camoufox_and_yt_guide.py` (Dec 16) still lists the six deleted GIF filenames (`01_camoufox_clean_launch.gif` … `06_cadence_analytics_check.gif`) — not updated by the commits, so its GIF check is stale. Guide interaction was not exercised in a browser this pass; only HTTP 200 on the assets.
+
+**Related.** commits `22df1f62`, `e5b36d41`; `apps/juju-lite/web/js/views/yt_guide.js`; `apps/juju-lite/web/assets/yt-guide/`; `apps/juju-lite/test_v143_mumu_camoufox_and_yt_guide.py`.
+
+---
+
+## 2026-12-18 09:06 EAT — MUNGURA — Juju 1.4.3 zero-drift Drama3 voice: plan, chunker and corpus builder written; 5 tests red
+
+**Changed.** In `~/AUH/AMBESSA/intel/juju` (uncommitted working tree): new `docs/JUJU-ABV-V9-DRAMA3-A100-TRAINING-PLAN-143.md` (115 lines) — ABV V9 × Fish Audio Drama 3 A100/H100 training and zero-drift long-form plan; `powers/voice/fish_drama3_colab.py` (+953/−74) with `MAX_CHUNK_CHARS` 450→260, `HARD_MAX_CHARS` 600→340, `CHUNK_MAX_SENTENCES = 2`, `plan_chunks()` + `[PAUSE …ms]` tag parsing, anti-drift sampling defaults (temperature 0.56, top_p 0.74, repetition_penalty 1.12), tail-RMS fade guard (4.5 dB over the final 1.2 s), F0 speaker-jump guard, per-chunk `-18.0 LUFS` seam lock; new `powers/voice/test_fish_drama3_antidrift.py` (333 lines, 22 tests); new `scripts/build_abv_v9_training_corpus.py` (1728 lines, CPU-only corpus builder for `runs/voice-training/abv_v9_dataset/`); small edits to `test_fish_drama3_colab.py` and `test_fish_drama3_takegate.py`. Command: `python3 -m pytest powers/voice/test_fish_drama3_antidrift.py -q` → `5 failed, 17 passed` (re-run 12:2x; same 5 in the 09:05 `.pytest_cache` lastfailed).
+
+**Why verdict.** 450/600-char chunks gave 25–35 s autoregressive takes whose tails decayed; the cure is sentence-locked 1–2-sentence chunks with a tail-fade gate and a loudness seam lock, not more retries.
+
+**Status open.** The 5 red tests: `test_notebook_valid_and_cells_parse[train]`, `test_notebook_gpu_tiers[train]`, `test_train_notebook_chains_and_merges_lora`, `test_infer_notebook_mirrors_antidrift_knobs` (both notebooks in `systems/gpu_factory/` are still the Dec 10 copies — no LoRA merge/chaining, no 0.56/0.74/1.12 knobs) and `test_builder_module_imports` (importlib dataclass annotation `Path` AttributeError at `scripts/build_abv_v9_training_corpus.py:840`). `runs/voice-training/abv_v9_dataset/` does not exist yet — the corpus builder has not been run. Nothing committed: all changes are working-tree only.
+
+**Related.** `docs/JUJU-ABV-V9-DRAMA3-A100-TRAINING-PLAN-143.md`, `powers/voice/fish_drama3_colab.py`, `powers/voice/test_fish_drama3_antidrift.py`, `scripts/build_abv_v9_training_corpus.py`; four test by-product queue batches `runs/juju-lite/fish_queue/batch_1797573328|1797573557|1797573893|1797573928` (title "API Queue Smoke", JF-16, a100_80gb).
 
 ---
 
