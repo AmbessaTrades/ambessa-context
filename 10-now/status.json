@@ -1,5 +1,5 @@
 {
- "as_of": "15:08 EAT, Fri 18 Dec 2026",
+ "as_of": "17:09 EAT, Fri 18 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 14"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 15"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e5b36d4 with 14, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now e5b36d4 with 15, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
