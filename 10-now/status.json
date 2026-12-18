@@ -1,8 +1,34 @@
 {
- "as_of": "09:06 EAT, Fri 18 Dec 2026",
+ "as_of": "11:07 EAT, Fri 18 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 275,
+   "title": "fix(juju-lite): fix Board/Settings auto-refresh scroll glitch + YouTube Guide interactive player (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-18T06:58:54Z",
+   "merged": "2026-12-18T06:59:15Z",
+   "added": 572,
+   "removed": 214
+  },
+  {
+   "number": 274,
+   "title": "feat(juju-lite): YouTube Guide visual overhaul with 27 real screenshots (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-18T06:51:33Z",
+   "merged": "2026-12-18T06:52:07Z",
+   "added": 421,
+   "removed": 455
+  },
   {
    "number": 273,
    "title": "",
@@ -756,32 +782,6 @@
    "merged": "2026-12-13T11:30:41Z",
    "added": 5080,
    "removed": 182
-  },
-  {
-   "number": 215,
-   "title": "feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T11:12:01Z",
-   "merged": "2026-12-13T12:13:27Z",
-   "added": 3139,
-   "removed": 204
-  },
-  {
-   "number": 214,
-   "title": "feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T11:00:50Z",
-   "merged": "2026-12-13T11:33:16Z",
-   "added": 2312,
-   "removed": 38
   }
  ],
  "ledger": {
@@ -906,6 +906,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "e5b36d41 18 Dec 09:59 fix(juju-lite): stop background auto-refresh scroll reset + upgrade YouTube Guide interactive player (#275)",
+  "22df1f62 18 Dec 09:52 feat(juju-lite): overhaul YouTube Guide with 27 real annotated screenshots and 6 animated walkthroughs (#274)",
   "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)",
   "1e0c6d98 17 Dec 19:13 feat(juju-lite): permanent private tunnel (Workers VPC + named tunnel), quick tunnel only as backup (1.4.3) (#272)",
   "dfdd796f 17 Dec 18:57 fix(juju-lite): stop video fd leak that took the studio offline; raise fd limit; watchdog; relay 502 grace (1.4.3) (#271)",
@@ -915,9 +917,7 @@
   "0230df15 16 Dec 18:57 feat(juju-lite 1.4.3): unlock Camoufox for Joint Channels, 1-click Windows/Mac launchers & 2026 YouTube Upload Academy with animated GIFs",
   "ffc040c8 16 Dec 18:15 fix(juju-lite): fix stray template brace in settings.js causing black screen (1.4.3) (#267)",
   "46a4435a 16 Dec 18:03 feat(juju-lite): unlock creator settings suite + Cohere 2 Flash dictation parity (1.4.3) (#266)",
-  "4ab9975c 16 Dec 17:33 fix(juju-lite 1.4.3): allow paired users on default password to set their first password cleanly (#265)",
-  "f0f772c3 16 Dec 13:47 fix(juju-lite 1.4.3): zero-zip 1-click Windows setup & single-file desktop shortcut (.cmd) (#264)",
-  "d833e8bf 16 Dec 11:56 feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263)"
+  "4ab9975c 16 Dec 17:33 fix(juju-lite 1.4.3): allow paired users on default password to set their first password cleanly (#265)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 88d997c with 14, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now e5b36d4 with 14, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",

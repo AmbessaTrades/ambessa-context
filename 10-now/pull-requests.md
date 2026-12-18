@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 09:06 EAT, Fri 18 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 11:07 EAT, Fri 18 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 275 | merged | failure, skipped | fix(juju-lite): fix Board/Settings auto-refresh scroll glitch + YouTube Guide interactive player (1.4.3) | +572 -214 |
+| 274 | merged | failure, skipped | feat(juju-lite): YouTube Guide visual overhaul with 27 real screenshots (1.4.3) | +421 -455 |
 | 273 | merged | failure, skipped |  | +1527 -49 |
 | 272 | merged | failure, skipped | Juju Lite 1.4.3: permanent private tunnel behind the fixed address | +96 -16 |
 | 271 | merged | failure, skipped | Juju Lite 1.4.3: fix video file-handle leak that took the studio offline | +188 -11 |
@@ -63,8 +65,14 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 218 | merged | failure, skipped | feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, 3-tab Studio & Phone, unified approval counts | +675 -994 |
 | 217 | merged | failure, skipped | feat(mobile-apk): PR #1 — bulletproof Android APK v1.4.2, dual-endpoint failover, 1-scan pairing & Windows setup fix | +2702 -530 |
 | 216 | merged | failure, skipped | feat(visual-cinema): REAV Beyond Directors, Head-Box Lock, Progressive Spotlight, Rat Hunter, V1..V8 & 10k Chaos | +5080 -182 |
-| 215 | merged | failure, skipped | feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director | +3139 -204 |
-| 214 | merged | failure, skipped | feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm | +2312 -38 |
+
+## 275. fix(juju-lite): fix Board/Settings auto-refresh scroll glitch + YouTube Guide interactive player (1.4.3)
+
+1. Fixes the background auto-refresh glitch where meter/runway/harness-live/videos emits wiped #view-stage every few seconds (snapping Videos Board back to Research and flickering YouTube Guide images), plus preserves scrollTop/scrollLeft across same-tab updates.\n2. Upgrades YouTube Guide to a big 16:9 interactive Step-by-Step + Auto-Play GIF player with plain-English action banners, Copy->Paste visual map, Collaborator @libraryoftehuti 0-subs note, Permissions vs Collaborator explanation, and STOP wait-for-100% warning.
+
+## 274. feat(juju-lite): YouTube Guide visual overhaul with 27 real screenshots (1.4.3)
+
+Replaces the outdated YouTube Guide GIFs in Juju Lite 1.4.3 Settings with 27 real annotated screenshots organized into 6 plain-English lessons, 6 animated walkthrough GIFs, a clickable step-by-step screenshot strip with Prev/Next fullscreen lightbox zoom, and a simulated Title/Description/Tags copy example box.
 
 ## 273. 
 
@@ -1238,49 +1246,3 @@ Closes all 4 REAV visual craft gaps across the Python visual directors & compile
 - **Three Pillars Progressive Stage Builds + Selective Spotlight Blur + Zero Overlap:** `triptych_spotlight` supports progressive in-place builds over living blurred backdrops + non-overlapping eased `focus_timeline` (`blur=16px, dim=0.38, ease=0.45s`) (`[B3]`); `blur_stage_composite` supports progressive `evidence_images` + `0.0` overlap anchor clamping; `storyboard_director.plan_progressive_stage_build` + anti-metronome organic pacing.
 - **Bygone Verbatim Folio Sync & Cinema Hygiene:** `words.json` windowed `word_timings` sync on `FolioLineRect` (`[B3]`), whisper Seal tints (`#F7E3E4`/`#F8ECE1`/`#F8F5DF`) + optional `#CC2222` crimson + `#`-optional RGB-distance Jade Mint fail-closed ban; default `strict_cinema_hygiene=True` strips stray painting captions, clamps multi-line quote bottom `<= 0.82H`, wraps `center_title <= 7w/line` with `dim_plate_factor=0.68` (`[B2]`).
 - **Rat Strategy Hunter + Formal Visual Invariants `V1..V8` + 10k Chaos Swarm:** `visual_cinema_invariants.py` catches all 5 Rat Strategies and proves `V1..V8` fail-closed (256-bit `dHash<=24`, real `words` breath/lead recomputation, corrupt-image rejection `[B6]`); `test_visual_cinema_chaos_141.py` passes `10,000/10,000` uncached trials + B1–B6 planted-fault regressions.
-
-## 215. feat(dna): PR #3 wire Channel DNA & 7-Axis Anti-Template into context, script engine & director
-
-## Summary
-Delivers PR #3 of Directive 5 (`runs/prompts/overlord-suite/05_CHANNEL_DNA_ANTI_TEMPLATE_OVERLORD.md`): wires `channel_dna.py` and 7-Axis `anti_template_memory.py` into `channel_context.py`, `longform_script_engine.py`, and `chapter_swarm_director.py` with full `$0.00` integration test coverage.
-
-### Owned Scope (4 files strictly)
-- `apps/juju-lite/channel_context.py`:
-  - Records `nilotic_notes_invited` in `load_seal_belief_ground`, keeps RedSeal LOT universal human self-mastery free of forced Kemetic anchors when Nilotic notes are not invited (`<= 220` tokens), preserves byte-identical `BASE_BUNDLE` prompts when `title==""` and `brief==""`, and strictly isolates non-LOT custom RedSeal channels from `Loop/data/loop/lot/beliefs.json`.
-- `apps/juju-lite/longform_script_engine.py`:
-  - Wires the 6 canonical `NARRATIVE_SPINES` with `ban_last=4` via `anti_template_memory.pick_narrative_spine` while preserving legacy 4 spine aliases (`LEGACY_STRUCTURAL_SPINE_ALIASES`).
-  - Updates RedSeal voice to universal human self-mastery (topic-invited Nilotic notes only; zero `beliefs.json` / Kemetic bleed on non-LOT custom RedSeal channels).
-  - Upgrades `score_cross_channel_distinctness` + adds `evaluate_cross_channel_distinctness` (`min_score >= 0.85` across Red/Orange/Yellow briefs; same-Seal cosplay penalized `<= 0.65`).
-  - Adds `audit_script_channel_dna` & `enforce_script_channel_dna_gate` (Rat #3 blind classifier Seal-Cosplay rejection, D2 Orange 0-`Breathe...` stripping/lock, zero Kemetic bleed outside LOT, Yellow boardroom cliché & non-Act-5 clock rejection).
-- `apps/juju-lite/chapter_swarm_director.py`:
-  - Supports 6+ visual openings including `folio_manuscript_open` (`folio_page_live` + `opening_archetype` tracking in `apply_contract_to_pods` / `realized_opening`) and set-piece notes.
-  - Extends `apply_visual_ban` with D3 cross-history `banned_artwork_keys` cutting different-SHA scans of previously used artworks (failing loud on emptied slot).
-  - Enforces D2 strict timepiece law across ALL Seals (`0` clocks outside Yellow Act 5, max `1` in Yellow Act 5; Rembrandt `"Night Watch"` exempt).
-  - Adds Rat #2 per-artist cap (`<= 3`/film) & D4 European cultural cap (`<= 50%`/film) audit + deterministic repair (`audit_artist_and_culture_caps`, `enforce_artist_cap`, `enforce_european_cap`) wired into `audit_chapter_picks` and `critic_repair_picks`.
-  - Adds Rat #1 `enforce_template_distance_floor` (O(1) incremental text-free budget check, preserves opening/locked shots & adjacency) wired into `run_chapter_swarm`.
-  - Records full 7-axis fingerprints (`narrative_spine`, `set_pieces`, `color_temp_variation`, `pacing_profile`, `cultural_priority_region`, `used_artwork_keys`, `artist_counts`, `cultural_mix`, `template_sequence`) scoped by `channel_id`.
-- `apps/juju-lite/test_channel_dna_wiring_141.py` (NEW): 11 `$0.00` integration tests covering every wired enforcement path and Rat #1–#3 repair/rejection.
-
-## Verification (Measured in `.worktrees/wt-dna-003`)
-- `pytest test_channel_dna_wiring_141.py test_channel_dna_unit_141.py test_v140_poteto_layered_prompts.py test_overlord_batch_and_qc_141.py test_overlord_seal_concept_brief_141.py test_compound_brain_core_141.py -q`: **189 passed** (66.10s)
-- `pytest test_deepseek_live_vigor_126.py -k "anti_template or rotation or music or opening or triptych or fingerprint or lesson or contract" -q`: **8 passed, 31 deselected** (78.56s)
-- `pytest test_no_vanity_dossier_intro_126.py test_budget_removal_and_brain_ux_126.py -q`: **87 passed** (23.12s)
-- `python3 scripts/juju_law_lint.py`: **8/8 passed** (36.64 ms)
-- `git merge-tree --write-tree origin/main HEAD`: clean (`5531111ce3ed89c0f6e523a63a721739d67a165c`)
-
-### Baseline Note (`test_audit_catches_every_planted_pick_fault`)
-Pre-existing baseline failure on `main`: commit `65b54649` (PR #201) added single-choke-point `fit_hard_fail` pruning in `PodContext.__init__`, which prunes the planted `"Bronze map of the delta"` (#1) and `"Shutterstock temple photo"` (#2) fixtures and shifts `"Antique wall clock"` (#3) to `n=1`. Out of scope here (unowned test file; PR #201 hard-fail pruning preserved intact).
-
-## 214. feat(juju-lite): PR #2 Compound Brain 1.4.1 backend wiring & 5,000-trial chaos swarm
-
-## Summary
-- Wires `apps/juju-lite/compound_brain.py` cleanly into Juju Lite's backend spine:
-  - `prompt_compiler.py`: bounded `variable_suffix` learned-memory injection (KV-prefix byte-locked; `BASE_BUNDLE` byte-identical on empty/default DB).
-  - `pipeline.py`: Loop 1 human correction capture in `request_changes`, learned-rule enforcement in `qc_script`, style-guide rollback snapshots on auto-relearn, plus closes cross-owner `agent_memory` leak at `L4513`.
-  - `chapter_swarm_director.py`: Loop 2 critic-repair harvesting & Loop 3 Echo Decay carry/slot consumption without adding bytes to default pod system prompt.
-  - `youtube_sync.py`: fail-soft Loop 3 YouTube outcome ingestion safe on minimal `:memory:` DBs.
-
-## Verification
-- Bar pytest: **197 passed, 0 failed** (including **5,000/5,000 chaos trials**).
-- Adjacent regressions: **32 passed, 0 failed**.
-- `juju_law_lint.py`: **8/8 PASS**; `python3 -m jstack status`: exit 0.
