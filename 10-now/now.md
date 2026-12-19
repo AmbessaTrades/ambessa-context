@@ -1,21 +1,17 @@
 # Juju now
 
-As of 16:08 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 18:10 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 16:08 EAT, Sat 19 Dec 2026. Last sheet: 02:37 EAT, Wed 16 Dec. Message times below are EAT with no date given.
+As of 18:10 EAT, Sat 19 Dec 2026. Last sheet: 16:08 EAT, Sat 19 Dec. No new messages, worker reports or day-log entries since then.
 
-- **Main head** is now 37d5523f (19 Dec 15:48). It was 9391f42f. The twelve newest commits are Juju Lite 1.4.3 work, dated 16 to 19 Dec.
-- **Pull requests:** 0 open, 58 merged, 2 closed. The PR list shows merges 262 to 276 after the last sheet. The count does not match that list. Not reconciled.
-- **Checks:** every PR in the list shows FAILURE and SKIPPED. No merged PR has a passing check on record.
-- **Rust:** 53,993 lines in 11 crates (was 53,530 in 10).
-- **Yellow film:** the worker reported a 21:35.05 film at 02:50. At 03:59 it reported a render of 24:08, 2.06 GB. The 03:59 report corrects the 21:35 figure. FACTS show no whole-film run on disk, so the render is not confirmed. The lead's last report (04:12) says the build and render are still to come.
-- **Build name:** the lead calls it Y-143-W4; the worker calls it Y-143-W5. Not reconciled.
-- **Beat count:** the lead reports 133 beats, the worker 153 (16 Dec). Not reconciled.
-- **Logged attempts:** 628 kept (was 627), 77 reverted, 55 inconclusive.
-- **Mac load (1, 5, 15 min):** 7, 6, 5 (was 46, 32, 29). Agent transcripts written in the last 10 minutes: 0 (was 3).
-- **Unchanged:** finish check 1 of 23; whole-film runs on disk: none; rooms drawn: 0; APK built: 1; skills: 60; decisions recorded: 0.
+- **Main head** is still 37d5523f (19 Dec 15:48). No new commits.
+- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). The merge count now matches the PR list: 60 PRs from 217 to 276, minus the 2 closed. The mismatch in the last sheet is resolved.
+- **Checks:** every PR in the list still shows FAILURE and SKIPPED. No merged PR has a passing check on record.
+- **Mac load (1, 5, 15 min):** 2, 2, 2 (was 7, 6, 5). Agent transcripts written in the last 10 minutes: 0.
+- **Unchanged:** Rust 53,993 lines in 11 crates; finish check 1 of 23; whole-film runs on disk: none; rooms drawn: 0; APK built: 1; skills 60; decisions recorded: 0; logged attempts 628 kept, 77 reverted, 55 inconclusive; paid ledger $50.9953 over 15,413 calls.
+- **Yellow film:** no render on disk. The 24:08 render the worker reported at 03:59 is not confirmed. The build name (W4 by the lead, W5 by the worker) and the beat count (133 by the lead, 153 by the worker) are still not reconciled.
 
 ## What worked and what failed
 
@@ -24,12 +20,14 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 **Worked (reported)**
 - Yellow film, worker: both automatic checks pass before and after the render. 0 black flashes, 0 frozen moments. The first 35 s show 8 bright Japanese prints. Every window and book-page switch is a hard cut.
 - Cutouts, worker, by eye on all 48 grid frames: each is a real portrait of a pre-1929 person the narration names.
-- Juju Lite 1.4.3 PRs carry fix titles, for example PR 271 (studio offline) and PR 274 (guide screenshots). Judged by titles only. Not tested here.
+- Overseer, judged by the lead: 54 new crops, 46 kept, 8 rejected. The Zhuangzi waterfall painting is out, because its rights cannot be proven. The Carus Laozi plate stays at 58 s. The Acts 3 to 4 re-crop is done.
+- Juju Lite 1.4.3 PRs carry fix titles. Judged by titles only; not tested here.
 
 **Failed or open**
-- Yellow film is not ready to upload (worker, 02:50). C1 shows a nude figure. C1 to C3 use art that does not appear in the film. 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.
+- Yellow is not ready to upload (worker, 02:50). The worker flags C1 for nudity. C1 to C3 show art that does not appear in the film. 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.
 - French page: the highlight starts about 6 s before the quote is spoken. Fixing it needs a compiler change (worker).
 - The narration still sounds synthetic to the listening check, Earshot (worker).
+- Voice was sped up 4% for chapters 1 to 6 before the Yellow render, so it is not untouched (worker).
 - About 165 tile rejections (lead, earlier): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.
 
 **Ambi's refusals (his sense, not softened)**
@@ -43,34 +41,35 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done. Whole-film runs on disk: none.
-- Lead, judged by the lead: overseer judged 54 new crops, 46 kept and 8 rejected. The Zhuangzi waterfall painting is out, because its rights cannot be proven. The Carus Laozi plate stays at 58 s. An Acts 3 to 4 re-crop is done. The Acts 1 to 2 swapper was still running at 04:12.
-- Worker: two New York postcards from 1941 and 1944 (Newberry Library) cover the Goddard lines in chapter 7. The worker says each item's rights allow commercial use. There is no portrait of Goddard.
+- The Acts 1 to 2 swapper was still running at 04:12, the last lead report on record. Nothing later.
+- Two New York postcards from 1941 and 1944 (Newberry Library) cover the Goddard lines in chapter 7. The worker says each item's rights allow commercial use. There is no portrait of Goddard.
 - Rulings made by the worker and lead, not Ambi: no Goddard portrait; the Fludd scene is his own engraved picture, with no cutout; a sunburst plate replaces the spectrum plate.
-- Voice: sped up 4% for chapters 1 to 6 before the Yellow render, so the voice is not untouched (worker).
+- Design-system libraries on disk: brand, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, and several work-* folders.
 
 ## Web app and rooms
 
 - Rooms drawn: 0.
 - Ambi's decision (13 Dec, via TEHUTI): the fleet learns what each screen is for before any redesign.
-- Juju Lite 1.4.3 PRs, judged by titles only, not tested in a browser here:
+- Juju Lite 1.4.3 changes, judged by titles only, not tested in a browser here:
   - a studio node that works while the Mac is closed (PR 273, 17 Dec);
-  - a relay that keeps the studio address fixed (PRs 269, 270);
+  - a permanent private tunnel (PR 272) and a relay that keeps the studio address fixed (PRs 269, 270);
   - a fix for a file leak that took the studio offline (PR 271);
   - a YouTube Guide with 27 screenshots and 6 walkthrough GIFs (PR 274, 18 Dec);
-  - a scroll-reset fix (PR 275).
+  - a scroll-reset fix (PR 275);
+  - verified 8 MB chunked MP4 downloads with a byte-count guard (PR 276, 19 Dec).
 
 ## Mac app and APK
 
-- APK: 1 built. No run on a phone on record.
-- Mac: Juju Lite as an always-on LaunchAgent (PR 261, 15 Dec, reported by title). One-click Windows and Mac launchers (commit 0230df15, 16 Dec, reported by title).
+- APK: 1 built. No run on a phone on record. Not tested.
+- Mac: Juju Lite as an always-on LaunchAgent (PR 261, 15 Dec). One-click Windows and Mac launchers (commit 0230df15, 16 Dec). Zero-zip Windows setup (PR 264, 16 Dec). Studio Direct Vault MP4 download and Upload Kit (PR 263, 16 Dec). All by title only.
 - No Mac app build on record.
 
 ## Agents running now
 
 - The live agent page did not answer. Running agents are unknown.
-- Transcripts in the last 10 minutes: 0. Mac load is falling (7, 6, 5).
-- Worker: reported the Yellow render done at 03:59. Sample grids and the post-render gate are next. Not on disk.
-- Lead: waiting on the Acts 1 to 2 swapper (04:12). Then one overseer pass, a final build and a render. Not on disk.
+- Agent transcripts written in the last 10 minutes: 0. Mac load is 2, 2, 2.
+- Worker: reported the Yellow render done at 03:59. Sample grids and the post-render gate were next. Neither is on disk.
+- Lead: waiting on the Acts 1 to 2 swapper (04:12). Then one overseer pass, a final build and a render. None is on disk. No later report.
 
 ## Money spent on services
 
@@ -83,19 +82,21 @@ Total $50.9953 over 15,413 calls. Unchanged.
 - WaveSpeed $0.288 (6 ok; last ok 25 Nov 11:24 EAT).
 - Unsettled $0.7183 (24 failed, none ok). Lead-test $0.00 (3 failed).
 - Nano Banana: no billing record, outside the ledger.
-- The ledger is over $50. No pause status on record.
+- No pause status on record.
 
 ## Broken, blocked or open
 
 - Every PR shows checks FAILURE and SKIPPED. Cause not confirmed.
-- Yellow: not ready to upload (C1, three thumbnails, 15 BnF pictures). Render not confirmed on disk. Build named W4 by the lead and W5 by the worker.
-- Voice: the code still defaults Orange and Yellow to Fish Drama 3 in three places. Ambi's 15 Dec order was all seals on abv_v9. Not fixed on record.
+- Yellow: not ready to upload (C1 nudity flag, C1 to C3 thumbnails, 15 BnF pictures). Render not confirmed on disk. Build named W4 by the lead and W5 by the worker.
+- Beat count: 133 (lead) against 153 (worker, 16 Dec). Not reconciled.
+- Voice: the code still defaults Orange and Yellow to Fish Drama 3 in three places. Ambi's 15 Dec order (all seals on abv_v9) is not carried out in the code.
 - Not tested: main head 37d5523f and the PRs after 261. No check on record passes.
+- Running agents: unknown, because the live agent page did not answer.
 
 ## Waiting on Ambi
 
 1. Yellow film: approve or reject. The worker says it cannot upload until the thumbnails and BnF pictures are fixed.
-2. Thumbnails C1 to C3: C1 is flagged for nudity by the worker. C1 to C3 show art not in the film. Remake or retire.
+2. Thumbnails C1 to C3: the worker flags C1 for nudity, and C1 to C3 show art not in the film. Remake or retire.
 3. The 15 BnF pictures: clear the licence, or swap them out.
 4. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
 
@@ -111,5 +112,5 @@ Total $50.9953 over 15,413 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 628 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [7, 6, 5]
+- Mac load (1, 5, 15 min): [2, 2, 2]
 - The live agent page did not answer, so running agents are unknown
