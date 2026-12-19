@@ -55,16 +55,17 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 18:10 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 20:11 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 18:10 EAT, Sat 19 Dec 2026. Last sheet: 16:08 EAT, Sat 19 Dec. No new messages, worker reports or day-log entries since then.
+As of 20:11 EAT, Sat 19 Dec 2026. Last sheet: 18:10 EAT, Sat 19 Dec 2026. No new messages, worker reports or day-log entries since then.
 
 - **Main head** is still 37d5523f (19 Dec 15:48). No new commits.
-- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). The merge count now matches the PR list: 60 PRs from 217 to 276, minus the 2 closed. The mismatch in the last sheet is resolved.
+- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). Unchanged.
 - **Checks:** every PR in the list still shows FAILURE and SKIPPED. No merged PR has a passing check on record.
-- **Mac load (1, 5, 15 min):** 2, 2, 2 (was 7, 6, 5). Agent transcripts written in the last 10 minutes: 0.
+- **Mac load (1, 5, 15 min):** 3, 3, 3 (was 2, 2, 2).
+- **Agent transcripts written in the last 10 minutes:** 0. Unchanged.
 - **Unchanged:** Rust 53,993 lines in 11 crates; finish check 1 of 23; whole-film runs on disk: none; rooms drawn: 0; APK built: 1; skills 60; decisions recorded: 0; logged attempts 628 kept, 77 reverted, 55 inconclusive; paid ledger $50.9953 over 15,413 calls.
 - **Yellow film:** no render on disk. The 24:08 render the worker reported at 03:59 is not confirmed. The build name (W4 by the lead, W5 by the worker) and the beat count (133 by the lead, 153 by the worker) are still not reconciled.
 
@@ -122,7 +123,7 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 ## Agents running now
 
 - The live agent page did not answer. Running agents are unknown.
-- Agent transcripts written in the last 10 minutes: 0. Mac load is 2, 2, 2.
+- Agent transcripts written in the last 10 minutes: 0. Mac load is 3, 3, 3.
 - Worker: reported the Yellow render done at 03:59. Sample grids and the post-render gate were next. Neither is on disk.
 - Lead: waiting on the Acts 1 to 2 swapper (04:12). Then one overseer pass, a final build and a render. None is on disk. No later report.
 
@@ -167,5 +168,5 @@ Total $50.9953 over 15,413 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 628 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [2, 2, 2]
+- Mac load (1, 5, 15 min): [3, 3, 3]
 - The live agent page did not answer, so running agents are unknown
