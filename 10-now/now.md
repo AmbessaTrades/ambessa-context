@@ -1,21 +1,19 @@
 # Juju now
 
-As of 22:12 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 00:13 EAT, Sun 20 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 22:12 EAT, Sat 19 Dec 2026. Last sheet: 20:11 EAT, same day. No new messages, worker reports or day-log entries since then. The day log is empty.
+As of 00:13 EAT, Sun 20 Dec 2026. Last sheet: 22:12 EAT, Sat 19 Dec. No new messages, worker reports or day-log entries since then. The day log is still empty.
 
+- **Mac load (1, 5, 15 min):** 2, 2, 3. It was 3, 3, 3. This is the only fact that changed.
 - **Main head** is still 37d5523f (19 Dec 15:48). No new commits.
-- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). Unchanged. Every PR still shows checks FAILURE and SKIPPED.
+- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). Every PR still shows checks FAILURE and SKIPPED.
 - **Paid calls:** 15,413, $50.9953. Unchanged.
-- **Mac load (1, 5, 15 min):** 3, 3, 3. Unchanged.
 - **Agent transcripts written in the last 10 minutes:** 0. Unchanged.
 - **Finish check:** 1 of 23 clauses true. Not done. Unchanged.
-- **Whole-film runs on disk:** none. Newest film runs: none listed.
+- **Whole-film runs on disk:** none.
 - **Live agent page:** did not answer. Running agents are unknown.
-
-Nothing in the facts changed between 20:11 and 22:12.
 
 ## What worked and what failed
 
@@ -28,12 +26,12 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 - Juju Lite 1.4.3 PRs carry fix titles. Judged by titles only; not tested here.
 
 **Failed or open**
-- Yellow is not ready to upload (worker, 02:50). C1 is flagged for nudity. C1 to C3 show art that does not appear in the film.
+- Yellow is not ready to upload (worker). C1 is flagged for nudity. C1 to C3 show art that does not appear in the film.
 - 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.
 - French page: the highlight starts about 6 s before the quote is spoken. Fixing it needs a compiler change (worker).
 - The narration still sounds synthetic to the listening check, Earshot (worker).
 - Voice was sped up 4% for chapters 1 to 6 before the Yellow render, so it is not untouched (worker).
-- About 165 tile rejections (lead, earlier): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.
+- About 165 tile rejections (lead): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.
 
 **Ambi's refusals (his sense, not softened)**
 - 24 Nov: code-drawn storyboard frames "garbage". Script line "What kind of slop is that?". McDonald's dot strip "the worst looking thing ive ever seen". Palette sheet "Just like some slideshows. 2017".
@@ -45,11 +43,11 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 ## App engine and films
 
-- Finish check: 1 of 23 clauses true. Whole-film runs on disk: none.
-- The Acts 1 to 2 swapper was still running at 04:12, the last lead report on record. Nothing later.
+- Finish check: 1 of 23 clauses true. Whole-film runs on disk: none. Newest film run: none listed.
+- No lead report on record since 04:12 on 19 Dec. The Acts 1 to 2 swapper was then still running. Its state is unknown.
 - Two New York postcards from 1941 and 1944 (Newberry Library) cover the Goddard lines in chapter 7. The worker says each item's rights allow commercial use. There is no portrait of Goddard.
 - Rulings made by the worker and lead, not Ambi: no Goddard portrait; the Fludd scene is his own engraved picture, with no cutout; a sunburst plate replaces the spectrum plate.
-- Design-system libraries on disk: brand, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes, proof, proto, and several work folders.
+- Design-system libraries on disk: brand, camera motion, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes, proof, proto, and several work folders.
 
 ## Web app and rooms
 
@@ -72,9 +70,10 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 ## Agents running now
 
 - Running agents: unknown. The live agent page did not answer.
-- Agent transcripts written in the last 10 minutes: 0. Mac load is 3, 3, 3.
-- Worker: reported the Yellow render done at 03:59. Sample grids and the post-render gate were next. Neither is on disk.
-- Lead: waiting on the Acts 1 to 2 swapper (04:12). Then one overseer pass, a final build and a render. None is on disk. No later report.
+- Agent transcripts written in the last 10 minutes: 0. Mac load is 2, 2, 3.
+- Logged attempts in the record: 628 kept, 77 reverted, 55 inconclusive.
+- Worker: no report on record since the Yellow render was reported done (03:59, 19 Dec). Sample grids and the post-render gate are not on disk.
+- Lead: no report on record since 04:12, 19 Dec.
 
 ## Money spent on services
 
@@ -117,5 +116,5 @@ Total $50.9953 over 15,413 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 628 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [3, 3, 3]
+- Mac load (1, 5, 15 min): [2, 2, 3]
 - The live agent page did not answer, so running agents are unknown
