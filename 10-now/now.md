@@ -1,18 +1,21 @@
 # Juju now
 
-As of 20:11 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 22:12 EAT, Sat 19 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 20:11 EAT, Sat 19 Dec 2026. Last sheet: 18:10 EAT, Sat 19 Dec 2026. No new messages, worker reports or day-log entries since then.
+As of 22:12 EAT, Sat 19 Dec 2026. Last sheet: 20:11 EAT, same day. No new messages, worker reports or day-log entries since then. The day log is empty.
 
 - **Main head** is still 37d5523f (19 Dec 15:48). No new commits.
-- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). Unchanged.
-- **Checks:** every PR in the list still shows FAILURE and SKIPPED. No merged PR has a passing check on record.
-- **Mac load (1, 5, 15 min):** 3, 3, 3 (was 2, 2, 2).
+- **Pull requests:** 0 open, 58 merged, 2 closed (238 and 239). Unchanged. Every PR still shows checks FAILURE and SKIPPED.
+- **Paid calls:** 15,413, $50.9953. Unchanged.
+- **Mac load (1, 5, 15 min):** 3, 3, 3. Unchanged.
 - **Agent transcripts written in the last 10 minutes:** 0. Unchanged.
-- **Unchanged:** Rust 53,993 lines in 11 crates; finish check 1 of 23; whole-film runs on disk: none; rooms drawn: 0; APK built: 1; skills 60; decisions recorded: 0; logged attempts 628 kept, 77 reverted, 55 inconclusive; paid ledger $50.9953 over 15,413 calls.
-- **Yellow film:** no render on disk. The 24:08 render the worker reported at 03:59 is not confirmed. The build name (W4 by the lead, W5 by the worker) and the beat count (133 by the lead, 153 by the worker) are still not reconciled.
+- **Finish check:** 1 of 23 clauses true. Not done. Unchanged.
+- **Whole-film runs on disk:** none. Newest film runs: none listed.
+- **Live agent page:** did not answer. Running agents are unknown.
+
+Nothing in the facts changed between 20:11 and 22:12.
 
 ## What worked and what failed
 
@@ -25,14 +28,15 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 - Juju Lite 1.4.3 PRs carry fix titles. Judged by titles only; not tested here.
 
 **Failed or open**
-- Yellow is not ready to upload (worker, 02:50). The worker flags C1 for nudity. C1 to C3 show art that does not appear in the film. 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.
+- Yellow is not ready to upload (worker, 02:50). C1 is flagged for nudity. C1 to C3 show art that does not appear in the film.
+- 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.
 - French page: the highlight starts about 6 s before the quote is spoken. Fixing it needs a compiler change (worker).
 - The narration still sounds synthetic to the listening check, Earshot (worker).
 - Voice was sped up 4% for chapters 1 to 6 before the Yellow render, so it is not untouched (worker).
 - About 165 tile rejections (lead, earlier): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.
 
 **Ambi's refusals (his sense, not softened)**
-- 24 Nov: code-drawn frames "garbage". Script line "What kind of slop is that?". Dot strip "the worst looking thing ive ever seen".
+- 24 Nov: code-drawn storyboard frames "garbage". Script line "What kind of slop is that?". McDonald's dot strip "the worst looking thing ive ever seen". Palette sheet "Just like some slideshows. 2017".
 - 6 Dec: a one-minute depiction "very weak". Agent spend "useless".
 - 8 Dec, via lead: Juju Lite films "such terrible slop".
 - 9 Dec, via worker: teacup film "worst video I've ever seen".
@@ -41,11 +45,11 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 ## App engine and films
 
-- Finish check: 1 of 23 clauses true. Not done. Whole-film runs on disk: none.
+- Finish check: 1 of 23 clauses true. Whole-film runs on disk: none.
 - The Acts 1 to 2 swapper was still running at 04:12, the last lead report on record. Nothing later.
 - Two New York postcards from 1941 and 1944 (Newberry Library) cover the Goddard lines in chapter 7. The worker says each item's rights allow commercial use. There is no portrait of Goddard.
 - Rulings made by the worker and lead, not Ambi: no Goddard portrait; the Fludd scene is his own engraved picture, with no cutout; a sunburst plate replaces the spectrum plate.
-- Design-system libraries on disk: brand, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, and several work-* folders.
+- Design-system libraries on disk: brand, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes, proof, proto, and several work folders.
 
 ## Web app and rooms
 
@@ -53,7 +57,7 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 - Ambi's decision (13 Dec, via TEHUTI): the fleet learns what each screen is for before any redesign.
 - Juju Lite 1.4.3 changes, judged by titles only, not tested in a browser here:
   - a studio node that works while the Mac is closed (PR 273, 17 Dec);
-  - a permanent private tunnel (PR 272) and a relay that keeps the studio address fixed (PRs 269, 270);
+  - a permanent private tunnel (PR 272), and a relay that keeps the studio address fixed (PRs 269, 270);
   - a fix for a file leak that took the studio offline (PR 271);
   - a YouTube Guide with 27 screenshots and 6 walkthrough GIFs (PR 274, 18 Dec);
   - a scroll-reset fix (PR 275);
@@ -67,7 +71,7 @@ Judged by whoever is named. "Reported" means not judged by Ambi.
 
 ## Agents running now
 
-- The live agent page did not answer. Running agents are unknown.
+- Running agents: unknown. The live agent page did not answer.
 - Agent transcripts written in the last 10 minutes: 0. Mac load is 3, 3, 3.
 - Worker: reported the Yellow render done at 03:59. Sample grids and the post-render gate were next. Neither is on disk.
 - Lead: waiting on the Acts 1 to 2 swapper (04:12). Then one overseer pass, a final build and a render. None is on disk. No later report.
