@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 14:08 EAT, Sat 19 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 16:08 EAT, Sat 19 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 276 | merged | failure, skipped | fix(juju-lite): verified 8MB range-chunked MP4 download + byte-count integrity guard (1.4.3) | +730 -23 |
 | 275 | merged | failure, skipped | fix(juju-lite): fix Board/Settings auto-refresh scroll glitch + YouTube Guide interactive player (1.4.3) | +572 -214 |
 | 274 | merged | failure, skipped | feat(juju-lite): YouTube Guide visual overhaul with 27 real screenshots (1.4.3) | +421 -455 |
 | 273 | merged | failure, skipped |  | +1527 -49 |
@@ -64,7 +65,10 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 219 | merged | failure, skipped | test(dna): PR #5 — 150-film Monte Carlo chaos, Rat #1–#4 & D1–D7 Overlord proof suite | +2987 -0 |
 | 218 | merged | failure, skipped | feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, 3-tab Studio & Phone, unified approval counts | +675 -994 |
 | 217 | merged | failure, skipped | feat(mobile-apk): PR #1 — bulletproof Android APK v1.4.2, dual-endpoint failover, 1-scan pairing & Windows setup fix | +2702 -530 |
-| 216 | merged | failure, skipped | feat(visual-cinema): REAV Beyond Directors, Head-Box Lock, Progressive Spotlight, Rat Hunter, V1..V8 & 10k Chaos | +5080 -182 |
+
+## 276. fix(juju-lite): verified 8MB range-chunked MP4 download + byte-count integrity guard (1.4.3)
+
+Fixes silent mid-transfer truncation of 1-2 GB MP4s over the Cloudflare Worker relay (where a truncated ~52 MB faststart MP4 saved as a playable 0:57 video).\n\n- server.py: Exposes X-Juju-Expected-Bytes, X-Juju-Duration-Seconds, and Access-Control-Expose-Headers on /api/videos/{video_id}/media (HEAD, 200, 206, 416).\n- upload_cockpit.js: Uses File System Access API (showSaveFilePicker) + 8 MB Range: bytes=start-end chunked fetch loop (up to 5 retries with exponential backoff), live verified progress bar + Cancel, hard writtenBytes === totalBytes check calling writable.abort() on any mismatch/error, safe warning fallback for browsers without showSaveFilePicker on >80 MB remote files, and clearer buttons: Download Video (MM:SS · size) -> ✓ Verified + Download Covers & Copy (.zip).\n- juju_local_node.py: Refuses to serve .part / incomplete MP4s and emits X-Juju-Expected-Bytes & X-Juju-Duration-Seconds.\n- test_verified_mp4_download_143.py: Unit tests for server Range/header responses, local node .part guard, and Node tests for JS chunk planning, retries, and truncation abort.
 
 ## 275. fix(juju-lite): fix Board/Settings auto-refresh scroll glitch + YouTube Guide interactive player (1.4.3)
 
@@ -1236,13 +1240,3 @@ Adds a single strictly scoped file: `apps/juju-lite/test_channel_dna_overlord_14
 - Independent Adversarial Critic audited twice (closed 12 findings B1–B9, R1–R3) -> **PASS**.
 - `scripts/juju_law_lint.py`: 8/8 PASS.
 - `pytest`: `test_mobile_apk_overlord_142.py`, `test_remote_mobile_126.py`, `test_setup_version_and_autoupdate_141.py`, `test_ui_text_economy_126.py`, `test_jlr_wire_bench.py`, `test_ux_standalone_126.py`, `test_p2_emil_craft_polish_137.py` all PASS.
-
-## 216. feat(visual-cinema): REAV Beyond Directors, Head-Box Lock, Progressive Spotlight, Rat Hunter, V1..V8 & 10k Chaos
-
-## Summary
-Closes all 4 REAV visual craft gaps across the Python visual directors & compiler, adds the 5-strategy Rat Strategy Hunter + Formal Visual Invariants `V1..V8`, and proves `10,000/10,000` uncached Python visual chaos trials (`$0.00`, `200.25 MB` peak RSS). Verified by independent Adversarial Critic (`VERDICT: PASS (0 blockers)` on `4909969c` after closing all 6 blockers `[B1]`–`[B6]` + `[N1]`/`[N2]`):
-
-- **Bygone Intimate Face Grammar & Head-Box Crop Lock:** `vision_art_director.compute_head_box_crop_lock` (alpha-masked RGBA/LA/PA + 16-bit `I;16/257.0` pixel analysis, dark-robe soft-card matte routing); `seal_desk_engine.compile_direct_v2_manifest` emits `face_safe_crop_bbox` + restrained `1.00->1.045` push-in while preserving Rust O(1) triptych cache & Rembrandt chiaroscuro (`[B1]`); `chapter_swarm_director` builds chapter-contiguous 3–5 anonymous feeling face runs (`35–45%`), rejects named famous portraits even when unspoken (`[B5]`), enforces film-wide `FilmMotifBudgetLedger` (`<= 1` literal motif/film), and jointly optimizes `58–73%` breath cuts + `1.4–1.7s` trigger-word pre-lead with zero trigger orphaning; `scripts/potion_flow/os_director.py` closes `WORD_PICTURE_BOND.md` §11 (`emotional_feel` ranking).
-- **Three Pillars Progressive Stage Builds + Selective Spotlight Blur + Zero Overlap:** `triptych_spotlight` supports progressive in-place builds over living blurred backdrops + non-overlapping eased `focus_timeline` (`blur=16px, dim=0.38, ease=0.45s`) (`[B3]`); `blur_stage_composite` supports progressive `evidence_images` + `0.0` overlap anchor clamping; `storyboard_director.plan_progressive_stage_build` + anti-metronome organic pacing.
-- **Bygone Verbatim Folio Sync & Cinema Hygiene:** `words.json` windowed `word_timings` sync on `FolioLineRect` (`[B3]`), whisper Seal tints (`#F7E3E4`/`#F8ECE1`/`#F8F5DF`) + optional `#CC2222` crimson + `#`-optional RGB-distance Jade Mint fail-closed ban; default `strict_cinema_hygiene=True` strips stray painting captions, clamps multi-line quote bottom `<= 0.82H`, wraps `center_title <= 7w/line` with `dim_plate_factor=0.68` (`[B2]`).
-- **Rat Strategy Hunter + Formal Visual Invariants `V1..V8` + 10k Chaos Swarm:** `visual_cinema_invariants.py` catches all 5 Rat Strategies and proves `V1..V8` fail-closed (256-bit `dHash<=24`, real `words` breath/lead recomputation, corrupt-image rejection `[B6]`); `test_visual_cinema_chaos_141.py` passes `10,000/10,000` uncached trials + B1–B6 planted-fault regressions.
