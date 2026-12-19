@@ -1,5 +1,5 @@
 {
- "as_of": "08:59 EAT, Sat 19 Dec 2026",
+ "as_of": "14:08 EAT, Sat 19 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -906,6 +906,7 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "94b431c7 19 Dec 14:08 docs(juju 1.4.3): update Master Diagnostic Map, Dec 19-30 360-script launch playbook & skill YAML quotes",
   "e5b36d41 18 Dec 09:59 fix(juju-lite): stop background auto-refresh scroll reset + upgrade YouTube Guide interactive player (#275)",
   "22df1f62 18 Dec 09:52 feat(juju-lite): overhaul YouTube Guide with 27 real annotated screenshots and 6 animated walkthroughs (#274)",
   "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)",
@@ -916,8 +917,7 @@
   "c67aa2b3 17 Dec 13:49 feat(juju-lite): fast-boot <15ms health, wake-before-WiFi tunnel self-heal, Rust fastboot, standalone peer sync & 1-click Camoucat (1.4.3) (#268)",
   "0230df15 16 Dec 18:57 feat(juju-lite 1.4.3): unlock Camoufox for Joint Channels, 1-click Windows/Mac launchers & 2026 YouTube Upload Academy with animated GIFs",
   "ffc040c8 16 Dec 18:15 fix(juju-lite): fix stray template brace in settings.js causing black screen (1.4.3) (#267)",
-  "46a4435a 16 Dec 18:03 feat(juju-lite): unlock creator settings suite + Cohere 2 Flash dictation parity (1.4.3) (#266)",
-  "4ab9975c 16 Dec 17:33 fix(juju-lite 1.4.3): allow paired users on default password to set their first password cleanly (#265)"
+  "46a4435a 16 Dec 18:03 feat(juju-lite): unlock creator settings suite + Cohere 2 Flash dictation parity (1.4.3) (#266)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 16"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 10"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now e5b36d4 with 16, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 94b431c with 10, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1043,8 +1043,8 @@
  "live_agents": 0,
  "load": [
   3,
-  3,
-  3
+  4,
+  4
  ],
  "sheet_written": false
 }
