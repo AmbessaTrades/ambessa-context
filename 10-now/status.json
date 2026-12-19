@@ -1,8 +1,47 @@
 {
- "as_of": "00:13 EAT, Sun 20 Dec 2026",
+ "as_of": "02:14 EAT, Sun 20 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 279,
+   "title": "feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T22:53:32Z",
+   "merged": "2026-12-19T22:53:58Z",
+   "added": 156,
+   "removed": 5
+  },
+  {
+   "number": 278,
+   "title": "feat(juju-lite 1.4.3): JUJU SEALS 1.5.0 Empirical CTR Test-Lab & Non-SR Outlier Research",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T22:49:31Z",
+   "merged": "2026-12-19T22:49:57Z",
+   "added": 2137,
+   "removed": 1
+  },
+  {
+   "number": 277,
+   "title": "feat(juju-lite 1.4.3): DeepSeek V4.1-Flash 5-cage harness, JUJU-AUTO-DISTILL 4-layer self-learning loop & FLAC auto-archive",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T22:30:16Z",
+   "merged": "2026-12-19T22:30:40Z",
+   "added": 4467,
+   "removed": 47
+  },
   {
    "number": 276,
    "title": "fix(juju-lite): verified 8MB range-chunked MP4 download + byte-count integrity guard (1.4.3)",
@@ -743,55 +782,16 @@
    "merged": "2026-12-13T13:27:42Z",
    "added": 4705,
    "removed": 5041
-  },
-  {
-   "number": 219,
-   "title": "test(dna): PR #5 — 150-film Monte Carlo chaos, Rat #1–#4 & D1–D7 Overlord proof suite",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T13:11:42Z",
-   "merged": "2026-12-13T13:17:20Z",
-   "added": 2987,
-   "removed": 0
-  },
-  {
-   "number": 218,
-   "title": "feat(studio-cleanup): PR #2 — purge phantom Screens/Statechart/KETCHUP SLA, 3-tab Studio & Phone, unified approval counts",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T12:51:54Z",
-   "merged": "2026-12-13T12:51:58Z",
-   "added": 675,
-   "removed": 994
-  },
-  {
-   "number": 217,
-   "title": "feat(mobile-apk): PR #1 — bulletproof Android APK v1.4.2, dual-endpoint failover, 1-scan pairing & Windows setup fix",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T12:19:03Z",
-   "merged": "2026-12-13T12:19:21Z",
-   "added": 2702,
-   "removed": 530
   }
  ],
  "ledger": {
-  "calls": 15413,
-  "usd_total": 50.9953,
+  "calls": 15516,
+  "usd_total": 52.8834,
   "usd_by_service": {
-   "deepseek": 11.1549,
+   "deepseek": 11.1571,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 14.7437,
+   "inworld": 16.6296,
    "unsettled": 0.7183,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -799,9 +799,9 @@
  },
  "service_calls": {
   "deepseek": {
-   "ok": 7340,
-   "refused_or_failed": 23,
-   "last_ok": "11 Dec 23:50 EAT"
+   "ok": 7357,
+   "refused_or_failed": 24,
+   "last_ok": "20 Dec 01:26 EAT"
   },
   "openrouter": {
    "ok": 5574,
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 2191,
-   "refused_or_failed": 15,
-   "last_ok": "15 Dec 20:32 EAT"
+   "ok": 2256,
+   "refused_or_failed": 35,
+   "last_ok": "20 Dec 01:58 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -906,6 +906,10 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "5392560b 20 Dec 01:53 feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV (#279)",
+  "2fde3893 20 Dec 01:49 feat(juju-lite 1.4.3): JUJU SEALS 1.5.0 Empirical CTR Test-Lab & Non-SR Outlier Research (#278)",
+  "af9e7b7f 20 Dec 01:36 feat(voice): ABV V9 A100/H100 LoRA training pipeline, zero-drift continuity engine & resumable 90-script FLAC batch voicer (1.4.3)",
+  "a7ed99a6 20 Dec 01:30 feat(juju-lite 1.4.3): DeepSeek V4.1-Flash 5-cage harness, JUJU-AUTO-DISTILL 4-layer self-learning loop & FLAC auto-archive (#277)",
   "37d5523f 19 Dec 15:48 fix(juju-lite): verified 8MB range-chunked MP4 downloads to prevent truncated remote files (1.4.3) (#276)",
   "94b431c7 19 Dec 14:08 docs(juju 1.4.3): update Master Diagnostic Map, Dec 19-30 360-script launch playbook & skill YAML quotes",
   "e5b36d41 18 Dec 09:59 fix(juju-lite): stop background auto-refresh scroll reset + upgrade YouTube Guide interactive player (#275)",
@@ -913,11 +917,7 @@
   "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)",
   "1e0c6d98 17 Dec 19:13 feat(juju-lite): permanent private tunnel (Workers VPC + named tunnel), quick tunnel only as backup (1.4.3) (#272)",
   "dfdd796f 17 Dec 18:57 fix(juju-lite): stop video fd leak that took the studio offline; raise fd limit; watchdog; relay 502 grace (1.4.3) (#271)",
-  "40956395 17 Dec 14:17 fix(juju-lite): relay uses strongly consistent Durable Object route + one-shot retry (1.4.3) (#270)",
-  "7aee9e57 17 Dec 14:11 feat(juju-lite): permanent free studio address via Cloudflare Worker relay (1.4.3) (#269)",
-  "c67aa2b3 17 Dec 13:49 feat(juju-lite): fast-boot <15ms health, wake-before-WiFi tunnel self-heal, Rust fastboot, standalone peer sync & 1-click Camoucat (1.4.3) (#268)",
-  "0230df15 16 Dec 18:57 feat(juju-lite 1.4.3): unlock Camoufox for Joint Channels, 1-click Windows/Mac launchers & 2026 YouTube Upload Academy with animated GIFs",
-  "ffc040c8 16 Dec 18:15 fix(juju-lite): fix stray template brace in settings.js causing black screen (1.4.3) (#267)"
+  "40956395 17 Dec 14:17 fix(juju-lite): relay uses strongly consistent Durable Object route + one-shot retry (1.4.3) (#270)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 10"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 5"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 37d5523 with 10, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 5392560 with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -991,7 +991,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "50.9953 spent and 0.0000 held of 10.00 US over 15413 rows (cap file 55.0, Ambi's ceiling 10.0)"
+   "detail": "52.8834 spent and 0.0000 held of 10.00 US over 15516 rows (cap file 55.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1042,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  3
+  5,
+  8,
+  11
  ],
  "sheet_written": true
 }
