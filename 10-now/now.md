@@ -1,32 +1,29 @@
 # Juju now
 
-As of 00:37 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 02:38 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 00:37 EAT, Mon 21 Dec 2026. Last sheet: 22:34 EAT, Sun 20 Dec 2026.
+As of 02:38 EAT, Mon 21 Dec 2026. Last sheet: 00:37 EAT, Mon 21 Dec.
 
-- Pull requests: 0 open, 58 merged, 2 closed. Last sheet: 1 open (PR 288), 57 merged. PR 288 is now merged (18:33 EAT, 20 Dec). PR 289 to 293 merged after the last sheet. PRs 239 and 238 are closed, not merged.
-- Checks: every PR from 233 to 293 reads FAILURE or SKIPPED. Cause not confirmed.
-- Mac load (1, 5, 15 min): 3, 3, 3. Last sheet: 5, 4, 3.
-- Unchanged: paid calls 15,547, $53.6322; finish check 1 of 23; no whole-film runs; attempts 629 kept, 77 reverted, 55 inconclusive; 0 transcripts in the last 10 minutes; running agents unknown.
-- No new day-log entries after 19:13 EAT, 20 Dec. No new messages after 19:12 EAT.
+- The facts have not changed. Every count matches the 00:37 sheet: 0 open pull requests, 58 merged, 2 closed. Paid calls: 15,547, $53.6322. Finish check: 1 of 23 clauses. Whole-film runs: none. Attempts: 629 kept, 77 reverted, 55 inconclusive. Transcripts in the last 10 minutes: 0. Mac load (1, 5, 15 min): 3, 3, 3.
+- The live agent page did not answer, so running agents are still unknown.
+- No new messages after 19:12 EAT, 20 Dec. No new day-log entries after 19:13 EAT, 20 Dec.
+- Newest commit on main: 62609b27, 20 Dec 08:16.
 
 ## What worked and what failed
 
 "Reported" means the lead, a worker, TEHUTI or MUNGURA said it. Ambi has judged none of the picture sets.
 
 **Worked (reported)**
-- Red, Yellow and Orange: 12 JPEGs each, each with a source list (lead, 04:04 to 04:36, 20 Dec).
-- Covers at small sizes (lead's judgement): Y1 is best and the only one in the winners' brightness band. O1 is second. Neither is ship-ready.
-- Memo (MUNGURA, 15:36, not re-checked here): the four covers are not ship-ready. Three of the four proofs are wordless, because the genome used textless prompts. No file holds a click rate. The 40.2x topic gap is a selection effect. Retention fell mostly because median length rose from 17 to 41 minutes.
+- Memo (MUNGURA, 15:36, not re-checked here): the four covers are not ship-ready. Three of four proofs are wordless, because the genome used textless prompts. No file holds a click rate. The 40.2x topic gap is a selection effect. Retention fell mostly because median length rose from 17 to 41 minutes.
+- The 1.5.0 plan is written (lead, 19:12). It is a plan only.
 
 **Failed or open (reported)**
 - The "27/27 winners pass" receipt is weaker than it reads. The fold rule ran with no plate boxes, so it never tested the winners' words (lead, 19:12).
 - Three of four structures put the words below the TV fold by default. A red strip on red-orange art does not separate (lead, 19:12).
-- Art Institute of Chicago blocked (403). The Met's v1 search is retired (410). Wikimedia rate-limits (429).
-- Red: the Lalibela photo is modern. R08's split right is a prince. Yellow: no clean 17th-century optics plate, and no usable Nabta Playa photo.
-- R1 reads as a pregnancy at feed size. R2 needs a rebuild from a real painting.
+- Source sites: Art Institute of Chicago blocked (403). The Met's v1 search is retired (410). Wikimedia rate-limits (429).
+- Red: the Lalibela photo is modern. R08's split right is a prince. R1 reads as a pregnancy at feed size. R2 needs a rebuild from a real painting. Yellow: no clean 17th-century optics plate, and no usable Nabta Playa photo.
 - YellowSeal audit (TEHUTI, own counts): 96 of 120 cold opens failed. All 120 need rewrite.
 - All four covers were made on Nano Banana. The memo says it ends in 12 to 14 days (not verified).
 
@@ -44,7 +41,7 @@ As of 00:37 EAT, Mon 21 Dec 2026. Last sheet: 22:34 EAT, Sun 20 Dec 2026.
 
 ## App engine and films
 
-- Finish check: 1 of 23 clauses. Whole-film runs on disk: none. Newest film run: none listed. Yellow render: not on record.
+- Finish check: 1 of 23 clauses true, so not done. Whole-film runs on disk: none. Newest film run: none listed. Yellow render: not on record.
 - Voice: the 15 Dec order is not in the code. The code still defaults Orange and Yellow to Fish Drama 3 in three places. Commits af9e7b7f and 62609b27 touch training. Whether either changes defaults is not on record.
 - Rust: 53,993 lines in 11 crates. Skills: 60. Design-system libraries on disk: 17 entries.
 - 1.5.0 plan (lead, 19:12; nothing built, nothing proven): one switch and five hooks, defaulting to today's behaviour. Parity proof: saved 1.4.3 specs re-rendering pixel-identical. No render made, no threshold run on a picture, Orange and Yellow boards not checked. Advice: single-picture or pop-out covers this week, no four-box layout, before any upload.
@@ -64,7 +61,7 @@ As of 00:37 EAT, Mon 21 Dec 2026. Last sheet: 22:34 EAT, Sun 20 Dec 2026.
 - APK: 1 built. No run on a phone on record. Not tested.
 - No Mac app build on record.
 - Juju Lite, by title only, not tested here: always-on LaunchAgent (PR 261); studio node that runs with the Mac closed (commit 88d997c1); one-click launchers (commit 0230df15); verified 8 MB chunked MP4 downloads (PR 276); fix to the full cockpit and MP4 save to Downloads with a direct fallback (PR 293, merged 21:05 EAT, 20 Dec, checks FAILURE).
-- PRs 277 to 293, by title only, not tested here: DeepSeek harness, 1.5.0 test lab, archetypes, craft bible, training fixes, browser bridge, DeepSeek contracts (287), the seals-150 engine, harvester and vault (288, now merged), RedSeal and YellowSeal 1.5.0b routes (290, 291), OrangeSeal 1.5.0b routes spec (292).
+- PRs 277 to 293, by title only, not tested here: DeepSeek harness, 1.5.0 test lab, archetypes, craft bible, training fixes, browser bridge, DeepSeek contracts (287), the seals-150 engine, harvester and vault (288), RedSeal and YellowSeal 1.5.0b routes (290, 291), OrangeSeal 1.5.0b routes spec (292).
 
 ## Agents running now
 
