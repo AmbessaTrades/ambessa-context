@@ -1,17 +1,18 @@
 {
- "as_of": "06:18 EAT, Sun 20 Dec 2026",
+ "as_of": "07:00 EAT, Sun 20 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
   {
    "number": 281,
    "title": "feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates",
-   "state": "OPEN",
+   "state": "MERGED",
    "checks": [
-    "FAILURE"
+    "FAILURE",
+    "SKIPPED"
    ],
    "opened": "2026-12-20T03:17:56Z",
-   "merged": null,
+   "merged": "2026-12-20T03:32:22Z",
    "added": 715,
    "removed": 17
   },
@@ -905,6 +906,7 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "0d9a09b1 20 Dec 06:32 feat(orangeseal): Wave 1A 144-frame REAV craft bible (Laws 11-13) & OrangeSeal-only gates (#281)",
   "1a10bf7d 20 Dec 03:07 feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager (#280)",
   "5392560b 20 Dec 01:53 feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV (#279)",
   "2fde3893 20 Dec 01:49 feat(juju-lite 1.4.3): JUJU SEALS 1.5.0 Empirical CTR Test-Lab & Non-SR Outlier Research (#278)",
@@ -915,8 +917,7 @@
   "e5b36d41 18 Dec 09:59 fix(juju-lite): stop background auto-refresh scroll reset + upgrade YouTube Guide interactive player (#275)",
   "22df1f62 18 Dec 09:52 feat(juju-lite): overhaul YouTube Guide with 27 real annotated screenshots and 6 animated walkthroughs (#274)",
   "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)",
-  "1e0c6d98 17 Dec 19:13 feat(juju-lite): permanent private tunnel (Workers VPC + named tunnel), quick tunnel only as backup (1.4.3) (#272)",
-  "dfdd796f 17 Dec 18:57 fix(juju-lite): stop video fd leak that took the studio offline; raise fd limit; watchdog; relay 502 grace (1.4.3) (#271)"
+  "1e0c6d98 17 Dec 19:13 feat(juju-lite): permanent private tunnel (Workers VPC + named tunnel), quick tunnel only as backup (1.4.3) (#272)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -925,7 +926,7 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "6 open pull requests"
+   "detail": "5 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
@@ -975,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 1a10bf7 with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 0d9a09b with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1041,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  4,
-  6,
-  12
+  2,
+  2,
+  3
  ],
- "sheet_written": true
+ "sheet_written": false
 }

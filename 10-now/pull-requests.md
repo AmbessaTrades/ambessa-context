@@ -1,11 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 06:18 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 07:00 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 281 | open | failure | feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates | +715 -17 |
+| 281 | merged | failure, skipped | feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates | +715 -17 |
 | 280 | merged | failure, skipped | feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager | +1424 -0 |
 | 279 | merged | failure, skipped | feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV | +156 -5 |
 | 278 | merged | failure, skipped | feat(juju-lite 1.4.3): JUJU SEALS 1.5.0 Empirical CTR Test-Lab & Non-SR Outlier Research | +2137 -1 |
