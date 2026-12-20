@@ -1,8 +1,21 @@
 {
- "as_of": "12:22 EAT, Sun 20 Dec 2026",
+ "as_of": "14:27 EAT, Sun 20 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 287,
+   "title": "feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T11:06:39Z",
+   "merged": null,
+   "added": 1740,
+   "removed": 0
+  },
   {
    "number": 286,
    "title": "feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3)",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T16:22:30Z",
    "added": 1893,
    "removed": 98
-  },
-  {
-   "number": 227,
-   "title": "fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T15:20:02Z",
-   "merged": "2026-12-13T15:38:22Z",
-   "added": 147,
-   "removed": 17
   }
  ],
  "ledger": {
@@ -926,7 +926,7 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "5 open pull requests"
+   "detail": "6 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
@@ -1042,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  37,
-  39,
-  34
+  2,
+  4,
+  5
  ],
  "sheet_written": true
 }

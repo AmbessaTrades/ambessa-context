@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 12:22 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 14:27 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 287 | open | failure, skipped | feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report | +1740 -0 |
 | 286 | merged | failure, skipped | feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) | +1719 -4 |
 | 285 | merged | failure, skipped | docs(seals-150): foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit | +205 -0 |
 | 284 | merged | failure, skipped | fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit | +1793 -75 |
@@ -64,7 +65,23 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 230 | merged | failure, skipped | feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2) | +2869 -97 |
 | 229 | merged | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5593 -43 |
 | 228 | merged | failure, skipped | feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense | +1893 -98 |
-| 227 | merged | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +147 -17 |
+
+## 287. feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report
+
+## Summary
+- **DeepSeek `V4.1-Flash-1214` Foundational `12 × 3` Structural Pack:**
+  - Added [`docs/DEEPSEEK-143-12X3-STRUCTURE-SPEC.md`](docs/DEEPSEEK-143-12X3-STRUCTURE-SPEC.md) defining deterministic per-seat (`a1..a12`) JSON contracts, hard negative examples, REAV pass floors, and the `1.5.0` 4-Law LOT Winner Opening Formula (`<= 3s`/first-10w `"YOU"`, `VOICE-01` `0` cold dates in first 60w, `VOICE-04` `>= 3` stakes/taboo markers in first 250w, `>= 30%` short-hammer cadence `<= 8w`, `0` AI-isms).
+  - Added [`scripts/validate_deepseek_12x3_pack.py`](scripts/validate_deepseek_12x3_pack.py) enforcing all 11 `$0.00` local deterministic checks (`--strict`).
+  - Added [`scripts/test_validate_deepseek_12x3_pack.py`](scripts/test_validate_deepseek_12x3_pack.py) (`8/8` passing).
+- **OrangeSeal `O-143-W1`, `O-143-W2`, `O-143-W3` Full `/reverse-any-video` Upgrade & Audit Report:**
+  - Added [`docs/ORANGESEAL-143-12X3-REAV-UPGRADE-REPORT.md`](docs/ORANGESEAL-143-12X3-REAV-UPGRADE-REPORT.md) with full Before-vs-After offline `hyperframes measure` (`HYPERFRAMES_TELEMETRY=0`), `reverse_motion_audit.py`, strict V5 `cinema_sync_gate.py`, and native `.mp4` `0:00–1:00` watch/listen receipts.
+  - All 3 production 1080p24 masters (`O-143-W1/W2/W3`) rendered with PR #284 fixes (`hard_cut` default, `17–20` hard cuts in `0:00–2:00`, `0` dissolves/cutout ghosts, `0` framing/caption/OS-title defects, Luca Pacioli cutout restored, `0%–6.1%` film-wide B&W, `-14.3 LUFS` clean native `ABV V9 1.05x`), natively watched, promoted to `final.mp4`, and synced into `runs/juju-lite/juju_lite.db`.
+
+## Verification
+- `python3 scripts/juju_law_lint.py` → **8/8 PASS**
+- `python3 -m pytest scripts/test_validate_deepseek_12x3_pack.py apps/juju-lite/test_reverse_video_craft_and_gates_143.py -q` → **17 passed**
+- `python3 scripts/validate_deepseek_12x3_pack.py --film-dir .../O-143-W{1,2,3} --strict` → **10/10 PASS on all 3 films (`30/30`)**
+- `apps/juju-lite/VERSION` = `1.4.3`, `0` protected files edited.
 
 ## 286. feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3)
 
@@ -1185,21 +1202,3 @@ Implements **Overlord Directive 11 — Studio Assets Vault (`1.4.3+`)** strictly
 - **Default Reasoning Effort `high` across all 7 Pipeline Agents**: Upgraded default effort from `medium` -> `high` (auto-clamped per model's `reasoning_levels`, respecting explicit Settings overrides) while keeping `BASE_BUNDLE` & `SUPERVISOR_CAP` 100% byte-identical.
 - **Poisoned Cache Defense ()**: Added `vision_caption` / `vision_verified` SQLite schema + atomic `BEGIN IMMEDIATE` FTS5 sync, `has_url_slug_title_contradiction`, `purge_poisoned_cache_entries`, Nordic `ø/æ/œ/ß/ł/đ` folding, strict `>= 2` non-generic own `title + vision_caption` matching (never stale `old_query`), and `>= 3` reserved live museum slots per beat in `scripts/formula_harvest.py`.
 - **Verification**: 3 rounds of independent Adversarial Critic -> `VERDICT: PASS (0 blockers)`; `juju_law_lint.py` 8/8 PASS; `test_visual_cohesion_143.py` (2,000+ planted-fault chaos trials + live DB verification) + `test_formula_pipeline_126.py` + `test_v140_poteto_layered_prompts.py` 79/79 PASS; `zsh.00` voice spend.
-
-## 227. fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard
-
-## Summary
-Empirical fixes driven directly by Directive 6 Blind Turing Script Jury Round 2 (both independent blind jurors caught the exact same 3 engine seams):
-1. **Ch 1 -> Ch 2 Continuity Hand-Off (`longform_script_engine.py`):** When Engine C `hook_bakeoff` is active, run Wave 1 (Act-1 hook candidates + Ch 3..N) first, then pass Ch 1's actual closing lines (`ACTUAL CH 1 CLOSING LINES`) into Ch 2's user prompt so Act 2 never blindly re-introduces a person/year/setup named at the end of Act 1. Preserves single-wave parallelism for `hook_bakeoff=False` and byte-identical KV-cached `system_prompt` across all 7 chapters.
-2. **Smart `fake_anchor` & S2 Live-Viewer-Test Opening (`craft_polisher.py`):**
-   - Split `in/throughout/across history` into `_WEAK_HISTORY_ANCHOR_RE` flagged only when `<3` named-entity sentences exist (stops discarding well-anchored 760w live LLM chapters and splicing robotic fallback prose, while still catching unanchored fluff 100%).
-   - Honor S2 live physical viewer-test openings (`Hold your thumb...`, `Imagine you are...`, matching Three Pillars & YellowSeal) + 25s concrete anchor window while keeping pure abstract openings failing 100%.
-3. **Spoken Voice & Fallback Cleanup (`longform_script_engine.py`, `craft_polisher.py`):**
-   - Ban stock LLM documentary bio-intros (`Back in [YEAR], a [nationality] [profession] named...`, `found something much stranger`, `won't look at this room the same way again`, lazy Pop-Psych 101 pairings) and synthetic fallback phrasing (`cached move to save fuel`, `read that result cleanly`).
-4. **Permanent Planted-Fault Regression Tests (`test_script_overlord_141.py`):** Added `test_turing_r2_seam_handoff_live_test_opening_and_in_history_guard`.
-
-## Verification
-- `pytest`: 118 passed (incl. 7,789+ chaos trials, byte-locked prompts, concept_brief, ui_text_economy) + 2/2 `test_parallel_7pod_multiapi_126.py` longform/script parallel checks.
-- `longform_script_engine.py`: 3,593 LOC (< 3,600).
-- `overlord_canary.py --fast --branch-only`: PASS.
-- Independent R6 Critic: running next before merge.
