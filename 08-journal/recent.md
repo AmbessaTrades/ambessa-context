@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 18:30 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:31 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-20 19:13 EAT — MUNGURA — Juju SEALS 1.4.3 kept, evolving to 1.5.0 as a plan only; AI thumbnails ruled out
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju SEALS 1.4.3 kept, evolving to 1.5.0 as a plan only; AI thumbnails ruled out
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 0e3ea515)
+- Ambi made the final call: no pivot to AI-generated thumbnails. Keep Juju SEALS 1.4.3+ as the foundation and evolve it to 1.5.0 without destroying it.
+- Diagnosed why covers fracture: every panel gets the same boost, so nothing is the hero. The red strip does not separate on red-orange art, and three of four structures put words below the TV fold.
+- Diagnosed the North India loop: lineage queries ask for Pahari and Kangra, five museum doors never pass seal or territory, and Pahari/Kangra get a +3 bonus. R-143-W5 becomes the planted-fault test.
+- Wrote runs/seals_150_dna/FABLE_52_143_TO_150_EVOLUTION_PLAN.md (208 lines). Engine fix is one switch plus five hooks defaulting to today's behaviour; parity proof is re-rendering saved 1.4.3 specs pixel-identical.
+- Open: no code written, no render made, no threshold run on a picture. Orange and Yellow boards were not checked. Interim advice: single-picture or pop-out structures, no four-box layout, before any upload.
+- Files changed: runs/seals_150_dna/FABLE_52_143_TO_150_EVOLUTION_PLAN.md
+- Status: complete — plan written and self-reviewed; implementation and renders not started.
 
 ---
 

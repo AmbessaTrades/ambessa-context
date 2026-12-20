@@ -1,11 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 18:30 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:31 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 287 | open | failure, skipped | feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report | +1740 -0 |
+| 288 | open | failure, skipped | feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR | +11312 -130 |
+| 287 | merged | failure, skipped | feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report | +1740 -0 |
 | 286 | merged | failure, skipped | feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) | +1719 -4 |
 | 285 | merged | failure, skipped | docs(seals-150): foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit | +205 -0 |
 | 284 | merged | failure, skipped | fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit | +1793 -75 |
@@ -64,7 +65,32 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 231 | merged | failure, skipped | fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion | +47 -2 |
 | 230 | merged | failure, skipped | feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2) | +2869 -97 |
 | 229 | merged | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5593 -43 |
-| 228 | merged | failure, skipped | feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense | +1893 -98 |
+
+## 288. feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR
+
+## Summary
+Evolves **Juju SEALS 1.4.3+ -> 1.5.0 Foundation (`F1` + `F2` + `F3`)** in place with **100% 1.4.3 pixel parity** (`0px` max diff across all `21/21` saved RedSeal 1.4.3 covers including BiRefNet pop-outs), zero AI-made covers, `$0.00` local compute, and clean off-by-default flags so YellowSeal & OrangeSeal 1.5.0 threads can rebase immediately.
+
+### F1 — Engine Evolution (`packaging/seals_143_collage_engine.py`, `packaging/seals_150_evo.py`, `packaging/test_seals_150_evo.py`)
+- Adds strictly the 5 off-by-default spec hooks in `seals_143_collage_engine.py` (`evo="1.5.0"`, `zones[i].grade` `hero`/`support`, `quad_layout="1bg"` + S2 30/40/30 + S4 bokeh/dim/desat, `rip_cy`/`stamp_cy`/`stamp_side` + `min_size=92` + `hug_strip`, `rip_moat`, `strict_popout`).
+- Places all new logic & checks in `packaging/seals_150_evo.py`: named placement presets, S2 unreadable manuscript refusal via `is_unreadable_manuscript_plate`, S3 subject check, E1–E5 eye-direction geometry checks, pop-out clearance, strip hue-clash neighbour check, hierarchy loudness ratio (`>=1.6`), 168x94 greyscale contrast gaps, C1 TV-fold check (`y1<=343`), and `audit` CLI (including cross-seal `compute_dhash64` + `audit_3axis_antidupe_142`).
+
+### F2 — Harvester H1–H9 & South Indian Fix (`packaging/seals_142_archive_harvester.py`, Red rows of `packaging/seals_142_lineage_antidupe.py`, `packaging/test_seals_150_harvest.py`)
+- Gated behind `evo=False` default so video/film callers and existing `test_seals_region_lock.py` remain untouched.
+- **H1–H3:** `LINEAGE_TO_TERRITORY` + `resolve_territory()`, all 5 museum doors forward `seal`/`territory`/`concept_text`/`title`/`evo`, machine queries no longer self-unlock regional bans under `evo=True`, removed Pahari/Kangra queries from `south_indian_saiva_siddhar` and cleaned seed 236, scoped `pahari|kangra` rank bonus to Himalayan territories, ported missing `jaipur/jodhpur/bikaner/qajar/gurdwara`, `sangam/korakkar/madras`, Himalayan/Japanese/modern leak bans.
+- **H4–H9:** 2D-only territory query pack (`TERRITORY_2D_QUERY_PACK_150`), Wikimedia Commons category walk (`search_wikimedia_category_2d`), generic ascetic soft mode on Red (+4 South Indian/African, -6 North Indian court), school weekly cap (`<=2/week` via cooldown ledger), subject-match scoring (`entity` +8, `must_show` +3 cap +9, score 0 = support-only), loud `supply: "thin"` without cross-region backfill, and W5 planted-fault replay test.
+
+### F3 — Permanent LOT Inspiration Vault & Studio CSV Fix (`packaging/lot_inspiration_vault.{json,py}`, `contracts/lot_inspiration_vault.schema.json`, `packaging/test_lot_inspiration_vault.py`, `apps/juju-lite/seals_bridge.py`, `apps/juju-lite/yt_numbers.py`)
+- Ports `LOT_PERMANENT_INSPIRATION_VAULT_150.json` into 96 canonical rows (`27` shipped winners, `24` art bases, `15` lifetime-only flops from `yt_analytics_live_alltime.json`, `30` `Inspo/` outside references) with SHA-256 hashes + `detect_focal_region` coordinates; preserves verbatim prompts strictly inside `provenance` (`retired_medium: true`) and drops retired AI medium/Nano Banana modifiers from query outputs.
+- Deterministic `<=6000`-char `pack()` (`red=5611`, `orange=5709`, `yellow=5456`), `check`, `add`, and `verify_evidence_ids` CLI/helpers.
+- Wires `lot_inspiration_vault()` + off-by-default `seals_150_vault=False` in `apps/juju-lite/seals_bridge.py`.
+- Fixes `apps/juju-lite/yt_numbers.py` Studio CSV import to parse & persist `impressions` and `ctr_pct` on `yt_channel_daily` and `yt_breakdowns` (preserving SQL `NULL` for blank cells).
+
+## Verification (Measured)
+- **Real 1.4.3 Parity (`scripts/heavy`):** `21/21` saved RedSeal 1.4.3 covers re-rendered (including BiRefNet pop-outs) against unmodified `HEAD:packaging/seals_143_collage_engine.py` -> `max_pixel_diff=0px`, zero `evo_checks`/`ok_150` leakage.
+- **Law Lint:** `python3 scripts/juju_law_lint.py` -> `8/8 passed` (`apps/juju-lite/VERSION` untouched at `1.4.3`, zero protected files modified).
+- **Vault Check:** `python3 packaging/lot_inspiration_vault.py check` -> `"ok": true`, `0` errors (`96` entries, `86/86` local archive images verified).
+- **Unit & Regression Tests:** `python3 -m pytest packaging/test_seals_150_evo.py packaging/test_seals_150_harvest.py packaging/test_seals_region_lock.py packaging/test_lot_inspiration_vault.py apps/juju-lite/test_numbers_data_137.py -q` -> `81 passed`.
 
 ## 287. feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report
 
@@ -1194,11 +1220,3 @@ Implements **Overlord Directive 11 — Studio Assets Vault (`1.4.3+`)** strictly
 - `test_ui_text_economy_126.py`, `test_ux_standalone_126.py`, `test_6bot_handoff_126.py`: **ALL PASS**.
 - `scripts/juju_law_lint.py`: **8/8 PASS**.
 - `scripts/overlord_canary.py --fast --branch-only`: **CANARY: PASS**.
-
-## 228. feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense
-
-## Summary
-- **Universal Settings-Driven Pixel Vision ()**: Added `llm_bridge.call_vision_for_agent` / `resolve_agent_vision_route` routing strictly through whichever provider & model is configured for the 7-agent roster in **Juju Lite Settings › Models & Tools** (OpenRouter multimodal `image_url`, Gemini REST, Anthropic REST, OpenAI/Together/Grok/Ollama, lean `claude-code` / `gemini-cli` OAuth) — ZERO hardcoded provider lock-in, 100% zero-Hermes / zero-CLI Windows safe, raw+resolved `seal_vault` privacy wall, fail-loud on corrupt/empty images or zero multimodal providers.
-- **Default Reasoning Effort `high` across all 7 Pipeline Agents**: Upgraded default effort from `medium` -> `high` (auto-clamped per model's `reasoning_levels`, respecting explicit Settings overrides) while keeping `BASE_BUNDLE` & `SUPERVISOR_CAP` 100% byte-identical.
-- **Poisoned Cache Defense ()**: Added `vision_caption` / `vision_verified` SQLite schema + atomic `BEGIN IMMEDIATE` FTS5 sync, `has_url_slug_title_contradiction`, `purge_poisoned_cache_entries`, Nordic `ø/æ/œ/ß/ł/đ` folding, strict `>= 2` non-generic own `title + vision_caption` matching (never stale `old_query`), and `>= 3` reserved live museum slots per beat in `scripts/formula_harvest.py`.
-- **Verification**: 3 rounds of independent Adversarial Critic -> `VERDICT: PASS (0 blockers)`; `juju_law_lint.py` 8/8 PASS; `test_visual_cohesion_143.py` (2,000+ planted-fault chaos trials + live DB verification) + `test_formula_pipeline_126.py` + `test_v140_poteto_layered_prompts.py` 79/79 PASS; `zsh.00` voice spend.

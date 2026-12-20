@@ -1,18 +1,31 @@
 {
- "as_of": "18:30 EAT, Sun 20 Dec 2026",
+ "as_of": "20:31 EAT, Sun 20 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
   {
-   "number": 287,
-   "title": "feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report",
+   "number": 288,
+   "title": "feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR",
    "state": "OPEN",
    "checks": [
     "FAILURE",
     "SKIPPED"
    ],
-   "opened": "2026-12-20T11:06:39Z",
+   "opened": "2026-12-20T16:29:24Z",
    "merged": null,
+   "added": 11312,
+   "removed": 130
+  },
+  {
+   "number": 287,
+   "title": "feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T11:06:39Z",
+   "merged": "2026-12-20T15:58:18Z",
    "added": 1740,
    "removed": 0
   },
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T17:35:44Z",
    "added": 5593,
    "removed": 43
-  },
-  {
-   "number": 228,
-   "title": "feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T16:21:38Z",
-   "merged": "2026-12-13T16:22:30Z",
-   "added": 1893,
-   "removed": 98
   }
  ],
  "ledger": {
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 4, uncommitted files outside runs/ 6"
+   "detail": "branch main, ahead 0, behind 5, uncommitted files outside runs/ 6"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -1042,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  3
+  4,
+  4,
+  4
  ],
  "sheet_written": true
 }
