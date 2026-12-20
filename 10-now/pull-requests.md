@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 08:19 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 10:21 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 284 | merged | failure, skipped | fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit | +1793 -75 |
+| 283 | merged | failure, skipped | feat(vault-2027): add perpetual 360-script locator CLI, tests, and master map pointers | +698 -15 |
 | 282 | merged | failure, skipped | fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3) | +92 -26 |
 | 281 | merged | failure, skipped | feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates | +715 -17 |
 | 280 | merged | failure, skipped | feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager | +1424 -0 |
@@ -63,8 +65,55 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 227 | merged | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +147 -17 |
 | 226 | merged | failure, skipped | fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet | +35 -15 |
 | 225 | merged | failure, skipped | feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture | +2605 -201 |
-| 224 | merged | failure, skipped | feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes | +246 -60 |
-| 223 | merged | failure, skipped | feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes) | +1122 -212 |
+
+## 284. fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit
+
+## Summary
+Fixes pixel-proven `/reverse-any-video` defects from `O-143-W1/W2/W3`, `Y-143-W4`, and `R-143-W1`, adds 6 deterministic `$0` DeepSeek-proof gates, and wires an offline `hyperframes measure` / deterministic `ffmpeg` fallback motion audit.
+
+### Part A — Renderer / Motion / Text Bugs
+- **Crisp hard-cut default (`crates/juju-potion-fast/src/render.rs`, `apps/juju-lite/{cinema_foundation,cinema_bond_director,formula_cinema_runner}.py`):** switched default beat-to-beat transition from syrupy `0.45s cross_dissolve` (`138/140` on `O-143-W1`, `121/123` on `O-143-W2`, `118/122` on `O-143-W3`) to `hard_cut` (`0.0s`). Cross-dissolves now require explicit opt-in and are **never** allowed across BiRefNet cutout layers or `OS ↔ Folio` boundaries.
+- **Calm living Ken Burns drift (`seal_desk_os.rs`, `cinema_foundation.py`):** tightened default full-bleed push-in from barely-visible `1.045` to calm cinematic `1.09` (inside `face_safe_crop_bbox`).
+- **Word-highlight double-outline ghosting fix (`seal_desk_os.rs`):** suppressed mint glow halo on `red_range` words (`crimson_glow_scale = 0.0`), capped `glow_w` (`<= 1.35`), and softened glow gain (`3.85 -> 2.10`).
+- **Premature fade-out fix (`seal_desk_os.rs`, `cinema_foundation.py`, `formula_cinema_runner.py`, `seal_desk_engine.py`):** added `effective_quote_hide_t` clamping so overlay text never fades out before its final spoken word finishes (`O-143-W1 0:57` repro).
+- **Accessible highlight contrast + soft dark backdrop scrim (`seal_desk_os.rs`):** added `hex: Option<String>` to `RedHighlightSpan` (previously silently dropped!), WCAG 2.1 contrast lifting (`ensure_accessible_highlight_rgb`, warm-saturated lift first), and a soft feathered local dark scrim behind `quote_blocks` on bright/busy plates (`O-143-W1 0:26`, `O-143-W3 0:26`, `R-143-W1 0:25` repro).
+
+### Part B — 6 Deterministic `$0` DeepSeek-Proof Gates (`scripts/cinema_sync_gate.py`)
+1. `inspect_plate_framing_defects`: open double-page spine gutter (including dimmed spreads — catches real `O-143-W1 0:26` Catalan Atlas spread), `>6%` matting borders, flat sterile studio sweep (`corner_std < 12`).
+2. `detect_embedded_caption_band`: top/bottom horizontal textbook caption band detector returning `crop_box` recommendation.
+3. `detect_same_work_overuse`: bans `>2` plates from the same manuscript/source work inside any rolling 10-beat window or Act 1 (catches `Catalan Atlas` `6×` in `O-143-W1` Act 1).
+4. `detect_bad_os_titlebar_metadata`: bans scraped museum filename tokens (`ARCHIVE`, `DRAWINGS`, `PENDANT`, `VIEWS`, `PART`, `ONE `, `PLATE `, `FIG.`), enforces `2–5` words + narration keyword overlap (catches `DISK PENDANT`, `CHATEAU FONTAINEBLEAU`, `ARCHIVAL PLATE`, etc.).
+5. `detect_cold_open_bare_date_city`: flags bare date/city cold opens (both numeric AND spoken-word years like `"July, thirteen twenty-four."`) lacking a `"you"`/`"your"` hook.
+6. `detect_cutout_manifest_completeness` + `detect_monochrome_ceiling` (`<= 18.0%`): catches missing `Luca Pacioli` cutout on `O-143-W1` and `31.25%` grayscale on `O-143-W3`.
+
+### Part C — Offline Reverse Motion Audit (`scripts/reverse_motion_audit.py`)
+- Calls local offline `hyperframes measure` (`cuts`, `events --map`, `look`, `energy`) with `HYPERFRAMES_TELEMETRY=0` when installed, with a pure-Python `ffmpeg` + NumPy fallback when absent.
+- Wired into `scripts/cinema_sync_gate.py` via `--motion-audit`.
+
+## Verification
+- `python3 scripts/juju_law_lint.py` — **8/8 passed**
+- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml -- --test-threads=4 cadence_v2_cross_dissolve word_highlight_contrast stage_text_header_title_credit` — **3/3 passed** (full Rust test run: 134/141 passed before fixes; 2 unrelated pre-existing worktree-missing-asset failures: `law6_dark_room_highlight_rolloff_and_zero_panic_render` missing `bg_01_damask`, `test_seal_index_live_repo_counts_and_outside_cwd` missing `TNs Juju-seal/`)
+- `python3 -m pytest apps/juju-lite/test_reverse_video_craft_and_gates_143.py apps/juju-lite/test_orangeseal_reav_batch1_hardening.py apps/juju-lite/test_yellowseal_reav_batch1_hardening.py apps/juju-lite/test_cinema_foundation_v2.py apps/juju-lite/test_cinema_bond_director.py -q` — **77/77 passed**
+- `apps/juju-lite/test_reverse_video_craft_and_gates_143.py` after final spoken-year + dimmed-spine calibration — **9/9 passed**
+- Smoke-tested all 6 gates & `reverse_motion_audit.py` read-only against real `O-143-W1` data & pixels — caught every known Wave-1A defect.
+- `apps/juju-lite/VERSION` untouched (`1.4.3`); zero protected files edited.
+
+## 283. feat(vault-2027): add perpetual 360-script locator CLI, tests, and master map pointers
+
+## Summary
+
+Adds the **Perpetual Locatability Architecture** for the completed Juju 1.4.3 **2027 360-Script Continuity Vault** (`R/Y/O-2027-001..120`, 4 full months of daily scripts per Seal) so any future agent, Juju Lite UI, or DeepSeek `V4.1-Flash-1214` worker can locate any script instantaneously with zero hardcoded user paths.
+
+### What Changed (4 Tracked Files — Zero Raw `runs/` Artifacts)
+- **`scripts/locate_vault_script.py`:** Deterministic portable CLI & canonical index builder (`--build-index`, `--slot R-2027-001`, `--seal yellow --day 1..30`, `--batch`, `--arc`, `--search "..."`, `--audit-v2`, `--summary`, `--json`). Auto-resolves `runs/vault_2027_360` across main checkouts and git worktrees via `JUJU_VAULT_360_DIR`, repo root, or `git rev-parse --git-common-dir`, builds `runs/vault_2027_360/VAULT_360_INDEX.json` (plus `.txt` and `_with_pauses.txt` sidecars), and tracks exact repo-relative paths, Google Drive queue paths (`MyDrive/juju-voice-queue/batch_queue/batch_0N_colab_queue.tar.gz`), and `audit_pass_v2` status.
+- **`scripts/test_locate_vault_script.py`:** Portable unit tests covering day/seal parsing, index generation + sidecar `.txt` pause stripping, CLI lookup/filtering/JSON output, missing-slot exit codes, and `audit_pass_v2` propagation from `ANTIPATTERN_AUDIT_360.json`.
+- **`docs/JUJU-VAULT-360-CONTINUITY-PLAN-143.md`:** Updated to full `360/360` Batch 1–4 completion receipt and perpetual path map.
+- **`docs/JUJU-V6-LESSONS-AND-MASTER-MAP-143.md`:** Added permanent top-level & Section 4 Master Map pointers to `runs/vault_2027_360/VAULT_360_INDEX.json` and `scripts/locate_vault_script.py`.
+
+### Verification
+- `python3 scripts/juju_law_lint.py` → **`8/8 passed`** (`VERSION = 1.4.3` untouched, all 10 protected files intact).
+- `python3 -m pytest scripts/test_locate_vault_script.py scripts/test_validate_vault_360_blueprints.py -q` → **`15 passed`**.
+- `python3 scripts/locate_vault_script.py --build-index` → built `runs/vault_2027_360/VAULT_360_INDEX.json` (`360/360` slots, `1,166,484` spoken words, `96.19/100` avg craft).
 
 ## 282. fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3)
 
@@ -1166,45 +1215,3 @@ Empirical Blind Turing Jury (Round 1) root-cause fix across 3 disjoint files (`c
 - **Python Gates:** `scripts/juju_law_lint.py` 8/8 PASS, `test_juju_law_lint.py` 8/8 PASS, `test_formula_pipeline_126.py` 40/40 PASS.
 - **Independent Adversarial Critic (Poteto R6):** 3 rounds, all blockers fixed & regression-locked -> **`VERDICT: PASS (0 blockers)`**.
 - **Scope:** Strictly 13 allowed Lane A files, 0 Tier-0 protected hits, 0 peer-worktree overlaps, `zsh.00` voice spend.
-
-## 224. feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes
-
-## Summary
-- **T3-Style Bottom-Left Update Icon (`#rail-update-btn`) & Real Build-SHA Detection:**
-  - Bumps `apps/juju-lite/VERSION` to `1.4.3` and `apps/juju-lite/web/sw.js` `CACHE_VERSION` to `juju-lite-v126-gold-16`.
-  - Adds `_read_app_build_sha()` to `/api/health` (`VERSION + git HEAD + web asset mtime`, cached 5s) so browsers/PWAs detect newly merged builds even when `VERSION` stays the same.
-  - Replaces the floating bottom-right pill with a sleek T3-style circular download icon with a top-right dot (`#rail-update-btn`) directly above the bottom-left profile avatar — rendered **ONLY** when an update is ready, with a matching dot on mobile's `More` button + `Update Ready` action inside the More sheet.
-- **Collapsible Live Model Picker & Native Gemini/Claude/DeepSeek Fix:**
-  - Fixes `/api/models/live-catalog` slicing off native `gemini` (`Gemini 4 Neon`, `Gemini 2.5 Pro`, `Gemini 2.5 Flash`), `claude-code`, and `deepseek` rows when OpenRouter returns 200+ models (`limit` bumped `80 -> 120`, non-OpenRouter native lanes always preserved!).
-  - Adds a crisp `Close ×` button (`data-lm-close`), `Escape`-key collapse, active `Close` toggle label on the seat row, and auto-collapse on pick inside `apps/juju-lite/web/js/views/settings.js`.
-
-## Verification
-- `pytest apps/juju-lite/test_setup_version_and_autoupdate_141.py apps/juju-lite/test_v140_launch_ui.py apps/juju-lite/test_v140_live_models.py apps/juju-lite/test_ux_standalone_126.py apps/juju-lite/test_ui_text_economy_126.py -q` -> **107 passed**
-- `python3 scripts/juju_law_lint.py` -> **8/8 passed**
-- `python3 scripts/overlord_critic_packet.py --base origin/main --head HEAD --domain general` -> **PASS (0 Tier-0 hits, 0 peer collisions)**
-
-## 223. feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes)
-
-## Summary
-Atomic Cohesive `1.4.3` **Lane B** PR (`09_COHESIVE_143_UPGRADE_DIRECTIVE.md`) + empirical Script Engine Overlord (`02_SCRIPT_ENGINE_REAV_PLUS_OVERLORD.md`) production fixes — strictly scoped to our 5 disjoint Lane B files (`0` Tier-0 protected files, `0` peer-worktree overlaps):
-
-1. **`Seals 1.4.2` Taste Overlord Continuity (`C143_5`):**
-   - `longform_script_engine.py`, `prompt_compiler.py`, and `storyboard_director.py` consume `concept_brief` (`lineage_chain`, `direct_viewer_help`, `visual_hook`, `opening_15s_payoff`, optional `publish_window`, `channel_signature_id`) cleanly into `variable_suffix` ONLY (`BASE_BUNDLE` & `fixed_prefix` 100% byte-identical when absent).
-   - Enriched primary-source world lineage awareness (Pan-African, ancient Moorish, Nilotic/Kemetic when topic-invited, South Indian Śaiva/Tamil Siddhar, Himalayan Trika/Kaula, Ethiopian Ge'ez, Hermetic/Gnostic) + hard Matter-of-Fact zero-preach tone gate (`preachy_identity_lecture`).
-   - Reads `~/AUH/Loop/data/loop/lot/beliefs.json` (*"Beliefs are ground, never a line to say"*), mapping Ambi-owned OrangeSeal & YellowSeal channels to curated Seal-native silent postures (`0` Kemetic/religious/LOT-sermon leaks).
-   - Deterministic Picture-Off blind 3-Seal classifier verified **3/3 (`100.0% >= 90%`)** on real 7-chapter Turing scripts.
-3. **1.4.3 Strict 2-Font Interior Lock + Resolve `Word Highlight` + Linux OS Box Preserved:**
-   - Synced `craft_polisher.py` storyboard stage craft card (`1,258 B <= 1,400 B`, `"one font: switzer"` marker preserved, `0` em-dashes) and `storyboard_director.py` (`INTERIOR_TWO_FONT_LOCK_143` + live strict 2-font allowlist wired into `validate_storyboard()`).
-4. **Empirical Script Engine Production Fixes:**
-   - Fixed `topic_invites_nilotic` prohibitive-clause negation handling (strips negated filler lists without breaking genuine Egypt/Kemet titles).
-   - Expanded Fish Audio acting-cue bracket sanitizer (`[quiet wonder]`, `[measured pause]`, `[soft, deliberate]`, `[soft, quiet]`, `[hushed]`, `[deadpan]`, etc.) while preserving verbatim quotes byte-identically.
-   - Fixed `repair_script_slop` collapsing `"Breathe..."` -> `"Breathe."` and enforced per-chapter `Breathe...` deduplication on Red/Yellow + full inline/standalone stripping on OrangeSeal.
-5. **2,000+ Planted-Fault Chaos Trials + Independent R6 Critic PASS:**
-   - `apps/juju-lite/test_script_overlord_141.py`: 2,000+ `C143_5`/`C143_6` chaos trials + all 6 Round-1 Critic blockers (`B1`–`B6`) + `NB1`/`NB2` locked as permanent regressions.
-   - `longform_script_engine.py`: `3,585` lines (`< 3,600` Directive 5 pruning ratchet).
-   - Independent R6 Critic (`critic-lane-b`): **`VERDICT: PASS (0 blockers)`** at `7d56c5b0`.
-
-## Test Plan
-- `python3 scripts/juju_law_lint.py` -> **8/8 PASS** (M)
-- `python3 -m pytest apps/juju-lite/test_script_overlord_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py apps/juju-lite/test_p5_autopolish_prompts_skills_137.py apps/juju-lite/test_overlord_seal_concept_brief_141.py -k "not test_pod_system_prompt_shrank_and_keeps_needles" -q` -> **84 passed** (M)
-- `test_visual_cinema_chaos_141.py`, `test_channel_dna_overlord_141.py`, `test_channel_dna_wiring_141.py` -> **52 passed** (M)

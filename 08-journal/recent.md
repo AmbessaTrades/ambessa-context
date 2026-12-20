@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 08:19 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:21 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-20 09:09 EAT — TEHUTI — YellowSeal 120-script anti-pattern audit written to Juju vault scratch file
+<!-- type: event -->
+**From:** TEHUTI
+
+YellowSeal 120-script anti-pattern audit written to Juju vault scratch file
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 9cec81c5)
+- Ambi asked for a ruthless AP1-AP4 audit of all 120 YellowSeal slots (Y-2027-001 to 120), outside git, with no subagents.
+- Output file written with 120 entries that parse as valid JSON. AP1 cold-open failures: 96 of 120 (74 from the detector, 22 added by hand).
+- AP2 AI-tics: 120 of 120 flagged. AP3 weak titles: 54 of 120, each with a unique suggested title of 60 characters or fewer.
+- AP4: no chapter 3 or 4 escalation pivot and no comment-trigger close in any slot, so all 120 need rewrite (43 critical, 64 high, 13 medium).
+- Still open: the 120 slots are flagged, not rewritten. The agent's counts are its own report and were not independently re-checked.
+- Files changed: runs/vault_2027_360/scratch/haiku_audit_yellowseal.json
+- Status: complete — audit file written with 120 flagged slots; rewrites not started
 
 ---
 

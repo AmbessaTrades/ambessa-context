@@ -1,8 +1,34 @@
 {
- "as_of": "08:19 EAT, Sun 20 Dec 2026",
+ "as_of": "10:21 EAT, Sun 20 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 284,
+   "title": "fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T06:46:00Z",
+   "merged": "2026-12-20T06:51:02Z",
+   "added": 1793,
+   "removed": 75
+  },
+  {
+   "number": 283,
+   "title": "feat(vault-2027): add perpetual 360-script locator CLI, tests, and master map pointers",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T05:54:48Z",
+   "merged": "2026-12-20T06:46:11Z",
+   "added": 698,
+   "removed": 15
+  },
   {
    "number": 282,
    "title": "fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3)",
@@ -756,42 +782,16 @@
    "merged": "2026-12-13T14:59:27Z",
    "added": 2605,
    "removed": 201
-  },
-  {
-   "number": 224,
-   "title": "feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:43:44Z",
-   "merged": "2026-12-13T14:45:10Z",
-   "added": 246,
-   "removed": 60
-  },
-  {
-   "number": 223,
-   "title": "feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:31:35Z",
-   "merged": "2026-12-13T14:32:06Z",
-   "added": 1122,
-   "removed": 212
   }
  ],
  "ledger": {
-  "calls": 15516,
-  "usd_total": 52.8834,
+  "calls": 15535,
+  "usd_total": 53.3593,
   "usd_by_service": {
    "deepseek": 11.1571,
    "openrouter": 12.368,
    "google": 11.7224,
-   "inworld": 16.6296,
+   "inworld": 17.1055,
    "unsettled": 0.7183,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -814,9 +814,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 2256,
+   "ok": 2275,
    "refused_or_failed": 35,
-   "last_ok": "20 Dec 01:58 EAT"
+   "last_ok": "20 Dec 09:58 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 5"
+   "detail": "branch main, ahead 0, behind 2, uncommitted files outside runs/ 6"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 62609b2 with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 62609b2 with 6, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -991,7 +991,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "52.8834 spent and 0.0000 held of 10.00 US over 15516 rows (cap file 55.0, Ambi's ceiling 10.0)"
+   "detail": "53.3593 spent and 0.0000 held of 10.00 US over 15535 rows (cap file 55.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1042,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  2,
-  2,
-  3
+  3,
+  3,
+  6
  ],
  "sheet_written": true
 }
