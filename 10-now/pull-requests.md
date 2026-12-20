@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 08:19 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 282 | merged | failure, skipped | fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3) | +92 -26 |
 | 281 | merged | failure, skipped | feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates | +715 -17 |
 | 280 | merged | failure, skipped | feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager | +1424 -0 |
 | 279 | merged | failure, skipped | feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV | +156 -5 |
@@ -64,7 +65,15 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 225 | merged | failure, skipped | feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture | +2605 -201 |
 | 224 | merged | failure, skipped | feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes | +246 -60 |
 | 223 | merged | failure, skipped | feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes) | +1122 -212 |
-| 222 | merged | failure, skipped | feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials | +3416 -10 |
+
+## 282. fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3)
+
+Empirically proven live on NVIDIA A100-SXM4-80GB (100% GPU, 55.9 GB VRAM, val/loss 14.875 -> 9.000 in 49 steps):
+1. Cell 1: Support lossless 44.1 kHz FLAC corpus archive alongside .tar.gz with parallel ffmpeg decode.
+2. Cell 2: Native PyTorch CUDA openai/whisper-large-v3-turbo via transformers + soundfile/scipy (avoids Colab Python 3.13 PyAV metadata_errors & CUDA-13 missing libcublas.so.12).
+3. Cell 3: Python 3.13 wheel-safe fish-speech @ bdd3947 install (zstandard>=0.23, protobuf>=6.31.1, --no-deps descript-audiotools/codec) + single-GPU extract_vq (--num-workers 1 --batch-size 8 avoids 4x GPU OOM) + pipe-delimited splits/{train,val}.txt stem parser.
+4. Cell 4: Exact text2semantic_finetune.yaml Hydra keys (top-level max_length, train_dataset.proto_files, val_dataset.proto_files, +model.lr_scheduler.lr_lambda.num_training_steps).
+5. Regression test: test_train_notebook_live_colab_py313_cuda13_fixes in powers/voice/test_fish_drama3_antidrift.py.
 
 ## 281. feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates
 
@@ -1199,27 +1208,3 @@ Atomic Cohesive `1.4.3` **Lane B** PR (`09_COHESIVE_143_UPGRADE_DIRECTIVE.md`) +
 - `python3 scripts/juju_law_lint.py` -> **8/8 PASS** (M)
 - `python3 -m pytest apps/juju-lite/test_script_overlord_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py apps/juju-lite/test_p5_autopolish_prompts_skills_137.py apps/juju-lite/test_overlord_seal_concept_brief_141.py -k "not test_pod_system_prompt_shrank_and_keeps_needles" -q` -> **84 passed** (M)
 - `test_visual_cinema_chaos_141.py`, `test_channel_dna_overlord_141.py`, `test_channel_dna_wiring_141.py` -> **52 passed** (M)
-
-## 222. feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials
-
-## Summary
-Cohesive `1.4.3` Fleet Directive — **Lane C** atomic PR (`$0.00` local compute, zero voiceover spend, zero live `:4800` kills, strictly fenced to 8 allowed files):
-
-1. **Authentic Oldest-Melanated Ancient Depiction Policy (`C143_7` & `C143_8`):**
-   - Added [`apps/juju-lite/harvester/depiction_authenticity.py`](apps/juju-lite/harvester/depiction_authenticity.py) (pure Python, combined precompiled regexes + fast token prefilters, `< 0.5 ms`/candidate, `$0.00`).
-   - Covers 3 target historical domains (`ancient_egypt_kemet`, `ancient_moors`, `ancient_south_indian_gurus`) with zero distortion on modern/unrelated beats, hard bans goofy wooden masks / Kongo nail figures / tribal statues / figurines / idols / pedestal busts / coffins / 3D CGI statues (`C143_8`, 0% FP on 2D papyri/murals/reliefs/folios), hard-rejects refurbished/Eurocentric/Orientalist/Arab-centric/Hollywood/AI/contested-bust remakes (`C143_7`), and enriches matter-of-fact archive queries with zero preachy sermons (Rat #8).
-   - Wired across `query_architect.py`, `web_crawl_connector.py`, `vision_decision_gate.py` (plus archival-plate exemption for papyri/murals/frescoes/codices/illuminations), and `chapter_swarm_director.py`.
-
-2. **Cohesive `1.4.3` Channel DNA & Strategic LOT Worldview Sync (`C143_6`):**
-   - Updated `apps/juju-lite/channel_context.py` with `load_strategic_lot_worldview_ground(...)` and opt-in `include_strategic_lot_ground: bool = False` on `load_seal_belief_ground(...)` (keeping default `False` 100% byte-identical for `BASE_BUNDLE` parity).
-
-3. **2,400 Deterministic Planted-Fault Chaos Trials (`C143_6`, `C143_7`, `C143_8`):**
-   - Extended `apps/juju-lite/test_channel_dna_overlord_141.py` (all 12 existing tests untouched) with `test_c143_6_strategic_lot_grounding_800_chaos_trials` (800 trials), `test_c143_7_oldest_melanated_ancient_depiction_1000_chaos_trials` (1,000 trials), `test_c143_8_goofy_statue_ban_600_chaos_trials_and_latency` (600 trials + latency + CLI JSON parity), and CLI `--json-out` `cohesive_143_lane_c` block.
-
-## Verification (Measured `M`)
-- **7-file Overlord / DNA / Harvester / Prompt / Privacy Pytest Bar:** `162 passed in 275.71s` (`M`)
-- **Parallel Director Critic Repair Test:** `1 passed in 3.74s` (`M`)
-- **Cohesive 1.4.3 Chaos Suite (`seed=1432400`):** `2,400/2,400 passed` (`catch_rate=1.0`, `false_positive_rate=0.0`, `peak_ram_mb=3.717 MB < 50 MB`, `C143_8=2.9384s < 5.0s`, `avg_core_scorer_ms=0.3447 ms < 0.5 ms`) (`M`)
-- **Juju Law Lint:** `8/8 passed in 27.34 ms` (`M`)
-- **Critic Packet Pre-Flight (`--domain dna`):** `PASS (0 automated blockers; Tier-0 hits=0; peer collisions=0; 8/8 allowed files)` (`M`)
-- **Merge-Tree Dry Run (`origin/main` vs `HEAD`):** clean tree `ea0424e2791689e5b23e7a63c438295c9f584db7` (`M`)

@@ -1,8 +1,21 @@
 {
- "as_of": "07:00 EAT, Sun 20 Dec 2026",
+ "as_of": "08:19 EAT, Sun 20 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 282,
+   "title": "fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T05:16:42Z",
+   "merged": "2026-12-20T05:16:46Z",
+   "added": 92,
+   "removed": 26
+  },
   {
    "number": 281,
    "title": "feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates",
@@ -769,19 +782,6 @@
    "merged": "2026-12-13T14:32:06Z",
    "added": 1122,
    "removed": 212
-  },
-  {
-   "number": 222,
-   "title": "feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T14:00:59Z",
-   "merged": "2026-12-13T14:40:23Z",
-   "added": 3416,
-   "removed": 10
   }
  ],
  "ledger": {
@@ -906,6 +906,7 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "62609b27 20 Dec 08:16 fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3) (#282)",
   "0d9a09b1 20 Dec 06:32 feat(orangeseal): Wave 1A 144-frame REAV craft bible (Laws 11-13) & OrangeSeal-only gates (#281)",
   "1a10bf7d 20 Dec 03:07 feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager (#280)",
   "5392560b 20 Dec 01:53 feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV (#279)",
@@ -916,8 +917,7 @@
   "94b431c7 19 Dec 14:08 docs(juju 1.4.3): update Master Diagnostic Map, Dec 19-30 360-script launch playbook & skill YAML quotes",
   "e5b36d41 18 Dec 09:59 fix(juju-lite): stop background auto-refresh scroll reset + upgrade YouTube Guide interactive player (#275)",
   "22df1f62 18 Dec 09:52 feat(juju-lite): overhaul YouTube Guide with 27 real annotated screenshots and 6 animated walkthroughs (#274)",
-  "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)",
-  "1e0c6d98 17 Dec 19:13 feat(juju-lite): permanent private tunnel (Workers VPC + named tunnel), quick tunnel only as backup (1.4.3) (#272)"
+  "88d997c1 17 Dec 19:53 feat(juju-lite): Juju Lite Local - creator's own studio node that works while the Mac is closed (1.4.3) (#273)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 0d9a09b with 5, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 62609b2 with 5, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1046,5 +1046,5 @@
   2,
   3
  ],
- "sheet_written": false
+ "sheet_written": true
 }
