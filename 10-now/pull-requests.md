@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 10:21 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 12:22 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 286 | merged | failure, skipped | feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) | +1719 -4 |
+| 285 | merged | failure, skipped | docs(seals-150): foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit | +205 -0 |
 | 284 | merged | failure, skipped | fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit | +1793 -75 |
 | 283 | merged | failure, skipped | feat(vault-2027): add perpetual 360-script locator CLI, tests, and master map pointers | +698 -15 |
 | 282 | merged | failure, skipped | fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3) | +92 -26 |
@@ -63,8 +65,38 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 229 | merged | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5593 -43 |
 | 228 | merged | failure, skipped | feat(cohesion-143): universal Settings pixel vision bridge, high effort defaults & K2 cache-poison defense | +1893 -98 |
 | 227 | merged | failure, skipped | fix(script-engine): wire Ch1->Ch2 continuity handoff, S2 live-test opening & smart in-history anchor guard | +147 -17 |
-| 226 | merged | failure, skipped | fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet | +35 -15 |
-| 225 | merged | failure, skipped | feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture | +2605 -201 |
+
+## 286. feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3)
+
+## Summary
+- Adds portable **Ardia-first browser & computer-use bridge** (`apps/juju-lite/ardia_browser.py`) auto-detecting `ardia` via `ARDIA_BIN` / `shutil.which("ardia")` / `~/.local/bin/ardia` (zero hardcoded user paths).
+- Implements **per-Seal isolated Ardia Profiles & Containers** inside ONE Ardia app (`RedSeal (@libraryoftehuti)`, `YellowSeal (@YellowSealYT)`, `OrangeSeal (Orange Seal)` via `profiles.create` with NO `shareDataWith`), `ardia browse script --close`, `tabs.hold`/`tabs.release`/`hold_critical_tabs` (Colab A100 & YouTube Studio keep-awake), and automatic fallback to `powers/browser/camoufox_bridge.py` when Ardia is absent/unreachable (Windows Pro x64 / CI / remote creators).
+- Wires `/api/browser/ardia/{status,profile,launch,tabs/hold,launcher/{channel_id}}` in `apps/juju-lite/server.py` with owner/joint RBAC (`_require_own_browser_channel`), strict non-admin privacy-wall scrubbing (private seals & host Mac telemetry zeroed), remote client guidance, and zero regressions on Camoufox endpoints.
+- Documents the **Ardia-First Browser & Computer-Use Protocol** in `AGENTS.md` and `docs/JUJU-V6-LESSONS-AND-MASTER-MAP-143.md` for all agents & DeepSeek workers.
+- Keeps `apps/juju-lite/VERSION` = `1.4.3` and touches **0 protected files**.
+
+## Verification
+- `python3 scripts/juju_law_lint.py` → **8/8 PASS**
+- `python3 -m pytest apps/juju-lite/test_ardia_browser_143.py apps/juju-lite/test_v143_channel_isolation_and_joint_channels.py -q` → **13 passed**
+- Live read-only smoke test: `ardia_browser.ardia_status(include_live=True)` → `ok: true, engine: "ardia", version: "0.2.52", running: true`
+
+## 285. docs(seals-150): foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit
+
+## Summary
+
+Ultra-clean docs-only PR adding `docs/LOT-FOUNDATIONAL-DNA-150.md` — the empirical foundational DNA autopsy of `@libraryoftehuti`, 3-Seal Sovereign Universe Split, Notion `V 3.3` / `V 27.2` synthesis, and pre-voiceover 360-script 2027 vault audit (zero prototype covers, zero template generators, zero protected files touched, `apps/juju-lite/VERSION` untouched at `1.4.3`).
+
+### Key Empirical Findings Captured
+- **All-Time LOT Analytics × Live YouTube Studio (Dec 20, 2026):** Non-S3X owns **64.8%** of `@libraryoftehuti`'s `14.33M` lifetime views and **79.3%** of Dec 2026 evergreen velocity (`92.1%` among tagged catalogue rows). Pairs top Studio revenue Non-S3X leaders (`$13,132` Magic Within You, `$5,089` Money Is Energy, `$3,967` Fasting, `$3,593` Pineal, `$3,430` You're A God) plus 2026 proofs (`Feb 3`: `139K` / `$1,244` `DON'T TELL ANYONE`; `Jan 17`: `123K` / `$1,135` `THIS STORY IS YOU`; `Dec 12`: `not a word.` `$7.54 RPM` / `25 comments` vs Dec 15–20 4-quadrant quilt collapse at `2.0% CTR` / `0 comments`).
+- **25 Real All-Time Winner Scripts vs. 11 Recent `1.4.3` Scripts:** `0/25 (0.0%)` winners open with a cold calendar date/century in the first 50 words vs `7/11 (63.6%)` in `1.4.3` (`11/11` in 80w); median time to first `"you"`/`"your"` is **1.2s** (Mature Ambi `n=12`) vs **19.6s** (`112s` in `O-143-W3`); warning/taboo stakes average **3.17** in first 250w vs **0.55** (median **0.0**). Documents the Top 10 verbatim LOT speaking/hook/structure laws + `VOICE-01`..`VOICE-11` hard-fail gates.
+- **3-Seal Sovereign Universe Split ("Crazy With a Reason / A Tinge of Madness"):** Ironclad non-overlapping territory matrix + 10-topic boundary test table separating RedSeal (`@libraryoftehuti`), YellowSeal (`@YellowSealYT`), and OrangeSeal (`Orange Seal`).
+- **Pre-Voiceover 360-Script 2027 Vault Audit (`VAULT_360_INDEX.json`):** `356/360 (98.9%)` hit `"you"` within 15w, while `319/360 (88.6%)` drop a cold date in first 60w, `267/360 (74.2%)` carry `<2` tension markers in first 250w, `7` RedSeal money/status scripts belong on OrangeSeal, and `4+` RedSeal social-etiquette scripts need spiritual/bodily voltage before A100 voiceovers.
+- **Verified Notion `TN-TTL V 3.3` & `V 27.2` Synthesis + 2026 Market Outliers:** Grounded handoff for Tier-0's `/swarm` (`seals-architect` + `craft-verifier`) to build `SEALS 1.5.0` visual art direction directly on top of `1.4.3`'s proven craft wins.
+
+## Verification
+- `git diff origin/main --stat`: `1 file changed, 205 insertions(+)` (`docs/LOT-FOUNDATIONAL-DNA-150.md` only)
+- `python3 scripts/juju_law_lint.py`: **8/8 passed**
+- `apps/juju-lite/VERSION`: untouched (`1.4.3`)
 
 ## 284. fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit
 
@@ -1171,47 +1203,3 @@ Empirical fixes driven directly by Directive 6 Blind Turing Script Jury Round 2 
 - `longform_script_engine.py`: 3,593 LOC (< 3,600).
 - `overlord_canary.py --fast --branch-only`: PASS.
 - Independent R6 Critic: running next before merge.
-
-## 226. fix(script-engine,polisher): Spoken-Human Turing prompt upgrade & synthetic aphorism slop ratchet
-
-## Summary
-Empirical Blind Turing Jury (Round 1) root-cause fix across 3 disjoint files (`craft_polisher.py`, `longform_script_engine.py`, `test_script_overlord_141.py`):
-
-1. **Spoken-Human Oral Voice Upgrade (`longform_script_engine.py`):**
-   - Upgraded `system_prompt` Laws 1 & 3 + `render_packaging_concept_hook` + `build_seal_script_brief` (`orangeseal` lens) to eliminate the exact 3 AI tells caught unanimously by both blind Turing jurors:
-     - Kill painting-prop recitation aloud (`visuals carry the art while your voice speaks the human stakes`).
-     - Kill rapid-fire 3–4 Wikipedia city-year scene-hopping inside the opening 90 seconds (stay deeply with ONE opening idea or primary witness for 60–90s first).
-     - Kill literary stage directions (`Pull a wooden chair...`, `Freeze on the third second...`) and synthetic dark-psych aphorisms (`hidden ledger`, `status ledger`, `the calmer chair`, `pace broadcasts strain`).
-2. **Turing Synthetic Slop Guard (`craft_polisher.py`):**
-   - Added all 9 Turing-diagnosed synthetic aphorisms & theatrical essay transitions to `_SOFT_SLOP`.
-3. **Round-2 Lane B Polish Locks (`NB1`–`NB3` + Critic R1 `B1`/`B2`):**
-   - Full non-truncated Seal postures (`posture[:380]`), underscore-safe `_AMBI_OWNED_SLUG_RE`, and `_NILOTIC_CHAIN_PAT` handling both single-term `no/without <nilotic>` negations and `"How to Live Without Fear According to Ancient Egypt"`.
-   - Independent R6 Critic (`critic-turing-r2`): **`VERDICT: PASS (0 blockers)`** at `cc13eedf`.
-
-## Test Plan
-- `python3 scripts/overlord_canary.py --fast --branch-only` -> **CANARY: PASS** (`C1`, `C2` 3/3, `C3` 8/8, `C6`) (M)
-- `python3 -m pytest apps/juju-lite/test_script_overlord_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py apps/juju-lite/test_p5_autopolish_prompts_skills_137.py -k "not test_pod_system_prompt_shrank_and_keeps_needles" -q` -> **78 passed** (M)
-- `longform_script_engine.py` = `3,585` LOC (`< 3,600`), `BASE_LONGFORM_SYSTEM_BYTES` & `BASE_BUNDLE` exact lock PASS (M)
-
-## 225. feat(juju-potion-fast): Cohesive 1.4.3 Lane A — 2-Font Interior Lock (Switzer + Palatino Bold), Resolve Word Highlight, Linux OS Box Preservation & Global Star+Vintage Texture
-
-## Cohesive 1.4.3 Lane A Summary
-
-### Deliverables (`C143_1..C143_4`)
-1. **Cross-Platform `Palatino Bold` Bundled in Repo (`C143_1`):** Extracted face index 2 (`('Palatino', 'Bold')`) from macOS `Palatino.ttc` into standalone cross-platform `design/foundry-winners/exact_matches/palatino/Palatino-Bold.ttf` (274,524 B, verified via `fontdue` + `PIL.ImageFont.truetype`, zero `/System/Library/Fonts` runtime dependency on Windows Pro x64 & macOS).
-2. **Strict 2-Font Interior Video Lock + Linux OS Pop-Up Box Preservation (`C143_1`, `C143_4`):**
-   - `Switzer` (pure B&W): ALL centered titles (`center_title`, `subtitle_text`), top concept/chapter headers (`header_text`), and retro Linux OS pop-up box titlebars (retro Linux OS window chrome & `[_][□][X]` buttons 100% intact).
-   - `Palatino Bold`: ALL other interior text (quote blocks, attributions, folio whisper citations, thesis accumulation lines, micro credits).
-   - Rejects all 3rd interior video fonts & `/System/Library/Fonts` paths fail-closed across `crates/juju-potion-fast/src/canvas.rs`, `scripts/formula_stitch.py`, and `scripts/juju_law_lint.py`. `design/foundry-winners/` stays untouched on disk for Seals 1.4.2 packaging.
-3. **DaVinci Resolve `Animated -> Word Highlight` (`Write On Words`) Engine (`C143_2`):**
-   - Pure-Rust Resolve physics in `seal_desk_os.rs`: sequential `Write On Words` (supporting `start_s/end_s`, `start/end`, `t0/t1`, automatic global-vs-local beat normalization), sparse cadence preserved, exact `(x, y, w)` placement (NEVER auto-centered, strict `< floor(0.82*H)` clearance), `#DCF4ED` ink, `#D5F0EA` Highlight Fill (`Softness 2.66`, `Glow 0.33`, `Blend 0.66`, `Outline OFF`, `Background OFF`), crimson `#CC2222` pivot accents, and `pure_bw_only` grayscale lock.
-4. **Global `Star + Vintage` Seamless Baked Texture Layer (`C143_3`):**
-   - `assets/baked_textures/*.mp4` gitignored; canonical fail-loud resolver (`--star-vintage-path` -> `$JUJU_STAR_VINTAGE_PATH` -> `assets/baked_textures/star_vintage_720p24.mp4` -> Mac master).
-   - 3-variant 1080p30 opacity bakeoff (`0.12` vs `0.22` vs `0.38`) won by `V2_Balanced_022` (`0.22`, logged to `runs/decision.tsv`).
-   - EOF-safe `StarVintageStream` respawn (zero FFmpeg `-stream_loop -1 -ss` hang across 49m05s loop wrap), strict `0.0/0` blackout gate on `Breathe` / `blank_breath` / all-null `thesis_black`, and zero cut-boundary fade-edge pops (`breath_env = 0.0`).
-
-### Verification
-- **Rust Tests & Planted-Fault Chaos:** 124/124 tests PASS in worktree (including 2,400 `cohesive_143_chaos` trials + `c143_critic_blocker_regressions_b1_to_b5` + 10,000 `visual_chaos_10k` trials).
-- **Python Gates:** `scripts/juju_law_lint.py` 8/8 PASS, `test_juju_law_lint.py` 8/8 PASS, `test_formula_pipeline_126.py` 40/40 PASS.
-- **Independent Adversarial Critic (Poteto R6):** 3 rounds, all blockers fixed & regression-locked -> **`VERDICT: PASS (0 blockers)`**.
-- **Scope:** Strictly 13 allowed Lane A files, 0 Tier-0 protected hits, 0 peer-worktree overlaps, `zsh.00` voice spend.

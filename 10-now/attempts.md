@@ -1,9 +1,10 @@
 # Attempts, kept and reverted
 
-As of 10:21 EAT, Sun 20 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 762 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 12:22 EAT, Sun 20 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 763 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
+| 12-20 08:37 | o143-w3-reav-v2-harvest | Cleveland CC0 paintings alone can supply 111 eye-passed plates for W3; Prefilter 3964 CC0 paintings to 122 world-positive oils, gate pixel/sat/dedupe to 92, eye review to 31 keep; built 88-item candidate (57 v1 + 31 new), live poo | live pool 169 items, 38 pixel fails, bw 10 of 169 | candidate 88 items, 0 pixel fails, bw 8 of 88 (9.1%), 0 dHash pairs, OS titles pass validator, 4 backdrops present; target 170 NOT met | kept |
 | 12-15 23:45 | yellowseal-w5-lead | rebuilt W5 ships clean through the serialized Rust render; render + post-reav + motionqa + cooldown + vault sync | no film (Batch-1 deleted) | final.mp4 1295.05s, post gate ok, motion 0 freezes, -14.4 LUFS/-1.7 dBTP | kept |
 | 12-15 23:05 | yellowseal-w5-lead | pre-render gate faults are plan/picture faults, not gate faults; D16: folio lead-ins, cutout move, ch3 stage swap, 2 fresh Goddard-city plates | pre_render ok=false (folio 1, named 3, focal 2) | pre_render ok=true (all 0) | kept |
 | 12-14 04:06 | w2-u6a | final rerun of privacy tests at 9f48b238; none (measurement) | pending | 46/46 passed; studio set 128 passed + 1 base timeout; lint 8/8 | kept |
@@ -146,4 +147,3 @@ As of 10:21 EAT, Sun 20 Dec 2026. One row for each change a worker measured (one
 | 11-29 03:25 | map-qa-fix | the keyframe pulse on real stills is the encoder's; same x264 change, measured on the zz-debt-r5 1080 end print | keyframe step 1.30/255 every 0.5 s | 0.42 falling to 0.12/255 | kept |
 | 11-29 02:57 | map-qa-fix | camera sounds land 3 frames late; tmsound.py places the take so its onset lands 1/fps after t_event | +0.095 s on 17 camera cues | +0.033 s on 46 of 46 cues; test_tmsound PASS | kept |
 | 11-29 02:57 | map-qa-fix | held views and keyed moves freeze while the voice and the year run; fit.rs hold_push 1.56 %/s on same resolved keys + scene.rs one-speed moves on one subject (with the x264 fix) | zz-debt-r5 1080: 19.5 s unplanned frozen (15 stretches) | 0.0 s unplanned frozen; odds check 0 faults; -13.8 LUFS -1.5 dBTP | kept |
-| 11-29 02:54 | script-checks | F5's 40 s floor refuses winners; refit it from the training winners' spread; floor = lower quartile of training winners' median question gaps (15 s), live from scripts.json coded.fitted | floor 40 s: 3 of 10 training winners clear it (Measured) | floor 15 s: 8 of 10 clear it; F5 held out still 1/3 vs 1/7 because 6 of 10 winners break the fixed 120 s clause (Measured) | kept |
