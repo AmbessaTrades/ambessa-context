@@ -1,32 +1,38 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 02:14 EAT, Sun 20 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 04:16 EAT, Sun 20 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 02:14 EAT, Sun 20 Dec 2026. Last sheet: 00:13 EAT, same day.</p>
+<p>As of 04:16 EAT, Sun 20 Dec 2026. Last sheet: 02:14 EAT, same day.</p>
 <ul>
-<li>Four commits on main since the last sheet, newest first: 5392560b (01:53), 2fde3893 (01:49), af9e7b7f (01:36), a7ed99a6 (01:30). Main head is now 5392560b. It was 37d5523f.</li>
-<li>PR 277 (DeepSeek V4.1-Flash harness, a self-learning loop, FLAC auto-archive), PR 278 (SEALS 1.5.0 CTR test lab), and PR 279 (six SEALS 1.5.0 archetypes and a 462-row Notion table) are merged.</li>
-<li>Commit af9e7b7f has no PR number. It adds the ABV V9 voice training pipeline and a resumable batch voicer for 90 scripts. Whether it changes the Fish Drama 3 defaults is not on record.</li>
-<li>Paid calls: 15,516, $52.8834. It was 15,413 and $50.9953: 103 calls and $1.8881 more.</li>
-<li>Mac load (1, 5, 15 min): 5, 8, 11. It was 2, 2, 3.</li>
-<li>Agent transcripts written in the last 10 minutes: 0.</li>
-<li>Unchanged: 0 PRs open, 58 merged, 2 closed. Finish check 1 of 23. No whole-film runs on disk. The live agent page did not answer.</li>
-<li>Messages, worker reports and day log: none.</li>
+<li>One new commit on main: 1a10bf7d (20 Dec 03:07), PR 280, "360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager". Main head is now 1a10bf7d. It was 5392560b. Checks not on record. Not tested.</li>
+<li>GitHub did not answer, so the PR count is unknown now. Last known (02:14): 0 open, 58 merged, 2 closed.</li>
+<li>The lead reports work from 03:19 to 04:16 on picture sourcing for three title sets: Red, Yellow and Orange. Red and Yellow are complete per the lead. Orange is partly done. Details below.</li>
+<li>Mac load (1, 5, 15 min): 4, 4, 3. It was 5, 8, 11.</li>
+<li>Paid calls: 15,516, $52.8834. Unchanged.</li>
+<li>Unchanged: agent transcripts written in the last 10 minutes: 0. Finish check 1 of 23. No whole-film runs on disk. Logged attempts 628 kept, 77 reverted, 55 inconclusive. The live agent page did not answer.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>Judged by whoever is named. "Reported" means not judged by Ambi.</p>
 <p><b>Worked (reported)</b></p>
 <ul>
-<li>Yellow render, worker: both automatic checks pass before and after the render. 0 black flashes, 0 frozen moments.</li>
-<li>Juju Lite 1.4.3 PRs carry fix titles. Judged by titles only, not tested here.</li>
+<li>Red picture set: 12 JPEGs, each at least 1000×700 by the lead's size check. The lead says several slots are weak or off-brief and asked for review before packaging.</li>
+<li>Yellow picture set: 12 JPEGs, all past the same size check. The lead flags: Y04 hero 2 is an object photo, not an optics plate. Y08 split right is Middle Egypt, not Cairo. Y08 hero 2 and split left are under 1200 px wide.</li>
+<li>Orange: O07 picks made (lead). O07 split right is Mughal-style, not a caliph. O06 split left is a carved seal, not a bamboo slip.</li>
+<li>Yellow render, worker (19 Dec 03:59): both automatic checks pass before and after the render. 0 black flashes, 0 frozen moments. Not confirmed on disk.</li>
 </ul>
 <p><b>Failed or open</b></p>
 <ul>
-<li>Yellow is not ready to upload (worker). C1 is flagged for nudity. C1 to C3 show art that does not appear in the film. 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.</li>
-<li>French page: the highlight starts about 6 s before the quote is spoken. Fixing it needs a compiler change (worker).</li>
+<li>Art Institute of Chicago: every request blocked (403, Cloudflare). Dropped (lead).</li>
+<li>Met v1 search retired (410). v1.1 used (lead).</li>
+<li>Wikimedia rate limits (429). One Cleveland download cut short (lead).</li>
+<li>Orange: O01 split left and O06 split right were empty at 04:13. A re-run with retries is planned. Not reported done.</li>
+<li>Red gaps (lead): the Lalibela photo is modern. The R08 split right figure is a prince, not a monk. No Friedrich and no Ge'ez scripture. Heroes are mostly portrait, not landscape. Dark open space not checked.</li>
+<li>Yellow gaps (lead): no clean 17th-century optics plate. No usable Nabta Playa photo. Ibn al-Haytham's eye manuscript not found. Ibn Tulun and Al-Azhar gave only minbar panels and modern photos.</li>
+<li>Yellow not ready to upload (worker). C1 flagged for nudity. C1 to C3 show art not in the film. 15 French national library (BnF) pictures are licensed for non-commercial use only, on a channel that earns ads. Not fixed on record.</li>
+<li>The French page highlight starts about 6 s before the quote is spoken. Fixing it needs a compiler change (worker).</li>
 <li>Narration still sounds synthetic to the listening check, Earshot (worker).</li>
 <li>Voice was sped up 4% for chapters 1 to 6 before the Yellow render (worker).</li>
-<li>About 165 tile rejections (lead): mostly modern photographs shown as old art, plus watermarks and text banners. No re-sourcing on record.</li>
+<li>About 165 tile rejections (lead): mostly modern photographs shown as old art, plus watermarks and text banners. The new sets are not linked to these on record.</li>
 </ul>
 <p><b>Ambi's refusals (his sense, not softened)</b></p>
 <ul>
@@ -41,17 +47,18 @@
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none. Newest film run: none listed.</li>
-<li>Yellow: render reported done 03:59 on 19 Dec (worker). Not confirmed on disk. Build named W4 by the lead and W5 by the worker.</li>
+<li>Yellow render reported done 03:59 on 19 Dec (worker). Not confirmed on disk. Build named W4 by the lead and W5 by the worker.</li>
 <li>Beat count: 133 (lead) against 153 (worker, 16 Dec). Not reconciled.</li>
-<li>Last lead report: 04:12 on 19 Dec. The Acts 1 to 2 swapper was running then. Its state is unknown.</li>
+<li>The lead's last report before today was 04:12 on 19 Dec, when the Acts 1 to 2 swapper was running. Its state is unknown.</li>
+<li>Picture sets on disk per the lead: Red 12, Yellow 12, Orange partial. Each has a manifest with credit and source.</li>
 <li>Rust: 53,993 lines in 11 crates. Skills: 60.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
 <li>Rooms drawn: 0. Decisions recorded: 0.</li>
 <li>Ambi's decision (13 Dec, via TEHUTI): the fleet learns what each screen is for before any redesign.</li>
-<li>Juju Lite 1.4.3 PRs 261 to 276 merged 15 to 19 Dec, by title only, not tested in a browser here. They cover a studio node that runs while the Mac is closed, a private tunnel and relay that keep the studio address fixed, a file-leak fix, a YouTube Guide with 27 screenshots and 6 GIFs, a scroll-reset fix, and verified 8 MB chunked MP4 downloads.</li>
-<li>New on 20 Dec, by title only: PRs 277 to 279 (AI harness, SEALS 1.5.0 archetypes).</li>
+<li>Juju Lite 1.4.3 PRs 261 to 276 merged 15 to 19 Dec, by title only, not tested in a browser here. They cover a studio node that runs while the Mac is closed, a private tunnel and relay, a file-leak fix, a YouTube Guide with 27 screenshots and 6 GIFs, a scroll-reset fix, and verified 8 MB chunked MP4 downloads.</li>
+<li>PRs 277 to 280, by title only: a DeepSeek V4.1-Flash harness with a self-learning loop and FLAC auto-archive; a SEALS 1.5.0 CTR test lab; six SEALS 1.5.0 archetypes and a 462-row Notion table; and the 360-slot continuity plan.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
@@ -62,15 +69,14 @@
 <h2>Agents running now</h2>
 <ul>
 <li>Running agents: unknown. The live agent page did not answer.</li>
-<li>Agent transcripts written in the last 10 minutes: 0. Mac load is 5, 8, 11. Cause not on record.</li>
-<li>Logged attempts: 628 kept, 77 reverted, 55 inconclusive.</li>
-<li>Worker: no report on record since the Yellow render was reported done (03:59, 19 Dec).</li>
-<li>Lead: no report on record since 04:12, 19 Dec.</li>
+<li>Agent transcripts written in the last 10 minutes: 0. Mac load is 4, 4, 3.</li>
+<li>The lead reports work from 03:19 to 04:16 on 20 Dec, its newest message at 04:16.</li>
+<li>Worker: no report on record since the Yellow render (03:59, 19 Dec).</li>
 </ul>
 <h2>Money spent on services</h2>
-<p>Total $52.8834 over 15,516 calls. Last sheet: $50.9953 over 15,413.</p>
+<p>Total $52.8834 over 15,516 calls. Unchanged since 02:14.</p>
 <ul>
-<li>Inworld $16.6296 (2,256 ok, 35 failed; last ok 20 Dec 01:58 EAT). It was $14.7437. Most of the rise.</li>
+<li>Inworld $16.6296 (2,256 ok, 35 failed; last ok 20 Dec 01:58 EAT). Cause of failures not on record.</li>
 <li>DeepSeek $11.1571 (7,357 ok, 24 failed; last ok 20 Dec 01:26 EAT).</li>
 <li>OpenRouter $12.368 (5,574 ok, 49 failed; last ok 28 Nov 18:45 EAT).</li>
 <li>Google $11.7224 (170 ok, 16 failed; last ok 9 Dec 10:35 EAT; balance −CA$4.67, read 9 Dec).</li>
@@ -80,23 +86,26 @@
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>Every PR, including 277 to 279, shows checks FAILURE and SKIPPED. Cause not confirmed.</li>
-<li>Not tested: main head 5392560b and every PR after 261. No check on record passes.</li>
-<li>Inworld failures rose from 15 to 35 since the last sheet. Cause not on record.</li>
-<li>Mac load is rising while no transcripts are written and the running agents are unknown.</li>
+<li>PRs: GitHub did not answer. Last known: every PR, including 277 to 279, showed checks FAILURE and SKIPPED. Cause not confirmed. No checks on record for PR 280.</li>
+<li>Not tested: main head 1a10bf7d and every PR after 261. No check on record passes.</li>
+<li>Inworld: 35 failures. Cause not on record.</li>
+<li>Mac load is falling. The cause of the earlier rise and of 0 transcripts is not on record.</li>
 <li>Yellow: not ready to upload (C1 nudity flag, C1 to C3 thumbnails, 15 BnF pictures). Render not confirmed on disk.</li>
-<li>Voice: the code still defaults Orange and Yellow to Fish Drama 3 in three places. Ambi's 15 Dec order (all seals on abv_v9) is not carried out in the code.</li>
+<li>Orange picture set incomplete: two slots empty at 04:13.</li>
+<li>Red set: Lalibela photo modern, one figure a prince, two requested subjects missing.</li>
+<li>Voice: the code still defaults Orange and Yellow to Fish Drama 3 in three places. Ambi's 15 Dec order (all seals on abv_v9) is not carried out in the code. Commit af9e7b7f adds the training pipeline; whether it changes these defaults is not on record.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
 <li>Yellow film: approve or reject. The worker says it cannot upload until the thumbnails and BnF pictures are fixed.</li>
 <li>Thumbnails C1 to C3: C1 is flagged for nudity, and C1 to C3 show art not in the film. Remake or retire.</li>
 <li>The 15 BnF pictures: clear the licence, or swap them out.</li>
+<li>Red picture set: review before packaging (lead, 04:04). Decide on the Lalibela photo: keep it, or replace it with a historical source.</li>
 <li>Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
-<li>Pull requests: 0 open, 58 merged, 2 closed</li>
+<li>Pull requests: GitHub did not answer</li>
 <li>Paid calls in the test ledger: 15516, $52.8834 in all {deepseek: 11.1571, openrouter: 12.368, google: 11.7224, inworld: 16.6296, unsettled: 0.7183, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7357 ok, 24 refused or failed, last ok 20 Dec 01:26 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2256 ok, 35 refused or failed, last ok 20 Dec 01:58 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 53,993 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
@@ -106,7 +115,7 @@
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 628 kept, 77 reverted, 55 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [5, 8, 11]</li>
+<li>Mac load (1, 5, 15 min): [4, 4, 3]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>
