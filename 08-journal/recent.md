@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 14:27 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:29 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-20 15:37 EAT — MUNGURA — Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 917c52d5)
+- Ambi asked for a read-only architecture memo on Juju 1.4.3 to 1.5.0 (seals 150 DNA), with zero git edits, commits or code changes.
+- Read the subagent syntheses, the 150 DNA doc, the art library proofs and the analytics JSON, and checked the key numbers against the raw data.
+- The genome was built from textless base-art prompts, though the shipped covers carry words. No file holds a click rate; thumbnail_experiments has 0 rows.
+- The 40.2x topic gap is a selection effect. The losers sheet mixes December and lifetime views. Median video length rose from 17 to 41 min, which explains most of the retention drop.
+- Memo written to runs/seals_150_dna/FABLE_52_ADVISOR_ARCHITECT_MEMO.md. Verdict: the four proof covers are not ship-ready. Ambi's decision on the corrected plan is still open.
+- Files changed: runs/seals_150_dna/FABLE_52_ADVISOR_ARCHITECT_MEMO.md
+- Status: complete — memo written on disk; advisor-only, no code, git or commit changes.
 
 ---
 
