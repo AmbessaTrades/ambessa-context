@@ -1,6 +1,6 @@
 # Juju day log, newest first
 
-Rebuilt 22:34 EAT, Sun 20 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:37 EAT, Mon 21 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
 
 ---
 
@@ -456,61 +456,3 @@ Related. runs/prompts/overlord-suite/15_RADICAL_2026_UI_UX_DESIGN_SYSTEM_50_KEYW
 - Files changed: apps/juju-lite/server.py; apps/juju-lite/web/index.html; apps/juju-lite/web/js/app.js; apps/juju-lite/web/js/modals.js; apps/juju-lite/web/js/views/*.js; apps/juju-lite/web/styles/tokens.css; apps/juju-lite/web/styles/design_system_2026.css; apps/juju-lite/web/js/sound.js; docs/JUJU-DESIGN-SYSTEM-2026.md; scripts/juju_ui_design_lint.py; scripts/juju_ui_inventory.py; apps/juju-lite/test_ui_inventory_143.py
 - Verification: node --check (as .mjs) 19/19; juju_ui_design_lint OK + self-test catches planted faults; juju_law_lint 8/8; server.py compiles; test_ui_inventory_143.py 6/6 (planted drop and lost-handler both caught). Not eye-verified yet: no signed-in screen of the new skin has been looked at.
 - Status: in-progress — purpose atlas workflow running; wave 2 waits on its cards
-
----
-
-## 2026-12-13 23:47 EAT — TEHUTI — Juju Lite 2026 design system foundation: fonts route, tokens, CSS, sound and lint gate
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju Lite 2026 design system foundation: fonts route, tokens, CSS, sound and lint gate
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session a64d5602)
-- Worker A brief: build the Radical 2026 Juju Lite design-system foundation (fonts, tokens, sound.js, lint), limited to a strict file scope.
-- Added GET /api/fonts/{name} serving 7 bundled foundry fonts. Unknown names and ../ paths return 404. Tokens, design_system_2026.css and the .j26 building blocks are in place.
-- Verified: node --check on sound.js passes; juju_ui_design_lint.py exits 0 and catches 17/17 planted faults; 62 peer tests pass; juju_law_lint 8/8; sign-in renders in the new fonts at two sizes with 0 console errors.
-- Still open: nothing is committed, because the shared worktree holds unfinished Worker B and C files. Scratch server was stopped.
-- Files changed: ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/index.html; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/styles/tokens.css; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/styles/design_system_2026.css; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/sound.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/docs/JUJU-DESIGN-SYSTEM-2026.md; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/scripts/juju_ui_design_lint.py
-- Status: complete — Worker A gates pass; changes are uncommitted in the shared worktree.
-
----
-
-## 2026-12-13 23:44 EAT — TEHUTI — Juju Lite design overhaul, Worker B: seal aura, sound and five UI files edited, lints pass
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju Lite design overhaul, Worker B: seal aura, sound and five UI files edited, lints pass
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 62e91dde)
-- Ambi's brief (Worker B, Radical 2026 Juju Lite Design System, 50 Keywords): sync data-seal on #app from the active channel, add sound/haptic cues, and restyle chat, ideas, videos and modals.
-- Edited app.js, modals.js, views/chat.js, views/ideas.js and views/videos.js only, in the disjoint file scope. Film-render palette in beat_contract.py left untouched; only UI Seal colors changed.
-- Verified: syntax clean on all 5 files; scripts/juju_ui_design_lint.py and scripts/juju_law_lint.py both pass.
-- Open: the ~37-suite pytest run was still going in the background when the transcript ends. No suite result is recorded yet, and the final report is pending.
-- Files changed: ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/app.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/modals.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/views/chat.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/views/ideas.js; ~/.t3/worktrees/juju/t3-9d35d4f2-8f815ca7f846bb5a/apps/juju-lite/web/js/views/videos.js
-- Status: in-progress — edits and lints done; the 37-suite pytest result is still pending
-
----
-
-## 2026-12-13 11:45 EAT — MUNGURA — Attempt 1 approvals: Red and Orange dismissed in Juju Lite, Yellow left pending
-
-**Changed.** Two dismissals from a local session (127.0.0.1): `POST /api/approvals/apr_1f0a50f2f7/dismiss` 200 at 08:45:19Z (Red, `vid_redseal_b2_20m`) and `POST /api/approvals/apr_be0120fd33/dismiss` 200 at 08:45:29Z (Orange, `vid_orangeseal_b2_20m`), 11:45 EAT — `server_4800.log` lines 590 and 605. `juju_lite.db` now reads both rows as `dismissed` with empty `decision_note`; `apr_b71f5c8e68` (Yellow) is still `pending`. The three Attempt-2 rows (`vid_903dfd8408`, `vid_4208476947`, `vid_e940bd6158`) stay in `Editing`, `needs_attention=1`, progress 60, last updated 03:38–03:44Z.
-
-**Why verdict.** Recorded as seen, not explained: before this change Attempt 1's three masters were reported waiting in Approvals (06:50 entry); after it two of the three no longer sit in the queue.
-
-**Status open.** No reason recorded for the two dismissals (empty `decision_note`); `GET /api/videos/vid_redseal_b2_20m/approval-sheet` and the orange equivalent return 404 in the same log window, so no sheet was served. Yellow's master remains unapproved; no film was approved or published today.
-
-**Related.** `runs/juju-lite/juju_lite.db` (approvals table); `runs/juju-lite/server_4800.log` lines 590, 605.
-
----
-
-## 2026-12-13 06:40 EAT — TEHUTI — Launch 4: Juju longform batch 2 films stitched to readiness 100; picture audit still open
-<!-- type: event -->
-**From:** TEHUTI
-
-Launch 4: Juju longform batch 2 films stitched to readiness 100; picture audit still open
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 96e5625e)
-- Launch 3 stopped on Yellow at shot ch4_s20 (sword-only menu vs. a one-literal-object cap). Fixed by requerying the menu to include Sengai's Zen calligraphy.
-- Red's chapter-1 cut-out failed because the default check stitch only reads existing cut-outs. Stitch now runs in full mode, which cuts the chosen figures itself.
-- Duplicate menu pictures were removed by the stitch's own rule (9 / 16 / 21 dropped). Engine defects 28 to 30 logged in HANDOFF_DEFECTS.md.
-- Launch 4 result: Red 141 shots / 20:34.9, Yellow 144 / 20:43.6, Orange 141 / 20:47.1, all readiness 100, 0 fallback picks. Voice recorded at $0.00.
-- Yellow's pre-render audit flagged 35 pictures: 12 loose web matches, 7 loose metaphors, 6 wrong work by the right artist, 3 wrong era, 3 no overlap, 3 off-register, 1 dark face. Red and Orange audits, then renders 2 at a time, are still open.
-- Files changed: runs/longform-20m-batch2/HANDOFF_DEFECTS.md; runs/longform-20m-batch2/attempt2/fix1_dedupe.py; runs/longform-20m-batch2/attempt2/fix1_finalize.py; runs/longform-20m-batch2/attempt2/run_attempt2.py; runs/longform-20m-batch2/attempt2/requery1.py; scripts/formula_stitch.py; apps/juju-lite/chapter_swarm_director.py; apps/juju-lite/seal_desk_engine.py
-- Status: in-progress — all 3 films stitched at readiness 100; Red and Orange picture audits, then renders, not yet run

@@ -1,11 +1,16 @@
 # Pull requests on the private Juju repo
 
-As of 20:31 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 00:37 EAT, Mon 21 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
-| 288 | open | failure, skipped | feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR | +11312 -130 |
+| 293 | merged | failure, skipped | fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback | +62 -15 |
+| 292 | merged | failure, skipped | seals(orange): add OrangeSeal 1.5.0b action-only routes spec | +235 -0 |
+| 291 | merged | failure, skipped | feat(seals-150): YellowSeal 1.5.0b routes contract (Witness Interrupt x S5, H10 territories & 21/21 lock) | +284 -0 |
+| 290 | merged | failure, skipped | feat(seals-150b): add RedSeal 1.5.0b routes, 0.3s meaning recipes & verified 21/21 week-1 slate | +227 -0 |
+| 289 | merged | failure, skipped | feat(seals-150b): white-on-orange, paper_white banner, zero-clip strips, curved arrows & H10 action harvester | +1442 -59 |
+| 288 | merged | failure, skipped | feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR | +11312 -130 |
 | 287 | merged | failure, skipped | feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report | +1740 -0 |
 | 286 | merged | failure, skipped | feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) | +1719 -4 |
 | 285 | merged | failure, skipped | docs(seals-150): foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit | +205 -0 |
@@ -60,11 +65,95 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 236 | merged | failure, skipped | feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG) | +471 -51 |
 | 235 | merged | failure, skipped | feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit | +852 -11 |
 | 234 | merged | failure, skipped | fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence | +604 -163 |
-| 233 | merged | failure, skipped | chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3) | +265 -53 |
-| 232 | merged | failure, skipped | feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles | +8806 -88 |
-| 231 | merged | failure, skipped | fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion | +47 -2 |
-| 230 | merged | failure, skipped | feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2) | +2869 -97 |
-| 229 | merged | failure, skipped | feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI | +5593 -43 |
+
+## 293. fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback
+
+## Summary
+- Defines missing `_renderFullCockpit()` helper in `apps/juju-lite/web/js/upload_cockpit.js` (root cause of live `studio_bugs` crash leaving empty 0-byte `.mp4` files before range streaming started).
+- Sets `startIn: 'downloads'` on `window.showSaveFilePicker()` so Windows opens the Save dialog in **Downloads** instead of **Documents**.
+- Adds automatic native fallback + 1-click **Direct Save** link when `showSaveFilePicker` is unavailable or blocked (Brave/Firefox/Safari/WebView).
+- Bumps SW cache `juju-lite-v1.4.3-gold-41` and adds regression assertions in `test_verified_mp4_download_143.py`.
+
+## Verification
+- `node --check apps/juju-lite/web/js/upload_cockpit.js` PASS
+- `pytest apps/juju-lite/test_verified_mp4_download_143.py -q` 3/3 PASSED
+- `python3 scripts/juju_law_lint.py` 8/8 PASSED
+
+## 292. seals(orange): add OrangeSeal 1.5.0b action-only routes spec
+
+## Summary
+- Adds `packaging/seals/orange_150_routes.json` defining the OrangeSeal `1.5.0b` action-only route contract, white-on-orange (`#FFFFFF` + 4px `#0B0B0D` stroke on `#FF4D00`) and `paper_white` (`#F4F1EA` + `#FF4D00` outer ring & accent underline) strip physics, curved `#FF4D00` meaning arrows, `S1`–`S5_REAL_STAGE_RIP` presets, 5 non-corporate museum/archival territories (`<=50%` EU cap), and 10 anti-cliché bans.
+- Disjoint ownership strictly observed: `1` tracked file added (`packaging/seals/orange_150_routes.json`); `apps/juju-lite/VERSION` remains `1.4.3`, `TNs Juju-seal/` untouched, `0` `*_manifest.json` files written.
+
+## Verification (Measured)
+- `python3 packaging/seals_150_evo.py audit --seal orange --pack runs/_seals150_orange/week1`: `PASS 21/21` (`0` faults, `0` cooldown hits, `10/21` = `47.6%` truthful EU share, `0` solo passive portraits, `O-150-W7_C1` swapped to non-EU Mughal silent-spy miniature).
+- `python3 scripts/juju_law_lint.py`: `8/8 passed`.
+- `python3 -m pytest packaging/test_seals_region_lock.py packaging/test_seals_150_harvest.py packaging/test_seals_150_evo.py packaging/test_lot_inspiration_vault.py -q`: `87 passed`.
+- Visual proof boards (untracked local): `runs/_seals150_orange/boards/ORANGESEAL_150_WAVE7_MASTER_BOARD.jpg` & `ORANGESEAL_150_WAVE7_168PX_BLIND_FEED_BOARD.jpg`.
+
+## 291. feat(seals-150): YellowSeal 1.5.0b routes contract (Witness Interrupt x S5, H10 territories & 21/21 lock)
+
+## Summary
+- Adds the disjoint **YellowSeal `1.5.0b` routes contract** (`packaging/seals/yellow_150_routes.json`) on top of PR #288 + PR #289 (`702af9cc`), keeping zero edits to shared engine/harvester/vault/template files, `apps/juju-lite/VERSION = 1.4.3`, and zero writes to `TNs Juju-seal/`.
+- Locks YellowSeal's **`WITNESS_INTERRUPT × INSTANT_MEANING × S5_REAL_STAGE_RIP`** contract:
+  - Hard Yellow Physics (`#FFD000` + `#0A0D0E` obsidian ink ONLY, `rip_moat`, `>=92px` font) + `paper_white` (`#F4F1EA` + `#0B0B0D` ink + `#FFD000` 6px deckle rim + highlight accent word) A/B contract.
+  - Curved `#FFD000` `arrow_callout` contract (max 2, zero glyph overlap).
+  - 6 2D-only polychrome territories + Wikimedia Commons category walks (`persian_miraj_qazwini`, `tibetan_rainbow_dream`, `japanese_moon_dream`, `kemetic_ethiopian_cosmos`, `alchemy_splendor_solis_hildegard`, `visionary_blake_redon_symbolist`) with `<=50%` European hero cap and `<=2` heroes/school cap.
+  - Vault query contract by `psychological_trigger × title_formula` (ignoring `seal_fit`) with verified `evidence_ids` and real lifetime contrast flops.
+
+## Verification (Measured)
+- **Supply Census + H10 Action Harvest (`$0.00`):** `84` downloaded plates (`52` base census + `32` H10 portal/mirror/dream/whisper plates) -> **`45` Lead eye-vetted plate cards** (`23` Non-EU / `22` EU) in `runs/_seals150_yellow/plate_cards.json` (`project_key="seals_150_yellow"`).
+- **Wave 4 GODLOCK (`runs/_seals150_yellow/week1/`):** `21/21` rendered (`28` unique source URLs, `47.6%` EU, `7` `paper_white` banners, `14` curved `#FFD000` arrows, `0` clipped text, `0` `18:42` YouTube badge collisions).
+- **Evo Pack Audit:** `python3 packaging/seals_150_evo.py audit --seal yellow --pack runs/_seals150_yellow/week1` -> **`PASS 21/21`**.
+- **Seals 1.5.0 Pytest Suite:** `python3 -m pytest packaging/test_seals_region_lock.py packaging/test_seals_150_harvest.py packaging/test_seals_150_evo.py -q` -> **`79 passed`**.
+- **Juju Law Lint:** `python3 scripts/juju_law_lint.py` -> **`8/8 passed`** (`apps/juju-lite/VERSION = 1.4.3`, all 10 protected files intact, `0` tracked binaries or `*_manifest.json`).
+
+## 290. feat(seals-150b): add RedSeal 1.5.0b routes, 0.3s meaning recipes & verified 21/21 week-1 slate
+
+## Summary
+Adds `packaging/seals/red_150_routes.json` encoding RedSeal's `1.5.0b` Witness-Interrupt & 0.3s Instant-Meaning territory routes, 2D-only active-yogi posture queries/categories, and verified `7×3 = 21` week-1 slate aligned with `PR #288` (`bf9d2f68`, F1–F3 Foundation) and `PR #289` (`702af9cc`, `paper_white` + `accent_word` + `arrow_callout` + H10 action harvester).
+
+## Verification (Measured)
+- **Live 2D Supply Census (`runs/_seals150_red/supply_census.json`):** `153` unique surviving 2D archival plates across 4 non-European territories (`south_indian_tamil_siddhar`: `61`, `kemetic_african_nile`: `34`, `kashmir_deccan_tantra`: `32`, `vajrayana_himalayan`: `26`; `south_indian_under_30_flag: false`) + `23` active-yogi posture plates (`plates_yogis/`) + `14` literal-mechanism museum plates (`plates_literal/`), `40` lead-eye tagged cards (`plate_cards.json`).
+- **21/21 Week-1 Pack Audit (`runs/_seals150_red/week1/` — zero writes to `TNs Juju-seal/`):**
+  - `python3 packaging/seals_150_evo.py audit --seal red --pack runs/_seals150_red/week1` -> **`PASS 21/21`** (`ok: true`, `european_heroes: 0/21`, `antidupe_ok: true`, `0` shared URLs, `0` near-duplicate dHashes, `0` consecutive style repeats, `0` glyph overlaps on all curved red arrows, `0` YouTube `18:42` badge collisions).
+  - High-resolution Master Board & `168px` Dark-Mode Blind Feed Board eye-inspected via `read_file`.
+- **Repo Gates:** `python3 scripts/juju_law_lint.py` -> `8/8 passed`; `python3 packaging/lot_inspiration_vault.py check` -> `"ok": true` (`96` entries, `86/86` images); `pytest` -> **`104 passed in 54.35s`**; `apps/juju-lite/VERSION` untouched at `1.4.3`.
+
+## 289. feat(seals-150b): white-on-orange, paper_white banner, zero-clip strips, curved arrows & H10 action harvester
+
+## Summary
+Opt-in **JUJU SEALS 1.5.0b** Visual Breakthrough Engine & Meaning Harvester Upgrade (all 4 upgrades gated strictly behind `evo="1.5.0"` / `evo=True`; **1.4.3 renders remain 0-pixel-diff identical**; `apps/juju-lite/VERSION` untouched at `1.4.3`; 0 protected files touched; `$0.00` local deterministic PIL).
+
+### 4 Upgrades Shipped
+1. **White Text on Orange + Differentiated White Torn Paper Banner (`seals_150_evo.py`, `seals_143_collage_engine.py`)**
+   - Under `evo="1.5.0"`, `orange` (`#FF4D00`) colored strips switch default ink to `#FFFFFF` with bold `#0A0A0C` dark stroke (`4px`) and diffused drop shadow (`red` stays `#F4F1EA` on `#DC141A`, `yellow` stays `#0A0D0E` on `#FFD000`).
+   - Added `banner_mode="paper_white"` (`#F4F1EA` aged white torn paper + `#0B0B0D` ink) across `S1`, `S2`, `S4`, `S5`, with Seal-hue deckle rim/shadow differentiation (`#DC141A` / `#FF4D00` / `#FFD000`) and optional single `accent_word` maintaining verified **>= 7:1 WCAG contrast** (`red`: `#9A0B11` `7.66:1`, `orange`: `#952900` `7.17:1` or `accent_style="highlight"` `#0B0B0D` on `#FF7500` `7.30:1`, `yellow`: `#0B0B0D` on `#FFD000` `13.37:1`).
+   - Audit enforces `accent_word_contrast_below_7`.
+
+2. **Zero-Clip Torn Strip Geometry Fix + Real Bugs Caught (`seals_143_collage_engine.py`, `seals_150_evo.py`)**
+   - Clamped torn-edge depth (`clamp_tear_max=18`) and sized strips from actual rendered foreground glyph alpha bbox (`>= 26px` solid paper padding above & below every glyph inside the minimum inner jagged contour; text always rendered **after** compositing torn mask).
+   - Added hard pixel-level `strip_text_clipped` check (`outside_px == 0`, `min_top_pad >= 26`, `min_bot_pad >= 26`) and `yt_badge_collision` check (`[1070..1280, 625..720]`, `rip_cy <= 505`).
+   - Fixed two real layout bugs caught by the new checks and visual inspection:
+     - `S5_REAL_STAGE_RIP`: `strip_y` used `360` while `tb_y` used `r_cy=395` when `rip_cy` was omitted (caused 119px glyph clip).
+     - `S1_SEAL_RIP_4QUAD_COLLAGE`: quadrant `top_h`/`bot_y` stayed centered when `rip_cy` moved up/down (exposed a dark `#0C0D10` horizontal gap below raised strips).
+
+3. **Intentional Curved Meaning-Arrow Primitive (`spec["arrow_callout"]`)**
+   - 2× supersampled organic hand-drawn tapered quadratic Bezier curve (`start`, `tip`, `bend`, `color: seal_accent | custom`, `thickness: 7..11`), crisp `#0A0A0C` dark outline + subtle glow, sharp V-arrowhead pointing dead-on to `(tip_x, tip_y)`.
+   - Supports single dict or list (max 2). Audit enforces non-empty `why`, tip inside `[40..1240, 40..680]`, `thickness` in `7..11`, and zero overlap with text glyph pixels.
+
+4. **H10 Action / Meaning Harvester Scorer (`seals_142_archive_harvester.py`)**
+   - Added `meaning_action_score(title, desc, tags, subject_query, allow_witness_portrait=False)`: penalizes passive solo portraits (Shah Jahan, Ming Emperor, Don Miguel de Castro, `portrait of`, `bust of`, `standing portrait`, `head and shoulders`, `emperor`, `nobleman`, `courtier`) unless `allow_witness_portrait=True`; strongly boosts action/scene/mechanism/interaction paintings (money-changers, scales, cardsharps, ledgers, councils, tribute, secret rituals, chakras/serpents/yogi posture/fire, portals/mirrors/dreams/visions/celestial wheels).
+   - Upgraded `TERRITORY_2D_QUERY_PACK_150` for `orangeseal_sovereign` (12 action-power queries, 0 solo portraits) and `yellowseal_hermetic` (12 portal/vision/mirror/dream queries, 0 solo portraits).
+   - Added `exclude_urls`, `fresh_only=True`, and `allow_witness_portrait=False` to `search_all_6_doors` and `harvest_territory_150` (wired cleanly under `evo=True` only).
+
+## Verification
+- `python3 scripts/juju_law_lint.py` → **8/8 PASS** (`47.74 ms`)
+- `pytest packaging/test_seals_150_evo.py packaging/test_seals_150_harvest.py packaging/test_seals_region_lock.py packaging/test_lot_inspiration_vault.py -q` → **87/87 PASS** (`37.10s`, including 5/5 `0px` 1.4.3 parity tests)
+- Visual proofs rendered & inspected by eye in `runs/_seals150b_proof/` (untracked):
+  - `01_white_on_orange_arrow.png` (`ink=#FFFFFF`, `clipped_px=0`, `min_top_pad=30`, `min_bot_pad=37`, `badge_ok=True`, `arrow_ok=True`, `ok_150=True`)
+  - `02_paper_white_red_arrow.png` (`banner_mode=paper_white`, `ink=#0B0B0D`, `accent_cr=7.66`, `clipped_px=0`, `min_top_pad=30`, `min_bot_pad=30`, `badge_ok=True`, `arrow_ok=True`)
+  - `03_zero_clip_yellow_arrow.png` (`ink=#0A0D0E`, `clipped_px=0`, `min_top_pad=30`, `min_bot_pad=34`, `badge_ok=True`, `arrow_ok=True`)
 
 ## 288. feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR
 
@@ -1131,92 +1220,3 @@ Grounded in `DEEP_TASTE_BLUEPRINT_100X.md` (Linear · Raycast · Vercel Geist ·
 - `python3 -m pytest apps/juju-lite/test_pr1_chat_unblocker_143.py -q` (18/18 PASS)
 - `python3 scripts/juju_law_lint.py` (8/8 PASS)
 - `node --check` PASS on all edited JS files
-
-## 233. chore(version): wire single dynamic SEALS_VERSION + VERSION source across backend, DB sync & UI (1.4.3)
-
-## Summary
-Replaces hardcoded `Seals 1.3` / `1.3.5` / `Formula 1.2.6` / `Formula 1.4` / `Switzer only` strings with live dynamic reads from `seals_bridge.SEALS_VERSION` (`1.4.3`) and `apps/juju-lite/VERSION` (`1.4.3`) so every future bump auto-updates everywhere.
-
-### Changes
-- **`seals_bridge.py` & `server.py`:** Add `"version": SEALS_VERSION` to `get_seals_catalog` & `reload_seals_catalog`; expose `"seals_version"` on `/api/health`, `/api/workspace`, `/api/overview`.
-- **`tools_engine.py` & `prompt_compiler.py`:** Dynamically stamp live `seals_bridge.SEALS_VERSION` in `TOOL_CATALOG`, `TOOL_SCHEMAS`, Layer-3 packaging contract (`T1–T4` + shock-bias + oldest-authentic melanated archival bias), and `_ensure_seal_packaging_skill` while keeping `BASE_BUNDLE` & `SUPERVISOR_CAP <= 3330` 100% byte-locked.
-- **`db.py` & `seed.py`:** Add idempotent `migrate_dynamic_version_sync` (runs automatically on startup) syncing stale `Seals 1.3`/`1.3.5`, `Formula 1.2.6`/`1.4`, and `Switzer only` -> `Switzer + Palatino Bold` across `channels.style_json`, built-in `agents`, `skills`, `knowledge_items.title`, `videos.owner`, and non-user bot messages (preserving file paths & user messages byte-for-byte).
-- **Frontend (`app.js`, `modals.js`, `settings.js`, `ideas.js`, `approvals.js`, `chat.js`, `sw.js` → `gold-18`):** Sync live `seals_version` + `app_version` from `/api/health` and `/api/seals/catalog` immediately on boot; remove hardcoded `Formula 1.4` and `1.3` badges.
-
-## Verification (M)
-- `test_v140_poteto_layered_prompts.py` + `test_ui_text_economy_126.py` + `test_setup_version_and_autoupdate_141.py`: **47/47 PASS**.
-- `test_mobile_apk_overlord_142.py`: **10/10 PASS** (in worktree; signed APK verified on root `main`).
-- `scripts/juju_law_lint.py`: **8/8 PASS**.
-
-## 232. feat(seals-1.4.3): Platinum packaging engine, T1-T4 templates, shock+melanated harvesters & 12yo unskippable titles
-
-## Summary
-Ships **JUJU SEALS 1.4.3** end-to-end into Juju Lite (`RedSeal`, `OrangeSeal`, `YellowSeal`) so Juju Lite's native agents produce non-duplicative 10/10 Platinum packaging in perpetuity across all channels (including disjoint sister channels on the same Seal).
-
-## What Shipped
-- **4 Locked Master Templates (`T1..T4`) & All-Star Font Suite (`F1..F4`):** `packaging/seals_143_collage_engine.py`, `packaging/seals_143_templates.json`, `docs/SEALS-143-TEMPLATE-SYSTEM.md`
-  - `T1` Seal-Rip Collage (`S1_SEAL_RIP_4QUAD_COLLAGE`), `T2` Floating Rip Triptych (`S2_FLOATING_RIP_TRIPTYCH`, auto top-rip head clearance `y >= 186px`), `T3` Cinematic Eye-Safe Slash (`S3_CINEMATIC_ITALIC_SLASH`, `y_band="lower"` `y1 <= 581 < 590` badge-safe), `T4` Pop-Out Collage & Stamp (`S4_POPOUT_COLLAGE_STAMP`, unobstructed TL/BL windows + `2.4px` right bokeh backdrop).
-  - Strict fidelity-locked `#00FF00` chroma-key extraction (border-connected flood-fill + interior emerald preservation + foreground-masked Platinum gallery grade `+19%` contrast, `+19%` dark lift, `-8` shadow toe) alongside coordinate-exact BiRefNet.
-  - Strict YellowSeal Hard Contrast Physics (`#0A0D0E` obsidian ink on `#FFD000` rip; vivid polychrome cosmic art parity).
-- **12-Year-Old Direct-To-You Unskippable Title Engine & 3-Axis Anti-Duplication:** `packaging/seals_142_lineage_antidupe.py`, `packaging/seals_channel_signatures.json`
-  - Bans scholarly glossary bloat & stiff labels (`ancient orders`, `this old trick`), enforces direct YOU/urgency hooks, `[#] Minutes` runtime placeholder rule, `<= 25%` power-keyword fatigue cap, cross-seal air-gap, and same-seal disjoint sister channels.
-- **6-Door Archive + Pinterest Harvesters (Shock Bias + Oldest-Authentic Melanated Bias):** `packaging/seals_142_archive_harvester.py`, `packaging/seals_141_engine.py`, `packaging/pinterest_harvester.py`, `apps/juju-lite/harvester/museum_connectors.py`, `apps/juju-lite/harvester/pinterest_connector.py`
-  - Hard ethnographic mask/statue/finger-stall ban (while allowing Chola 2D fresco murals), scoped Orientalist/refurbished-remake veto + oldest-authentic melanated rank boost (Cohesive 1.4.3 Lane D), and scroll-stop shock scoring.
-- **Juju Lite Studio Bridge & 3 Seal Skills:** `apps/juju-lite/seals_bridge.py`, `.agents/skills/{redseal,orangeseal,yellowseal}/SKILL.md`, `packaging/redseal.py`
-
-## Verification
-- Adversarial PR Critic (`084f493b`): **`VERDICT: PASS (0 blockers)`**
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
-- 9-suite `pytest` (`test_seals_141_overlord_chaos.py` + studio/harvester/compositor suites): **125 passed, 0 failed**
-- `python3 scripts/overlord_canary.py --fast --branch-only`: **CANARY: PASS** (0 Tier-0 protected files touched)
-- `TNs Juju-seal/10_SEALS_1.4.3_COLLAGE_MASTERWORK/`: 12 titles × 3 variants = 36 JPEGs + 36 SVGs + `TEMPLATE_BLUEPRINT_SHEET_143.jpg`, 3-axis anti-duplication `0` faults, visually verified.
-
-## 231. fix(cohesion-143): support metadata-only chapters + top-level shots in audit_film_visual_cohesion
-
-Fixes a real production bug caught on Batch-2 timeline_swarm.json files: doc['chapters'] contains chapter metadata without nested 'shots', so audit_film_visual_cohesion now falls through to doc['shots'] when chapters yielded 0 shots. Verified: test_visual_cohesion_143.py 8/8 passed, juju_law_lint.py 8/8 passed.
-
-## 230. feat(cohesion-143): continuity-chain optical zooms, batched universal vision jury, zero blind swaps & pre-Approvals 0:00-2:00 gate (PR #2)
-
-## Summary
-Closes Directives 2–5 (`K3`, `K4`, `K5`, `K6`, `K8`) of Cohesive 1.4.3+ Visual Cohesion, Universal Pixel Vision & Continuity (`10_VISUAL_COHESION_VISION_CONTINUITY_OVERLORD.md`) on top of merged PR #228 (`2e2a1d7c`):
-
-- **Continuity-Chain Same-Artwork Optical Zooms (`K5`):**
-  - `apps/juju-lite/storyboard_director.py`: `assign_continuity_groups(...)` links multi-beat artwork dissections (e.g. Goya Capricho 43 owls/bats, La Tour *The Cheat*) with distinct `focus_region` crops (`full_master`, `upper_detail`, `lower_detail`, `left_detail`, `right_detail`, `tight_face`), excluding `triptych_spotlight` & non-visual templates.
-  - `apps/juju-lite/vision_art_director.py` & `apps/juju-lite/seal_desk_engine.py`: `compute_focus_region_crop_and_motion(...)` drives tightened detail boxes (`h<=0.34, w<=0.48`) + optical zoom (`1.48x..1.76x`) verified live via `bin/juju-potion-fast still-qa` (`MAD full<->upper=59.7`, `left<->right=83.5`, `upper<->lower=77.4`).
-  - `apps/juju-lite/seal_desk_engine.py`, `scripts/formula_stitch.py`, `apps/juju-lite/chapter_swarm_director.py`: Contiguous `(chapter, continuity_group_id)` span dedupe exemption with distinct `focus_region`s while keeping non-consecutive reuse strictly blocked.
-- **Batched Universal Settings Pixel-Vision Sequence Jury (`K3`, `K8`):**
-  - `apps/juju-lite/harvester/vision_decision_gate.py`: `judge_chapter_sequence_batch(...)` packs `4x4` numbered sheets, routes 100% through `llm_bridge.call_vision_for_agent_sync(...)` (zero hardcoded provider lock-in), runs bounded concurrency `<= 3`, enforces `pixel_matches_label == True` & `subtext_fit_score >= 7` & `sequence_cohesion_score >= 7`, writes `vision_caption` back to SQLite (`verified=True` only on approved picked tiles), rejects all `top4` on `REHARVEST`, and fails loud below `90%` verification.
-- **Zero Silent Blind-Swap Overwrites & Legible Anchor Cutouts (`K4`):**
-  - `apps/juju-lite/chapter_swarm_director.py`: `auto_repair_pre_audit(..., require_vision_verified=True)` permanently bans silent `menu[0]` overwrites, syncs `swarm_pick` & `repair_provenance`, and repairs both dark and bright decorative-slop/micro-cutout (`< 18%` frame height) anchors; `tier2_museum_rescue` routes rescued anchor slots through the Vision Jury.
-- **Pre-Approvals `0:00–2:00` 100% & Full-Film `>= 94%` Cohesion Gate (`K6`):**
-  - `apps/juju-lite/chapter_swarm_director.py::audit_film_visual_cohesion(...)` verifies real PIL readability, enforces `100%` pass in `0:00–2:00` and `>= 94%` full-film floor before Approvals unlocks.
-- **5,000+ Deterministic Chaos Trials (`K1..K5`) + Critic Regression Locks:**
-  - `apps/juju-lite/test_visual_cohesion_143.py`: 88/88 pytest passed (`juju_law_lint.py` 8/8 passed).
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: 8/8 passed (M)
-- `python3 -m pytest apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_overlord_fit_hygiene_141.py apps/juju-lite/test_overlord_batch_and_qc_141.py apps/juju-lite/test_v140_poteto_layered_prompts.py -q`: 88 passed, 0 failed (M)
-- `runs/meter/ledger.jsonl` unchanged at 14,659 lines ($0.00 voice spend, M)
-
-## 229. feat(vault): Studio Assets Vault 1.4.3+ — per-login loose assets, bot tools, verbal wiring & mobile/desktop UI
-
-## Summary
-Implements **Overlord Directive 11 — Studio Assets Vault (`1.4.3+`)** strictly within the disjoint 14-file scope (`0` Tier-0 hits, `0` peer-worktree overlaps, `prompt_compiler.py` 100% untouched).
-
-### What Shipped
-1. **Per-Login / Per-Seal Assets Vault (`db.py`, `vault_assets.py`, `scripts/juju_vault_drop.py`)**
-   - Additive `studio_assets` + `studio_asset_links` tables and video delete-cascade auto-unlinking (`linked -> loose`).
-   - Durable SHA-256 idempotent storage under `runs/juju-lite/vault/<owner>/<seal>/` plus one-command T3 drop-in CLI (`--seed-today-scripts` seeds today's 6 scripts + 3 paired storyboards cleanly with `0` duplicates on re-run and `0` LOT/Ambi strings in Yellow).
-2. **Bot Tools, Verbal Resolver & Orchestrator/Chat Wiring (`tools_engine.py`, `orchestrator_flow.py`, `server.py`)**
-   - Registered 4 viewer-scoped bot tools (`vault_list_assets`, `vault_get_asset`, `vault_save_asset`, `vault_link_to_video`) in both `_TOOL_HANDLERS` and `TOOL_SCHEMAS`.
-   - Deterministic verbal resolver (`resolve_vault_reference`) for natural spoken/text Vault requests + explicit `vault_asset_ids` attachments, pre-wiring scripts into `deliverable_versions` and flipping `loose -> linked` without bloating static `BASE_BUNDLE` / `SUPERVISOR_CAP`.
-3. **Desktop (`1440×900`) & Mobile (`412×915`, `390×844`) UI/UX (`computer.js`, `chat.js`, `videos.js`, `api.js`, `state.js`, `app.css`, `sw.js` `gold-17`)**
-   - Preserves the 3-tab `Studio & Phone` shell (`Phone & Pairing`, `Files & Exports`, `Mac Health`), upgrading `Files & Exports` to open onto a calm Assets Vault (`Loose` / `Linked` / `All`, scrollable type & Seal filters, `+ Add asset`, full Reader modal, lazy-rendered legacy exports).
-   - Adds quiet `Vault` quick-attach sheet + dismissible chip in `chat.js` and `From Vault` picker in `videos.js`.
-
-## Verification (M)
-- `test_vault_assets_143.py`: **5/5 PASS** (CRUD, multipart upload, SHA-256 dedupe, CLI seed + Yellow clean audit, 4 bot tools, verbal resolver + orchestrator + chat 404, 1,000-trial privacy/traversal/prompt-injection chaos).
-- `test_v140_poteto_layered_prompts.py`: **36/36 PASS** (`BASE_BUNDLE` & `SUPERVISOR_CAP` byte-locked).
-- `test_ui_text_economy_126.py`, `test_ux_standalone_126.py`, `test_6bot_handoff_126.py`: **ALL PASS**.
-- `scripts/juju_law_lint.py`: **8/8 PASS**.
-- `scripts/overlord_canary.py --fast --branch-only`: **CANARY: PASS**.
