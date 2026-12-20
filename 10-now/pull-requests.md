@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 02:14 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 06:18 EAT, Sun 20 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 281 | open | failure | feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates | +715 -17 |
+| 280 | merged | failure, skipped | feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager | +1424 -0 |
 | 279 | merged | failure, skipped | feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV | +156 -5 |
 | 278 | merged | failure, skipped | feat(juju-lite 1.4.3): JUJU SEALS 1.5.0 Empirical CTR Test-Lab & Non-SR Outlier Research | +2137 -1 |
 | 277 | merged | failure, skipped | feat(juju-lite 1.4.3): DeepSeek V4.1-Flash 5-cage harness, JUJU-AUTO-DISTILL 4-layer self-learning loop & FLAC auto-archive | +4467 -47 |
@@ -63,8 +65,48 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 224 | merged | failure, skipped | feat(juju-lite 1.4.3): T3-style rail update icon with build-sha detection & collapsible live model picker with native Gemini/Claude lanes | +246 -60 |
 | 223 | merged | failure, skipped | feat(script-engine,polisher,storyboard): Cohesive 1.4.3 Lane B (Seals 1.4.2 continuity, Ambi-only strategic LOT depth, 2-Font lock & empirical script fixes) | +1122 -212 |
 | 222 | merged | failure, skipped | feat(1.4.3/lane-c): oldest-melanated ancient depiction policy, DNA/worldview sync & 2,400 chaos trials | +3416 -10 |
-| 221 | merged | failure, skipped | feat(juju-lite): mobile-first Calendar, Ideas, Steps, List, bottom sheets & 5000-trial chaos suite (PR3) | +1519 -117 |
-| 220 | merged | failure, skipped | feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm | +4705 -5041 |
+
+## 281. feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates
+
+## Summary
+Distills OrangeSeal's inaugural `1.4.3` Wave 1A trio (`O-143-W1`, `O-143-W2`, `O-143-W3` — `144` rendered post-render REAV frames audited, `+376` plates locked in `runs/media_cooldown_ledger.sqlite`, all `3/3` audio-muxed `1080p@24fps` masters passing the new hardened `cinema_sync_gate.py --strict-v5` and ingested into Juju Lite Orange Seal `ch_ac82aba62e`) into **`docs/JUJU-ORANGESEAL-CRAFT-143.md`** (Laws 11–13) plus strictly **OrangeSeal-ONLY** lexicon, script-brief, and sync-gate hardening (**ZERO RedSeal or YellowSeal regressions**).
+
+### Changes
+- **`docs/JUJU-ORANGESEAL-CRAFT-143.md`:** Full `144`-frame (`3 × 48`) Wave 1A REAV autopsy table, **OrangeSeal Sovereign Craft Laws 11–13**, `168px` blind-feed CTR packaging audit, and Wave 1B+ multi-model launch checklist.
+- **`docs/JUJU-V6-LESSONS-AND-MASTER-MAP-143.md`:** Marks Wave 1A complete with `+376` cooldown plates and 7 OrangeSeal-only gates.
+- **`apps/juju-lite/cinema_search_lexicons.py`:** Upgrades `orangeseal_sovereign` & `_MUSEUM_EMOTION_BANKS["orangeseal"]` with primary African/Mughal/Song/Edo/Ottoman/portolan/lodge archives first and bans Wall Street/chessboard/dark-candle/wolf-quote/parlor-portrait slop, biblical devotional API leaks (*Last Supper*, *Crucifixion*, *Assumption of the Virgin*, *Saint Jerome*), modern gallery walls, American-flag tourist photos, title pages, and studio-white sweeps.
+- **`apps/juju-lite/longform_script_engine.py`:** Adds OrangeSeal-ONLY Sovereign Vault & Cadence addendum (`3,450–3,600` words for `162–173 WPM` native `ABV V9 1.05x` = exact `21:00–22:00`; distinctness `red vs org = 0.9102`, `org vs yel = 0.9303`).
+- **`scripts/cinema_sync_gate.py`:** Adds **7 strictly OrangeSeal-ONLY fail-closed gates** (100% no-op on `redseal` and `yellowseal`):
+  1. `detect_orangeseal_opening_60s_drag` (`>= 5` beats, `<= 14.5s` max)
+  2. `detect_orangeseal_os_folio_crossfade_collision` (`hard_cut` required at `os ↔ folio` boundaries)
+  3. `detect_orangeseal_runtime_overshoot` (`<= 1350.0s` / `22:30` for 21m targets)
+  4. `detect_orangeseal_rwh_starvation` (`>= 3.0%` active RWH)
+  5. `detect_orangeseal_monochrome_drift` (`video_gray_pct < 38.0%`)
+  6. `detect_orangeseal_text_page_in_os_window` (`0` plain-text/title pages in OS windows)
+  7. `detect_orangeseal_banned_aesthetic_leaks` (`0` Wall Street/chessboard/dark-candle/biblical/gallery-wall/flag leaks)
+- **`apps/juju-lite/test_orangeseal_reav_batch1_hardening.py`:** Proves all 7 OrangeSeal gates, lexicon bans, and script brief rules AND explicitly verifies both `redseal` and `yellowseal` are 100% untouched.
+
+### Verification
+- `python3 -m pytest apps/juju-lite/test_orangeseal_reav_batch1_hardening.py apps/juju-lite/test_yellowseal_reav_batch1_hardening.py -v` → **13 passed in 0.38s**
+- `python3 scripts/juju_law_lint.py` → **8/8 passed** (all 10 protected files intact)
+- `scripts/cinema_sync_gate.py --strict-v5` against all 3 rendered Wave 1A OrangeSeal masters (`O-143-W1`, `O-143-W2`, `O-143-W3`) → **3/3 `ok=true`, `failures=[]`**
+
+## 280. feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager
+
+## Summary
+Ships the **Juju 1.4.3 2027 360-Slot Continuity Vault** plan, deterministic blueprint & `$0` Batch script validator, unit tests, and Colab A100 FLAC queue packager. Raw script bundles and `.tar.gz` archives stay cleanly out of git under `runs/vault_2027_360/`.
+
+## Tracked Files (4 new files, 0 protected files touched, `VERSION = 1.4.3` preserved)
+- `docs/JUJU-VAULT-360-CONTINUITY-PLAN-143.md` — 360-slot 4-Engine continuity architecture (`120 Red / 120 Yellow / 120 Orange`), empirical CTR laws, `SEALS 1.5.0` zero-AI-prompting thumbnail archetypes (`R1/R2`, `Y1/Y2`, `O1/O2`), and verified `90/90` Batch-1 Colab A100 receipt.
+- `scripts/validate_vault_360_blueprints.py` — Deterministic validator enforcing exact `48/30/24/18` engine split, 30-day rolling `primary_figure` dedup, cross-Seal + existing `704`-title dedup, `SEALS 1.5.0` single-concept negative-space checks, anti-SR/guru/crypto/phone-opener laws, and `$0` Batch script gating (`craft_polisher >= 85`, 7 chapters, calibrated `[PAUSE 500/800/1000ms]` tags, `>= 3` verbatim quotes, exact Seal word bands).
+- `scripts/test_validate_vault_360_blueprints.py` — 11 unit tests covering blueprint validation, dedup walls, collage/trope bans, script gating, and Colab archive packaging.
+- `scripts/build_vault_colab_queue.py` — Packages verified batches (`90` scripts) into a single resumable Colab A100 `tar.gz` (`scripts/{slot}.{json,txt,_with_pauses.txt}` + `pending/{slot}/{queue_manifest.json,script_beats.json}` chunked `<= 255` chars + top-level `queue_manifest.json`).
+
+## Verification
+- `python3 scripts/juju_law_lint.py` -> **8/8 passed**
+- `python3 -m pytest scripts/test_validate_vault_360_blueprints.py -q` -> **11/11 passed**
+- Live vault validation (`runs/vault_2027_360/blueprints/semantic_dedup_report.json`): **`360/360` ok, `0` violations across `704` existing titles**
+- Batch 1 (`runs/vault_2027_360/batch_01_gate_report.json`): **`90/90` passed (`95.8/100` avg craft)** -> `batch_01_colab_queue.tar.gz` (`1.80 MiB`, `291,042` words, `31.49h`)
 
 ## 279. feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV
 
@@ -1181,42 +1223,3 @@ Cohesive `1.4.3` Fleet Directive — **Lane C** atomic PR (`$0.00` local compute
 - **Juju Law Lint:** `8/8 passed in 27.34 ms` (`M`)
 - **Critic Packet Pre-Flight (`--domain dna`):** `PASS (0 automated blockers; Tier-0 hits=0; peer collisions=0; 8/8 allowed files)` (`M`)
 - **Merge-Tree Dry Run (`origin/main` vs `HEAD`):** clean tree `ea0424e2791689e5b23e7a63c438295c9f584db7` (`M`)
-
-## 221. feat(juju-lite): mobile-first Calendar, Ideas, Steps, List, bottom sheets & 5000-trial chaos suite (PR3)
-
-## Summary
-Directive 3, 4, 5 & 6 of the Juju Lite 1.4.2+ Mobile UX, Android APK & Phantom Cleanup Overlord:
-
-- **Videos › Calendar Mobile Rebuild (Bakeoff Winner Variant A):** Clean 2-row header + collapsible Filter drawer, 7-day pill strip with colored Seal dots, scrollable vertical Day Agenda cards with thumbnails, 1-tap `Reschedule` date picker (with cross-week anchor sync), `Open Film`, and `Rest of This Week` list. Desktop 4-week calendar (`1440x900`) & `Past LOT` toggle preserved 100%.
-- **Videos › Steps & List Overhaul:** Pinned Active Video Banner on `Steps` (thumbnail, full title, Seal pill, synced `X/7 Complete` via `deriveFormulaFor`, `Watch Master` / `Run Next Step`); stacked mobile `List` cards so titles never crush to 1 letter.
-- **Ideas Mobile Overhaul (Bakeoff Winner Variant A):** Killed the 10-row header mountain + clipped `Do...` tab; purged visible dev-jargon (`No API Key (zsh.00)`, `4-Axis #1`); removed ALL thumbnail artwork overlays (`0` badge-over-art collisions everywhere, `[C1|C2|C3]` + plate copy + score neatly below the 16:9 frame); full-width active cover on `< 640px` (scoped to Seal Packs so Pinterest Ref Harvest stays visible!).
-- **Native Edge-to-Edge Bottom Sheets & Touch Polish:** Flush 2-column `More` bottom sheet (zero clipped `CHANNELS` or `Account`), native full-width `Studio Pulse` bottom sheet, zero macOS `⌘K` / keyboard legends on mobile/touch, global `dragstart` + `-webkit-user-drag: none` guard eliminating `"Can't drop images into this app."`, CSS-only Settings mobile layout (zero `settings.js` collision), `sw.js` bumped to `juju-lite-v126-gold-15`.
-- **5,000-Trial Chaos Swarm & 50-Shot Live Proof:** Added `test_5000_trial_mobile_pairing_failover_and_phantom_chaos_swarm` (2,500 pair-code fuzz + 1,500 dual-URL failover/studio_id pin + 1,000 Node unified-count/bench-filter trials + A1..A8 regression locks).
-
-## Verification
-- Independent Adversarial Critic (`f601cad5`) Round 2: **VERDICT: PASS** (0 Blockers, all 6 blockers + 7 nits verified closed).
-- `scripts/juju_law_lint.py`: **8/8 PASS**.
-- Post-commit pytest (`test_ui_text_economy_126.py`, `test_p2_emil_craft_polish_137.py`, `test_mobile_apk_overlord_142.py`, `test_w2_shell_pulse_search_css_126.py`, `test_w2_views_polish_126.py`): **87/87 PASS** (196/196 across all 10 UI suites).
-
-## 220. feat(script-overlord): Engine C 6-spine forge, visual-bond shots, weak-model ratchet, dead-code prune & 5,789-trial chaos swarm
-
-## Summary
-Wave 2 of Script Engine Overlord (`02_SCRIPT_ENGINE_REAV_PLUS_OVERLORD.md`), cleanly reconciled over `origin/main` (including PR #215 Channel DNA & 7-Axis wiring):
-
-- **Winning Bakeoff Architecture (`Engine C: C_HookBakeoff_6Spine_CodeRatchet`) in `apps/juju-lite/longform_script_engine.py`:**
-  - **6 Adaptive Narrative Spines + 6 Opening Archetypes:** `BYGONE_VERDICT_LADDER`, `THREE_PILLARS_HELD_PROMISE`, `INNER_ROOM_AUTOPSY`, `POWER_ROOM_DECONSTRUCTION`, `PERCEPTION_GLITCH_TRIAL`, `TWO_MIRROR_CONVERGENCE` wired to `anti_template_memory` with 4-film non-repetition per Seal (`S7`) and distinct 7-act outlines (`build_locked_act_outline`).
-  - **160 WPM Duration Truth (`S1`):** 20.0m calibrated to `3,270w` (`20.5m` -> `~3,352w` @ 160 WPM), derived top-down from title + `concept_brief` with zero Day-1 template leak.
-  - **First-30s Hook Velocity & Concept-Brief Payoff (`S2` / PR #196):** 3-candidate parallel Act-1 hook bakeoff scoring S2 + S3 + first-15s thumbnail `concept_brief` lock on shared byte-identical KV prefix (`distinct_sys=1`).
-  - **True Seal Voice & No Forced-Kemet Law (`S4` / Rat 7):** `topic_invites_nilotic()` guards RedSeal `beliefs.json` (`<= 220` tokens) as optional subtle background only when earned by the topic; universal RedSeal topics pull universal contemplative folios (`0` forced Kemet); `0` bytes LOT vault and `0` Kemetic leaks on Orange/Yellow; `0` `Breathe...` on OrangeSeal.
-  - **Per-Chapter Visual-Bond `shots[]` (`S5`):** Every chapter emits `chapter_swarm_director`-compatible `shots[]` carrying `trigger_word`, `sentence_job` (`verdict|story|quote|fact|turn|command`), `bond_hint` (`emotion_face|metaphor_standin|shows_act|named_artifact|folio_verbatim`), `emotional_feel`, and OCR-verified `folio_verbatim` from `powers/folio/quotes.json`.
-  - **Weak-Model Deterministic Code Ratchet (`S8`):** Unconditional per-chapter `craft_polisher.score_script_craft` + `repair_script_slop` + bounded surgical retry + `ScriptCraftGateError` fail-closed gate (zero silent slop).
-  - **Surgical Dead-Code Pruning (Directive 5):** Pruned `longform_script_engine.py` to **`3,500` LOC** (down from `6,037` LOC on `origin/main` / `5,322` pre-Overlord), removing dead Tier-1/Tier-2 symbols (`LOT_30M_CHAPTERS`, `FOLIO_CHANT_PAUSE_S`, `_FOLIO_DEFAULT_BRIDGES`, `_index_folio_quotes_catalog`, `enforce_folio_verbatim_chant`, `_load_verified_local_excerpts`, duplicate loaders/sanitizers, embedded `"Not X. It's Y."`, and em-dashes) while reclaiming `>1.3 KB` of `BASE_LONGFORM_SYSTEM_BYTES` headroom per Seal.
-- **Orchestrator Wiring (`apps/juju-lite/orchestrator_flow.py`):** Honors custom `fingerprint_ledger`, merges recent script spines/openings into `rotation_state`, persists `narrative_spine` & `script_opening_archetype` cleanly without polluting Axis-1 visual `VISUAL_OPENINGS`, passes `packaging` & `concept_brief` cleanly.
-- **Craft Polisher Chaos Hardening (`apps/juju-lite/craft_polisher.py`):** Closed all 7 chaos-discovered & Critic bypasses (curly apostrophes, `Amen-Em-Apt`/`Ptah Hotep`/`Osiris`/`Karnak`/`Book of the Dead`/`Pharaoh`, `"not X, but it's Y"`, `brought`/`showed`/`promises?`, pre-slice Rat-4 idiom masking, `"look right here"`/`"look closely at this portrait"`/`"this canvas shows"`, mid-para `"Note to editor:"`, sentence-2 throat-clearing).
-- **5,789-Trial Chaos Swarm & S1–S8 Ratchets (`test_script_overlord_chaos_141.py`, `test_script_overlord_141.py`):** `5,789` adversarial trials (`83` frozen replay seeds) in `16.56s`, peak RSS `112.2 MB` (`< 200 MB`), `$0.00`.
-
-## Verification
-- Independent Adversarial Critic (`cb28a5e9`): **VERDICT: PASS (0 blockers)** (all 5 Round-1 blockers B1–B5 + all 3 Round-2 blockers R1–R3 closed).
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS**; `python3 -m jstack status`: **17/17 clean**.
-- Pytest: **246/246 PASS** (`18/18` Overlord+Chaos `5,789` trials + `223/223` Channel DNA + core + parallel + wave8 + `5/5` 6-bot handoff).
-- Scope: **exactly 5 files** vs `origin/main` (`MERGE_CLEAN`), **0 protected files** touched, default prompt bundles byte-identical.
