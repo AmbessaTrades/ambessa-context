@@ -1,15 +1,16 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 08:41 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 10:43 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 08:41 EAT, Mon 21 Dec 2026. Last sheet: 06:40 EAT, same day.</p>
+<p>As of 10:43 EAT, Mon 21 Dec 2026. Last sheet: 08:41 EAT, same day. GitHub times are in UTC.</p>
 <ul>
-<li>Mac load (1, 5, 15 min) fell from 5, 4, 3 to 2, 2, 3.</li>
-<li>Pull requests: GitHub did not answer now. Last sheet said 0 open, 58 merged, 2 closed. Not re-checked.</li>
-<li>Newest commit on main: still 62609b27, 20 Dec 08:16. Not re-checked from GitHub; the commit list is the same as at the last sheet.</li>
-<li>Paid calls, spend, Rust size, skills, rooms, decisions, APK count, finish check, whole-film runs, attempts and transcripts: unchanged from the last sheet.</li>
-<li>The live agent page did not answer. Running agents are unknown.</li>
-<li>No new messages, no new day-log entries, no workers reported.</li>
+<li>Pull requests: GitHub answers now. 0 open, 58 merged, 2 closed (238 and 239). The last sheet had no answer.</li>
+<li>Two new merges: PR 294 (v3 Turbo ABV V9 LoRA training and a 3-way Drama-3-Int4 ear test, merged 04:28 UTC, 21 Dec) and PR 295 (S4 winner engine, H11 harvester, 7-day master board, merged 04:52 UTC, 21 Dec). Both show checks FAILURE and SKIPPED.</li>
+<li>Mac load (1, 5, 15 min): 3, 3, 3. Last sheet: 2, 2, 3.</li>
+<li>Newest commit on main: still 62609b27, 20 Dec 08:16. The commit list is unchanged.</li>
+<li>Paid calls, spend, Rust size, skills, rooms, decisions, APK count, finish check, whole-film runs, attempts and transcripts: unchanged.</li>
+<li>The live agent page still did not answer. Running agents are unknown.</li>
+<li>No new messages, day-log entries or worker reports.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>"Reported" means the lead, a worker, TEHUTI or MUNGURA said it. Ambi has judged none of the picture sets. Nothing below is re-checked here.</p>
@@ -39,33 +40,33 @@
 <p><b>Ambi's decisions</b></p>
 <ul>
 <li>13 Dec, via TEHUTI: the fleet learns what each screen is for before any redesign.</li>
-<li>15 Dec: all seals on the abv_v9 voice. Not carried out in the code (see below).</li>
+<li>15 Dec: all seals on the abv_v9 voice. Not carried out in the code as of the last sheet (see below).</li>
 <li>20 Dec, 19:13 (MUNGURA): no pivot to AI-generated thumbnails. Keep Juju SEALS 1.4.3 and evolve it to 1.5.0 without destroying it.</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
 <li>Finish check: 1 of 23 clauses true. Not done.</li>
 <li>Whole-film runs on record: none. Newest film run: none listed. Yellow render: not on record.</li>
-<li>Voice: the 15 Dec order is not in the code. The code still defaults Orange and Yellow to Fish Drama 3 in three places. Commits af9e7b7f and 62609b27 touch training. Whether either changes defaults is not on record.</li>
+<li>Voice: the 15 Dec order is not in the code as of the last sheet. The code still defaults Orange and Yellow to Fish Drama 3 in three places. PR 294 (merged 21 Dec) is titled as ABV V9 training and a 3-way ear test. Whether it changes defaults is not on record.</li>
 <li>Code size: 53,993 lines of Rust in 11 crates. 60 skills. 17 design-system libraries on disk.</li>
-<li>1.5.0 plan (lead, 19:12; not built, not proven): one switch and five hooks, defaulting to today's behaviour. The parity proof is saved 1.4.3 specs re-rendering pixel-identical. No render made. No threshold run on a picture. Orange and Yellow boards not checked. Advice: single-picture or pop-out covers this week, no four-box layout, before any upload.</li>
+<li>1.5.0 plan (lead, 19:12 on 20 Dec; not built, not proven): one switch and five hooks, defaulting to today's behaviour. The parity proof is saved 1.4.3 specs re-rendering pixel-identical. No render made. No threshold run on a picture. Orange and Yellow boards not checked. Advice: single-picture or pop-out covers this week, no four-box layout, before any upload.</li>
 <li>Vault: 51 Red, 4 Orange and 6 Yellow rows, no flop rows. Not yet usable as a module (lead).</li>
 <li>North India loop (lead's diagnosis, not tested): lineage queries ask for "Pahari" and "Kangra". Five museum doors never pass seal or territory. Pahari and Kangra get a +3 bonus. Test case R-143-W5, tagged South Indian, shows none.</li>
-<li>Harvester (lead): all new code sits behind an off-by-default argument. Planned: a 2D-only South Indian and African query pack, a subject-match score, and a cap of 2 heroes per school per week. No detector is proven on miniatures.</li>
+<li>Harvester (lead): new code sat behind an off-by-default argument. PR 295 (H11 harvester, S4 winner engine) is now merged. Whether the default still holds is not on record. No detector is proven on miniatures.</li>
 <li>Bake-off (memo, not started): 24 gold prompts on 3 or 4 cheap image models. Budget estimate $14.80 to $59.20 over four months, at prices not verified.</li>
 <li>Code hazards (MUNGURA): the seal bridge promotes the live version from any approved manifest in the seal folders. The proof folders match that pattern. None exists today. The Studio CSV import drops impressions and CTR. Three archetype name lists exist for 1.5.0.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
 <li>Rooms drawn: 0. Decisions recorded: 0. Ambi's 13 Dec order is on record (see above).</li>
-<li>No browser test on record. No room work reported since the last sheet.</li>
+<li>No browser test on record. No room work reported.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
 <li>APK: 1 built. No run on a phone on record. Not tested.</li>
 <li>No Mac app build on record.</li>
-<li>Juju Lite, by title only, not tested here: always-on LaunchAgent (PR 261); studio node that runs with the Mac closed (commit 88d997c1); one-click launchers (commit 0230df15); verified 8 MB chunked MP4 downloads (PR 276); MP4 save to Downloads with a direct fallback (PR 293, merged 21:05 EAT, 20 Dec, checks FAILURE).</li>
-<li>PRs 277 to 293, by title only, not tested here: DeepSeek harness, 1.5.0 test lab, archetypes, craft bible, training fixes, browser bridge, DeepSeek contracts (287), seals-150 engine, harvester and vault (288), RedSeal and YellowSeal 1.5.0b routes (290, 291), OrangeSeal 1.5.0b routes spec (292).</li>
+<li>Juju Lite, by title only, not tested here: always-on LaunchAgent (PR 261); studio node that runs with the Mac closed (commit 88d997c1); one-click launchers (commit 0230df15); verified 8 MB chunked MP4 downloads (PR 276); MP4 save to Downloads with a direct fallback (PR 293, merged 20 Dec, checks FAILURE).</li>
+<li>PRs 277 to 295, by title only, not tested here: DeepSeek harness, 1.5.0 test lab, archetypes, craft bible, training fixes, browser bridge, DeepSeek contracts (287), seals-150 engine, harvester and vault (288), RedSeal and YellowSeal 1.5.0b routes (290, 291), OrangeSeal 1.5.0b routes spec (292), ABV V9 training and ear test (294), winner engine, harvester and master board (295).</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
@@ -88,18 +89,17 @@
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>Checks: every PR from 233 to 293 reads FAILURE or SKIPPED. Cause not confirmed.</li>
-<li>PR 288 adds 11,312 lines, but the plan and day log say no code was written. Not reconciled. PR 288 is merged, so this now concerns main.</li>
-<li>Main-line mismatch: the PR list shows 283 to 286 merged. The main commit list does not.</li>
-<li>GitHub did not answer, so the PR count is not current.</li>
+<li>Checks: every PR from 236 to 295 reads FAILURE or SKIPPED. Cause not confirmed.</li>
+<li>PR 288 adds 11,312 lines, but the plan and day log say no code was written. Not reconciled. PR 288 is merged, so this concerns main.</li>
+<li>Main-line mismatch: PRs 283 to 295 show as merged. The main commit list stops at 62609b27 (PR 282). Not reconciled.</li>
 <li>Not tested: main head 62609b27, and every PR after 261. No check on record passes.</li>
-<li>Mac load 2, 2, 3 at 08:41 (5, 4, 3 at 06:40). Cause not on record.</li>
+<li>Mac load 3, 3, 3 at 10:43 (2, 2, 3 at 08:41). Cause not on record.</li>
 <li>YellowSeal: 120 slots flagged, none rewritten.</li>
 <li>Yellow: not ready to upload (worker). C1 is flagged for nudity. C1 to C3 show art not in the film. 15 BnF pictures are licensed for non-commercial use only, on a channel that earns ads.</li>
 <li>Orange: O01 and O06 split-left fits are weak. No review request on record.</li>
 <li>Plan: nothing built, no render, no threshold run.</li>
 <li>Conflict: the bake-off runs against the undated order "no more image generation" (via the lead). The 20 Dec decision does not settle it.</li>
-<li>Conflict: the 15 Dec voice order against the code defaults.</li>
+<li>Conflict: the 15 Dec voice order against the code defaults. PR 294 may or may not close it.</li>
 <li>Pending: the genome file fix (memo, 72-hour item 1). Not started on record.</li>
 <li>Not verified: any price; whether DeepSeek Flash can see images; Nano Banana's quota; the script statistics in the DNA doc.</li>
 </ul>
@@ -110,14 +110,14 @@
 <li>The 15 BnF pictures: clear the licence or swap them out.</li>
 <li>Red: review the set. Decide on the Lalibela photo.</li>
 <li>Orange and Yellow sets: review. Ambi has judged none of the three sets.</li>
-<li>The 15 Dec voice order (all seals on abv_v9): not carried out in the code.</li>
+<li>The 15 Dec voice order (all seals on abv_v9): not carried out in the code as of the last sheet. PR 294 is merged; whether it does this is not on record.</li>
 <li>YellowSeal: start the 120 rewrites, or not.</li>
 <li>The 1.5.0 plan, open since the 20 Dec call: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.</li>
-<li>PR 288 is merged. Confirm whether its 11,312 lines were part of the plan.</li>
+<li>PR 288 and PR 295 are merged. Confirm whether their lines were part of the plan, and whether PRs 283 to 295 belong on main.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
-<li>Pull requests: GitHub did not answer</li>
+<li>Pull requests: 0 open, 58 merged, 2 closed</li>
 <li>Paid calls in the test ledger: 15547, $53.6322 in all {deepseek: 11.1571, openrouter: 12.368, google: 11.7224, inworld: 17.3784, unsettled: 0.7183, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7357 ok, 24 refused or failed, last ok 20 Dec 01:26 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2286 ok, 36 refused or failed, last ok 20 Dec 11:05 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 53,993 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
@@ -127,7 +127,7 @@
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 629 kept, 77 reverted, 55 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [2, 2, 3]</li>
+<li>Mac load (1, 5, 15 min): [3, 3, 3]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

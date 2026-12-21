@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 07:00 EAT, Mon 21 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 10:43 EAT, Mon 21 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 295 | merged | failure, skipped | feat(seals-150c): S4 1-of-10 winner engine, H11 WTF occult harvester & 7-day master board | +1743 -32 |
+| 294 | merged | failure, skipped | feat(voice): v3 Turbo ABV V9 LoRA training (~15-20m) + 3-way Drama-3-Int4 ear-test | +658 -177 |
 | 293 | merged | failure, skipped | fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback | +62 -15 |
 | 292 | merged | failure, skipped | seals(orange): add OrangeSeal 1.5.0b action-only routes spec | +235 -0 |
 | 291 | merged | failure, skipped | feat(seals-150): YellowSeal 1.5.0b routes contract (Witness Interrupt x S5, H10 territories & 21/21 lock) | +284 -0 |
@@ -63,8 +65,67 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 238 | closed | failure, skipped |  | +507 -24 |
 | 237 | merged | failure, skipped | feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight | +4269 -167 |
 | 236 | merged | failure, skipped | feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG) | +471 -51 |
-| 235 | merged | failure, skipped | feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit | +852 -11 |
-| 234 | merged | failure, skipped | fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence | +604 -163 |
+
+## 295. feat(seals-150c): S4 1-of-10 winner engine, H11 WTF occult harvester & 7-day master board
+
+## Summary
+
+Implements Ambi's **SEALS 1.5.0c** opt-in evolution following **`R-143-W5_C2`** (`SHED THE FLESH` — `S4_POPOUT_COLLAGE_STAMP`, `F3_CINEMATIC_ITALIC_SLASH`) hitting our first **`1 OF 10` (`4.0% CTR`)**.
+
+**Zero `1.4.3` regressions:** All 3 upgrades are 100% opt-in under `evo="1.5.0"` / `evo=True`, `apps/juju-lite/VERSION` remains `1.4.3`, and all `5/5` `1.4.3` default parity tests remain **0-pixel-diff identical**.
+
+### Changes
+
+1. **Upgraded `S4_POPOUT_COLLAGE_STAMP` (`packaging/seals_143_collage_engine.py` & `packaging/seals_150_evo.py`):**
+   - Mirrorable `stamp_side` (`"left"` default or `"right"`):
+     - **Side A (`~54%` width):** 2 stacked archival plates + jagged Seal-colored torn stamp centered strictly inside Side A (guaranteed zero bleed into Side B).
+     - **Side B (`~46%` width):** Muted occult/geometric ground (`0.68×` brightness, `0.65×` sat, subtle radial dark vignette) + zoomed-in BiRefNet hero cutout with `popout_scale` support, `clean_cutout_alpha_lcc(...)` largest-connected-component alpha cleanup, and crisp tight dark aura + deeper elevation shadow (`strong_aura=True`).
+   - **Pure Seal Color Lock (default under `evo="1.5.0"`, zero `paper_white`/`accent_word`/`arrow_callout` injected):**
+     - `red`: `#DC141A` torn stamp + `#F4F1EA` white ink
+     - `orange`: `#FF4D00` torn stamp + `#FFFFFF` pure white ink + bold dark stroke & drop shadow
+     - `yellow`: `#FFD000` torn stamp + `#0A0D0E` obsidian ink
+   - Added `check_never_cover_foreground(...)` audit in `packaging/seals_150_evo.py` (flags if stamp/text bbox overlaps primary foreground popout bbox with `overlap_ratio > 0.08`).
+
+2. **`H11` — Creepy Esoteric / Occult / Wellcome Macabre / Reality-Glitch Extractor (`packaging/seals_142_archive_harvester.py`):**
+   - Added `OCCULT_GEOMETRY_GROUND_BANKS_150` and `WTF_HERO_CUTOUT_BANKS_150` for `red`, `orange`, and `yellow`.
+   - Added `extract_wtf_search_queries(title, plate_text, seal)` mapping ANY title into targeted creepy/esoteric queries across Wellcome, Wikimedia, Met, Cleveland, and V&A.
+   - Added `wtf_occult_score(...)` booster wired into `search_all_6_doors(..., evo=True)` so eerie/esoteric/ritual/macabre figures outrank boring passive portraits 10-to-1 (and shallow-copies candidate dicts under `evo=True` so caller caches are never mutated).
+
+3. **Canonical `render_7day_master_board(...)` (`packaging/seals_150_evo.py`):**
+   - Renders all 7 days vertically (`DAY N · <ROW_ID> | <FULL TITLE>` + `<Hook Trigger · Evolution Note>` directly above `C1 | C2 | C3` with `C1 · S4 · F3 · SHED THE FLESH` captions) plus matching `168px` `#0F0F0F` YouTube Dark-Mode Blind Feed Board.
+
+### Verification
+
+- `python3 -m pytest packaging/test_seals_150_evo.py packaging/test_seals_150_harvest.py -q` → **80 passed** (`test_seals_150_evo.py`: 41 passed incl. 5/5 0px `1.4.3` parity; `test_seals_150_harvest.py`: 39 passed in `0.95s`).
+- `python3 scripts/juju_law_lint.py` → **8/8 PASS** (`88.82 ms`).
+- `git diff` hygiene: 5 scoped files under `packaging/`, `0` protected files touched, `0` `/Users/` paths, `apps/juju-lite/VERSION` = `1.4.3`.
+
+## 294. feat(voice): v3 Turbo ABV V9 LoRA training (~15-20m) + 3-way Drama-3-Int4 ear-test
+
+## Summary
+Upgrades `systems/gpu_factory/juju_fish_drama3_train_abv_v9_h100.ipynb` to **v3 Turbo** to fix all 5 root causes identified from the overnight 10-hour `s2-pro` run (`val/loss` plateau `7.34 -> 7.31`, 36s/step):
+
+1. **16× less quadratic attention waste (`MAX_LENGTH = 1024`):** Adaptive Turbo Profile across all tiers (`H100 80GB`: `batch=16, accum=1`; `A100 80GB`: `batch=8, accum=1`; `A100 40GB`: `batch=4, accum=2`), cutting effective step cap from `65,536` to `8,192` tokens/step on A100 (`16,384` on H100) with `3×` headroom on `6–16s` clips (~320 tokens).
+2. **True zero-recompute speed:** Verified `fish_speech/models/text2semantic/llama.py` reads `use_gradient_checkpointing` from `config.json` (no Hydra flag exists!) — Cell 3 now patches `config.json` (`text_config` + top-level) to `GRAD_CHECKPOINTING = False`, Cell 1 enables `torch.set_float32_matmul_precision("high")` + TF32 cuDNN, Cell 4 passes `+model.optimizer.fused=true`, and Cell 3 uses tier-scaled `EXTRACT_BATCH` (`16`/`24`/`32`) instead of hardcoded `8`.
+3. **Single-pass joint Slow+Fast LoRA (`abv_v9_turbo_r32_a64.yaml`):** Replaces the 3 fragmented micro-LR rounds with one cosine pass (`r: 32`, `lora_alpha: 64` → `alpha/r=2.0`, `lora_dropout: 0.02`, targeting ALL `attention`, `mlp`, `embeddings`, `output` across both Slow and Fast Transformers), `lr=3e-4`, `warmup_steps=40`, `max_steps=600`, `val_check_interval=50`, `save_top_k=3` monitoring `val/loss` (`mode=min`), and `_select_best_val_ckpt` reading Lightning `best_k_models` / `best_model_path` (with stdout `(step, val/loss)` fallback, refusing to blindly take the last overfit step).
+4. **Clean Tier-1 exact-`.lab` corpus + verified Hydra overrides:** `TIER1_ONLY = True` by default (skips Whisper & VQ extraction on noisy Tier-2 `LOT_AUD_*` clips), passes verified `train_dataset.interactive_prob=0.15`, `val_dataset.interactive_prob=0.0`, `train_dataset.use_speaker=true`, `val_dataset.use_speaker=true` (all verified against `fishaudio/fish-speech @ bdd3947`; transparently documents that `bdd3947`'s `pack_sentences` accepts these kwargs while packing `<|speaker:user|>` / `<|speaker:assistant|>` turns directly). Keeps Drive-safe unsharded `merge_lora.py` cleanup excluding and unlinking stale `model.safetensors.index.json`.
+5. **3-way head-to-head ear-test in Cell 5 (`RUN_DRAMA3_ZERO_SHOT_BENCH = True`):** Compares 0-minute `fishaudio/drama-3-int4` (35B MoE + up to 3 Golden Anchors + Best-of-5 Take-Gate, `sgl-omni` omitting `seed`/`repetition_penalty`) vs `s2-pro` Turbo-LoRA v2 vs `s2-pro` Base Zero-Shot vs Golden Inworld `ABV V9`, writing `abv_v9_ab_benchmark_report.json` (`juju.fish.abv_v9.ab_benchmark.v2`) with objective `recommended_lane`.
+
+## Upstream Verification (`fishaudio/fish-speech @ bdd3947`)
+Every Hydra override and config patch was checked against raw upstream source at commit `bdd3947`:
+- `fish_speech/configs/text2semantic_finetune.yaml` & `base.yaml`
+- `fish_speech/models/text2semantic/lora.py` (`target_modules` unprefixed → Slow + Fast)
+- `fish_speech/models/text2semantic/lit_module.py` (`val/loss` logged on epoch)
+- `fish_speech/models/text2semantic/llama.py` (`use_gradient_checkpointing` in `config.json`, `model.safetensors.index.json` load precedence)
+- `fish_speech/datasets/semantic.py` (`use_speaker`, `interactive_prob`, `max_length` truncation)
+- `fish_speech/scheduler.py` (`get_cosine_schedule_with_warmup_lr_lambda`)
+- `tools/llama/merge_lora.py` (`--lora-config` loads `fish_speech/configs/lora/<name>.yaml`)
+
+## Tests
+- `python3 -m pytest powers/voice/test_fish_drama3_colab.py powers/voice/test_fish_drama3_takegate.py powers/voice/test_fish_drama3_antidrift.py -q` → **46 passed, 1 skipped** (new `test_turbo_v3_lora_notebook_contract` + all takegate + all antidrift PASS; 2 pre-existing worktree-only failures in `test_vault_and_gpu_routing` [`all_21_local_samples_cached: false` gitignored] and `test_juju_lite_api_wiring` [uninitialized gitignored SQLite DB `channels` table]).
+- `python3 scripts/juju_law_lint.py` → **8/8 PASS** (58.65 ms).
+- YAML & helper smoke check on generated Cell 4 (`yaml.safe_load(LORA_YAML)` + `_parse_step_val_losses`) → **PASS**.
+- `apps/juju-lite/VERSION` untouched (`1.4.3`); zero protected files touched.
 
 ## 293. fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback
 
@@ -1190,33 +1251,3 @@ Grounded in `DEEP_TASTE_BLUEPRINT_100X.md` (Linear · Raycast · Vercel Geist ·
 - **1-Primary-CTA Discipline (`computer.js`, `responsive.css`):** Kept `Start cross-city link` as the sole primary white CTA on Studio Remote; demoted secondary actions to hairline obsidian buttons with full-width APK button layout on mobile.
 - **Approvals Mobile Thumb-Zone Rescue (`approvals.js`, `responsive.css`):** Added `.jl-apr-decision-dock` pinned cleanly above the mobile bottom nav bar with 44px `Approve` / `Needs Fix` targets.
 - **Emil Motion Craft & SW Bump (`sw.js`):** `juju-lite-v126-gold-21`, 100% Emil motion rules compliant (`67/67` pytest PASS, `8/8` Juju Law Lint PASS).
-
-## 235. feat(juju-lite): PR #2/#3 TASTE_SPEC_143 visual overhaul, mobile Videos stage stack & 145-screen zero-blind-spot audit
-
-## Total UI/UX & Taste Overhaul (1.4.3+)
-
-- **Mobile Chat Composer ( & ):** Fixed `• Film Mode` clipping against Mic/Send; crisp 40–44px start height, 156px auto-grow cap, tight 4px toolbar rhythm.
-- **Videos Mobile Kanban-to-Stack:** Replaced horizontal multi-column Trello scrolling on `<= 820px` with a crisp **Stage Selector Pill Bar** (`All · Research · Title · Scripting · Voiceover · Editing · Final QC · Live`) + vertical stacked cards (`0px` horizontal overflow), preserving multi-column Kanban on desktop.
-- **Unified Scrollable Sub-Tabs & Emil Motion Craft:** Single-row scrollable sub-tabs on mobile, hairline card borders, restrained tabular KPIs, zero `⌘K` hints on touch viewports, and `@media (hover: hover) and (pointer: fine)` gated `.rail-update-btn:hover` (all Emil craft polish tests GREEN).
-- **Zero 404 Avatar Console Noise:** `/api/auth/avatar/{username}` serves a crisp `200 image/svg+xml` monogram when no custom photo is uploaded.
-
-### Verification
-- `pytest test_p2_emil_craft_polish_137.py test_ui_persistence_and_exhaustive_143.py test_pr1_chat_unblocker_143.py -q` (63/63 PASS)
-- `python3 scripts/juju_law_lint.py` (8/8 PASS)
-- `python3 scripts/overlord_canary.py --fast --branch-only` (CANARY: PASS)
-
-## 234. fix(juju-lite): PR #1 P0 chat unblocker, Film Mode OFF, kill Save-as-Rule trap, top-safe toasts & T3 persistence
-
-## PR #1 — Urgent P0 Chat Unblocker & T3-Grade Persistence (1.4.3+)
-
-- **Kill mystery default-ON blue-dot `orchestrator_mode`:** Default OFF everywhere, clearly labeled `Film Mode` (visible on mobile too), plus hard server + client negation & casual-chat guard (`don't make`, `not yet`, `just checking`, `testing testing`, `what did u say`, `?`).
-- **Delete dangerous `Save as rule?` highlight popup & 1-tap chat rule traps:** Rules are only created intentionally in **Settings › Craft & Laws › Quality Checks**.
-- **Fix raw `vanity brand leak` crashes & overlapping mobile toasts:** Auto-scrub accidental internal engine mentions in drafts, translate raw Python exceptions into calm plain-English chat cards/toasts, cap toasts to 2, and move mobile toasts to top safe-area so they never cover the chat composer.
-- **Fix Android `SpeechRecognition` cumulative double-append.**
-- **T3-grade chat persistence & soft SPA Back stack:** Persist composer drafts in `localStorage`, expose active `orchestrator_runs` + `active_chat_turns` in `/api/bootstrap`, add `Stop / Cancel` buttons + cancel endpoints, and wire `history.pushState`/`popstate` soft back navigation.
-- **Gemini OAuth sibling fallback:** `build_selected_llm_chain` honors signed-in `gemini-cli` / `claude-code` OAuth siblings when API-key slugs aren't configured.
-
-### Verification
-- `python3 -m pytest apps/juju-lite/test_pr1_chat_unblocker_143.py -q` (18/18 PASS)
-- `python3 scripts/juju_law_lint.py` (8/8 PASS)
-- `node --check` PASS on all edited JS files
