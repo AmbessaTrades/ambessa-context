@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 19:43 EAT, Mon 21 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 21:43 EAT, Mon 21 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 296 | merged | failure, skipped | fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44) | +680 -96 |
 | 295 | merged | failure, skipped | feat(seals-150c): S4 1-of-10 winner engine, H11 WTF occult harvester & 7-day master board | +1743 -32 |
 | 294 | merged | failure, skipped | feat(voice): v3 Turbo ABV V9 LoRA training (~15-20m) + 3-way Drama-3-Int4 ear-test | +658 -177 |
 | 293 | merged | failure, skipped | fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback | +62 -15 |
@@ -64,7 +65,20 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 239 | closed | failure, skipped | fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync | +127 -7 |
 | 238 | closed | failure, skipped |  | +507 -24 |
 | 237 | merged | failure, skipped | feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight | +4269 -167 |
-| 236 | merged | failure, skipped | feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG) | +471 -51 |
+
+## 296. fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44)
+
+## What changed
+- **6x parallel verified MP4 downloader** (`apps/juju-lite/web/js/upload_cockpit.js`): 2 MB remote chunks, 6 concurrent Range streams with ordered sliding-window disk flush, 45s per-chunk timeout, 30 auto-retries keeping all downloaded progress, live MB/s + ETA, clean app-native copy, and permanent lockout of unverified remote `Direct Save` fallback for `> 80 MB` files so partial 42-second clips can never be saved.
+- **Zero background `<video>` bandwidth theft** (`upload_cockpit.js`, `views/*.js`, `modals.js`): switched all `<video preload="metadata">` tags to `preload="none"` and auto-pause active page media on download start.
+- **Fast delivery MP4 serving & packer** (`apps/juju-lite/server.py`, `scripts/pack_delivery_mp4s.py`): direct 2 MB range-slice read path (`13ms/chunk`) + automatic preference for verified sibling `final_delivery.mp4` copies (leaving archival `final.mp4` untouched) + `gold-44` service worker bump (`apps/juju-lite/web/sw.js`).
+- **Tests** (`apps/juju-lite/test_verified_mp4_download_143.py`): 5/5 pass covering parallel out-of-order arrival, transient retries, unsafe remote `Direct Save` lockout, `final_delivery.mp4` preference, and zero `<video preload="metadata">` leaks.
+
+## Verification
+- `python3 scripts/juju_law_lint.py` — 8/8 PASS
+- `python3 -m pytest apps/juju-lite/test_verified_mp4_download_143.py apps/juju-lite/test_6bot_handoff_126.py -q` — 10/10 PASS
+- `node --check` on all edited JS files & `sw.js` — PASS
+- Live verified on `https://juju-studio.sema-relay.workers.dev` (`gold-44`, `Y-143-W1` `533,660,672` bytes).
 
 ## 295. feat(seals-150c): S4 1-of-10 winner engine, H11 WTF occult harvester & 7-day master board
 
@@ -1239,15 +1253,3 @@ Stacks all 7 visual/pacing/intelligence upgrades cleanly on top of the Bygone Ph
   - Python suites (`test_visual_cohesion_143`, `test_formula_pipeline_126`, `test_channel_dna_*`, `test_seal_desk_engine_126`) -> **136 passed**
   - Rust (`crates/juju-potion-fast`) -> **129 passed** (all new `spec1_*`, `spec5_*`, `c143_1..c143_5`, `visual_chaos_10k` PASS)
   - Independent Medium Critic R2 -> **`VERDICT: PASS (0 blockers)`**
-
-## 236. feat(juju-lite): 100x Visual Taste & UX Overhaul (Desktop + Mobile, Linear x Raycast x Geist x Apple HIG)
-
-## 100x Visual Taste & UX Overhaul (Swarm-Verified Across 145 Screens)
-
-Grounded in `DEEP_TASTE_BLUEPRINT_100X.md` (Linear · Raycast · Vercel Geist · Stripe · Apple HIG iOS 18 · Frame.io):
-
-- **Obsidian Surface Ladder & Specular Depth (`tokens.css`, `app.css`):** Added `--outer`/`--bg`/`--panel`/`--card`/`--card-2`/`--well` luminance steps, Raycast `--specular-top` 1px light catch, `--elev-1`/`--elev-2` elevation, concentric radii (`6/8/12/16px`), and `tabular-nums` typography hierarchy.
-- **Floating Glass Chat Composer & 66ch Prose (`app.css`, `responsive.css`):** Calm 66ch reading measure, floating obsidian glass composer (`--r-lg`, `--elev-2`, `backdrop-filter: blur(16px)`), and zero `Film Mode` clipping on 390px mobile.
-- **1-Primary-CTA Discipline (`computer.js`, `responsive.css`):** Kept `Start cross-city link` as the sole primary white CTA on Studio Remote; demoted secondary actions to hairline obsidian buttons with full-width APK button layout on mobile.
-- **Approvals Mobile Thumb-Zone Rescue (`approvals.js`, `responsive.css`):** Added `.jl-apr-decision-dock` pinned cleanly above the mobile bottom nav bar with 44px `Approve` / `Needs Fix` targets.
-- **Emil Motion Craft & SW Bump (`sw.js`):** `juju-lite-v126-gold-21`, 100% Emil motion rules compliant (`67/67` pytest PASS, `8/8` Juju Law Lint PASS).

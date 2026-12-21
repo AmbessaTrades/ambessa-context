@@ -55,16 +55,19 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 19:43 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 21:43 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 19:43 EAT, Mon 21 Dec 2026. Last sheet: 17:42 EAT, same day. GitHub times are UTC. EAT is UTC+3.
+As of 21:43 EAT, Mon 21 Dec 2026. Last sheet: 19:43 EAT, same day. GitHub times are UTC. EAT is UTC+3.
 
-- Mac load (1, 5, 15 min): 2, 2, 8. Last sheet: 5, 4, 3. Cause not on record.
-- No new messages, worker reports or day-log entries. The newest report is still the lead's, 20 Dec 19:12 EAT, about 24 hours old.
-- Pull requests, main commits, paid calls, spend, Rust size, skills, rooms, decisions, APK count, finish check, whole-film runs and logged attempts: unchanged.
-- The live agent page did not answer. Running agents: unknown.
+- Mac load (1, 5, 15 min): 16, 21, 21. Last sheet: 2, 2, 8. Cause not on record.
+- Main head is now f5d5498e, PR 296: "fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44)". Merged 21 Dec 17:22 UTC (20:22 EAT). Checks FAILURE and SKIPPED. Not tested.
+- The main commit list now runs through PR 296. The last sheet's gap (main stopping at PR 282) no longer appears on the list.
+- Pull request count still reads 0 open, 58 merged, 2 closed. The PR list shows PR 296 as merged. Not reconciled.
+- Rust: 54,500 lines in 11 crates. Last sheet: 53,993.
+- No new messages, worker reports or day-log entries. The newest report is still the lead's, 20 Dec 19:12 EAT, now about 26 hours old.
+- Unchanged: paid calls, spend, skills, rooms, decisions, APK count, finish check, whole-film runs, logged attempts. The live agent page did not answer.
 
 ## What worked and what failed
 
@@ -99,13 +102,13 @@ As of 19:43 EAT, Mon 21 Dec 2026. Last sheet: 17:42 EAT, same day. GitHub times 
 - Finish check: 1 of 23 clauses true. Not done.
 - Whole-film runs of `juju make` on disk: none. Newest film run: none.
 - Yellow render: not on record.
-- Voice: the 15 Dec order is not confirmed in the code. At 10:43 the code still defaulted Orange and Yellow to Fish Drama 3 in three places. PR 294 (merged 21 Dec 04:28 UTC) is titled ABV V9 training and a 3-way ear test. Whether it changes the defaults is not on record.
-- Code: 53,993 lines of Rust in 11 crates. 60 skills. 17 design-system library entries on disk.
+- Voice: the 15 Dec order is not confirmed in the code. At 10:43 the code still defaulted Orange and Yellow to Fish Drama 3 in three places. PR 294 (merged 21 Dec 04:28 UTC; ABV V9 Turbo v3 LoRA and a 3-way Drama-3 zero-shot ear test; checks FAILURE) may or may not change the defaults. Not on record.
+- Code: 54,500 lines of Rust in 11 crates. 60 skills. 17 design-system library entries on disk.
 - Logged attempts: 629 kept, 77 reverted, 55 inconclusive.
 - 1.5.0 plan (lead, reported 20 Dec; not built, not proven): one switch and five hooks, defaulting to today's behaviour. The parity proof (saved 1.4.3 specs re-rendered pixel-identical) is planned. No render made. No threshold run on a picture. Orange and Yellow boards not checked.
 - Vault: 51 Red, 4 Orange and 6 Yellow rows, no flop rows. Not yet usable as a module (the lead).
 - North India loop (the lead's diagnosis, not tested): lineage queries ask for "Pahari" and "Kangra". Five museum doors never pass seal or territory. Test case R-143-W5, tagged South Indian, shows none.
-- Harvester: PR 295 (H11 harvester, S4 winner engine, 7-day master board) merged 21 Dec 04:52 UTC. The lead said the new code sits behind an off-by-default argument. Whether that default holds is not on record. No detector is proven on miniatures.
+- Harvester: PR 295 (merged 21 Dec 04:52 UTC; S4 1-of-10 winner engine, H11 WTF occult harvester, 7-day master board). The lead said the new code sits behind an off-by-default argument. Whether that default holds is not on record. No detector is proven on miniatures.
 - Bake-off (memo, not started): 24 gold prompts on 3 or 4 cheap image models. Budget estimate $14.80 to $59.20 over four months, at prices not verified.
 - Code hazards (MUNGURA, 20 Dec): the seal bridge promotes the live version from any approved manifest in the seal folders. None exists today. The Studio CSV import drops impressions and CTR. Three archetype name lists exist for 1.5.0.
 
@@ -119,8 +122,8 @@ As of 19:43 EAT, Mon 21 Dec 2026. Last sheet: 17:42 EAT, same day. GitHub times 
 
 - APK: 1 built. No run on a phone on record. Not tested.
 - No Mac app build on record.
-- Juju Lite, by title only, not tested here: always-on LaunchAgent (PR 261); studio node that runs with the Mac closed (commit 88d997c1); one-click launchers (commit 0230df15); verified 8 MB chunked MP4 downloads (PR 276); MP4 save with direct fallback (PR 293, merged 20 Dec, checks FAILURE).
-- Merged PRs 277 to 295, by title only, not tested here: DeepSeek harness, 1.5.0 test lab, archetypes, craft bible, training fixes, browser bridge, DeepSeek contracts (287), seals-150 engine, harvester and vault (288), RedSeal and YellowSeal 1.5.0b routes (290, 291), OrangeSeal 1.5.0b routes spec (292), ABV V9 training and ear test (294), winner engine, harvester and master board (295).
+- Juju Lite, by title only, not tested here: always-on LaunchAgent (PR 261); studio node that runs with the Mac closed (commit 88d997c1); one-click launchers (commit 0230df15); verified 8 MB chunked MP4 downloads (PR 276); MP4 save with direct fallback (PR 293, checks FAILURE); six-way parallel verified MP4 download (PR 296, merged 21 Dec, checks FAILURE).
+- Merged PRs 277 to 296, by title only, not tested here: DeepSeek harness, 1.5.0 test lab, archetypes, craft bible, training fixes, browser bridge, DeepSeek contracts (287), seals-150 engine, harvester and vault (288), RedSeal and YellowSeal 1.5.0b routes (290, 291), OrangeSeal 1.5.0b routes spec (292), ABV V9 training and ear test (294), winner engine and master board (295), parallel download (296).
 
 ## Agents running now
 
@@ -144,11 +147,10 @@ Total $53.6322 over 15,547 calls. Unchanged.
 
 ## Broken, blocked or open
 
-- Checks: every PR from 236 to 295 reads FAILURE or SKIPPED. Cause not confirmed.
+- Checks: every PR from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.
 - PR 288 adds 11,312 lines, but the plan and day log say no code was written. Not reconciled. PR 288 is merged.
-- Main-line mismatch: PRs 283 to 295 show as merged, but the main commit list stops at 62609b27 (PR 282). Not reconciled.
-- Not tested: main head 62609b27, and every PR after 261. No check on record passes.
-- Mac load 2, 2, 8 at 19:43, after 5, 4, 3 at 17:42. Cause not on record.
+- Main head f5d5498e (PR 296) is not tested. Every PR after 261 is untested. No check on record passes.
+- Mac load 16, 21, 21 at 21:43, after 2, 2, 8 at 19:43. Cause not on record.
 - YellowSeal: 120 slots flagged, none rewritten.
 - Yellow: not ready to upload (worker, 20 Dec). C1 is flagged for nudity. C1 to C3 show art not in the film. 15 BnF pictures are licensed for non-commercial use only, on a channel that earns ads.
 - Orange: O01 and O06 split-left fits are weak. No review request on record.
@@ -168,19 +170,19 @@ Total $53.6322 over 15,547 calls. Unchanged.
 6. The 15 Dec voice order (all seals on abv_v9): not confirmed in the code. PR 294 is merged; whether it does this is not on record.
 7. YellowSeal: start the 120 rewrites, or not.
 8. The 1.5.0 plan, open since 20 Dec: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
-9. PR 288 and PR 295 are merged. Confirm whether their lines were part of the plan, and whether PRs 283 to 295 belong on main.
+9. PRs 288, 295 and 296 are merged. Confirm whether their lines were part of the plan, and whether PRs 283 to 296 belong on main.
 
 ## Counted by code
 
 - Pull requests: 0 open, 58 merged, 2 closed
 - Paid calls in the test ledger: 15547, $53.6322 in all {deepseek: 11.1571, openrouter: 12.368, google: 11.7224, inworld: 17.3784, unsettled: 0.7183, lead-test: 0.0, wavespeed: 0.288}
 - Paid services answering: deepseek 7357 ok, 24 refused or failed, last ok 20 Dec 01:26 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2286 ok, 36 refused or failed, last ok 20 Dec 11:05 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
-- Rust: 53,993 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
+- Rust: 54,500 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 629 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [2, 2, 8]
+- Mac load (1, 5, 15 min): [16, 21, 21]
 - The live agent page did not answer, so running agents are unknown
