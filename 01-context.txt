@@ -55,19 +55,17 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 21:43 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 23:45 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 21:43 EAT, Mon 21 Dec 2026. Last sheet: 19:43 EAT, same day. GitHub times are UTC. EAT is UTC+3.
+As of 23:45 EAT, Mon 21 Dec 2026. Last sheet: 21:43 EAT, same day. GitHub times are UTC. EAT is UTC+3.
 
-- Mac load (1, 5, 15 min): 16, 21, 21. Last sheet: 2, 2, 8. Cause not on record.
-- Main head is now f5d5498e, PR 296: "fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44)". Merged 21 Dec 17:22 UTC (20:22 EAT). Checks FAILURE and SKIPPED. Not tested.
-- The main commit list now runs through PR 296. The last sheet's gap (main stopping at PR 282) no longer appears on the list.
-- Pull request count still reads 0 open, 58 merged, 2 closed. The PR list shows PR 296 as merged. Not reconciled.
-- Rust: 54,500 lines in 11 crates. Last sheet: 53,993.
-- No new messages, worker reports or day-log entries. The newest report is still the lead's, 20 Dec 19:12 EAT, now about 26 hours old.
-- Unchanged: paid calls, spend, skills, rooms, decisions, APK count, finish check, whole-film runs, logged attempts. The live agent page did not answer.
+- Mac load (1, 5, 15 min): 3, 3, 3. Last sheet: 16, 21, 21. Cause not on record.
+- Nothing else in the facts moved. Pull requests: 0 open, 58 merged, 2 closed. Main head is still f5d5498e, PR 296, merged 21 Dec 20:22 EAT. Its checks read FAILURE and SKIPPED. Not tested.
+- Rust: 54,500 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions recorded: 0. APK files built: 1.
+- No new messages, worker reports or day-log entries. The newest report is still the lead's, 20 Dec 19:12 EAT, about 28 hours old.
+- The live agent page did not answer again.
 
 ## What worked and what failed
 
@@ -103,7 +101,6 @@ As of 21:43 EAT, Mon 21 Dec 2026. Last sheet: 19:43 EAT, same day. GitHub times 
 - Whole-film runs of `juju make` on disk: none. Newest film run: none.
 - Yellow render: not on record.
 - Voice: the 15 Dec order is not confirmed in the code. At 10:43 the code still defaulted Orange and Yellow to Fish Drama 3 in three places. PR 294 (merged 21 Dec 04:28 UTC; ABV V9 Turbo v3 LoRA and a 3-way Drama-3 zero-shot ear test; checks FAILURE) may or may not change the defaults. Not on record.
-- Code: 54,500 lines of Rust in 11 crates. 60 skills. 17 design-system library entries on disk.
 - Logged attempts: 629 kept, 77 reverted, 55 inconclusive.
 - 1.5.0 plan (lead, reported 20 Dec; not built, not proven): one switch and five hooks, defaulting to today's behaviour. The parity proof (saved 1.4.3 specs re-rendered pixel-identical) is planned. No render made. No threshold run on a picture. Orange and Yellow boards not checked.
 - Vault: 51 Red, 4 Orange and 6 Yellow rows, no flop rows. Not yet usable as a module (the lead).
@@ -128,7 +125,7 @@ As of 21:43 EAT, Mon 21 Dec 2026. Last sheet: 19:43 EAT, same day. GitHub times 
 ## Agents running now
 
 - Running agents: unknown. The live agent page did not answer.
-- Transcripts written in the last 10 minutes: 0.
+- Agent transcripts written in the last 10 minutes: 0.
 - Lead: last report 19:12 EAT, 20 Dec, the 1.5.0 plan. Next step: supply census, then unit F1. Not started on record.
 - MUNGURA: plan logged complete at 19:13 EAT, 20 Dec.
 - TEHUTI: stopped at 09:09 EAT, 20 Dec, after the YellowSeal audit.
@@ -150,7 +147,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 - Checks: every PR from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.
 - PR 288 adds 11,312 lines, but the plan and day log say no code was written. Not reconciled. PR 288 is merged.
 - Main head f5d5498e (PR 296) is not tested. Every PR after 261 is untested. No check on record passes.
-- Mac load 16, 21, 21 at 21:43, after 2, 2, 8 at 19:43. Cause not on record.
+- Mac load went 16, 21, 21 at 21:43, then 3, 3, 3 at 23:45. Cause not on record.
 - YellowSeal: 120 slots flagged, none rewritten.
 - Yellow: not ready to upload (worker, 20 Dec). C1 is flagged for nudity. C1 to C3 show art not in the film. 15 BnF pictures are licensed for non-commercial use only, on a channel that earns ads.
 - Orange: O01 and O06 split-left fits are weak. No review request on record.
@@ -184,5 +181,5 @@ Total $53.6322 over 15,547 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 629 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [16, 21, 21]
+- Mac load (1, 5, 15 min): [3, 3, 3]
 - The live agent page did not answer, so running agents are unknown
