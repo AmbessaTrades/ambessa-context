@@ -1,26 +1,26 @@
 # Juju now
 
-As of 17:42 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 19:43 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 17:42 EAT, Mon 21 Dec 2026. Last sheet: 14:59 EAT, same day. GitHub times are UTC. EAT is UTC+3.
+As of 19:43 EAT, Mon 21 Dec 2026. Last sheet: 17:42 EAT, same day. GitHub times are UTC. EAT is UTC+3.
 
-- Mac load (1, 5, 15 min): 5, 4, 3. Last sheet: 12, 22, 20. Cause not on record.
-- No new messages, worker reports or day-log entries. The newest report is the lead's, 20 Dec 19:12 EAT, about 22 hours old.
+- Mac load (1, 5, 15 min): 2, 2, 8. Last sheet: 5, 4, 3. Cause not on record.
+- No new messages, worker reports or day-log entries. The newest report is still the lead's, 20 Dec 19:12 EAT, about 24 hours old.
 - Pull requests, main commits, paid calls, spend, Rust size, skills, rooms, decisions, APK count, finish check, whole-film runs and logged attempts: unchanged.
 - The live agent page did not answer. Running agents: unknown.
 
 ## What worked and what failed
 
-"Reported" means the lead, a worker, TEHUTI or MUNGURA said it. Ambi has judged none of the picture sets. Nothing below is re-checked here. Worker reports from 20 Dec are kept only where still open or where they record Ambi's words or decisions.
+"Reported" means the lead, a worker, TEHUTI or MUNGURA said it. Ambi has judged none of the picture sets. Nothing below is re-checked here.
 
 **Worked (reported)**
 - None still current. The 1.5.0 plan is written but not built or proven.
 
 **Failed or open (reported)**
 - The four covers are not ship-ready (MUNGURA, 20 Dec). Three of four proofs are wordless. No click rate is on record.
-- The "27/27 winners pass" receipt did not test the winners' words (lead, 20 Dec).
+- The "27/27 winners pass" receipt did not test the winners' words (the lead, 20 Dec).
 - Sources blocked: Art Institute of Chicago (403), The Met v1 search (410), Wikimedia (429).
 - Red: the Lalibela photo is modern. R08's split right is a prince. R1 reads as a pregnancy at feed size. R2 needs a rebuild from a real painting.
 - Yellow: no clean 17th-century optics plate. No usable Nabta Playa photo.
@@ -37,18 +37,20 @@ As of 17:42 EAT, Mon 21 Dec 2026. Last sheet: 14:59 EAT, same day. GitHub times 
 **Ambi's decisions**
 - 13 Dec, via TEHUTI: the fleet learns what each screen is for before any redesign.
 - 15 Dec: all seals on the abv_v9 voice. Not confirmed in the code (see below).
-- 20 Dec, 19:13 EAT, reported by MUNGURA: no pivot to AI-generated thumbnails. Keep Juju SEALS 1.4.3 and evolve it to 1.5.0 without destroying it.
+- 20 Dec, 19:13 EAT, via MUNGURA: no pivot to AI-generated thumbnails. Keep Juju SEALS 1.4.3 and evolve it to 1.5.0 without destroying it.
 
 ## App engine and films
 
 - Finish check: 1 of 23 clauses true. Not done.
-- Whole-film runs on disk: none. Newest film run: none listed. Yellow render: not on record.
+- Whole-film runs of `juju make` on disk: none. Newest film run: none.
+- Yellow render: not on record.
 - Voice: the 15 Dec order is not confirmed in the code. At 10:43 the code still defaulted Orange and Yellow to Fish Drama 3 in three places. PR 294 (merged 21 Dec 04:28 UTC) is titled ABV V9 training and a 3-way ear test. Whether it changes the defaults is not on record.
-- Code: 53,993 lines of Rust in 11 crates. 60 skills. 17 design-system libraries on disk.
+- Code: 53,993 lines of Rust in 11 crates. 60 skills. 17 design-system library entries on disk.
+- Logged attempts: 629 kept, 77 reverted, 55 inconclusive.
 - 1.5.0 plan (lead, reported 20 Dec; not built, not proven): one switch and five hooks, defaulting to today's behaviour. The parity proof (saved 1.4.3 specs re-rendered pixel-identical) is planned. No render made. No threshold run on a picture. Orange and Yellow boards not checked.
-- Vault: 51 Red, 4 Orange and 6 Yellow rows, no flop rows. Not yet usable as a module (lead).
-- North India loop (lead's diagnosis, not tested): lineage queries ask for "Pahari" and "Kangra". Five museum doors never pass seal or territory. Test case R-143-W5, tagged South Indian, shows none.
-- Harvester: PR 295 (H11 harvester, S4 winner engine, 7-day master board) merged 21 Dec 04:52 UTC. The lead said the new code sits behind an off-by-default argument. Whether that default still holds is not on record. No detector is proven on miniatures.
+- Vault: 51 Red, 4 Orange and 6 Yellow rows, no flop rows. Not yet usable as a module (the lead).
+- North India loop (the lead's diagnosis, not tested): lineage queries ask for "Pahari" and "Kangra". Five museum doors never pass seal or territory. Test case R-143-W5, tagged South Indian, shows none.
+- Harvester: PR 295 (H11 harvester, S4 winner engine, 7-day master board) merged 21 Dec 04:52 UTC. The lead said the new code sits behind an off-by-default argument. Whether that default holds is not on record. No detector is proven on miniatures.
 - Bake-off (memo, not started): 24 gold prompts on 3 or 4 cheap image models. Budget estimate $14.80 to $59.20 over four months, at prices not verified.
 - Code hazards (MUNGURA, 20 Dec): the seal bridge promotes the live version from any approved manifest in the seal folders. None exists today. The Studio CSV import drops impressions and CTR. Three archetype name lists exist for 1.5.0.
 
@@ -91,9 +93,9 @@ Total $53.6322 over 15,547 calls. Unchanged.
 - PR 288 adds 11,312 lines, but the plan and day log say no code was written. Not reconciled. PR 288 is merged.
 - Main-line mismatch: PRs 283 to 295 show as merged, but the main commit list stops at 62609b27 (PR 282). Not reconciled.
 - Not tested: main head 62609b27, and every PR after 261. No check on record passes.
-- Mac load 5, 4, 3 at 17:42, down from 12, 22, 20 at 14:59. Cause not on record.
+- Mac load 2, 2, 8 at 19:43, after 5, 4, 3 at 17:42. Cause not on record.
 - YellowSeal: 120 slots flagged, none rewritten.
-- Yellow: not ready to upload (worker). C1 is flagged for nudity. C1 to C3 show art not in the film. 15 BnF pictures are licensed for non-commercial use only, on a channel that earns ads.
+- Yellow: not ready to upload (worker, 20 Dec). C1 is flagged for nudity. C1 to C3 show art not in the film. 15 BnF pictures are licensed for non-commercial use only, on a channel that earns ads.
 - Orange: O01 and O06 split-left fits are weak. No review request on record.
 - Plan: nothing built, no render, no threshold run.
 - Conflict: the bake-off runs against the undated order "no more image generation" (via the lead). The 20 Dec decision does not settle it.
@@ -125,5 +127,5 @@ Total $53.6322 over 15,547 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 629 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [5, 4, 3]
+- Mac load (1, 5, 15 min): [2, 2, 8]
 - The live agent page did not answer, so running agents are unknown
