@@ -55,13 +55,14 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 04:39 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 06:40 EAT, Mon 21 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 04:39 EAT, Mon 21 Dec 2026. Last sheet: 02:38 EAT, Mon 21 Dec.
+As of 06:40 EAT, Mon 21 Dec 2026. Last sheet: 04:39 EAT, same day.
 
-- No fact has changed since the 02:38 sheet. Pull requests: 0 open, 58 merged, 2 closed. Paid calls: 15,547, $53.6322. Finish check: 1 of 23 clauses. Whole-film runs: none. Attempts: 629 kept, 77 reverted, 55 inconclusive. Mac load (1, 5, 15 min): 3, 3, 3.
+- Mac load (1, 5, 15 min) rose from 3, 3, 3 to 5, 4, 3.
+- No other measured fact changed. Pull requests: 0 open, 58 merged, 2 closed. Paid calls: 15,547, $53.6322. Finish check: 1 of 23 clauses. Whole-film runs: none. Attempts: 629 kept, 77 reverted, 55 inconclusive. Rooms drawn: 0. Decisions recorded: 0. APK files built: 1.
 - Transcripts written in the last 10 minutes: 0.
 - The live agent page did not answer. Running agents are unknown.
 - No new messages and no new day-log entries. The last message is from 19:12 EAT, 20 Dec.
@@ -111,7 +112,7 @@ As of 04:39 EAT, Mon 21 Dec 2026. Last sheet: 02:38 EAT, Mon 21 Dec.
 
 ## Web app and rooms
 
-- Rooms drawn: 0. Decisions recorded: 0, though Ambi's 13 Dec order is on record (see above).
+- Rooms drawn: 0. Decisions recorded: 0. Ambi's 13 Dec order is on record (see above).
 - No browser test on record. No room work reported since the last sheet.
 
 ## Mac app and APK
@@ -125,9 +126,9 @@ As of 04:39 EAT, Mon 21 Dec 2026. Last sheet: 02:38 EAT, Mon 21 Dec.
 
 - Running agents: unknown. The live agent page did not answer.
 - Transcripts written in the last 10 minutes: 0.
-- Lead: last report 19:12 EAT 20 Dec, the plan. Next step: supply census, then unit F1. Not started on record.
-- MUNGURA: plan logged complete at 19:13 EAT 20 Dec.
-- TEHUTI: stopped at 09:09 EAT 20 Dec, after the YellowSeal audit.
+- Lead: last report 19:12 EAT, 20 Dec, the plan. Next step: supply census, then unit F1. Not started on record.
+- MUNGURA: plan logged complete at 19:13 EAT, 20 Dec.
+- TEHUTI: stopped at 09:09 EAT, 20 Dec, after the YellowSeal audit.
 
 ## Money spent on services
 
@@ -147,7 +148,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 - PR 288 adds 11,312 lines, but the plan and day log say no code was written. Not reconciled. PR 288 is merged, so this now concerns main.
 - Main-line mismatch: the PR list shows 283 to 286 merged. The main commit list does not.
 - Not tested: main head 62609b27, and every PR after 261. No check on record passes.
-- Mac load 3, 3, 3. Cause not on record.
+- Mac load 5, 4, 3 at 06:40 (3, 3, 3 at 04:39). Cause not on record.
 - YellowSeal: 120 slots flagged, none rewritten.
 - Yellow: not ready to upload (worker). C1 is flagged for nudity. C1 to C3 show art not in the film. 15 BnF pictures are licensed for non-commercial use only, on a channel that earns ads.
 - Orange: O01 and O06 split-left fits are weak. No review request on record.
@@ -181,5 +182,5 @@ Total $53.6322 over 15,547 calls. Unchanged.
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 629 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [3, 3, 3]
+- Mac load (1, 5, 15 min): [5, 4, 3]
 - The live agent page did not answer, so running agents are unknown
