@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 10:14 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 12:15 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 11:54 EAT — TEHUTI — Juju Lite 1.5.0 redesign built and under repair; title maker and cover chat started; not live yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 redesign built and under repair; title maker and cover chat started; not live yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 2496930d)
+- Ambi asked for calmer Juju Lite screens with big covers and one clear action each. A 1.5.0 look sheet was rendered; a builder thread is fixing five faults, then two reviews, then it merges.
+- The three background audit teams were stopped when the T3 server restarted. The night-chat verdict was written to runs/audit_150/day2/night_verdict.json, and the stopped teams were not resumed.
+- A title voice module was built in a git worktree (titles-150) and is running on twelve of 360 films; nothing shown to Ambi yet.
+- Five cover trial pictures were generated and reviewed. Round 1 of covers is waiting on Ambi, and a handoff file for his Duet session was written.
+- Open: Ambi must approve restarting Juju Lite once 1.5.0 is merged; the restart waits until no film is rendering.
+- Files changed: runs/juju_150/BUILDER.txt; runs/juju_150/covers/FOR_DUET.txt; worktrees/titles-150/packaging/title_voice.py; runs/juju_150/look/sheet_150.jpg
+- Status: in-progress — the 1.5.0 look is built but not merged or live; the builder is still fixing five faults.
 
 ---
 
