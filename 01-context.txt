@@ -55,127 +55,127 @@ WHAT IS HAPPENING NOW (rebuilt every two hours)
 
 # Juju now
 
-As of 01:46 EAT, Tue 22 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 06:07 EAT, Tue 22 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 01:46 EAT, Tue 22 Dec 2026. Last sheet: 23:45 EAT, Mon 21 Dec. GitHub times are UTC. EAT is UTC+3.
+As of 06:07 EAT, Tue 22 Dec 2026. Last sheet: 01:46 EAT, Tue 22 Dec. Times in EAT (UTC+3) unless marked.
 
-- Mac load (1, 5, 15 min): 37, 42, 35. Last sheet: 3, 3, 3. Cause not on record.
-- Paid calls: 15,549 (was 15,547). Spend: $53.6339 (was $53.6322). DeepSeek: 7,359 ok (was 7,357), last ok 22 Dec 01:44 EAT.
-- Audit: the lead reports all 12 audit lanes done (01:46). Workers wrote 11 lane files: gates, renderer, director, sound, script, pictures, brain, screen, packaging, server, money. Each reports its checker at 0 faults.
-- The lead reports the text reader works and a known-answer search passes (01:28).
-- The lead reports an offline index of 259,561 public-domain Met records, with title, culture and link, and a picture host that answers again (01:36 to 01:39).
-- Day log: MUNGURA opened the 1.5.0 audit at 01:12. TEHUTI logged its lanes from 01:19 to 01:40.
-- Not changed: pull requests (0 open, 58 merged, 2 closed); main head f5d5498e; Rust 54,500 lines in 11 crates; skills 60; rooms drawn 0; decisions 0; APK files 1; finish check 1 of 23; whole-film runs none; logged attempts 629 kept, 77 reverted, 55 inconclusive.
-- The hand-written pages are dated 25 Nov. Nothing newer repeats them, so they describe an older state.
+- Facts now (06:07): paid calls 16,479 (was 15,549). Spend $54.9110 (was $53.6339). Meter: the lead reports $54.91 of $55.00 cap (05:37, MUNGURA).
+- DeepSeek 7,658 ok (was 7,359), 102 failed (was 24), last ok 22 Dec 04:15. OpenRouter 6,048 ok (was 5,574), 120 failed (was 49), last ok 22 Dec 03:06. Both now answering again.
+- Mac load (1, 5, 15 min): 77, 119, 121 (was 37, 42, 35). Lead and workers report the Mac is overloaded. Ran the cheap models and voice on Google's machine to relieve it (MUNGURA, 05:37).
+- Logged attempts: 631 kept (was 629), 77 reverted, 55 inconclusive.
+- Agent transcripts written in last 10 minutes: 2 (was 0). Running agents: still unknown; the live agent page did not answer.
+- Not changed: pull requests 0 open, 58 merged, 2 closed. Rust 54,500 lines in 11 crates. Skills 60. Rooms drawn 0. Decisions 0. APK files 1. Finish check 1 of 23. Whole-film `juju make` runs on disk: none.
+- Corrected: the 01:46 sheet's "audit lanes done" is older; the lead now runs new 1.5.0 lanes (see below).
+- Dropped: the 01:46 audit findings are still true in part and kept under "What worked and what failed". The 25 Nov pages are older than 18 hours, but Ambi's refusals in them are kept.
 
 ## What worked and what failed
 
-"Reported" means the lead, a worker, MUNGURA or TEHUTI said it. The audits read code and ran small probes. The app was not run. Ambi has judged none of this audit.
+"Reported" means the lead, a worker, MUNGURA or TEHUTI said it. Nothing here is measured by Ambi.
 
 **Worked (reported)**
-- Known-answer search: "armor" finds armor; the wave finds Hokusai's Great Wave (lead).
-- Each lane checker reports 0 faults (workers). This checks the lane file, not the app.
+- Offer page for the 1.5.0 pitch: "The voice you kept" won a cold-reader test, 4 of 20 named the price, 0 trick (MUNGURA, 03:58). Figures judged by a cheap model, not sales.
+- Live site sync: row flood fixed; the site now says "already has this"; rows today held at 16,645 (MUNGURA, 04:23, measured in log).
+- Finder: advert cards refused, words stop deleting art; Saraha and Nzinga right on a five-name sheet; Nalanda 5 of 6, Imhotep 5 of 6, Timbuktu about 3 of 6 (TEHUTI, 04:38).
+- Red film written through the paid writer: 3,553 words, 0.012 USD (TEHUTI, 02:40).
+- Film one, "Your Father Can't Speak Until You Open His Mouth": 12 chapters, 5,060 words, checked against the tomb text (MUNGURA, 05:37). Voice run started 05:33.
+- Voice test on the Google machine: heard back 109 of 109 words on a three-beat test (MUNGURA, 05:37).
+- Covers for seven films, 21 covers. The lead reports 14 of 21 at the bar at 06:09; seven being redone (worker, 06:09).
 
-**Failed (found by audit)**
-- Film searches are not written from the line's idea. Red W1: 408 searches, 76 distinct. Yellow W4: 336, 70. Orange W3: 488, 43 (MUNGURA).
-- The default picture check approves everything: 547 approved, 0 rejected on A1 to A3. It names a model that never ran. Make Film uses that default (MUNGURA).
-- Wikimedia "too busy" is logged as no pictures, with no retry. 9 of 18 parallel test searches came back empty (TEHUTI).
-- Ordinary words delete real art: "led", "pub", "baroque", "dog", "bedroom". At least 43 of 1,665 pool titles would drop (TEHUTI).
-- Scripts repeat. 6 of 10 newest Red and Yellow scripts share one seven-chapter skeleton (MUNGURA). Every film has about ten quotes and the same callback ending (TEHUTI).
-- With an empty model answer, a built-in template passes 100 of 100. A stub accepted 911 of 3,450 words. The grader passed shuffled text. Two channels shared 57 sentences (TEHUTI).
-- Layout: 126 of 184 quote cards are fake book pages with invented page numbers. Layout quotas override the word-list pick in 44 of 115 shots (measured, TEHUTI).
-- Gates: random noise, one repeated sentence and four pictures cycled 30 times all passed both prep gates (TEHUTI probe).
-- Renderer: missing pictures drop silently. All 15 recent manifests share one overlay at 35%.
-- Sound: music ignores the script and sits about 30 dB under the voice. Designed swells mostly never happen. A silent voice file still passes as ok.
-- Packaging: Generate picks a mood lane, not a thought. 7 of 9 titles got "labyrinth mind loop."
-- Learning loop: it learns only from lifetime views, so new films count as flops. Script rotation is dead on the pipeline path. Publishing records nothing.
-- MUNGURA refused the Rattle rewrite: research preview, x86 Linux only, not for production.
-
-**Ambi's refusals (his sense, not softened)**
-- 6 Dec: a one-minute depiction "very weak". Agent spend "useless".
-- 8 Dec, via the lead: Juju Lite films are "such terrible slop".
-- 9 Dec, via a worker: the teacup film is the "worst video I've ever seen".
-- 12 Dec, via TEHUTI: pictures did not match the spoken line in Red, Yellow and Orange. The team marked it fixed. Ambi has not re-judged it.
-- Undated, via the lead: "no more image generation".
-- Older pages, 25 Nov: storyboard pictures "garbage"; palettes "Just like some slideshows. 2017"; a script line "What kind of slop is that?"; a dot strip "the worst looking thing ive ever seen".
-
-**Ambi's decisions**
-- 13 Dec: the fleet learns what each screen is for before any redesign.
-- 15 Dec: all seals on the abv_v9 voice. Not confirmed in the code.
-- 20 Dec, 19:13 EAT: no AI-generated thumbnails. Keep SEALS 1.4.3 and evolve it to 1.5.0.
+**Failed or refused (found in the logs)**
+- Sync broke by a bad stop command: `pkill -f ... -i` ended 12 agent threads at 02:38. All recovered by 02:49 (MUNGURA). Fixed as a rule in code.
+- Live site row limit would have refused sign-ins near 09:00 on the free plan. Slowed the sync from 120 s to 1,800 s (MUNGURA, 03:44). Fixed again 04:23.
+- Every RedSeal film failed at stitch on a banned music track (TEHUTI, 02:40). Stubbed in tests only. Not confirmed fixed.
+- A cheap seeing model judges pictures; the lead stopped the picture-look work because of it (TEHUTI, 05:23). Not judged by Ambi.
+- Story engine: 8 older script tests red after the engine change (TEHUTI, 05:51).
+- Museum collector written and tested, not run (TEHUTI, 05:23).
+- Ambi's refusals on record (his sense, not softened): 6 Dec a one-minute depiction "very weak"; 8 Dec Juju Lite films "such terrible slop"; 9 Dec the teacup film "the worst video I've ever seen"; 12 Dec pictures did not match the spoken line; "no more image generation" (undated); 25 Nov storyboard pictures "garbage", a script line "What kind of slop is that?". Ambi's 20 Dec decision: no AI-generated thumbnails. No new refusal since 01:46.
+- Ambi's 03:10 words (via MUNGURA): offer target changed to 20K a month. Not confirmed by Ambi in facts.
 
 ## App engine and films
 
-- Finish check: 1 of 23. Whole-film `juju make` runs on disk: none. Newest film run: none.
-- The lead is writing a module that turns each spoken line into a thought, then a picture idea. Not finished.
-- Voice: measured $0.51 to $0.97 per film (TEHUTI). Text per film: estimated $0.03 to $0.05. The writing calls skip the spend meter and record $0.00.
-- A failed step can pass. With no working model, the brain writes a template script and marks it done. It then buys voice, gathers pictures and fails only at picture pick (TEHUTI).
-- Render: ffmpeg started per beat costs 11 to 23% (TEHUTI). A 20.6-minute 1080p30 film took 7.9 to 19 minutes (logs).
-- Harvest: about 10 busy minutes a film on A1 (estimated), against 36 to 338 minutes for hand-written harvests.
+- Whole-film runs on disk: none. Finish check 1 of 23.
+- Run-builder lane (TEHUTI, 05:26): one Make Film door. Start, crash-stop and resume, money guard and pre-spend check built. Tested only with fake writer, voice and renderer. Nothing paid for a real film. Not proven on a real film.
+- Story engine: beat planner (story.make_beats) added; a cheap writer planned a 10-scene sheet in 2 tries (TEHUTI, 05:51). Old plan path not removed.
+- Picture finder: pictures stay within a film's two worlds when a card names them; Film One may show only those (TEHUTI, 05:50). Vectors for two photo sets still queued. Not measured.
+- Pictures: a film's key pictures locked to their sentences; 8 of 8 tests (worker, 06:08).
+- Voice: Google's free voice server speaks Film One in Ambi's voice; a likeness of 0.76 against 0.74 measured (MUNGURA, 05:37).
+- Crash safety: a crashed film is marked stopped and resumes without rebuying (TEHUTI, 02:40, not verified then).
+- Not yet built or unclear: learning by film age, prompt chat rules, RedSeal music pin.
 
 ## Web app and rooms
 
-- Rooms drawn: 0. Decisions recorded: 0. No room work reported.
-- Screen lane: typed topics, the New video dialog and Autopilot start the old 10-step chain, not the film maker that card picks use (judged from code). "Render on Device" is capped at 7.5 seconds. A failed film can show every stage done. A card film takes 2 taps to start.
-- Server lane: faults in login, sync and writes. Unrepaired. Details are kept out of this sheet.
-- Data loss: deleting a non-vault film, or transferring a new file over one, keeps no copy. A render running at restart stays "running".
+- Rooms drawn: 0. Decisions recorded: 0.
+- Live site: answering 200 (MUNGURA, 04:23). Sign-in works (lead, 03:31).
+- Offer page: built from first screen to last (worker, 05:49). Three cold-reader pages; the winner is "The voice you kept". Not public, nothing charged.
+- Make Film door: one door wired for new video, brew, batch, chat and site orders (TEHUTI, 05:26). Not verified on the final code.
+- Cover machine: first cover in 30 s, three in 109 s (worker, 05:49).
+- Server faults: sync no longer takes over a channel; work is not lost on restart (TEHUTI, 02:40). Verified only in tests.
 
 ## Mac app and APK
 
 - APK: 1 built. No run on a phone on record. Not tested.
 - No Mac app build on record.
-- Pull request 296 (main head f5d5498e, merged 21 Dec) reads FAILURE and SKIPPED. Not tested.
+- Pull request 296 (main head f5d5498e, merged 21 Dec) reads FAILURE and SKIPPED. Every pull request from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.
+- GitHub runs fail on account payments since 21 Dec (MUNGURA, 03:21). No Actions run starts.
+- Branches: feat/cloud-150 pushed (MUNGURA). Build branches t3/juju-lite-150-build, t3/lite-150-finder-build, t3/juju-lite-150-build-kick, and t3/lite-150-implementation exist locally; not pushed, not merged.
 
 ## Agents running now
 
-- The live agent page did not answer, so the count of running agents is unknown.
-- Messages show the lead and several workers active at 01:46 and 01:47.
-- The count of agent transcripts written in the last 10 minutes is 0. This conflicts with those messages.
-- Lead: 12 audit lanes done. Building the line-to-picture module. Comparison sheets built slowly in the background.
-- Workers: lanes written; no fixes applied. Next step on record: merge the brain and director lanes (lead).
+- Count unknown. Live agent page did not answer. 2 transcripts written in last 10 minutes.
+- Lead (06:08): sent six new agents for the posting page, the Drive second home, the letter box, the film runner and two attackers. Seven builders running on the offer and renderer work (worker, 06:01). Nine lanes reported running (MUNGURA, 05:37).
+- TEHUTI: 4 build lanes (finder, eye, renderer, story, run builder, safety) on the 150 branches.
+- Last lead message: 06:08. Nothing from the lead after it.
 
 ## Money spent on services
 
-Total $53.6339 over 15,549 calls. Meter: $53.63 of a $55.00 cap (worker).
+Total $54.9110 over 16,479 calls. Meter: $54.91 of a $55.00 cap (MUNGURA, 05:37).
 
 - Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).
-- DeepSeek $11.1588 (7,359 ok, 24 failed; last ok 22 Dec 01:44 EAT).
-- OpenRouter $12.368 (5,574 ok, 49 failed; last ok 28 Nov 18:45 EAT).
+- DeepSeek $11.8302 (7,658 ok, 102 failed; last ok 22 Dec 04:15 EAT).
+- OpenRouter $12.726 (6,048 ok, 120 failed; last ok 22 Dec 03:06 EAT).
 - Google $11.7224 (170 ok, 16 failed; last ok 9 Dec 10:35 EAT).
 - WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).
-- Unsettled $0.7183 (24 failed, none ok). Lead-test $0.00 (3 failed).
-- The lead reports a real provider balance of $1.54. Not in facts. Estimated: a whole film of idea cards costs about half a cent.
+- Unsettled $0.966 (32 failed, none ok). Lead-test $0.00 (3 failed).
+- Lead reports a real provider balance of $1.54 (01:36 sheet, not in facts).
+- Lane choice: the team moved heavy work to the already-paid Google plan and its free voice server. No capital added (MUNGURA, 05:37). Stripe needs Ambi's own sign-in; not created.
+- Estimated: one film of idea cards costs about half a cent.
 
 ## Broken, blocked or open
 
 - Checks: every pull request from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.
-- Mac load 37, 42, 35. The lead says memory is short after a 260,000-row file loaded whole. Not confirmed as the cause.
-- No app run. No live-model run. No real one-tap film. No phone run.
-- Silent passes: failed films can show all stages done. A silent voice file passes.
-- Yellow and Orange are linked to unrelated YouTube channels, so their results are unknown (worker).
-- Not read by audits: long-form harvester, museum connectors, most of the server and pipeline files, most voice training scripts, parts of the script engine.
-- Conflict: "no more image generation" (undated) against the 20 Dec decision. Unresolved.
-- Conflict: the 15 Dec voice order against the code defaults. Unconfirmed.
+- Mac load 77, 119, 121: the lead says the Mac is crowded by nine lanes. Relief: heavy work moved to Google.
+- No whole film on disk. No real one-tap film. No phone run. No app run reported.
+- RedSeal: every film failed at stitch on a banned music track (TEHUTI, 02:40). Unresolved.
+- Silent passes (01:46): a failed film can show all stages done; a silent voice file passes. Not re-checked.
+- Stripe: no account exists on the address named; old 2019 account with a negative balance. Asked Ambi (MUNGURA, 03:58). Open.
+- Offer target 20K a month (MUNGURA, 03:21): not confirmed by Ambi.
+- Pulled-out Mac backup job com.auh.juju-save has failed since 10 Dec (MUNGURA, 02:49). Open with Ambi.
+- Story engine: 8 older script tests red (TEHUTI, 05:51).
+- Run builder: server.py still calls the old path for some doors (TEHUTI, 04:51). Learning by age and prompt rules not built.
+- Silent failure: with no working model the brain writes a template and marks it done (01:46). Not re-checked.
 
 ## Waiting on Ambi
 
-1. Confirm whether the 15 Dec voice order (all seals on abv_v9) stands. The code does not show it.
-2. Rule on "no more image generation", which conflicts with the bake-off and the 1.5.0 plan.
-3. No message yet asks Ambi which audit findings to fix first. Workers advise fixing silent failures before rewriting searches.
+1. Sign in to Stripe himself, or choose PayPal Kenya or Ko-fi (MUNGURA, 03:33 and 03:58). Ko-fi tips page is open; takes no money yet.
+2. Confirm the 20K a month offer target (MUNGURA, 03:21). Not decided.
+3. Decide on the backup job com.auh.juju-save (MUNGURA, 02:49).
+4. Rule on "no more image generation" (undated) against the 20 Dec thumbnail decision and the 1.5.0 picture plan.
+5. Confirm the 15 Dec voice order (all seals on abv_v9). Not confirmed in code.
+6. Watch and judge Film One once it is voiced and drawn. No judgment yet.
 
 ## Counted by code
 
 - Pull requests: 0 open, 58 merged, 2 closed
-- Paid calls in the test ledger: 15549, $53.6339 in all {deepseek: 11.1588, openrouter: 12.368, google: 11.7224, inworld: 17.3784, unsettled: 0.7183, lead-test: 0.0, wavespeed: 0.288}
-- Paid services answering: deepseek 7359 ok, 24 refused or failed, last ok 22 Dec 01:44 EAT; openrouter 5574 ok, 49 refused or failed, last ok 28 Nov 18:45 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2286 ok, 36 refused or failed, last ok 20 Dec 11:05 EAT; unsettled 0 ok, 24 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
+- Paid calls in the test ledger: 16479, $54.9110 in all {deepseek: 11.8302, openrouter: 12.726, google: 11.7224, inworld: 17.3784, unsettled: 0.966, lead-test: 0.0, wavespeed: 0.288}
+- Paid services answering: deepseek 7658 ok, 102 refused or failed, last ok 22 Dec 04:15 EAT; openrouter 6048 ok, 120 refused or failed, last ok 22 Dec 03:06 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2286 ok, 36 refused or failed, last ok 20 Dec 11:05 EAT; unsettled 0 ok, 32 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
 - Rust: 54,500 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
-- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
-- Logged attempts: 629 kept, 77 reverted, 55 inconclusive
-- Mac load (1, 5, 15 min): [37, 42, 35]
+- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 2
+- Logged attempts: 631 kept, 77 reverted, 55 inconclusive
+- Mac load (1, 5, 15 min): [77, 119, 121]
 - The live agent page did not answer, so running agents are unknown

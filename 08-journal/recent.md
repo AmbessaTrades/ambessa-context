@@ -1,6 +1,145 @@
 # Juju day log, newest first
 
-Rebuilt 03:48 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 06:07 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 05:51 EAT — TEHUTI — Juju 150 story engine: beat planner done, cheap writer plans a sheet, older script tests still partly red
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 story engine: beat planner done, cheap writer plans a sheet, older script tests still partly red
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Changed: story.make_beats plus beats wiring on branch t3/juju-lite-150-build (nothing pushed). Cited lines must carry only names and numbers found in their fact; a part cut below its length is refused; example sheet corrected. Why: the lead asked for a planner a cheap writer can follow.
+- Files changed: apps/juju-lite/longform_script_engine.py; apps/juju-lite/taste/story.py; apps/juju-lite/taste/forms.json; apps/juju-lite/test_story_150.py; apps/juju-lite/test_story_150_beats.py; apps/juju-lite/test_story_150_fake.py
+- Verification: story tests 82 + 38 pass, pause test 12 pass. test_script_overlord_141.py: 3 failed 11 passed before the lane, 8 failed 6 passed now (s4 passes again). Haiku planned one 10-scene sheet in 2 tries.
+- Status: in-progress: 8 older script tests red (the lane's engine change), old plan path not removed, three-script bar not completed
+
+---
+
+## 2026-12-22 05:50 EAT — TEHUTI — Juju eye: casting works; John H. White is a shelf of 188 photographs
+
+- **Changed:** branch t3/lite-150-implementation, commits 3f4e9f231 (merged by lead) and 6a11095e7 (not merged): a card can name its shelves or worlds as a hard filter; one Wikimedia Commons series becomes a shelf; "egypt" now means ancient Egypt. Thumbnails of LeRoy Woodson (193) and Danny Lyon (152) are on this Mac.
+- **Why-verdict:** Film One may show only its two worlds. Both proof sheets looked at (runs/build_150/eye/cast_*.jpg): no European print; several of the nine sentences still have no true picture.
+- **Status-open:** vectors for Woodson and Lyon still in the heavy queue; pictures.py does not pass `cast` yet.
+- **Related:** Harness: Claude Code (claude-sonnet-5-6), implementation sub-agent. Topic: juju.
+
+---
+
+## 2026-12-22 05:37 EAT — MUNGURA — Juju 1.5.0: film one written and being voiced for free, second computer on Google works, offer lane restarted
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: film one written and being voiced for free, second computer on Google works, offer lane restarted
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: - Changed: (1) A free voice server runs on Ambi's Google Ultra notebook (L4 card, fish s2-pro): voice step runs/link_150/voice/say.py speaks a whole film from one fixed recording of his, hears every line, speaks wrong ones again, puts his own brightness back, writes the true time of every word. His example recording slowed 18% makes him speak 159 instead of 187 words a minute and sound more like himself (0.76 against 0.74, Measured). (2) A second computer on the same machine (runs/link_150/far): other lanes run test suites, listening and, next, film drawing there instead of on the Mac. (3) Film one, "Your Father Can't Speak Until You Open His Mouth" (Red's beats v2, Overhaul's engine, 12 chapters, 5,060 words) is written and checked against the tomb text; voice run started 05:33. (4) The offer lane had waited 90 minutes on two researchers; stopped them, saved their findings (note_voices_b.txt), restarted the lead; it builds the page now.
+- Why/verdict: no capital, no GitHub Actions, meter nearly empty (54.91 of 55.00), so everything heavy moved to the already paid Google plan and the plan's own models.
+- Status/open: voice of film one about 06:00, then pictures and drawing; Stripe still needs Ambi's own sign-in; plan use 23% at 05:36.
+- Related: Harness: Claude Code (claude-opus-5-6). Threads 1.5.0+.
+- Files changed: runs/link_150/voice/say.py; runs/link_150/far/far.py; runs/link_150/note_voices_b.txt
+- Verification: Heard back 109 of 109 words on a three-beat test; likeness measured against three of his recordings; linked key file refused in a planted test; renderer from feat/lite-150 built on the Google machine (12 cores).
+- Status: in-progress; nine lanes running
+
+---
+
+## 2026-12-22 05:26 EAT — TEHUTI — Juju 150 story engine: beat-sheet planner and wiring committed, two old must-pass tests still partly open
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 story engine: beat-sheet planner and wiring committed, two old must-pass tests still partly open
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Changed: Juju Lite story engine (branch t3/juju-lite-150-build, nothing pushed). Added story.make_beats (plans a film scene by scene from an idea card and checked facts, with code checks), wired generate_longform_script(beats=...) to the lead's taste/beats.py, fixed two checks that were damaging an Egyptian film (Egypt sentences stripped; ordinary lines flagged as invented claims).
+Why-verdict: the lead changed the plan at 05:10; the lead now writes the first film, this lane supplies the planner. The old plan-first path is still there for films with no card and facts.
+Status-open: test_script_overlord_141 s4 still fails (its stand-in writer is too thin for the new long-film checks); old plan path not removed; app pipeline passes no card or facts yet.
+Related: commit 2119b2ac6; runs/build_150/story/
+- Verification: test_story_150_beats.py 31 passed; test_story_150.py 81 passed before the last planner change; test_v5_pause_wedge and channel_dna_wiring passed.
+- Status: in-progress: two test sheets being planned through the plan door
+
+---
+
+## 2026-12-22 05:26 EAT — TEHUTI — Juju 1.5.0 run builder: one Make Film door, every button draws through pictures
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.0 run builder: one Make Film door, every button draws through pictures
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 11160aa8)
+- Lead's brief: one Make Film door that does what the person chose, knows its facts before writing, and survives a stop. Crash-and-resume tests (9) and runner tests were run; 4 of the 9 flow tests were re-run on the final code and passed.
+- Built start_film (story, voice, pictures, delivery) with 7 door tests green; pre-spend checks, film memory (3), facts module (4), and launch choices (5) all passed in their own runs.
+- Wired New video, Brew from Seal, batch launch, chat 'make a film', site orders and the CLI to the new path, plus POST /api/videos/{id}/proceed; delivery numbers saved and run.pid written and cleared.
+- Not verified: the other 5 flow tests on the final code, the every-door walk test, ideas/goals/autopilot paths, and any real film. Open: learning by same age, prompt chat rules, RedSeal music pin.
+- Files changed: ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/pipeline.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/orchestrator_flow.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/film_log.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/taste/research.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/test_run_150_door.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/test_run_150_doors.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/test_run_150_flow.py
+- Status: in-progress — committed on t3/juju-lite-150-build-kick at ccd3d5023 (not pushed); full verification of the final code still open
+
+---
+
+## 2026-12-22 05:23 EAT — TEHUTI — Juju picture finder: advert cards refused, trim and helper faults fixed; museum collector committed, not run
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju picture finder: advert cards refused, trim and helper faults fixed; museum collector committed, not run
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Harness: Claude Code, implementation sub-agent in worktree t3-d9c6b9d5, branch t3/lite-150-implementation, head 13cfbcdb9 (not pushed, not merged by me).
+Changed: the menus refuse 13,234 advert cards by title; the lead's rule "series (" would also have hidden 37 Indian ragamala paintings, so it now needs a card code. "born India" no longer counts as India. Text half of the model leaves after 30 s without a new sentence; sentences are kept on disk. Trim keeps white skies and palm-leaf folios whole and cuts scroll side bars. Museum collector (Cleveland, Smithsonian Asian Art, Walters, Wellcome, Art Institute, Yale) written and tested.
+Why/verdict: the lead stopped work on the picture half (look/where) because a cheap seeing model now judges pictures.
+- Files changed: apps/juju-lite/taste/eye.py; apps/juju-lite/taste/shelves.py; apps/juju-lite/test_eye_150.py; apps/juju-lite/test_eye_150_shelves.py; crates/juju-eye/src/trim.rs; scripts/juju-eye
+- Verification: Python tests 21 and 8 passed; Rust trim tests 6 passed; 35 real Met files looked at on runs/build_150/eye/trim_35.png. Not measured: helper memory and sentence vectors after the change (before: 1,686 MB; 90 sentences 81.0 s wall, 91.5 processor seconds, crowded Mac).
+- Status: in-progress: collector not run, no extra museum pictures yet; start with scripts/juju-eye shelves run
+
+---
+
+## 2026-12-22 05:23 EAT — TEHUTI — Juju 1.5.0 run builder: every button now draws through pictures
+
+- **Changed:** branch t3/juju-lite-150-build-kick, commit ccd3d5023 (not pushed): all make-a-film doors use the picture path; POST /api/videos/{id}/proceed with {} goes on or makes again; run.pid; delivery numbers.
+- **Why-verdict:** fake writer/voice/renderer tests green; no real film yet.
+- **Status-open:** 9 other flow tests not re-run on this code; test_fc3 start_now needs JUJU_PIPELINE_OFFLINE=1; learning-by-age and prompt-rules not done.
+- **Related:** Harness: Claude Code (claude-sonnet-5-6). Topic: juju.
+
+---
+
+## 2026-12-22 04:51 EAT — TEHUTI — Juju 1.5.0 run builder: stop-and-resume, film memory, facts and start_film committed
+
+- **Changed:** branch t3/juju-lite-150-build-kick, last commit d16fcee1f: preflight, crashed film says stopped and resumes, metered calls, real film_log, facts (taste/research.py, lead owns it now), start_film into picture_film.
+- **Why/verdict:** fake writer/voice/renderer only, nothing paid; not yet proven on a real film.
+- **Status/open:** server.py still calls the old path; POST /api/videos start_now not routed; learning-by-age and prompt-rules units not done.
+- **Related:** Harness: Claude Code (claude-sonnet-5-6). Topic: juju.
+
+---
+
+## 2026-12-22 04:38 EAT — TEHUTI — Juju finder 150: committed; five real names looked at
+Harness: Claude Code (claude-sonnet-5-6)
+- **Changed:** branch t3/lite-150-finder-build at f370a0d61 (no push). Words stop deleting art, refusals kept with reasons, cache takes only licensed credited pictures, V&A removed, old places no longer return modern namesakes, up to 6 pictures with 500px previews.
+- **Why-verdict:** finder tests green; on the sheet Saraha and Nzinga right, Nalanda 5/6, Imhotep 5/6, Timbuktu about 3/6.
+- **Status-open:** 24-name sheet not re-run after pacing (lead stopped measuring); modern photos still pass for Timbuktu; one info board passes for Nalanda.
+- **Related:** runs/build_150/finder/five_sheet.jpg, READY.txt
+
+---
+
+## 2026-12-22 04:23 EAT — MUNGURA — Juju 1.5.0: live site's row limit fixed for good, first two new scripts read, new renderer built
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: live site's row limit fixed for good, first two new scripts read, new renderer built
+- Harness: Claude Code (claude-opus-5-6)
+- Files changed: scripts/juju_cloud_vault_sync.py; ~/Library/LaunchAgents/com.auh.juju-cloud-sync.plist; runs/juju-lite/cloud_sync_budget.json
+- Verification: Measured: ~/.juju-lite/cloud-sync.log 01:21:41Z says 'the site already has this', rows today stay 16,645; 5 sync tests rerun and pass; live site answers 200.
+- Status: in-progress: nine lanes running, none failed; nothing merged to main, nothing public, nothing charged
+
+---
+
+## 2026-12-22 03:58 EAT — MUNGURA — Juju 1.5.0: Ko-fi page opened, offer "The voice you kept" picked, live-site limit and Mac choke fixed
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: Ko-fi page opened, offer "The voice you kept" picked, live-site limit and Mac choke fixed
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: (1) Ambi wrote 03:33: use Stripe not PayPal, Ko-fi fine, offer page must be "absolutely magical", "just don't pay for anything". ko-fi.com/libraryoftehuti is open on his account (tips only, USD, channel picture, simple tip mode); it takes no money until he connects Stripe or PayPal there. Stripe: no account exists on the address he named, so none was created; the only Stripe mail is from October 2019 (old account, negative balance), asked him 03:45. (2) Offer lane tested pages on cold readers played from real comments: my own idea "keep it lit" lost (9 of 16 trick); "The voice you kept" won: a whole film around a voicemail or tape he never deleted, 3,000 US$, watched in full before paying (4 of 20 name the price, 0 trick). (3) Live site is on Cloudflare's free plan and our sync wrote 645 rows every 2.3 min; it would have refused sign-ins about 09:00. Slowed com.auh.juju-cloud-sync from 120 s to 1800 s at 03:44; way back in runs/link_150/back. (4) Mac choke 03:12-03:24 came from the BiRefNet cutter (11 GB); replaced by runs/link_150/lift (Apple Vision, 1-4 s, 230 MB). (5) Claude week at 14% and burning 7% an hour: link.py mac now lowers how many helpers a lane may start from 30%.
+
+Why: money route first, and the week must last Ambi until Thursday.
+
+Related: juju-150-ambi-0310-keepers-20261222.
+- Files changed: runs/link_150/link.py; runs/link_150/use.py; runs/link_150/lift/lift.swift; runs/link_150/morning.txt; ~/Library/LaunchAgents/com.auh.juju-cloud-sync.plist
+- Verification: Ko-fi page opened and seen; live site answered 200 after the slow-down; brake proven with planted numbers at 14, 31, 41 and 49 percent; offer figures are Judged by a cheap model, not sales.
+- Status: in-progress: nine lanes running, offer page being built
 
 ---
 
