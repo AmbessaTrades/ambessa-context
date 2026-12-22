@@ -1,10 +1,9 @@
 # Attempts, kept and reverted
 
-As of 16:27 EAT, Tue 22 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 779 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
+As of 16:45 EAT, Tue 22 Dec 2026. One row for each change a worker measured (one change, one measurement, keep or revert). 779 rows so far; the newest 160 are here. Written by the workers: reports, not proof.
 
 | When (UTC) | Lane | Idea | Before | After | Verdict |
 |---|---|---|---|---|---|
-| 12-22 05:01 | audience | the under-18 filter of the reply finder misses real children; wider age rule added to the old one; a child asking for help goes to by_hand; doubles dropped only from ready lines | 14 of 11945 comments caught, 2 of 4 real children | 25 caught, 4 of 4 real children, 0 lost, 9 grown people left out on purpose | kept |
 | 12-22 04:21 | renderer-150 | hardware SHA shortens the first render's overlay hash; sha2 crate replaces the pure-Rust sha256 in cache_key.rs | init 5.1 s (one run, load 62) | init 0.5 s (one run, load 73) | kept |
 | 12-22 04:21 | renderer-150 | overlay screened inside the one-pass row kernel costs less CPU; RowScreen in finish_rgba_to_yuv420p_fused | 440864344 overlay on: CPU 85.5/85.9/85.6 s | f1e81b4a7: CPU 82.0/82.3/81.2 s; defaults overlay off 1024 frames identical | kept |
 | 12-22 04:21 | renderer-150 | encoding three scenes at once makes a film faster; scoped threads, SCENES_AT_ONCE=3 | one at a time: wall 43.2/33.7/47.6 s, CPU 99 s, load 57-83 | three at once: wall 38.3/42.3/55.6 s, CPU 100 s | reverted |

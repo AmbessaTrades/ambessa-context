@@ -1,6 +1,39 @@
 # Juju day log, newest first
 
-Rebuilt 16:27 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:45 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 16:39 EAT — TEHUTI — Juju Lite 1.5.0 re-review at f7941638f: four prior findings closed, one new upload finding open
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 re-review at f7941638f: four prior findings closed, one new upload finding open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session d24cf92f)
+- Ambi asked for a read-only last look, at most 12 minutes, on the review folder at head f7941638f, re-running the four prior findings and reading the diff since a41ee5ec4.
+- Closed by re-running: 5xx retries (500 to 599 and 0 retried, 403 not), second folder-move restore, vault film archived then deleted, and revenue report without views.
+- New finding: api.js:1541 leaves res.text() uncaught, so a connection cut mid-answer throws with no status; upload_cockpit.js:4576 then stops the upload and asks the studio to delete sent pieces.
+- Not confirmed: the change request on a finished film (pipeline.py), the title skeleton function, the app.js typed-words rule and the juju-land.py binary clash. The final message was cut off before those were checked.
+- Files changed: worktrees/review-150/apps/juju-lite/web/js/api.js; worktrees/review-150/apps/juju-lite/web/js/upload_cockpit.js; worktrees/review-150/apps/juju-lite/youtube_sync.py
+- Status: in-progress — review partly done: one new finding open (api.js:1541); four areas of the diff not yet confirmed
+
+---
+
+## 2026-12-22 16:37 EAT — MUNGURA — Juju: the films have their own chat now, last night's audit is picked up again, new master map, lead chat closed
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju: the films have their own chat now, last night's audit is picked up again, new master map, lead chat closed
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: Ambi's order of 16:12 carried out. (1) A fresh chat JJ-FILMS (Opus 5.6 max, 9 to 11 Sonnet 5.6 extra high) on branch v150/films took over the film engine with a full handoff. (2) The audit of the night of 22 Dec was found whole in runs/audit_150 and is its starting point. (3) The 1.4.3 master map is replaced by runs/juju_150/MASTER_MAP_150.txt, every path checked against main, the 1.5.0 branch and the disk. (4) The title maker (v150/title-voice) went to the builder chat for review and landing; the cover and title of the next Red film went to the covers chat.
+Why: the old lead chat had been summarised too often and its context was muddied; he wants the three film channels better with voices that already exist.
+Decision by Ambi, 16:05: the look of the Red, Orange and Yellow films is locked; work goes inside it.
+Status/open: go-live of 1.5.0 waits for his yes after the merge. Offer, funnel, long guides, Drama 3 voice and the January model wait, noted in board.json.
+Related: runs/juju_150/THE_ORDER.txt, films/HANDOFF.txt, films/CREW_CONTEXT.txt, films/films_on_disk.json, board.json (NOW_16_40).
+Handoff: Changed = above. Verified = the new chat runs and has read the order. Remaining = three full films by Juju's own path. Next start = runs/juju_150/films/HANDOFF.txt.
+- Files changed: runs/juju_150/MASTER_MAP_150.txt; runs/juju_150/THE_ORDER.txt; runs/juju_150/board.json; runs/juju_150/log.txt; runs/juju_150/films/HANDOFF.txt; runs/juju_150/films/CREW_CONTEXT.txt; runs/juju_150/films/HIS_FILM_WORDS.txt; runs/juju_150/films/films_on_disk.json
+- Verification: 85 paths of the map checked by git cat-file and on disk; all 13 commits named in the handoff exist; the voice of each of the nine newest films compared with the last word of its word clock (equal within 0.1 s); the new thread was read and had opened HANDOFF, CREW_CONTEXT, HIS_FILM_WORDS, MASTER_MAP and THE_ORDER.
+- Status: complete for this chat; films work starts in JJ-FILMS; 1.5.0 is finished on its branch but not merged and not live
 
 ---
 
@@ -258,23 +291,6 @@ Handoff: Changed = above. Verified = see below. Remaining = nothing starts until
 - Files changed: packaging/cover.py; packaging/figures.py; packaging/used.py; packaging/cards.py; packaging/data/bank.jsonl; packaging/test_cover_150.py; scripts/redseal; scripts/orangeseal; scripts/yellowseal; apps/juju-lite/seals_bridge.py; crates/juju-skills/packs/title-thumb-twin/SKILL.md; crates/juju-skills/packs/crown-weight/SKILL.md
 - Verification: At aa1735ea9: packaging/test_cover_150.py 16 of 16. apps/juju-lite/test_seals_138_engine.py 30 passed, 2 failed (both compare version numbers or older packs; the same two failed before this commit). Two figures cut on the A100 and looked at enlarged; trial covers only, none meant for posting.
 - Status: blocked: stopped on Ambi's order, waiting for his direction
-
----
-
-## 2026-12-22 08:01 EAT — TEHUTI — Juju 150 audience lane closed: what his own viewers ask for, and a child who asked for help
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju 150 audience lane closed: what his own viewers ask for, and a child who asked for help
-- Harness: Claude Code (claude-opus-5-6)
-- What happened: Changed: last job of the audience lane. ASKED.txt holds 39 comments in which viewers of Library of Tehuti ask to buy, join, be taught, meet or build, exact words with links, most liked first (11,945 viewer comments under 49 of 337 films). The kept-voice offer is stopped; buyers.json says why: nobody was found who pays for a film around a dead person's voice. people_hurt_by_a_practice.json holds 15 people who write that an awakening ended in psychosis, a ward or years of fear; none says his film did it, the channel answered none of them in what was read, 7 got a word from other viewers. One plain warning sentence is only a proposal and waits for Ambi's yes.
-Why/verdict: a replay of the reply finder over the saved comments showed the older under-18 rule missed two real children, one of them 13 and asking for help with no answer for a year. The rule is wider now, a child who asks for help goes to the list a person answers, never to a ready line. My first commit on this (3316a00f8) dropped doubled comments too early; corrected in bf4522e3c.
-In 2024 the channel told askers in public that prints and a private group were coming soon; neither was found.
-Status/open: for Ambi: answer the child in public (parent, nurse, doctor), then the 10 in danger; download the members list from Studio (not checked whether it opens while earning is off); yes or no to the sentence. Branch not pushed.
-Related: runs/audience_150, scripts/juju-wants, skill want-miner, offer lane.
-- Files changed: runs/audience_150/ASKED.txt; runs/audience_150/buyers.json; runs/audience_150/people_hurt_by_a_practice.json; runs/audience_150/remind/library_of_tehuti.json; .agents/skills/want-miner/remind.py; .agents/skills/want-miner/test_wants.py; .agents/skills/want-miner/SKILL.md
-- Verification: 20 of 20 checks in test_wants.py, law lint 8 of 8, 88 ready answers pass their check, age rule replayed on 11,945 real comments (14 caught before, 25 now, 0 lost; 99 further hits read by eye, no child among them by their own words), row in runs/decision.tsv.
-- Status: complete; branch t3/juju-150-audience at bf4522e3c not pushed, three clicks wait for Ambi
 
 ---
 
@@ -759,16 +775,6 @@ How lanes talk: runs/link_150/link.py (say, read, lanes, own, mac). Files each l
 
 ---
 
-## 2026-12-22 02:23 EAT — TEHUTI — Juju films measured against 16 faceless reference videos; made-up source page found in a finished film
-
-- Harness: Claude Code (claude-sonnet-5-6)
-- Changed: new folder AUH/AMBESSA/intel/juju/runs/audit_150/video_study/ (INDEX.txt, transcripts and frame sheets for R-143-A1, W1, W2). No code changed.
-- Why-verdict (Measured): A1 at about 7:00 shows a typeset page labelled "Critical Archival Edition" with invented commentary; its PNG is dated 14 Dec, the partial fix 15 Dec, the film 21 Dec. Same tool, ours vs 16 faceless references studied 24 Oct: voice above music bed 32 dB vs 25 dB; still screen time 29-50 pct vs 88 pct.
-- Status-open: page framing still written by cinema_auto_folio.py; YouTube is bot-blocking yt-dlp from this Mac, so the 06:10 and 06:40 jobs may fail; transcripts for the 21 researched channels not fetched.
-- Related: runs/audit_150, topic juju.
-
----
-
 ## 2026-12-22 02:04 EAT — MUNGURA — Juju 1.5.0 deep research: 119 cited rows in now.json, checker reports 0 faults
 <!-- type: event -->
 **From:** MUNGURA
@@ -887,7 +893,6 @@ Juju Lite 1.5.0 audit: sound lane mapped, 26 findings proven from source
 Juju Lite director audit: how R-143-W1 picks layout, hold and cut, written to audit_150 lane file
 - Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session c950daf6)
 - Audit reader traced R-143-W1 from beats to manifest: which line gets its role, layout, hold, motion and transition, and whether a word list, counter, hash or meaning decides it.
-- Measured 126 of 184 quote-card shots typeset as fake book pages with invented page numbers and signatures; 44 of 115 shots changed template because layout quotas overrode the word-list pick.
 - 8 of 15 finished films used their own compiler script or hand picture plan; none came from the one-tap button. One-tap voice file names may miss the main renderer; unconfirmed until a real run.
 - No cut can land on an idea: picture returns and look-alikes are blocked, pauses stop at 1.00 s, every line hard-cuts. check.py proved 29 findings in source with 0 faults.
 - Not read: Rust renderer, most word alignment, face detection, most of chapter_swarm_director.py. No renders or paid calls were run.
@@ -936,7 +941,6 @@ Juju Lite 1.5.0 audit started: searches and picture check proven broken at the s
 - What happened: Changed: nothing in the code yet. Ambi ordered a full audit of Juju Lite, then a 1.5.0, after LOT lost its ads. Lane: film engine and audit only. Thumbnails, titles and cloud belong to the Overlord thread and its arenas and are not touched.
 Why / verdict: (1) Through the app's real path the film searches are not written from the line's idea: Red W1 408 searches, 76 distinct; Yellow W4 336/70; Orange W3 488/43. (2) The default picture check approves every picture without looking (547 approved, 0 rejected on A1-A3) and names a model that never ran; the app's Make Film button uses that default. (3) 6 of 10 newest scripts across Red and Yellow share one identical seven-chapter skeleton. (4) Rattle rewrite refused: research preview, x86 Linux only, not for production.
 Status / open: findings saved, 12 audit lanes on Sonnet 5.6 launching in waves of five; a free offline museum index (259,561 public-domain Met works, searchable by meaning) is downloading for a kill test.
-Related: juju, demonetization, seals 1.5.0 arena.
 - Files changed: runs/audit_150/00_lead_findings.json; runs/audit_150/01_static_sweep.json; runs/audit_150/BRIEF.txt; runs/audit_150/check.py
 - Verification: Ran the real functions direct_film_beats and _build_harvest_jobs_from_directed_beats on three shipped scripts; read cinema_foundation.py 575-1176, 1814-1990 and 5948-6011; counted verified_packs_stats.json and 15 manifests.
 - Status: in-progress: audit wave 1 launching

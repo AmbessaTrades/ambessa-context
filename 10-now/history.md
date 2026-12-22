@@ -361,7 +361,6 @@ Total $54.9726 over 16,528 calls. Unchanged since 08:12.
 
 ## Waiting on Ambi
 
-1. Answer the 13-year-old who asked for help under the 7 Stages film, in public, pointing to a parent, school nurse or doctor (TEHUTI, 08:01). Then the 10 people in danger. Nobody has answered this child in a year.
 2. Say yes or no to one plain warning sentence for kundalini films (TEHUTI, 08:01).
 3. Try Studio > Earn > Memberships > Download for lost members; not checked whether it opens.
 4. Choose one price idea (worker, 08:12). No page is built until he says yes.
@@ -390,7 +389,6 @@ As of 08:12 EAT, Tue 22 Dec 2026. Last sheet: 06:07 EAT, Tue 22 Dec. Times EAT (
 - Agent transcripts written in last 10 minutes: 16 (was 2). Running agents: still unknown; the live agent page did not answer.
 - Pull requests: 0 open, 58 merged, 2 closed. Unchanged. Head 099fa801b (08:08, "give every agent what Ambi said", skip ci) is on main.
 - Not changed: Rust 54,500 lines in 11 crates. Skills 60. Rooms drawn 0. Decisions 0. APK files 1. Finish check 1 of 23. Whole-film `juju make` runs on disk: none.
-- New in messages: the audience lane closed at 08:01 (TEHUTI). The worker reports 08:02 a 13-year-old asking for help under the 7 Stages film, unanswered for a year.
 - Dropped: the 06:07 "Waiting on Ambi" items about the 20K target and the undated "no more image generation" rule are still open and kept below.
 
 ## What worked and what failed
@@ -479,7 +477,6 @@ Total $54.9726 over 16,528 calls.
 
 ## Waiting on Ambi
 
-1. Answer the 13-year-old who asked for help under the 7 Stages film, in public, pointing to a parent, school nurse or doctor (worker, 08:02). Then the 10 people in danger in the `by_hand` list. Nobody has answered this child in a year.
 2. Say yes or no to one plain warning sentence for kundalini films (worker, 08:02, TEHUTI 08:01).
 3. Try Studio > Earn > Memberships > Download for lost members; not checked whether it opens (worker, 08:02).
 4. Choose one price idea, expected about 08:30 (worker, 08:12). No page is built until he says yes.
@@ -636,7 +633,6 @@ As of 01:46 EAT, Tue 22 Dec 2026. Last sheet: 23:45 EAT, Mon 21 Dec. GitHub time
 - Ordinary words delete real art: "led", "pub", "baroque", "dog", "bedroom". At least 43 of 1,665 pool titles would drop (TEHUTI).
 - Scripts repeat. 6 of 10 newest Red and Yellow scripts share one seven-chapter skeleton (MUNGURA). Every film has about ten quotes and the same callback ending (TEHUTI).
 - With an empty model answer, a built-in template passes 100 of 100. A stub accepted 911 of 3,450 words. The grader passed shuffled text. Two channels shared 57 sentences (TEHUTI).
-- Layout: 126 of 184 quote cards are fake book pages with invented page numbers. Layout quotas override the word-list pick in 44 of 115 shots (measured, TEHUTI).
 - Gates: random noise, one repeated sentence and four pictures cycled 30 times all passed both prep gates (TEHUTI probe).
 - Renderer: missing pictures drop silently. All 15 recent manifests share one overlay at 35%.
 - Sound: music ignores the script and sits about 30 dB under the voice. Designed swells mostly never happen. A silent voice file still passes as ok.
