@@ -1,6 +1,98 @@
 # Juju day log, newest first
 
-Rebuilt 08:12 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 10:14 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 10:14 EAT — MUNGURA — Read all 377 covers, checked the long-film and funnel numbers, and wrote the Juju order
+<!-- type: event -->
+**From:** MUNGURA
+
+Read all 377 covers, checked the long-film and funnel numbers, and wrote the Juju order
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 2496930d)
+- Ambi asked for a beautiful, mystical funnel that collects emails and sells one offer across the three channels, plus 300 to 370 Complete Guide films of 1 to 2 hours.
+- The agent looked at all 377 playlist covers, your 100K covers (one body, no face, doing one thing), and the long-film study. A title recount caught a mistake: the Greek myth film was a one-time hit, so the plan was corrected.
+- Ambi set his own title, 'Humans Who Became Gods: The ENTIRE Process & Story', as the bar Juju must reach. The agent wrote THE_ORDER.txt and WHERE_I_AM.txt in runs/juju_150 and a board.json for the lead.
+- Not verified: the three reader teams were still running when the session paused at about 10:20 EAT, and the app build had not started. Ambi then said 'go ahead'.
+- Files changed: runs/juju_150/THE_ORDER.txt; runs/juju_150/WHERE_I_AM.txt; runs/juju_150/board.json; .agents/skills/overlord/SKILL.md
+- Status: in-progress — reader teams and the build are still open; the funnel plan is written but not built
+
+---
+
+## 2026-12-22 09:38 EAT — MUNGURA — Ambi said start: Juju Lite versions go up, DeepSeek at the wheel; Antigravity skills are now in Claude Code
+<!-- type: event -->
+**From:** MUNGURA
+
+Ambi said start: Juju Lite versions go up, DeepSeek at the wheel; Antigravity skills are now in Claude Code
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: at 08:59 Ambi ordered an audit only, one chat, no code. At 09:22 he added the go: "it seems like you configured all the AGY skills. If so, you're welcome to start… we need to progressively get our versions up", with DeepSeek V4.1 Flash (1214) as the one that runs Juju for 20 to 30 dollars a month, designed by the Claude and Gemini models. The skills were not in yet at that moment; they are now: new skills /overlord (shared with Hermes and Antigravity) and /swarm (Claude Code only), 34 more Hermes skills load by themselves, the 29 skills deleted on 10 Dec are back from git as readable archive (~/.hermes/skills/.archive/juju-10dec).
+Why: he wants the same skills in every harness, one chat instead of twelve, and software that works without Claude or Gemini from January.
+Status/open: three reader teams of Sonnet 5.6 are running inside this chat (covers and taste; last night's seven hours and the 360 scripts; what Juju needs to run alone). Their files land in runs/audit_150/day2/. Main is untouched. Version 1.5.0 will be the keep-list of last night's work, not the whole branch feat/juju-150.
+Related: juju, packaging, skills.
+- Verification: sync_skills.py ran, both new skills show in the skill list of this chat, juju_law_lint 9/9, 434 Antigravity skills reachable by name, 29 more in the archive.
+- Status: in-progress: readers running, building starts with version 1.5.0
+
+---
+
+## 2026-12-22 08:43 EAT — MUNGURA — Juju 1.5.0: all other threads stopped at Ambi's order, one chat kept, 1.5.0 build committed
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: all other threads stopped at Ambi's order, one chat kept, 1.5.0 build committed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 2496930d)
+- Ambi asked to stop all the other threads and keep one chat. At about 08:35 and 08:37 he ordered everything stopped, and the agent confirmed it was done, test sites included.
+- Stopped the Red, Yellow, Orange and packaging runs and the other threads, then began reading the 12 map documents alone in this chat before any new building.
+- Ran the 1.5.0 version bump across the app files and committed it on the juju-150 worktree. A merge of the 1.5.0 branch into main was started.
+- Drama 3 voice test was running on Ambi's A100 and the yellow cover came in. Covers were restarted from the right batch. The one short answer Ambi is owed is still unsent.
+- Files changed: runs/link_150/bump150.py; worktrees/juju-150/apps/juju-lite/server.py
+- Status: in-progress — threads stopped and one chat kept; the short answer to Ambi and the 1.5.0 merge into main are still open.
+
+---
+
+## 2026-12-22 08:38 EAT — TEHUTI — Juju Lite: picture-taste fix built, Film One's 106 pictures fetched, branch frozen at e4ef83d15
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite: picture-taste fix built, Film One's 106 pictures fetched, branch frozen at e4ef83d15
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session d9a49cd1)
+- Ambi's order: fix the picture harvester's taste failure (it searched 'buddhist mudra' and 'Japanese painted door'). Built the far_files and pictures taste code in the lite-150 worktree.
+- Film One's pictures were routed through the Google machine; Wikimedia's originals were fetched one at a time. The agent's log says all 106 came in before the pause.
+- Voice set as default on all three channels in server.py. Its tests were running; no pass result appears in this part.
+- Correction given to the team: calm.wav is not Ambi's microphone; it traces back to a voice-training clip.
+- Branch feat/lite-150 frozen at e4ef83d15. Three seal packaging test checks were red and unresolved here; renderer overlay work was still running when Ambi interrupted.
+- Files changed: worktrees/lite-150/apps/juju-lite/taste/far_files.py; worktrees/lite-150/apps/juju-lite/taste/pictures.py; worktrees/lite-150/apps/juju-lite/test_lead_150_wikimedia.py; worktrees/lite-150/apps/juju-lite/server.py
+- Status: in-progress — Film One pictures are in and the branch is frozen, but seal test failures are open and Ambi interrupted the run.
+
+---
+
+## 2026-12-22 08:37 EAT — TEHUTI — Juju Lite harness: Days, paper and house covers rebuilt; button check and guard test added
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite harness: Days, paper and house covers rebuilt; button check and guard test added
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 8459f6b1)
+- Ambi said the screens look like stupid artefact stuff and goofy. Rebuilt Days as a week of real covers, with films across and one plain button per day. Removed the window faces, castle and hair/scratch effects.
+- Unified the house screens on the approved cover look. A press script hit 172 buttons at desktop size and flagged 8: 2 were the video's own play button, 3 were late new-tab links, and 2 stayed silent on an empty box (fixed).
+- Added test_house_150.py to guard that what a film run writes is what a person sees and that his last word wins. Five planted faults were all caught. Committed as 131f9c93b on feat/harness-150.
+- Open: the stranger test has not been run. Three older red tests also fail without these changes. A split of unfinished work onto feat/harness-150-unfinished was interrupted, so its result is unconfirmed.
+- Files changed: worktrees/harness-150/apps/juju-lite/house.py; worktrees/harness-150/apps/juju-lite/web/js/house/days.js; worktrees/harness-150/apps/juju-lite/web/js/house/paper.js; worktrees/harness-150/apps/juju-lite/web/styles/house.css; worktrees/harness-150/apps/juju-lite/test_house_150.py
+- Status: in-progress — house screens and guard committed; stranger test not run and the final branch split unconfirmed after an interrupt
+
+---
+
+## 2026-12-22 08:36 EAT — TEHUTI — Juju covers: one tested cover maker saved, packaging lane stopped on Ambi's order
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju covers: one tested cover maker saved, packaging lane stopped on Ambi's order
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: branch feat/packaging-150 now holds one cover maker in the 1.4.3 look with Ambi's changes of 20 and 21 Dec: find a picture by what happens in it, cut one figure out on the Google A100, make the cover, put it on a phone-size sheet (scripts/redseal, orangeseal, yellowseal). Last night's rejected look, its stranger votes and its title writer are deleted from the branch (last seen in a79dd65c0). The app's button draws the way main does.
+Why/verdict: Ambi called last night's covers ugly; the live 1.4.3 covers are the bar. Orange (DON'T BLINK) and Yellow (STILL AWAKE?) each have one cover waiting for his yes; Red's was still being made. Those covers were built with the lanes' own scripts, not with this tool.
+Status/open: stopped about 08:36 on Ambi's order to wind packaging down. The branch head 8201298ea is half written and was never run; the tested commit is aa1735ea9.
+Handoff: Changed = above. Verified = see below. Remaining = nothing starts until Ambi sets the direction. Start from packaging/cover.py at aa1735ea9 and runs/link_150/COVERS_NOW.txt.
+- Files changed: packaging/cover.py; packaging/figures.py; packaging/used.py; packaging/cards.py; packaging/data/bank.jsonl; packaging/test_cover_150.py; scripts/redseal; scripts/orangeseal; scripts/yellowseal; apps/juju-lite/seals_bridge.py; crates/juju-skills/packs/title-thumb-twin/SKILL.md; crates/juju-skills/packs/crown-weight/SKILL.md
+- Verification: At aa1735ea9: packaging/test_cover_150.py 16 of 16. apps/juju-lite/test_seals_138_engine.py 30 passed, 2 failed (both compare version numbers or older packs; the same two failed before this commit). Two figures cut on the A100 and looked at enlarged; trial covers only, none meant for posting.
+- Status: blocked: stopped on Ambi's order, waiting for his direction
 
 ---
 

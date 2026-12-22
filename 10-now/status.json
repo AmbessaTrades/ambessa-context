@@ -1,5 +1,5 @@
 {
- "as_of": "08:12 EAT, Tue 22 Dec 2026",
+ "as_of": "10:14 EAT, Tue 22 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -906,6 +906,8 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "dc32fd1aa 22 Dec 08:17 fix(front-door): the voice has to match his LOT AUD tracks, in his words of 22 Dec [skip ci]",
+  "9e58ed344 22 Dec 08:17 fix(front-door): the page check also holds where only git's files exist; his newest words show start and end [skip ci]",
   "099fa801b 22 Dec 08:08 fix(front-door): give every agent what Ambi said and built with Gemini, mend the dead pointers [skip ci]",
   "f5d5498e7 21 Dec 20:22 fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44) (#296)",
   "a8d913105 21 Dec 07:52 feat(seals-150c): mirrorable S4 popout, upright F1/F2/F4 lock, 4-slot concrete WTF harvester & 7-day master board (#295)",
@@ -915,9 +917,7 @@
   "a1407b4d6 20 Dec 23:47 feat(seals-150b): YellowSeal 1.5.0b routes contract (Witness Interrupt x S5, H10 territories & 21/21 lock) (#291)",
   "c63443f3a 20 Dec 23:39 feat(seals-150b): RedSeal 1.5.0b routes, 0.3s meaning recipes & verified 21/21 lock (#290)",
   "702af9cc2 20 Dec 22:14 feat(seals-150b): white-on-orange, paper_white banner, zero-clip strips, curved meaning arrows & H10 action harvester (#289)",
-  "bf9d2f683 20 Dec 21:33 feat(seals-150): F1/F1b engine + S5_REAL_STAGE_RIP, F2/F2b South Indian/yogi harvester, F3 LOT Inspiration Vault & CSV CTR (#288)",
-  "3bcadca42 20 Dec 18:58 feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 structural contracts, deterministic validator, and REAV upgrade report (#287)",
-  "6216b5c0d 20 Dec 11:13 feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) (#286)"
+  "bf9d2f683 20 Dec 21:33 feat(seals-150): F1/F1b engine + S5_REAL_STAGE_RIP, F2/F2b South Indian/yogi harvester, F3 LOT Inspiration Vault & CSV CTR (#288)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 1, behind 0, uncommitted files outside runs/ 45"
+   "detail": "branch main, ahead 3, behind 0, uncommitted files outside runs/ 50"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 099fa80 with 45, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now dc32fd1 with 50, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1040,11 +1040,11 @@
   }
  ],
  "newest_runs": "",
- "live_agents": 16,
+ "live_agents": 18,
  "load": [
-  27,
-  27,
-  34
+  5,
+  5,
+  6
  ],
  "sheet_written": true
 }
