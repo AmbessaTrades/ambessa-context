@@ -1,6 +1,140 @@
 # Juju day log, newest first
 
-Rebuilt 22:42 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:53 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 00:36 EAT — TEHUTI — Juju Lite 1.5.1 went live; Videos room (1.5.2) in review; test run cut off by expired login
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.1 went live; Videos room (1.5.2) in review; test run cut off by expired login
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 5826c313)
+- The first cutover stopped halfway on a stale git lock file in the main folder; the studio stayed on 1.4.3 until a rerun succeeded.
+- Fixes in look-152: an update now shows on the first look (new version running at 1.9s, was 16s); the "Lean towards" field goes into the Make films sheet; the phone card button row was reworked.
+- A final test run ended with "Failed to authenticate" (claude login expired), so the remaining red tests and the 1.5.2 review are still open.
+- Files changed: worktrees/look-152/apps/juju-lite/server.py; worktrees/look-152/apps/juju-lite/web/js/app.js; worktrees/look-152/apps/juju-lite/web/js/launch_drawer.js; worktrees/look-152/apps/juju-lite/web/js/views/videos.js; worktrees/look-152/apps/juju-lite/web/styles/v2_videos.css; worktrees/look-152/apps/juju-lite/media_fastpath.py; worktrees/look-152/apps/juju-lite/web/js/tips.js; worktrees/look-152/apps/juju-lite/web/sw.js
+- Status: in-progress — 1.5.1 is live; 1.5.2 (Videos room) awaits reader results and the test run must be restarted after re-login
+
+---
+
+## 2026-12-23 00:32 EAT — TEHUTI — Juju films: maps and body pictures drawn and committed; border fixes done; merge to main not finished
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films: maps and body pictures drawn and committed; border fixes done; merge to main not finished
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 6d4f662a)
+- Ambi asked for the film's maps and body pictures to be drawn by code. Map and body maker committed as e05d1779a: 8 annotated maps (1600x900) and 8 body pictures (1200x1600), 73 tests pass.
+- Ambi chooses the ground from night, dusk or day; night is the default. The small model drew 12 of 12 on the retry. One border (Kilwa) was missing before the fix; the fix is tested.
+- Border rules repaired and committed to the films branch: a border is drawn only for the land that holds the place, a town lies in the state it is named with, and a refused line is waited out once.
+- Merge to main not done: the landing check (tries 9 and 10) was still running when the Claude crew failed on an expired login (claude auth login needed). Some tasks also hit ENOTFOUND.
+- Open: a realm gone by its spoken year is drawn at the nearest year within 60 years. Wikimedia asked for pauses, so the three films are still searching for pictures.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_draw.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_fish.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_think.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_order.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/orchestrator_flow.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/draw_data/places.json; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_draw_150.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_known.py
+- Status: in-progress — map, body and border fixes committed; merge to main and the three film runs unfinished, blocked on the expired Claude login.
+
+---
+
+## 2026-12-23 00:31 EAT — TEHUTI — Juju films: swap a stalled Ideas title for a fresh one, job 1 committed
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films: swap a stalled Ideas title for a fresh one, job 1 committed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session b841ac01)
+- Ambi asked: when a film taken from Ideas stops because no true old story was found, take the next free title of the same channel, at most twice per film.
+- Done: the claim-step swap and the crew-desk hook now share one chooser. Tests cover no-story, typed titles, a busy archive, twice-then-stop, nothing left, and the crew path.
+- Verified: five of seven new tests failed before the change. Two planted faults each made their matching test fail. Job 1 committed as 9e31b017e.
+- Practice run: a one-film order from Ideas started 'Do This 2-Second Reset the Next Time Your Mind Won't Shut Up' and was still looking for its story when the run ended.
+- Open: the run stopped because the Claude login expired (needs claude auth login or CLAUDE_CODE_OAUTH_TOKEN). Job 2 (the report) is not started.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_crew.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_make.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_make_150.py
+- Status: in-progress — job 1 committed; practice film paused on expired Claude login; job 2 not started
+
+---
+
+## 2026-12-23 00:31 EAT — TEHUTI — Juju 150 scripts: Orange and Red written, Yellow still running when the Claude login expired
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 scripts: Orange and Red written, Yellow still running when the Claude login expired
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 89d14d8c)
+- Ambi asked for scripts for Red, Orange and Yellow that are "really good scripts ... the language of our top videos", plain enough for a 9 to 11 year old.
+- Orange was rewritten to 3,269 words and Red finished at 3,121 words; the agent reports no faults a machine can count, and the fact check ran on the final text.
+- Writer changes in cinema_write.py, cinema_words.py, film_data/voice_page.txt and test_write_150.py were committed; the agent reports the 42 writer tests passing.
+- Small-model Orange run (orange_small2) was stopped and resumed several times and its fact check raised many doubts; blind-reader results for it were only partly read.
+- Yellow was written in an earlier pass, but its final state is not confirmed in the transcript. The run stopped when the Claude login reached its time limit and could not be renewed.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_write.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_words.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_write_150.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/film_data/voice_page.txt; runs/films_150/scripts/readers.py
+- Status: blocked — Claude login expired mid-run; re-authenticate with `claude auth login`, then finish the small-model Orange run and confirm Yellow
+
+---
+
+## 2026-12-22 23:39 EAT — TEHUTI — Juju films: chat talk no longer starts films; seven repairs committed, end-to-end film run not proven
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films: chat talk no longer starts films; seven repairs committed, end-to-end film run not proven
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session b841ac01)
+- Lead's brief after the outage: finish the short film to Approvals, take one spoken-order film to 'the script is ready, it needs a voice', and answer 'how far are they', 'stop the second one', 'go on' in the practice chat.
+- Seven repairs committed on v150/films, not pushed: b29a2b940, af3a36cad, b7265f1d9, 672852b79. Covers talk-only replies, colour routing, card Stop, 'go on' picking the newest order, script text, process-number safety, finish wording.
+- Verified: test_make_150.py passes 31 tests after rewriting three older tests that expected the old swarm. A launch with nobody signed in was fixed ('Unknown user local'). No before-and-after comparison was run.
+- Open: no film reached 'the script is ready, it needs a voice'. The drawn practice film's filing to Approvals was re-run after a quality-check timeout and its result was not confirmed. Practice server on 4899 stopped.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/orchestrator_flow.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/pipeline.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_make.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_make_150.py
+- Status: in-progress — seven repairs committed and 31 tests pass; no film reached script-ready and the drawn-film filing is unconfirmed.
+
+---
+
+## 2026-12-22 23:30 EAT — TEHUTI — Juju films: one sentence in the chat now starts films on the new road
+<!-- type: event -->
+**From:** TEHUTI
+
+- Changed: chat, Ideas launch and Autopilot make films through one folder-per-film road; commits b29a2b940 and af3a36cad on branch v150/films (not merged, not live).
+- Why-verdict: an order spoken in a practice copy started three films from Ideas; a two-minute test film was drawn and reached Approvals.
+- Status-open: waiting for the films lead to land it. Harness: Claude Code.
+- Related: apps/juju-lite/cinema_make.py
+
+---
+
+## 2026-12-22 23:16 EAT — TEHUTI — Juju claim finder: two corrections to the last entry
+**From:** TEHUTI
+
+- Changed: nothing in code. Why/verdict: the small model passes both checks on 1 of 3 titles, not 2; and 6 of the 7 passes were accepted by earlier, looser versions of the second reader. Status/open: rerun those six at head; the second reader still passes the two weak titles (R-143-W3, Y-138-T09). Related: runs/films_150/claims/TABLE.txt.
+
+---
+
+## 2026-12-22 23:13 EAT — TEHUTI — Juju films: a title now gets its claim from real old books
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-sonnet-5-6, sub-agent of the films chat).
+- Changed: new apps/juju-lite/cinema_claim.py (+ test_claim_150.py, film_data/claim_page.txt) on branch v150/films: title -> ideas -> real Gutenberg passages -> claim.json, a second reader as gate.
+- Why/verdict: claim.json was written by hand. Measured on 9 catalogue titles: 7 pass both my reading and another model; 2 are true to the passage but answer the title only partly (40 days in a cave, tunnel of light). The bar of 8 is not met.
+- Status/open: committed, not merged; titles with a number or a modern picture-word are the weak kind.
+- Related: runs/films_150/claims/TABLE.txt, ORDER_TO_FILM.txt piece 2.
+
+---
+
+## 2026-12-22 22:57 EAT — TEHUTI — Juju films: Commons category and file names can now be searched on this computer
+<!-- type: event -->
+**From:** TEHUTI
+
+- Changed: new module apps/juju-lite/cinema_commons.py (branch v150/films, last commit 7bf96f6fa): 16.9M category names with file counts and 111.5M file names, about 3.1 GB, no question to Wikimedia to search them. The picture finder uses both.
+- Why / verdict: Wikimedia lets a program with no contact address ask only about 10 questions a minute. Fifty chosen file titles fit in one question.
+- Status / open: proof bar not met (40 test places: 24 right, checked by eye before the last rule changes, not re-checked). Title picks were judged from names only. The raw lists are deleted; a rebuild needs a new download.
+- Related: runs/films_150/commons/PROOF.txt. Harness: Claude Code, films helper.
+
+---
+
+## 2026-12-22 22:55 EAT — TEHUTI — Juju engine: a missing or broken picture now stops the film; committed 7eec26896
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju engine: a missing or broken picture now stops the film; committed 7eec26896
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 9f7a6e0f)
+- Films lead asked for our own build of crates/juju-potion-fast from this branch, with the live binary in target left untouched.
+- The engine in use was not from this branch. Our untouched build matched it byte for byte on 48 of 48 test frames.
+- Added a preflight check: a missing, cut-short or unmasked picture now stops the film before frame one. All five planted faults stop, and 3 new tests pass.
+- Committed 7eec26896 on v150/films, not pushed. Release binary sha256 b86c788a72520cae2e9123c025abe701ebdd9a235ed69901a8a5324b1fc274c3. Reported: Orange shots and four new-film plans draw unchanged.
+- Still open: full crate tests (baseline 135 passed, 4 failed), whole-render comparison and speed test. Held because free disk fell to about 20 GiB; session ended on an API error.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/crates/juju-potion-fast/src/render.rs; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/crates/juju-potion-fast/src/main.rs; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/crates/juju-potion-fast/tests/missing_picture.rs; runs/films_150/engine/receipt.json
+- Status: in-progress — built and committed; full tests, whole-render comparison and speed not yet run.
 
 ---
 
@@ -1411,68 +1545,3 @@ Juju Y-143 W1: 24:08 film rendered; post-verify blocked by Claude weekly limit
 - Open: post-verify (sync gate, stream and loudness audits) failed because the Claude weekly limit was hit (resets Dec 19). Per the harvester, only 3 of 8 chapter-4 lines got full-bleed plates and ch4_b020 has none.
 - Files changed: runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/final.mp4; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/potion/manifest.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/visual_plan_acts1_2.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/visual_plan_acts3_4.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/UPLOAD_PACK.md; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/swarm/render.log; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/swarm/postverify.log
 - Status: in-progress — render finished; post-verify and the chapter-4 picture gaps are still open, blocked by the weekly limit
-
----
-
-## 2026-12-15 21:33 EAT — MUNGURA — Added a /reframe skill and ran it on Juju: 7 of 8 faults were system faults, not picture faults
-<!-- type: event -->
-**From:** MUNGURA
-
-Added a /reframe skill and ran it on Juju: 7 of 8 faults were system faults, not picture faults
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session f3a6cbbb)
-- Ambi's request: a skill that names the expert words for what the operator is building. Built it as /reframe at ~/.hermes/skills/reframe/SKILL.md, wording unchanged.
-- Registered reframe in the skills policy config so the sync keeps it (native_extra list in skills-policy.json).
-- Ran /reframe on Juju. Verdict: harness engineering. Of today's 8 faults, 7 were system faults; only 1 (a repeated cutout) was a picture fault.
-- Verified only that the skill file was written and the /reframe output was produced. The GitHub save was still running at handoff, so no commit id yet.
-- Still open: the retrieval-relevance problem (pictures vs spoken lines) stays unresolved in LESSONS.md; the GitHub commit id is pending.
-- Files changed: ~/.hermes/skills/reframe/SKILL.md; ~/.claude/auh/config/skills-policy.json
-- Status: in-progress — skill live and config updated; GitHub save and commit id still pending
-
----
-- GitHub: tubeloop commit `ee88b9bfee` (reframe skill + policy). Companion tubeloop-private skipped: 2,993 MB of vault/.history over the 150 MB guard; needs an exclude in ~/.auh-git/projects/tubeloop-private/project.json.
-
----
-
-## 2026-12-15 21:31 EAT — MUNGURA — /reframe skill added; Juju reframed as an agent harness problem
-
-**Changed.** New skill `~/.hermes/skills/reframe/SKILL.md` (Ambi's wording verbatim, disable-model-invocation), linked native in Claude Code, added to `skills-policy.json` native_extra. Ran /reframe on Juju: 10 expert terms with opened links, 3 neighbor fields (SRE, editorial interchange, chaos engineering).
-**Why-verdict.** Today's faults (approvals count, vanished titles, Yellow bleed, Curtis voice, 2-of-3 live, boot migration) are state/config faults, not taste: the problem is the harness, not the films.
-**Status-open.** `db.py:2197`, `server.py:4831` and the `run_chapter_swarm_director` tool text still default Orange/Yellow to Fish Drama 3, against Ambi's 15 Dec order (all seals abv_v9). Not handed to the builder yet.
-**Related.** juju, living-harness thread mcp:launch:2a4ee7b2.
-Harness: claude-code (claude-opus-5-5)
-
----
-
-## 2026-12-15 12:18 EAT — MUNGURA — Juju Lite 1.4.3 Autonomous Studio OS merged (PR #255), live; RedSeal batch-3 rendering
-
-**Changed.** Commit `820efb5a` at 12:08 EAT (+19487/-920, 33 files) squash-merged via PR #255: `beat_surgeon.py`, `command_palette.js`, `launch_drawer.js`, reworked `upload_cockpit.js`, `server.py`, Specialist chat, cross-seal runway and Auto-Schedule/Undo. Receipt at `runs/overlord-143/JUJU_143_AUTONOMOUS_STUDIO_OS_RECEIPT.md` (12:13): live build `1.4.3-820efb5a`, PWA cache `gold-30`, DB backup `juju_lite.db.bak_pre_143_os2`, 75/75 pytest, 16 screenshots in `runs/overlord-143/qa_shots_143_os2/`. Batch-3 state files at 12:14–12:16: R-143-W1 `STILL_QA`, R-143-W5 `PHASE_2_REAV_PASS1`, R-143-W4 `FOLIOS_CUTOUTS_READY`, all `status: running`.
-
-**Why verdict.** Ships the five Studio OS pillars (beat surgery, autonomous launch, Cmd+K, auto-scheduler, mobile parity) on the single 1.4.3 SSOT while leaving the live batch-3 renders untouched.
-
-**Status open.** Receipt numbers are the child's report, not re-verified here; batch-3 W1/W4/W5 still running with no `final.mp4` confirmed; 7 modified files remain uncommitted in the juju repo (`.agents/skills/*`, `runs/decision.tsv`, `runs/meter/*`).
-
-**Related.** https://github.com/AmbessaTrades/juju/pull/255 · `runs/overlord-143/JUJU_143_AUTONOMOUS_STUDIO_OS_RECEIPT.md` · `runs/overlord-143/redseal_143_batch3/swarm_state.json`
-
----
-
-## 2026-12-15 09:27 EAT — MUNGURA — Juju 1.4.3 batch-2 REAV/audio hardening committed; RedSeal batch-3 launched
-
-**Changed.** Commit `0276bdbc` at 09:27 EAT: ban Rubber Band phase vocoder (native 1.05x voice) in `powers/voice/voice_engine.py`, flat-card cutout guard and 6-template folio diversity in `cinema_auto_folio.py`, post-render REAV vault priority in `film_vault_sync.py`, new `scripts/cinema_sync_gate.py` and `apps/juju-lite/test_v6_reav_audit_hardening.py` (+378/-71, 8 files). `runs/overlord-143/redseal_v6_batch2/` holds R-143-W2/W3/W7 (09:32); `redseal_143_batch3/` (R-143-W1/W4/W5) created 09:37.
-
-**Why verdict.** Batch-2 films carried a phase-vocoder warning and flat-card cutouts; the commit removes both at the source and gates a film before render.
-
-**Status open.** Batch-3 (W1/W4/W5) was started and still rendering at this point; no final.mp4 verified.
-
-**Related.** `apps/juju-lite/cinema_auto_folio.py` · `powers/voice/voice_engine.py` · `runs/overlord-143/redseal_v6_batch2/` · `runs/overlord-143/redseal_143_batch3/`
-
----
-
-## 2026-12-15 05:31 EAT — MUNGURA — Juju Lite 1.4.3 Cinema OS merged (PR #254) and live on :4800
-
-**Changed.** Commit `b84bcc50` (05:25 EAT) squash-merged to `origin/main` via PR #254: unified `1.4.3` VERSION SSOT, `apps/juju-lite/film_vault_sync.py` added (+2273 lines), Upload Cockpit, live DB sync (scanned 8, ingested 2, upgraded 6, retired 3; R-143-A1/A2/A3 placed on the vault). Receipt: `runs/overlord-143/JUJU_LIVING_HARNESS_30_WAKEUP_RECEIPT.md`; live build `1.4.3-b84bcc50-1797301709`, PWA cache `gold-29`; DB backup `runs/juju-lite/juju_lite.db.bak_pre_lh30`.
-
-**Why verdict.** One VERSION file now feeds every surface so a version bump moves the whole studio together; the vault sync puts finished RedSeal films into the calendar instead of hand entry.
-
-**Status open.** Receipt's live checks are the sender's own claims (not re-run here); overnight `redseal_v6_batch2` renders were still in flight at that time; 7 files in the juju working tree stay modified/uncommitted.
-
-**Related.** https://github.com/AmbessaTrades/juju/pull/254 · `apps/juju-lite/VERSION` · `runs/overlord-143/JUJU_LIVING_HARNESS_30_WAKEUP_RECEIPT.md`
