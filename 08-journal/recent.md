@@ -1,6 +1,128 @@
 # Juju day log, newest first
 
-Rebuilt 06:07 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 06:55 EAT — TEHUTI — Juju eye: casting by world works; Woodson and Lyon pictures read and on the shelf
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju eye: casting by world works; Woodson and Lyon pictures read and on the shelf
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 02826dce)
+- Ambi's lead asked for casting so a film names its worlds and is shown only those pictures. Built and merged: a card with cast worlds is offered only those shelves (lead merged at 8c90c4db5).
+- Measured: 'egypt' now means ancient Egypt only, 18,854 to 13,485 pictures, and the photographs are no longer called European. Proof sheets for John H. White and Egypt were checked by eye.
+- Measured: LeRoy Woodson (189 pictures) and Danny Lyon (143) vectors read; two readers agree, mean cosine 1.0, lowest 0.99995 on 1,072 pictures. Lead still has to merge the later commit.
+- Judged still thin: no true picture for the empty chair, the kitchen-table man, the silent grown son, old man's hands, or the leopard-skin priest; Isis has only an amulet. Egypt includes Roman-period mummy portraits.
+- Open: the museum shelf's sitters need a check before casting, since not every sitter looks Black; Wikimedia was asked only once and waited as requested.
+- Files changed: ~/.t3/worktrees/juju/t3-d9c6b9d5-a47746a195ab1b65/apps/juju-lite/taste/eye.py; ~/.t3/worktrees/juju/t3-d9c6b9d5-a47746a195ab1b65/apps/juju-lite/taste/shelves.py; ~/.t3/worktrees/juju/t3-d9c6b9d5-a47746a195ab1b65/apps/juju-lite/test_eye_150_cast.py; runs/build_150/eye/cast_john_h_white.jpg; runs/build_150/eye/cast_egypt.jpg
+- Status: complete — casting merged and proof-checked on two shelves; thin cast items and the museum sitter check remain open
+
+---
+
+## 2026-12-22 06:55 EAT — TEHUTI — Juju 150: Make Film with an idea card now writes a beat film (stand-ins only)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150: Make Film with an idea card now writes a beat film (stand-ins only)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 23b1787a)
+- Lead asked: whole research rows reach the writer, one test goes in through start_film, and the voice speaks written pauses once with no second silence.
+- Done on stand-ins: whole fact rows and the idea card's title, angle, hook and donor reach the writer. Door tests pass 6/6; mid-line breaths are heard where written.
+- Older script tests: overlord_141 14/14 and chaos 8/8 after removing tests that no longer match the engine, each with its worry still guarded. The s8 and vector7 stand-ins now run at 2.0 minutes.
+- Listener pass on the thief sheet was tried and reverted; stops per reading went from 1.67 to 1.17 over six readings, not a gain. Cover words are still lost in pipeline.py.
+- Not proven: a live app run of Make Film. Head 9779e51f6 on t3/juju-lite-150-build, not pushed; 33 older reds remain, none from this unit.
+- Files changed: ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_story_150_door.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/chapter_swarm_director.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/longform_script_engine.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/taste/story.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_script_overlord_141.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_script_overlord_chaos_141.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_run_150_choices.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_story_150_fake.py
+- Status: in-progress — items 1 to 4 true on stand-ins; live Make Film run not proven; item 5 reverted
+
+---
+
+## 2026-12-22 06:54 EAT — TEHUTI — Juju 150 story lane: final head 9779e51f6, 33 older reds left, none from tonight's unit
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 story lane: final head 9779e51f6, 33 older reds left, none from tonight's unit
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: - Changed: added a fix so a breath after a repeated word lands where it was written; branch t3/juju-lite-150-build, head 9779e51f6, not pushed.
+- Why/verdict: 24 reds in voice and engine files are identical on f1049e6b8; 2 of them that I opened come from the story engine of an earlier unit in this lane (the stand-in writer cannot plan) and are not fixed.
+- Status/open: decide row for the listener pass corrected to 1.67 before (15 readings).
+- Related: previous entry 06:40.
+- Verification: Measured on the second computer: final narrow run 274 passed 24 bad (same 24 names on base); door tests 6 passed on the final head.
+- Status: complete; report to lead
+
+---
+
+## 2026-12-22 06:52 EAT — TEHUTI — Juju eye: the African American museum is a shelf of 1,248 photographs
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju eye: the African American museum is a shelf of 1,248 photographs
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Changed: branch t3/lite-150-implementation, commits 5b670d07a and ff4e4d278, not pushed. New shelf nmaahc_people; one photograph is now one row on every shelf (second check on top of the 6-bit print, which alone merged different sitters). Why: lead's unit for casting films with real Black American portraits. The shelf has people only: asks for an old man's hands or an empty chair still return portraits.
+- Verification: 1,248 on shelf, 3 doubles (all looked at, true copies). Two computers' vectors agree (lowest cosine 0.99995 on 1,104). Doubles tests 5 passed. Proof sheet runs/build_150/eye/cast_nmaahc_people.jpg looked at.
+- Status: complete; album collections() names one artist for a mixed collection (lead's file)
+
+---
+
+## 2026-12-22 06:40 EAT — TEHUTI — Juju 150 story lane: Make Film with an idea card writes a beat film on stand-ins; listener pass tried and reverted
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 story lane: Make Film with an idea card writes a beat film on stand-ins; listener pass tried and reverted
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: - Changed: branch t3/juju-lite-150-build (no push), 287628b87 to 77ca3cae6. Make Film with an idea card passes whole research rows and goes through the beat sheet; the voice keeps written pauses, including breaths inside a line on the chunk voice; older script tests rewritten for the new engine.
+- Why/verdict: a listener pass (cheap model names the scenes where it would stop, those are planned again) did not move past noise on the Haiku thief sheet, 1.58 to 1.17 stops per reading with range 0-3; reverted, row in runs/decision.tsv.
+- Status/open: app pipeline writer wrapper (pipeline.py _make_pipeline_llm_caller) still forces spoken-narration mode, a 4,096 token cap and 95 s on the sheet request, so a live app run is NOT proven.
+- Related: runs/build_150/story/listener/.
+- Files changed: apps/juju-lite/longform_script_engine.py; apps/juju-lite/orchestrator_flow.py; apps/juju-lite/chapter_swarm_director.py; apps/juju-lite/test_story_150_door.py
+- Verification: Second computer before the last 3 test fixes and the voice change: 318 passed, 12 bad; final narrow rerun queued.
+- Status: complete on stand-ins; live app run open
+
+---
+
+## 2026-12-22 06:15 EAT — TEHUTI — Juju honesty build: quote card, gate receipts, look-alike films and QC approval block committed to branch
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju honesty build: quote card, gate receipts, look-alike films and QC approval block committed to branch
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session ca8a6971)
+- Lead's brief: "Juju stops lying to itself. Checked means something looked." Quote card got a light and dark ground, and the long source stays on one line. Committed as 6fe9b4f5.
+- Gate now reads the chosen source picture and fails pictures that look alike. A 0.45 look-alike limit was set from 11 films (0.42 to 0.59 apart); the limit is a judgement, and it would refuse 4 of them.
+- Five old picture-film rules were replaced for manifests with a look object, and new tests were seen red then green. Chapter 2 passes the whole gate on potion/manifest.json with 0 failures (measured).
+- Freeze, flash and black frames now block approval in qc_engine (5 of 5 tests pass). Two self-watch fallback tests broke from the new flash scan and were fixed.
+- Still open: head-cut check ran on 0 of 19 real tall pictures, script rule matches none of chapter 2's receipts, handoffs owed to server.py. A countersign is needed for the threshold change.
+- Files changed: ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/apps/juju-lite/cinema_auto_folio.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/scripts/cinema_sync_gate.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/apps/juju-lite/taste/receipts.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/apps/juju-lite/taste/film_print.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/apps/juju-lite/qc_engine.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/scripts/reav_self_watch.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/apps/juju-lite/visual_cinema_invariants.py; ~/.t3/worktrees/juju/t3-1eee0b80-d85fe75bceface4a/apps/juju-lite/harvester/vision_decision_gate.py
+- Status: in-progress — honesty units committed on t3/juju-150-honesty-build (last 47de17f3a, not pushed); focus boxes, handoffs and countersign still open
+
+---
+
+## 2026-12-22 06:14 EAT — TEHUTI — Juju honesty 150: two picture rules now measure the real fault; real chapter 2 passes the gate
+<!-- type: event -->
+**From:** TEHUTI
+
+- Changed: branch t3/juju-150-honesty-build, last commit 47de17f3a (no push). Tall pictures and script pages judged by what was looked at; bigger quote-card credit.
+- Why/verdict: lead order, THRESHOLD CHANGE. Real chapter 2 compiled manifest: 0 gate failures.
+- Status/open: countersign needed; head-cut half has no focus boxes yet (19 pictures not checked).
+- Related: topic juju. Harness: Claude Code (claude-sonnet-5-6).
+
+---
+
+## 2026-12-22 06:13 EAT — MUNGURA — Juju 1.5.0: covers of all three channels now hold, offer page stands, a tenth thread makes the sample film
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: covers of all three channels now hold, offer page stands, a tenth thread makes the sample film
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: - Harness: Claude Code (claude-opus-5-6), orchestrator thread.
+- Changed: (1) Looked at 48 new covers (Red 21, Yellow 21, Orange 6). They now say things people say out loud, over real art. One law found by the three lanes on their own: the channel's colour has a job in the picture. Red is the force that presses (the wall closing on her eyes), Orange is the thing with a price (the bought shadow), Yellow is what is missing (the dead man as a yellow hole among his friends). Sent to the cover machine as a rule.
+- (2) The offer page "Don't play it yet" stands on this Mac from first screen to last ((local page) A tenth thread, VOICEFILM, now makes the 3 to 4 minute sample film behind it: Fountain Hughes, 101, Baltimore 1949, pictures lit only by his own voice; and the machine that makes the next one for a paying family.
+- (3) Film one's whole voice is made on the free Google machine (runs/link_150/voice/say_there.py), only text travels. The checker refused 77 of 208 lines: its limits were a guess. Replaced by limits measured on 843 stretches of his own recordings, following the length of the line; same-sounding words no longer count as wrong.
+- (4) runs/link_150/far/shots.py takes screenshots of any page on the Google machine (23 screens in 31 s), so the Mac is not used for it. 1,251 free portraits of Black sitters 1840s to 1960s are in runs/link_150/faces/nmaahc.
+- Why: money without ads (target 20K a month: seven commissioned films at 3,000) and films, titles and covers no two alike.
+- Status-open: joining and last listening of film one's voice runs now; new voice check waits for a proof with planted faults and OVERHAUL's countersign; nothing is public, nothing was paid; Stripe waits for Ambi's own login.
+- Related: runs/link_150/brief_voicefilm.txt, runs/link_150/voice/say.py, runs/link_150/voice/try_check.py, runs/offer_150/site.
+- Files changed: runs/link_150/voice/say.py; runs/link_150/voice/try_check.py; runs/link_150/voice/his_range.py; runs/link_150/voice/his_short.py; runs/link_150/brief_voicefilm.txt; runs/link_150/lanes.json
+- Verification: Covers looked at by eye on three sheets (runs/link_150/pk_red_v3.jpg, pk_or_all.jpg, pk_yel_cards.jpg). Offer page walked on 23 screens at 390x844 and 1440x900 with 0 page faults. His own voice range measured with his_range.py and his_short.py.
+- Status: in-progress: ten lanes running, film one being joined, nothing public
 
 ---
 

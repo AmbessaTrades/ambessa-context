@@ -1,5 +1,5 @@
 {
- "as_of": "06:07 EAT, Tue 22 Dec 2026",
+ "as_of": "07:00 EAT, Tue 22 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -921,7 +921,7 @@
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "631 kept, 77 reverted, 55 inconclusive",
+ "attempts": "633 kept, 80 reverted, 55 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 42"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 43"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now f5d5498 with 42, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now f5d5498 with 43, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1040,11 +1040,11 @@
   }
  ],
  "newest_runs": "",
- "live_agents": 2,
+ "live_agents": 17,
  "load": [
-  77,
-  119,
-  121
+  62,
+  79,
+  144
  ],
- "sheet_written": true
+ "sheet_written": false
 }
