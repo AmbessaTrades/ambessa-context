@@ -1,6 +1,236 @@
 # Juju day log, newest first
 
-Rebuilt 18:29 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 20:37 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 20:34 EAT — TEHUTI — Juju films: new map for fresh chat written; Orange film running, Red and Yellow not finished
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films: new map for fresh chat written; Orange film running, Red and Yellow not finished
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6d4f662a)
+- Ambi asked for one map a fresh chat can start from. Written as docs/JUJU-MASTER-MAP-150.md and runs/juju_150/JUJU_MAP.txt, covering all three chats and marking measured vs plan.
+- Code changed in the films pipeline: cinema_channels.py (new channel is one text file, no code), cinema_crew.py, cinema_film.py, cinema_write.py, cinema_page.py. Two commits landed (cinema_think/ask/write and cinema_film/write).
+- Red film plan passed the old checks at full length, with two small points noted. Orange film was started on its full run and was still searching for pictures when the session ended.
+- Test files test_page_150.py, test_gates_150.py and test_film_150.py were written; their results are not in this part of the transcript. No finished film exists yet.
+- Open: Ambi has not answered whether Juju may give Wikimedia the public channel page as its contact (200 queries/min instead of 10). Yellow film not started.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/docs/JUJU-MASTER-MAP-150.md; runs/juju_150/JUJU_MAP.txt; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_channels.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_crew.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_film.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_write.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_page.py; runs/juju_150/log.txt
+- Status: in-progress — Orange film still searching for pictures; Red and Yellow not yet filmed; Wikimedia contact awaiting Ambi's yes or no.
+
+---
+
+## 2026-12-22 20:34 EAT — TEHUTI — Juju films: new map for fresh chat written; Orange film running, Red and Yellow not finished
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films: new map for fresh chat written; Orange film running, Red and Yellow not finished
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6d4f662a)
+- Ambi asked for one map a fresh chat can start from. Written as docs/JUJU-MASTER-MAP-150.md and runs/juju_150/JUJU_MAP.txt, covering all three chats and marking measured vs plan.
+- Code changed in the films pipeline: cinema_channels.py (new channel is one text file, no code), cinema_crew.py, cinema_film.py, cinema_write.py, cinema_page.py. Two commits landed (cinema_think/ask/write and cinema_film/write).
+- Red film plan passed the old checks at full length, with two small points noted. Orange film was started on its full run and was still searching for pictures when the session ended.
+- Test files test_page_150.py, test_gates_150.py and test_film_150.py were written; their results are not in this part of the transcript. No finished film exists yet.
+- Open: Ambi has not answered whether Juju may give Wikimedia the public channel page as its contact (200 queries/min instead of 10). Yellow film not started.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/docs/JUJU-MASTER-MAP-150.md; runs/juju_150/JUJU_MAP.txt; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_channels.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_crew.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_film.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_write.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_page.py; runs/juju_150/log.txt
+- Status: in-progress — Orange film still searching for pictures; Red and Yellow not yet filmed; Wikimedia contact awaiting Ambi's yes or no.
+
+---
+
+## 2026-12-22 20:08 EAT — TEHUTI — Juju Lite Videos room review at 5ab8e53e2: 3 wrong labels and counts found, no code changed
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite Videos room review at 5ab8e53e2: 3 wrong labels and counts found, no code changed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 4d677119)
+- Read-only review of the Videos room diff on branch v150/room-videos-A (5ab8e53e2). No file changed, no commit, no paid call, and nothing was run on screen.
+- Finding 1: 'Finished' shows on a film with an old MP4 even when a step is running, waiting or stopped. Fix: filmIsReady also needs no step in running/waiting/stopped (videos.js:8815, :8846).
+- Finding 2: 'goes out' shows for a film with a deadline but no scheduled_date, though nothing is scheduled. Fix: use 'goes out' only with scheduled_date, otherwise 'due'.
+- Finding 3: first-visit channel counts (Scheduled, Ready, empty drafts) disagree with server.py:14365-14389. Fix: copy the server's rules or show no counts until the server answers.
+- Finding 4 was cut off in the transcript, so it is not reported. All findings come from reading the code; none were confirmed on screen.
+- Status: complete — read-only review delivered with findings; nothing fixed, and the Videos room still needs the repairs before it is trusted
+
+---
+
+## 2026-12-22 20:06 EAT — TEHUTI — Juju 150 covers: rebuilt the seal and lettering skeleton, drew round m3 covers 1-9 (run stopped mid-way)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 covers: rebuilt the seal and lettering skeleton, drew round m3 covers 1-9 (run stopped mid-way)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 3c8073d3)
+- Ambi said the red and orange covers sit dark on dark, shapes look cut out, letters are squeezed, and the colors don't pop. He asked for the yellow cover's three clear steps (paper, black being, white light) on red and orange too.
+- Agent wrote seal.py v2 as one skeleton for all covers (one large being, one light, four grading values in every prompt) and dress.py v2 for picture, words and finish, with words allowed to slide behind the being.
+- Delegated drawings of m3 01-09 reported complete, with output files written to out/m3/. Drawings 10-12 were still queued. No visual check of the m3 renders appears in the transcript.
+- The 'Eye exam' workflow was stopped by the user and not restarted. Ambi interrupted the session while the agent was checking tonight.png, so the dress pass on both papers is not confirmed done.
+- Still open: vision-check every m3 render, finish drawings 10-12, run the dress pass, and deliver the cover before the 21:00 film deadline.
+- Files changed: runs/juju_150/covers/seal.py; runs/juju_150/covers/dress.py; runs/juju_150/covers/verdicts.jsonl; runs/juju_150/covers/out/m3/01.png; runs/juju_150/covers/out/m3/04.png; runs/juju_150/covers/out/m3/07.png
+- Status: in-progress — m3 covers 1-9 drawn but not vision-checked; 10-12, the dress pass and the 21:00 delivery are open
+
+---
+
+## 2026-12-22 20:06 EAT — TEHUTI — Juju 150 covers: rebuilt the seal and lettering skeleton, drew round m3 covers 1-9 (run stopped mid-way)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 covers: rebuilt the seal and lettering skeleton, drew round m3 covers 1-9 (run stopped mid-way)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 3c8073d3)
+- Ambi said the red and orange covers sit dark on dark, shapes look cut out, letters are squeezed, and the colors don't pop. He asked for the yellow cover's three clear steps (paper, black being, white light) on red and orange too.
+- Agent wrote seal.py v2 as one skeleton for all covers (one large being, one light, four grading values in every prompt) and dress.py v2 for picture, words and finish, with words allowed to slide behind the being.
+- Delegated drawings of m3 01-09 reported complete, with output files written to out/m3/. Drawings 10-12 were still queued. No visual check of the m3 renders appears in the transcript.
+- The 'Eye exam' workflow was stopped by the user and not restarted. Ambi interrupted the session while the agent was checking tonight.png, so the dress pass on both papers is not confirmed done.
+- Still open: vision-check every m3 render, finish drawings 10-12, run the dress pass, and deliver the cover before the 21:00 film deadline.
+- Files changed: runs/juju_150/covers/seal.py; runs/juju_150/covers/dress.py; runs/juju_150/covers/verdicts.jsonl; runs/juju_150/covers/out/m3/01.png; runs/juju_150/covers/out/m3/04.png; runs/juju_150/covers/out/m3/07.png
+- Status: in-progress — m3 covers 1-9 drawn but not vision-checked; 10-12, the dress pass and the 21:00 delivery are open
+
+---
+
+## 2026-12-22 20:03 EAT — TEHUTI — Juju film plan step built: picks, timeline and repairs in cinema_plan.py, committed with 32 tests passing
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju film plan step built: picks, timeline and repairs in cinema_plan.py, committed with 32 tests passing
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session db64593f)
+- Lead asked for the step from looked-at pictures to the renderer's plan (steps 7 and 8), with the locked look kept as it is. Built cinema_plan.py and test_plan_150.py, with small repairs in seal_desk_engine.py.
+- Test film of 14 lines (first 125 s of R-143-W1) drawn as 30 stills; lit words measured at 5.00:1 (outlaw) and 4.58:1 (handle) on drawn frames. The star overlay was not in the stills.
+- Cuts now land a median 0.40 s before their line on the lead's sample (15 cuts), none inside a spoken word. Where there is no pause, a hard cut is used instead of a 0.45 s dissolve.
+- Tests: 32 pass in test_plan_150.py. Five older tests were newly red at the last comparison; one was traced to another helper's half-saved edit, the rest are not resolved. No full film rendered, so motion is unmeasured.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_plan.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_plan_150.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/seal_desk_engine.py; runs/films_150/plan/RECEIPT.txt
+- Status: complete — plan module built, tested and committed on v150/films; no full film rendered and five older tests still unresolved
+
+---
+
+## 2026-12-22 19:50 EAT — TEHUTI — Juju title maker: reviewer gaps fixed, merged as 1.5.1 (#298); 1.5.0 go-live still open
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju title maker: reviewer gaps fixed, merged as 1.5.1 (#298); 1.5.0 go-live still open
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 5826c313)
+- Ambi's standing rule: no dangerous titles reach the public. Two reviewers (Neon, Sonnet) found dangerous titles slipping past the filter, for example 'Fear Not, KILL YOURSELF', because clause boundaries were ignored.
+- Fixed the clause-boundary cause, plus numbered-note parsing (numbered lines replaced real titles) and the 'when/before/after you' excuse for leaving this world. Both readers then returned CLEAN on the same code.
+- Verified: 26 tests pass; 70 of 70 planted faults caught; 87 dangerous titles refused and 36 harmless ones pass. Those checks are a test list, not every possible wording, so each title still needs a human read.
+- Videos room: checked on top of merged 1.5.0. The seven red tests also fail on 1.5.0, so the room adds no new failures; two long test files only ran partway.
+- Still open: Ambi must answer two questions, yes or no on 1.5.0 go-live (app restarts once, 1.4.3 can be restored) and yes or no on the new Videos room.
+- Files changed: worktrees/titles-150/packaging/title_voice.py
+- Status: in-progress — title maker merged as 1.5.1 (#298); 1.5.0 go-live and Videos room wait on Ambi's two answers
+
+---
+
+## 2026-12-22 19:45 EAT — TEHUTI — Juju title maker merged as 1.5.1 (#298); go-live of 1.5.0 still waits for Ambi's yes
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju title maker merged as 1.5.1 (#298); go-live of 1.5.0 still waits for Ambi's yes
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: packaging/title_voice.py is on main. It writes the question for a small model and refuses lines a machine would say or a viewer could read as an order to hurt himself (order versus fact, clause by clause).
+Why: handover of 22 Dec; two readers had found harmful lines passing the first filter.
+Open: not wired into the app yet (Ideas room next); a person reads every title. Two questions wait for Ambi: may 1.5.0 go live, and is the new Videos room the one.
+Slip: a gh call with an empty number overwrote the text of #297 for about ten minutes; restored from GitHub's edit history.
+- Verification: Neon high and Sonnet medium CLEAN on 80309e71c; 26 tests; 75 planted faults all noticed; 87 harmful lines refused, 36 innocent pass. Live app still 1.4.3.
+- Status: complete; go-live waits for Ambi
+
+---
+
+## 2026-12-22 19:30 EAT — TEHUTI — Juju's eye built and committed: a program judges found pictures before films use them
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju's eye built and committed: a program judges found pictures before films use them
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session dca6f7d3)
+- Ambi: 'you're mentioning people and they're not showing up'. The old approver passed all 547 found pictures unseen, so a 2020 EU-leaders press photo ran under a line about cotton.
+- Built cinema_look.py: a program opens each found picture, judges it against the film's plan.json, and the film receipt names the eye. No chat helper approves pictures.
+- Measured: 60 tests pass offline. On 32 test pictures, Sonnet low let 0 of 20 bad through and refused 3 of 10 good (89 s). Haiku medium: 0 of 20, 3 of 10 (184 s).
+- Blind readers on 297 full frames: 7 of 233 bad got through (3%), but 22 of 64 good frames were refused, so it is too strict. Still slips: a wrong studio for Hilma af Klint, a Max Müller page, a mural.
+- Committed on v150/films (last 566d9d5e7), not pushed. Open: strictness, and the Red film kept only 5 of 8 'shows', under the bar. Full numbers in runs/films_150/eye/RESULTS.md.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_look.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_look_150.py; runs/films_150/eye/RESULTS.md
+- Status: in-progress — eye committed on v150/films (566d9d5e7), not pushed; too strict and some wrong pictures still pass.
+
+---
+
+## 2026-12-22 19:30 EAT — TEHUTI — Films lead repaired Juju's own film road; no whole film made yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Films lead repaired Juju's own film road; no whole film made yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6d4f662a)
+- Ambi's order: make three full films (Red R-143-W1, Orange O-143-W1, Yellow Y-143-W1) by Juju's own path from existing voices, no Inworld, in the locked look.
+- Read the handoff, last night's audit and Juju's film code. Ambi named two costs: the picture check approves without looking, and searches are not written from the line.
+- Committed repairs in the worktree: the finder uses pictures already on the table before searching; the checker refuses vague picks; a twelve-seat crew desk; the script road reads the old book's exact words first.
+- Checks: py_compile passed on the writer files and five new test files were added (test_film_150, test_ask_150, test_crew_150, test_write_150, test_door_150). Test runs are not shown in the transcript.
+- Open: no whole film is finished. The Commons picture list was still downloading on a very slow line, so real picture searches were stalled.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_film.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_crew.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_door.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_ask.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_think.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_write.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_words.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/docs/JUJU-MASTER-MAP-150.md
+- Status: in-progress — the repairs are committed, but the three full films are not made yet and the picture search is still downloading.
+
+---
+
+## 2026-12-22 19:25 EAT — TEHUTI — Juju's eye built: found pictures are now opened and judged before a film may use them
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju's eye built: found pictures are now opened and judged before a film may use them
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Changed: apps/juju-lite/cinema_look.py and test_look_150.py on branch v150/films (a seeing model on numbered sheets, a plain record check, shared rules for lamps/cups/statues and old maps, a drawn-picture check). Why-verdict: the old approver said yes without opening anything. Status-open: not pushed, not merged; the local free eye is correct with the q4 model but too slow here, so it is off. Related: runs/films_150/eye/RESULTS.md.
+- Verification: 60 tests pass with no network or model; planted bad pictures refused by both Sonnet and Haiku; 900 pictures looked at in 7.9 minutes.
+- Status: complete on the branch; wiring belongs to the films lead
+
+---
+
+## 2026-12-22 19:10 EAT — TEHUTI — Juju Lite 1.5.0: review fixes merged to GitHub as #297, not live; title filter rebuilt
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0: review fixes merged to GitHub as #297, not live; title filter rebuilt
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi asked for a full 1.5.0 review. Neon found the archive button could skip writing film_of_today within 60 seconds of a new final.mp4, so the wrong film could stay on the shelf. Fixed: the button now clears the film it sees, however new.
+- Two reviewers (Neon, Sonnet) both came back CLEAN on a9eda1068. Pull request opened and merged on GitHub as #297. GitHub checks did not run cleanly because of an account billing problem, so testing was local on this Mac.
+- A practice switch on a copy went there and back with every app file unchanged afterwards. Juju Lite 1.5.0 is not live; it waits for Ambi's yes.
+- Title maker filter rebuilt in the titles-150 worktree to refuse titles a viewer could read as telling them to hurt themselves. Neon's findings were verified and fixed; the title maker is not merged and is under re-review.
+- Open: Ambi must answer two yes/no questions (go live with 1.5.0; new Videos room). Ambi's title 'Die While Awake Tonight & Nothing Can Ever Control You Again' is now refused by the filter; he should check that wording.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/media_transfer.py; worktrees/titles-150/packaging/title_voice.py; worktrees/titles-150/packaging/test_title_voice.py
+- Status: in-progress — 1.5.0 merged on GitHub but not live; title maker under re-review; waiting on Ambi's two answers
+
+---
+
+## 2026-12-22 18:54 EAT — TEHUTI — Juju Lite 1.5.0 merged on GitHub (#297); not live, waits for Ambi's yes
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 merged on GitHub (#297); not live, waits for Ambi's yes
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: 1.5.0 is on main (merge commit 065a8d54e). Same look as 1.4.3; rooms open at once, nothing is lost on delete or sync, updates wait for the person, the web shelf only hands out today's film. Last repairs: a light copy never counts as a film of its own, the archive button writes down only a film it sees, a film still being made does not count yet.
+Why: Ambi's orders of 22 Dec (faster, no regressions, reviews by Neon extra high and Sonnet medium before it lands).
+Open: going live needs Ambi's own yes. New Videos room (v150/room-videos-A) waits for his yes to one picture. Then the title maker v150/title-voice gets two reviews.
+- Verification: Neon (extra high) and Sonnet 5.6 (medium) both CLEAN on head a9eda1068. Every order of up to five shelf events plus 20,000 long ones without a fault; six planted faults caught; real shelf on a copy 6/6 films, 18/18 covers. GitHub checks did not start (account billing), same as the last four merges.
+- Status: complete for the merge; go-live open, waiting for Ambi
+
+---
+
+## 2026-12-22 18:51 EAT — TEHUTI — Juju Lite covers: three painter styles and twelve new covers drawn, interrupted before final lettering
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite covers: three painter styles and twelve new covers drawn, interrupted before final lettering
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 3c8073d3)
+- Ambi rated the tiger painting 7/10 and asked for a thing that feels serendipitous to the viewer, with words that hit home. Ran an 8-wording nagthang word test and 12 new ideas (m2).
+- Built the flat rip lettering (one Anton font, torn sheet showing paper beneath, no 3D). Ambi's verdicts logged in verdicts.jsonl. Three distinct painter hands drawn in six test pictures (m1).
+- m2: twelve covers from the ladder down (IN/BETWEEN/BEYOND), each checked for no faces, no rings, no repeated words. Pictures 05 to 08 and 11 viewed and judged strong; lettering on 05 to 07 done.
+- Not verified: lettering on 08 to 12 and Ambi's verdict on m2. Ambi sent an interrupt before the m2 run finished.
+- Files changed: runs/juju_150/covers/m2_cards.py; runs/juju_150/covers/seal.py; runs/juju_150/covers/dress.py; runs/juju_150/covers/SEAL.txt; runs/juju_150/covers/verdicts.jsonl; runs/juju_150/covers/flat.py; runs/juju_150/covers/out/m2
+- Status: in-progress — m2 batch half-lettered and reviewed; Ambi interrupted before final verdict
+
+---
+
+## 2026-12-22 18:41 EAT — TEHUTI — Juju Lite 1.5.0: shelf-sync and film-choice faults fixed and re-reviewed; merge still pending
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0: shelf-sync and film-choice faults fixed and re-reviewed; merge still pending
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Reviewers found repeated ways the web shelf could hand out an old film, or drop the current one after Archive Posted MP4. The studio now records which film is current instead of guessing from leftover files.
+- Fixes added: unfinished films never go on the shelf, one unreadable file no longer blocks the others, light copies cannot be promoted alone, and a fresh film is judged after its minute-long wait.
+- Verified: 1,968 checks passed earlier. Order-of-events tests passed up to four events, then about 12,772 long orders with no fault. Planted faults were caught. The real shelf (6 films, 18 covers) stayed correct on a copy.
+- Also fixed: kit timeout fallback, sign-in routing, the filter that garbled the word 'A LOT', and the outbox queue. Two readers were on the last change; Neon reported clean on an earlier version.
+- Open: the merge to main is blocked by a stale git index.lock in the Juju worktree. The Videos room picture is done. Ambi still needs to say whether 1.5.0 goes live and whether the new Videos room is the one.
+- Files changed: (scratch) (scratch) (scratch) (scratch) (scratch) ~/.t3/worktrees/juju/t3-85086972-b3c6a36e3330a6a2/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/t3-85086972-b3c6a36e3330a6a2/apps/juju-lite/web/styles/v2_videos.css; runs/builder_150/laps/videos/final/VIDEOS_today_and_new.png
+- Status: in-progress — 1.5.0 is on final code (504a4733e) with checks green, but not merged to main because of a stuck git lock, and go-live needs Ambi's yes
 
 ---
 

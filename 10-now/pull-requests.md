@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 18:29 EAT, Tue 22 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 20:37 EAT, Tue 22 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 298 | merged | failure | Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet. | +1385 -8 |
+| 297 | merged | failure | Juju Lite 1.5.0: opens at once, loses nothing, updates without interrupting anybody | +21668 -687 |
 | 296 | merged | failure, skipped | fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44) | +680 -96 |
 | 295 | merged | failure, skipped | feat(seals-150c): S4 1-of-10 winner engine, H11 WTF occult harvester & 7-day master board | +1743 -32 |
 | 294 | merged | failure, skipped | feat(voice): v3 Turbo ABV V9 LoRA training (~15-20m) + 3-way Drama-3-Int4 ear-test | +658 -177 |
@@ -63,8 +65,76 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 241 | merged | failure, skipped |  | +11634 -2187 |
 | 240 | merged | failure, skipped | feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test | +69 -1 |
 | 239 | closed | failure, skipped | fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync | +127 -7 |
-| 238 | closed | failure, skipped |  | +507 -24 |
-| 237 | merged | failure, skipped | feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight | +4269 -167 |
+
+## 298. Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet.
+
+## What it is
+
+A title maker for the Ideas room to use next. Nothing changes on the screen yet, and it makes no call to a model by itself.
+
+- It writes the question for a small model: claims first (`ask`), or the title that answers a cover (`answer`). The rules stand on 337 real films of the channel; Orange and Yellow are told that the numbers are not theirs.
+- It throws out what a machine would say, names why, and ranks the rest away from what ran lately (`check`, `pick`, `take`).
+- It never hands on a line a viewer who is not well could read as an order to hurt himself. The rule tells an order from a fact: "Burn Your BODY" is refused, "Foods That BURN Your BODY" is not. It is a net and not a judge, so the question to the model asks for it too, and a person must read every title before it goes out.
+- An answer that arrives damaged loses no title in silence, and the list of used titles cannot be broken or doubled.
+
+## Checked
+
+- 26 tests. 75 rules were taken away one at a time, and the tests noticed every one.
+- 87 harmful lines are refused, 36 innocent ones pass. Of 580 real titles one film is refused.
+- Two readers who did not write it went over it in five rounds and both call the final commit clean.
+- Only new files under `packaging/`, plus the version number.
+- The checks on GitHub do not run for this branch (its last commit skips them); the checks above ran on the development machine.
+
+Merging changes nothing for anybody; going live is a step of its own.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+## 297. Juju Lite 1.5.0: opens at once, loses nothing, updates without interrupting anybody
+
+## What a person notices
+
+- **Every room opens at once.** First open went from about 9 s to under 2 s, the Videos room from 8 s with blank covers to 0.2 s with all of them, Numbers from 7 s to 0.2 s (same clicks, same data, old and new side by side on one machine).
+- **The look is the look of 1.4.3.** Every room was compared pixel by pixel at desk and phone size.
+- **Nothing gets lost.** A deleted film waits 14 days and comes back with its covers, its waiting approvals and its papers. The studio is copied every day. A sync can no longer take over somebody's channel or undo newer work.
+- **An update waits for the person.** A page never turns while somebody has words standing in a box; a button says a new version is there. An upload goes on by itself across a restart (58 MB, stopped at 41 %, arrived byte for byte, twice).
+- **Buttons that could not be used work again.** Deleting with a typed word, connecting YouTube, a second upload of the same film, asking for a change on a finished film, and refreshing Breakouts.
+- **The web address keeps its word while the studio is away.** A cover or title changed in that time waits and goes in; before it was thrown away after the page had said "saved". Names of channels a person has no part in stay hidden there too, and her own words stay as she wrote them. Only the film of today is handed out, and never half of one that is still being made.
+- **The money page says what it counts.** Without YouTube's own report it shows the new views of the days counted so far and says so. Money per view only appears from a real report.
+
+## How
+
+- Read calls that never wait run in worker threads. Before, one slow page held every picture and page of everybody.
+- Reads no longer queue behind the database write lock.
+- Each person's first answer and the cover catalogue are built once after a start and kept until something changes.
+- Covers are sent at the size they are drawn (light copies, made once, turned upright). Covers from YouTube are kept by the studio.
+- The first press is no longer held by the sound system waking up.
+- The files of the always-on web address, which ran live but were not in git, are in git.
+- One place knows which film is today's. The archive button and the sync job write it down while the file is there, and the web shelf only compares.
+- One command puts a finished branch in: joins it with main, gives it the next number, checks it, opens its pull request (`scripts/juju-land.py`). Two branches that both raised the number go in one after the other. It names a clash before it starts, pictures and other binary files included.
+- One command moves the version number everywhere, together with the sentence a person reads. A check is red when the app changes and the number does not.
+- A check holds every control of 1.4.3 (875 wired controls, 295 addresses), so a new look cannot lose one.
+
+## Checked
+
+- 1,968 of the studio's own checks passed before the last repairs, and every file those repairs touch was run again on the final code. The ones that fail were failing in 1.4.3 in the same way; a few long files were cut by the clock on a busy machine and are only partly run.
+- Readers who did not write it went over the code in several rounds; the last two both call the final commit clean. Every fault they found that could lose work, hand out a wrong film or show something private is repaired and has a check.
+- The web shelf: every order of up to five events and 20,000 longer ones by chance are played without a fault. Six old faults, planted one by one, are all caught.
+- Real data on a copy: of 1,661 fields on the second person's page, hiding other channels changes one and loses none.
+- A 1.4.3 page left open works against the new studio and turns into the new one by itself.
+- Going live and back was rehearsed on a copy: every file identical after each way. It is rehearsed again on the final code before it goes live.
+- The checks on GitHub do not run for this branch (its last commit skips them); the checks above ran on the development machine.
+
+## Left for the next version
+
+- Signing out while the studio is away ends the sign-in on that device; a copy of the same sign-in kept elsewhere works again when the studio is back.
+- A film replaced in the middle of a background download on somebody's own computer can end up as one file of two films (older than this version).
+- Some craft files name checks that are not in git.
+
+## Not live yet
+
+Merging changes nothing for anybody. Going live is a separate step.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 296. fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44)
 
@@ -1152,104 +1222,3 @@ Maker: claude-code-opus-5.5-lead
 GitHub Actions cannot start any job on this account (billing: "the account is at its limit"). The merge door waits for green checks.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 238. 
-
-Maker: claude-code-opus-5.5-lead
-
-## What changes
-
-1. **`GET /api/media/lot-samples`** fills Chat's attach-picture grid.
-   - Now: the LOT groups go only to a viewer who owns `ch_ambi_tehuti`, or to the trusted local owner. Everyone still gets the shared Juju brand pictures.
-   - The answer is now `private, no-store`. `sw.js` keeps any `/api` answer that lacks both, so the next person signed in on the same phone could have been served the owner's list offline.
-2. **Studio bugs** (`/api/bugs`):
-   - Only the owner can mark a bug fixed or won't-fix (`PATCH /api/bugs/{id}`) or run a scan (`POST /api/bugs/scan`). Anyone else gets 403.
-3. **Reporting a bug stays open to everyone, but it can no longer reach or rewrite a bug the reporter did not file.** Found by fresh reviewer 2 at d584f76a.
-   - `POST /api/bugs/auto-capture` merged a report into "the newest open bug whose text starts with `[fp:<fp>]`", for anyone, using the fingerprint as a raw `LIKE` pattern. Fingerprint `%` returned another channel's bug whole, and the report's text replaced its quote and fingerprint.
-     - Now a fingerprint matches only itself (`LIKE … ESCAPE`).
-     - A creator's reports live in her own namespace (`u:<user id>:`), so they merge only into her own earlier reports.
-     - Now a creator files only on her own channel: her first one when she names none, and 403 for anyone else's.
-     - Her report is always filed as open.
-     - Text starting `[fp:` is stored as `Report: [fp:…`.
-4. **A capture merges only into a bug on its own channel** (commit 48af1208). Found by fresh reviewer 4 at 4fbb0bf6.
-   - Now `auto_capture_bug` merges only into an open bug on the same channel (no channel matches no channel).
-   - The live scan closes only the bug it opened on the channel it checked.
-
-## Proof on a fresh copy of the live database
-
-The script is `runs/overlord-143/ui_2026_proof/pr_evidence/boot_probe.py`. It boots the branch's own server on a private port with real sign-ins, and runs each check locally and as a tunnel request (`cf-connecting-ip`). All three heads ran from the same checkout, except the d584f76a bug rows (see note 1).
-
-| | d584f76a | 4fbb0bf6 | 48af1208 (this head) |
-|---|---|---|---|
-| Ambi's attach list | 20, LOT groups included | 20, LOT groups included | 20, LOT groups included |
-| Picture list `Cache-Control` | none (test red) | `private, no-store` | `private, no-store` |
-| Ambi's bugs | 26 (open 26, overdue 16) | 26 (open 26, overdue 16) | 26 (open 26, overdue 16) |
-| Her own failure in her list, local / remote | not run | **no / no** | yes / yes |
-| No session, remote: list / auto-capture | not run | 401 / 401 | 401 / 401 |
-
-Evidence files, all in `runs/overlord-143/ui_2026_proof/pr_evidence/`:
-- d584f76a: `pr238_boot_on_live_copy.json` (attach lists) and `pr238_boot_on_live_copy_d584f76a_rerun.json` (bug rows).
-- 4fbb0bf6: `pr238_boot_on_live_copy_4fbb0bf6_v2.json`.
-- 48af1208: `pr238_boot_on_live_copy_48af1208.json`.
-
-Notes:
-1. The d584f76a rerun came from a second checkout that had no picture files on disk, so its attach row (Ambi 2) measures the missing files, not the code. The attach row above comes from the first d584f76a run, made in the same checkout as the later heads. Both heads have the same picture filter.
-2. The first run's file showed every bug count as `null` because the probe read the wrong key; that is fixed. An earlier body said "29" bugs; that number came from an older private copy. The live copy has 26.
-
-## Tests
-
-- `test_bugs_owner_scope_143.py`: 15 cases.
-  - 4 from the first commit.
-  - One existing guard changed: the studio's second capture of the same failure now names the same channel as its first, as every real caller does.
-- `test_lot_samples_privacy_143.py`: 3 cases. The offline-cache case was red at d584f76a (no `Cache-Control`).
-- Measured at this head: 42 passed. That is the two files above plus `test_fd1_standalone_autonomy_137.py`, the only other test that touches studio bugs. `juju_law_lint.py` passes 8/8.
-
-## Not closed by this PR (Wave 2, privacy unit)
-
-- `/api/media/file` has no viewer check, so a guessed path still serves.
-- The studio open/overdue bug counts in `/api/studio/cadence` and the catch-up brief are studio-wide for every viewer. Only the numbers leak, no text.
-- The Numbers payload reads `is_overdue`, but the field is `overdue`.
-- A creator's report can still name any `video_id` or `owner`. Nothing reads another channel's data through them: the bug list never joins videos.
-- The Report-a-problem dialog sends `source_quote`, but `POST /api/bugs` reads `description`, so the typed text is dropped. Older than this PR.
-- An owner's picture list cached by `sw.js` before this fix can still be served offline until the cache version changes. The cache-version bump lands with the 2026 design-system branch.
-- Owner side: at the 120-character fingerprint cut, a trailing space stops a repeat from merging.
-
-## Reviews and CI
-
-- d584f76a: reviewer 1 CLEAN, reviewer 2 FINDINGS (fixed in 4fbb0bf6).
-- 4fbb0bf6: reviewer 3 CLEAN, reviewer 4 FINDINGS (fixed in 48af1208).
-- 48af1208 needs two fresh reviews.
-
-GitHub Actions cannot start any job on this account: "the account is at its limit or your spending limit needs to be increased". The merge door (`scripts/pr_state.py merge`) needs green checks, so this PR waits for billing.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)
-
-## 237. feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight
-
-## Unified Cinema Foundation, Full-Color Revival & Pacing (`1.4.3+`)
-
-Stacks all 7 visual/pacing/intelligence upgrades cleanly on top of the Bygone Philosophy × Three Pillars foundation with **zero trade-offs**.
-
-### What Changed
-1. **Full-Color Revival (Zero Monochrome/Single-Color Washes):** Defaulted Red, Orange, and Yellow to `"natural"` full-color museum/archival pigment across Rust (`SealTonalGrade::None` in `seal_desk_os.rs`), Python (`seal_desk_engine.py`, `os_director.py`, `channel_dna.py`), preserving explicit legacy overrides.
-2. **`Star + Vintage (baked 720p24).mp4` at `0.35` IN FRONT OF EVERYTHING:** Raised `DEFAULT_STAR_VINTAGE_OPACITY` `0.22 -> 0.35` (`star_vintage.rs`, `seal_desk_engine.py`), composited strictly last on top of all layers, with exact `0.000` blackout on `Breathe...` / `blank_breath` / `thesis_black`.
-3. **Full Bygone × Three Pillars Layered Foundation Restored:**
-   - Wired `rebalance_timeline_foundation_grammar`, `enforce_alive_pacing_cadence`, `inject_sparse_resolve_word_highlights`, `evaluate_foundation_grammar_gate`, and `auto_repair_opening_cohesion` directly into `run_chapter_swarm`.
-   - Enforced `full_bleed_cinema <= 45%`, `blur_stage_composite >= 25%` (with BiRefNet/feathered soft-card matte fallback, zero silent demotion), `2–4` staggered click-popping retro Linux OS windows (`18–24%`, `-36 dBFS` clicks, clean archival titlebars banning `ZION COVER DESIGN` / `MUNJA CHAEKGEORI SCREEN` / `VENETIAN DESIGN`), OCR-verified pre-1929 `folio_page_live >= 1`/chapter with whisper Seal tints (`#F7E3E4`/`#F8ECE1`/`#F8F5DF`), and progressive `triptych_spotlight >= 1`/chapter (`active_window_idx` 0->1->2).
-4. **Alive Dynamic Pacing:** Splits single-image `full_bleed_cinema > 5.8s` at word boundaries into brisk `3.2–5.5s` continuity zooms and choreographs staggered internal visual events every `1.8–3.2s` inside layered beats (`0` inert holds `> 6.5–7.0s`).
-5. **True 2-Font Lock + Fleeting Editorial Chapter Stamp + DaVinci Resolve `Word Highlight`:**
-   - Locked `Switzer-Bold` (`&assets.fonts.bold`) for titles, chapter openers & OS titlebars; `Palatino Bold` for folio whisper footers and sparse Resolve `Word Highlight` (`#DCF4ED`/`#D5F0EA`, Softness `2.66`/Glow `0.33`/Blend `0.66`, crimson `#CC2222` pivot, `dim_plate_factor=0.65`, `< 0.82H`).
-   - Replaced static top-edge `header_text` with a fleeting `0.0–2.4s` top-left `Switzer-Bold` editorial chapter stamp + hairline + OS-window overlap guard (`0%` visible for `t >= 2.4s`).
-6. **Permanent Anti-Regression Gate (`scripts/foundation_video_audit.py`):** Temporal motion cadence (`events/min`, `max_event_gap_s`), color vibrancy (`sat_p75`, gray/blue wash %), `0.000` blackout verification, manifest grammar, sequential motion strips (`t+0s/+1s/+2s/+3s`), and fail-loud cohesion audit.
-
-### Proof & Verification
-- **Fresh 3-Chapter Inworld-Voiced 1080p30 Proofs (Total Inworld Spend: `$0.1085` across all 3 Seals):**
-  - **RedSeal:** `AUDIT PASS` | `23.30 ev/min`, `max_gap=6.0s`, `sat_p75=0.5515`, `gray=0.0%`, `blue=0.0%`, `fb=43.8%`, `bs=25.0%`, `os=18.8%`, `mw=50.0%`, `folio=1`, `trip=1`, `wh=3`, `clicks=9`, blackout `max_rgb=0`
-  - **OrangeSeal:** `AUDIT PASS` | `21.83 ev/min`, `max_gap=6.5s`, `sat_p75=0.6333`, `gray=5.8%`, `blue=0.0%`, `fb=40.0%`, `bs=26.7%`, `os=20.0%`, `mw=53.3%`, `folio=1`, `trip=1`, `wh=3`, `clicks=9`
-  - **YellowSeal:** `AUDIT PASS` | `23.30 ev/min`, `max_gap=6.0s`, `sat_p75=0.5390`, `gray=0.0%`, `blue=0.0%`, `fb=43.8%`, `bs=25.0%`, `os=18.8%`, `mw=50.0%`, `folio=1`, `trip=1`, `wh=3`, `clicks=9`, blackout `max_rgb=0`
-- **Gates:**
-  - `python3 scripts/juju_law_lint.py` -> **8/8 PASS**
-  - `python3 scripts/overlord_canary.py --fast --branch-only` -> **`CANARY: PASS`** (`0` Tier-0 protected files touched, `3/3` Rust binary SHA-256 parity `b8188314...`)
-  - Python suites (`test_visual_cohesion_143`, `test_formula_pipeline_126`, `test_channel_dna_*`, `test_seal_desk_engine_126`) -> **136 passed**
-  - Rust (`crates/juju-potion-fast`) -> **129 passed** (all new `spec1_*`, `spec5_*`, `c143_1..c143_5`, `visual_chaos_10k` PASS)
-  - Independent Medium Critic R2 -> **`VERDICT: PASS (0 blockers)`**

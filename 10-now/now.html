@@ -1,82 +1,87 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 16:27 EAT, Tue 22 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 20:37 EAT, Tue 22 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 16:27 EAT, Tue 22 Dec 2026. Last sheet: 14:25 EAT, same day. Times EAT.</p>
+<p>As of 20:37 EAT, Tue 22 Dec 2026. Last sheet: 16:27 EAT, same day. Times EAT.</p>
 <ul>
-<li><b>Facts (16:27):</b> paid calls 16,528, spend $54.9726. Unchanged since 14:25. Pull requests: 0 open, 58 merged, 2 closed. Main head still dc32fd1aa (08:17). Finish check 1 of 23. Whole-film runs on disk: none. Rooms drawn: 0. Decisions: 0.</li>
-<li><b>Mac load (16:27):</b> 14, 12, 11 (was 8, 6, 5). Transcripts written in last 10 minutes: 0. The live agent page did not answer. Running agents unknown.</li>
-<li><b>Juju Lite 1.5.0:</b> built and committed on branch v150/juju-lite-150 (15:39, 16:09). Rehearsed going live and back on a copy. Not merged, not live. Ambi's yes needed. Reviews by TEHUTI at 15:40, 16:06 and 16:21 found faults; repairs applied at 16:09 and reported closed at 16:21 for four of them. Four new faults reported at 16:21, repairs not yet written.</li>
-<li><b>Ambi (reported, 15:18):</b> 1.5.0 is a downgrade. Lost chats, Board, List, Sync Vault, Launch Swarm. Agent withdrew its yes. Builder must list every 1.4.3 button and fix page by page after Ambi's yes.</li>
-<li><b>Ambi (reported, 14:33):</b> the cover comes first, then the title answers it.</li>
-<li><b>Title maker (MUNGURA, 14:39):</b> works: claim first, then the film. Four tests green. The 360 scripts have the wrong subjects (reported). Ambi approved the 360 scripts, father script and voice method (TEHUTI, 15:18).</li>
-<li><b>Titles (reviewed 16:03 and 16:04):</b> a title-voice review found faults. Not ready to merge.</li>
-<li><b>Covers (MUNGURA, 16:25 and 16:28):</b> six rounds drawn. Round 5 judged a clear no by Ambi. Round 6 best four chosen. A single art style, flat and one brush line. Pick 1 is the lead's choice. A cheap Gemini model's first six ideas are in, not yet judged.</li>
-<li><b>Corrected:</b> the title-voice review at 16:03 says findings were in an earlier build; the cover review's artist credit is unconfirmed for red 05 and red 23.</li>
-<li><b>Dropped:</b> the 08:36 stop, the 09:38 skills start and the 10:14 order are repeated only where still true.</li>
+<li><b>Facts (20:37):</b> paid calls 16,528, spend $54.9726. Unchanged since 16:27. Pull requests: 0 open, 59 merged, 1 closed (was 58 merged, 2 closed). Main head now 997abc47e (19:44). Finish check 1 of 23. Whole-film runs on disk: none. Rooms drawn: 0. Decisions: 0.</li>
+<li><b>Mac load (20:37):</b> 72, 67, 55 (was 14, 12, 11). Transcripts written in last 10 minutes: 18 (was 0). The live agent page did not answer. Running agents unknown.</li>
+<li><b>Juju Lite 1.5.0:</b> merged to main as PR #297 at 18:54 (merge commit 065a8d54e). Not live. Ambi's own yes is still needed to go live. Two reviewers (Neon, Sonnet) report CLEAN on head a9eda1068. GitHub checks did not run (account billing). Testing was local.</li>
+<li><b>Juju Lite 1.5.1 (title maker):</b> merged to main as PR #298 at 16:44 UTC. Not wired into the app. Ideas room is next. Two reviewers report CLEAN on 80309e71c (TEHUTI, 19:45). A person must read every title. The filter is a test list, not every wording.</li>
+<li><b>Ambi's two open questions (TEHUTI, 19:10 and 19:45):</b> yes or no on 1.5.0 go-live; yes or no on the new Videos room.</li>
+<li><b>Title filter (TEHUTI, 19:10 and 19:50):</b> refuses 87 harmful test lines, passes 36 harmless ones. Ambi's title "Die While Awake Tonight &amp; Nothing Can Ever Control You Again" is now refused. Ambi should check that wording.</li>
+<li><b>Juju's eye (TEHUTI, 19:25 and 19:30):</b> a program now opens each found picture before a film may use it. Committed on v150/films (566d9d5e7), not pushed. Too strict: 22 of 64 good frames refused in a blind read. Some wrong pictures still pass.</li>
+<li><b>Film plan step (TEHUTI, 20:03):</b> cinema_plan.py built and committed on v150/films with 32 tests passing. No full film rendered. Five older tests still red.</li>
+<li><b>Films:</b> the lead's order is three full films (Red, Orange, Yellow) by Juju's own path, no Inworld. No finished film yet. Orange was still searching for pictures at 20:34. Yellow not started.</li>
+<li><b>Covers (TEHUTI, 18:51, 20:06):</b> m2 covers 5 to 7 lettered and judged strong by the writer. m3 covers 1 to 9 drawn, not vision-checked. Drawings 10 to 12 queued or unknown. Dress pass not confirmed. Delivery was due 21:00.</li>
+<li><b>Videos room review (TEHUTI, 20:08):</b> three faults found in the room on branch v150/room-videos-A at 5ab8e53e2. No code changed. Fix not done.</li>
+<li><b>Corrected:</b> the 16:27 sheet said the title-voice faults were open. Those are now closed in 1.5.1 per TEHUTI at 19:45 and 19:50 (two reviewers CLEAN). The filter is still a test list only.</li>
+<li><b>Dropped:</b> the 15:18 withdrawal of the 1.5.0 yes, now superseded by the 18:54 merge. The 16:21 fault list for 1.5.0 is superseded by the 18:42 and 18:54 repairs, which were reviewed clean.</li>
 </ul>
 <h2>What worked and what failed</h2>
-<p>"Reported" means the lead, a worker, MUNGURA or TEHUTI said it. Ambi has judged nothing new in these sheets except the items below.</p>
+<p>"Reported" means the lead, a worker, TEHUTI or a reviewer said it. Ambi has judged nothing new in these sheets except the items below.</p>
 <p><b>Worked (reported)</b></p>
 <ul>
-<li>Title maker: claim first, then the film (MUNGURA, 14:39). Four tests green.</li>
-<li>Engine that deals 370 cover ideas with no repeat idea on the same body (MUNGURA, 16:09 and 16:12). Passes on 370 (reported).</li>
-<li>Juju Lite 1.5.0 faster: first data 0.03 s, down from about 6 s. App opens in under 2 seconds instead of 9 on a test copy (TEHUTI, 15:39).</li>
-<li>Restore and views faults from the 16:06 review closed (TEHUTI, 16:21, re-checked on head a41ee5ec4).</li>
-<li>Title-voice checks: fallback drop and double-escape fault closed; two flat-sentence refusals closed (worker, 16:04).</li>
+<li>Juju Lite 1.5.0 merged to main (PR #297). Reviews by Neon and Sonnet CLEAN on a9eda1068. Six planted faults caught. Real shelf on a copy 6 of 6 films, 18 of 18 covers (TEHUTI, 18:54).</li>
+<li>Juju Lite 1.5.1 title maker merged (PR #298). 26 tests pass. 70 of 70 planted faults caught. 87 harmful lines refused, 36 harmless pass (TEHUTI, 19:50).</li>
+<li>Film plan step: 32 tests pass. Cuts land a median 0.40 s before their line on a 15-cut sample (TEHUTI, 20:03).</li>
+<li>Shelf-sync faults fixed on the web shelf; the studio now records which film is current (TEHUTI, 18:41).</li>
+<li>Seeing check of found pictures: 60 offline tests pass. Planted bad pictures refused by Sonnet and Haiku (TEHUTI, 19:25).</li>
+<li>Films lead repaired the film road: finder uses pictures already on the table; checker refuses vague picks (TEHUTI, 19:30).</li>
 </ul>
 <p><b>Failed or refused</b></p>
 <ul>
-<li>Ambi's refusals on record (his sense, not softened): 6 Dec a one-minute depiction "very weak"; 8 Dec Juju Lite films "such terrible slop"; 9 Dec the teacup film "the worst video I've ever seen"; 12 Dec pictures did not match the spoken line; "no more image generation" (undated); 20 Dec no AI-generated thumbnails; 22 Dec last night's covers "ugly" and the screens "stupid artefact stuff and goofy".</li>
-<li>22 Dec 15:18, Ambi: Juju Lite 1.5.0 is a downgrade.</li>
-<li>Round 5 of covers: judged a clear no (MUNGURA, 16:25).</li>
-<li>Title maker lost to Ambi's own titles in a test on his 8 best covers (TEHUTI, 15:18).</li>
-<li>Title voice: orders to die still pass in some forms (worker, 16:04). Unescaped quotes cut a title and pass it as clean (worker, 16:04).</li>
-<li>Covers for orange and yellow still use Library of Tehuti's subjects, including sex and past-life subjects (worker, 16:03).</li>
-<li>Juju Lite 1.5.0 review at a41ee5ec4: four new faults open (upload retry aborts on 500 and up; a folder left in trash; a vault film with no paper; a revenue-only report labelled as views) (TEHUTI, 16:21).</li>
-<li>Juju Lite 1.5.0 at 14:23: 8 test failures not in baseline; cause unchecked. Later test run at 16:09: 2017 passed; one real new red under investigation.</li>
+<li>22 Dec 15:18, Ambi: Juju Lite 1.5.0 is a downgrade. (Superseded by the 18:54 merge; the go-live question is still open with Ambi.)</li>
+<li>Earlier refusals on record (his sense, not softened): 6 Dec a one-minute depiction "very weak"; 8 Dec Juju Lite films "such terrible slop"; 9 Dec the teacup film "the worst video I've ever seen"; 12 Dec pictures did not match the spoken line; "no more image generation" (undated); 20 Dec no AI-generated thumbnails; 22 Dec last night's covers "ugly" and the screens "stupid artefact stuff and goofy". Ambi rated the tiger painting 7 of 10 (TEHUTI, 18:51).</li>
+<li>Ambi on the cover look (reported, 20:06): red and orange covers "sit dark on dark", shapes look cut out, letters squeezed, colours do not pop.</li>
+<li>Old approver passed all 547 found pictures unseen. A 2020 EU-leaders press photo ran under a line about cotton (TEHUTI, 19:30). Replaced by the seeing check.</li>
+<li>Seeing check too strict: 22 of 64 good frames refused. Some bad pictures still pass (a wrong studio for Hilma af Klint, a Max Müller page, a mural) (TEHUTI, 19:30).</li>
+<li>Red film kept only 5 of 8 "shows", under the bar (TEHUTI, 19:30).</li>
+<li>Title filter: harmful titles were slipping (for example "Fear Not, KILL YOURSELF") until the clause-boundary fix (TEHUTI, 19:50). Fixed per two readers.</li>
+<li>Videos room: "Finished" shows on films with a step still running; "goes out" shows with no date; first-visit counts disagree with the server (TEHUTI, 20:08). Not fixed.</li>
+<li>Game of sorts in the shelf: an old film could come back to the shelf if clearing ran early (TEHUTI, 18:25). Repaired; the archive button now clears the film it sees (18:54, 19:10).</li>
+<li>A gh call with an empty number overwrote the text of PR #297 for about ten minutes; restored (TEHUTI, 19:45).</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
 <li>Whole-film runs on disk: none. Finish check 1 of 23.</li>
-<li>Film One: voice done (reported). 106 pictures fetched (TEHUTI, 08:38). Drawing not started on record.</li>
-<li>Make Film: beat planner wired. Live run not proven.</li>
-<li>Title maker: claim first, then the film; wired into the Ideas page not yet (MUNGURA, 14:39).</li>
-<li>Title voice: 18 tests pass (worker, 16:03). Several faults open (see Failed).</li>
-<li>Covers: six rounds drawn. Round 6 engine test with a cheap model is still drawing; not judged.</li>
-<li>Funnel and 1 to 2 hour Complete Guide films (300 to 370 wanted): plan written (MUNGURA, 10:14). Not built.</li>
-<li>Bar title set by Ambi at 10:14: "Humans Who Became Gods: The ENTIRE Process &amp; Story".</li>
+<li>Three full films ordered by Ambi (Red R-143-W1, Orange O-143-W1, Yellow Y-143-W1), by Juju's own path, no Inworld, in the locked look. Status at 20:34: none finished. Orange was still searching for pictures. Yellow not started.</li>
+<li>Film plan step built (cinema_plan.py, committed on v150/films, 32 tests pass). No full film rendered. Motion not measured.</li>
+<li>Five older tests newly red; one traced to another helper's half-saved edit; rest unresolved (TEHUTI, 20:03).</li>
+<li>Seeing check on found pictures committed on v150/films (566d9d5e7), not pushed (TEHUTI, 19:25).</li>
+<li>Title maker merged (1.5.1). Not wired into the Ideas room yet.</li>
+<li>Bank of turn-around lines and craft words for the three channels (TEHUTI, 18:32): 90 lines, 15 ways of making more, 25 craft words. Candidates only. Nothing wired into the app.</li>
+<li>Wikimedia contact: Ambi has not said whether Juju may give Wikimedia the public channel page as its contact (200 queries a minute instead of 10). Open.</li>
 </ul>
 <h2>Web app and rooms</h2>
 <ul>
-<li>Facts count 0 rooms drawn and 0 decisions. Juju Lite 1.5.0 has redrawn Today/Chat, Films and Ideas on a branch. Not in the live app.</li>
-<li>Views page labels gains as "Views so far, your newest N films": fixed (reported, 16:09, 16:21).</li>
+<li>Facts count 0 rooms drawn and 0 decisions.</li>
+<li>Videos room on branch v150/room-videos-A (5ab8e53e2). Ambi must say yes or no to it (TEHUTI, 19:10, 19:45). Three faults found at 20:08; repairs not done.</li>
+<li>Ideas room: title maker is not wired in yet.</li>
 <li>Ideas cover switches still sit on cards (TEHUTI, 14:23). Not reported fixed.</li>
-<li>Make Film, covers, offer and the app are not public.</li>
-<li>Ambi wants the 1.4.3 buttons kept; builder must list every button and fix page by page (15:18).</li>
+<li>Make Film, covers and the app are not public.</li>
 </ul>
 <h2>Mac app and APK</h2>
 <ul>
-<li>Juju Lite 1.5.0: built, committed on v150/juju-lite-150, not merged, not live. Restart needs Ambi's yes, and only when no film is rendering.</li>
+<li>Juju Lite 1.5.0: merged to main (PR #297, 18:54). Not live. Go-live needs Ambi's yes. Restart would happen once; 1.4.3 can be restored (TEHUTI, 19:50).</li>
+<li>Juju Lite 1.5.1 title maker merged to main (PR #298). Not wired into the app.</li>
 <li>APK: 1 built. No run on a phone. Not tested.</li>
 <li>No Mac app build on record.</li>
-<li>Checks: every pull request from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.</li>
-<li>GitHub runs fail on account payments since 21 Dec (MUNGURA, 03:21). No Actions run starts.</li>
-<li>Backup: all code saved to private GitHub (TEHUTI, 15:18). Pushes of unpushed branches started at 14:23; result not confirmed in transcript.</li>
-<li>Script <code>juju-save.py</code> pushed secret-looking keys in review; repair applied; dry run result not shown (TEHUTI, 16:09).</li>
+<li>Checks: GitHub checks fail on account billing. Every pull request from 236 to 298 reads FAILURE or SKIPPED. Local testing used instead.</li>
+<li>Backup: all code is saved to private GitHub (TEHUTI, 15:18). Pushes of unpushed branches started at 14:23; result not confirmed.</li>
+<li>Juju Lite 1.5.1 title filter refuses "Die While Awake Tonight &amp; Nothing Can Ever Control You Again" (TEHUTI, 19:10).</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
-<li>Count unknown. 0 transcripts written in the last 10 minutes at 16:27.</li>
-<li>Reader teams: stopped at 11:54, not resumed.</li>
-<li>Covers chat: open with Ambi. Round 1 and his choice of number still unanswered.</li>
-<li>1.5.0 builder: fixing review faults; two reviewers pending before merge (TEHUTI, 16:09). The four faults at 16:21 are open.</li>
-<li>Title voice reviewer: reports at 16:03 and 16:04. Not known to be fixed.</li>
-<li>Cheap-model cover test: drawing six ideas; result not in.</li>
-<li>Antigravity and Hermes skills /overlord and /swarm added to Claude Code (MUNGURA, 09:38). Not verified by any run.</li>
+<li>Count unknown. 18 transcripts written in the last 10 minutes at 20:37. The live agent page did not answer.</li>
+<li>Films lead: Orange film searching for pictures (20:34). Yellow not started.</li>
+<li>Covers chat: m3 covers 10 to 12 queued; dress pass not confirmed; vision check of m3 renders not done (20:06).</li>
+<li>Videos room fixer: repairs for three faults not reported as started (20:08).</li>
+<li>Title maker wiring: not started; Ideas room is next (19:45).</li>
+<li>Seeing check: committed, not pushed; too strict, pending tuning (19:30).</li>
 </ul>
 <h2>Money spent on services</h2>
-<p>Total $54.9726 over 16,528 calls. Unchanged since 14:25.</p>
+<p>Total $54.9726 over 16,528 calls. Unchanged since 16:27.</p>
 <ul>
 <li>Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).</li>
 <li>DeepSeek $11.8918 (7,698 ok, 111 failed; last ok 22 Dec 07:39 EAT).</li>
@@ -85,42 +90,43 @@
 <li>WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).</li>
 <li>Unsettled $0.966 (32 failed, none ok). Lead-test $0.00 (3 failed).</li>
 <li>Shared money meter refused a call at 08:30: 54.97 of 55 USD used. Stops the cheap writer for every lane. Not reported fixed.</li>
-<li>Lead reports a real provider balance of $1.54 (not in facts).</li>
 <li>Stripe needs Ambi's own sign-in; not created.</li>
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>Juju Lite 1.5.0: not merged; 4 review faults open (16:21); 1.4.3 buttons not all listed yet.</li>
-<li>No whole film on disk. No real one-tap film. No phone run. No live Make Film run.</li>
+<li>Juju Lite 1.5.0 merged but not live. Go-live waits on Ambi.</li>
+<li>Juju Lite 1.5.1 title maker: not wired into the app. A person reads every title.</li>
+<li>Title filter: a test list, not every wording. Ambi's own title is refused; he should check the wording.</li>
+<li>Videos room: three faults open (finished-state, goes-out label, first-visit counts), no fix applied.</li>
+<li>Seeing check: too strict (22 of 64 good refused), some bad pictures pass.</li>
+<li>No whole film on disk. No finished one of Red, Orange or Yellow. No phone run. No live Make Film run.</li>
+<li>Covers m3: 1 to 9 drawn, not vision-checked; 10 to 12 not confirmed; dress pass not confirmed; the 21:00 delivery was not reported done.</li>
 <li>Shared money meter at the 55 USD cap: cheap writer stopped for all lanes.</li>
-<li>Title voice: orders to die pass in several forms; unescaped quotes cut titles silently.</li>
-<li>Covers for orange and yellow use the wrong subject set.</li>
-<li>Renderer: speed not proven; 4 tests fail; branch not pushed.</li>
-<li>33 older script tests red.</li>
-<li>Pull request checks failing across 236 to 296; GitHub payments blocking runs.</li>
+<li>Pull request checks failing; GitHub payments blocking runs.</li>
+<li>Five older film tests red.</li>
 <li>Backup job failed since 10 Dec. Open with Ambi.</li>
-<li>Silent failure: with no working model the brain writes a template and marks it done (01:46). Not re-checked.</li>
-<li>Licence: the Yellow film's upload pack says 15 of 120 pictures come from a national library with commercial-use conditions. Not cleared. The Orange cover's hourglass credit line is missing.</li>
-<li>Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the 1.5.0 picture plan.</li>
+<li>Licence: the Yellow film's upload pack says 15 of 120 pictures come from a national library with commercial-use conditions. Not cleared.</li>
+<li>Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the covers.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>Yes or no: merge and go live Juju Lite 1.5.0, only when no film is rendering. Also: list of 1.4.3 buttons to keep (15:18).</li>
-<li>Cover round 1 and round 2 look: yes or no on the flat black body with blue line; his choice of number (16:25).</li>
-<li>Yes or no on the Orange and Yellow covers. Yellow is not posted. Orange is not approved. Red was still being made.</li>
-<li>Choose one price idea (worker, 08:12). No page is built until he says yes.</li>
+<li>Yes or no: go live with Juju Lite 1.5.0 (merged, app restarts once; 1.4.3 can be restored) (TEHUTI, 19:10, 19:50).</li>
+<li>Yes or no: is the new Videos room the one (TEHUTI, 19:10, 19:45).</li>
+<li>Check the wording of his title "Die While Awake Tonight &amp; Nothing Can Ever Control You Again"; the filter now refuses it (TEHUTI, 19:10).</li>
+<li>Cover look: judge m2 verdicts and m3 when drawn; yes or no on the flat black body with blue line; his choice of number (20:06, 16:25).</li>
+<li>Yes or no on the Orange and Yellow covers. Yellow is not posted. Orange is not approved.</li>
+<li>Whether Juju may give Wikimedia the public channel page as its contact (20:34).</li>
+<li>Choose one price idea. No page is built until he says yes (08:12).</li>
 <li>Confirm the 20K a month offer target and the 20 to 30 dollar monthly target with DeepSeek V4.1 Flash as runner. Not decided.</li>
 <li>Record or confirm the voice choice. The Drama 3 test on his A100 is not reported done.</li>
-<li>Rule on "no more image generation" against the thumbnail decision and the 1.5.0 pictures plan.</li>
-<li>Two viewer-safety items from the audience lane (08:01). Not answered.</li>
+<li>Rule on "no more image generation" against the thumbnail decision and the picture plan.</li>
 <li>Decide on the backup job.</li>
-<li>Watch and judge Film One once drawn.</li>
+<li>Watch and judge the three full films once drawn.</li>
 <li>Stripe sign-in.</li>
-<li>Bar title set by Ambi: confirm the build follows it.</li>
 </ul>
 <h2>Counted by code</h2>
 <ul>
-<li>Pull requests: 0 open, 58 merged, 2 closed</li>
+<li>Pull requests: 0 open, 59 merged, 1 closed</li>
 <li>Paid calls in the test ledger: 16528, $54.9726 in all {deepseek: 11.8918, openrouter: 12.726, google: 11.7224, inworld: 17.3784, unsettled: 0.966, lead-test: 0.0, wavespeed: 0.288}</li>
 <li>Paid services answering: deepseek 7698 ok, 111 refused or failed, last ok 22 Dec 07:39 EAT; openrouter 6048 ok, 120 refused or failed, last ok 22 Dec 03:06 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2286 ok, 36 refused or failed, last ok 20 Dec 11:05 EAT; unsettled 0 ok, 32 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT</li>
 <li>Rust: 54,500 lines in 11 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1</li>
@@ -128,9 +134,9 @@
 <li>Finish check: 1 of 23 clauses true, so not done</li>
 <li>Whole-film runs of <code>juju make</code> on disk: none</li>
 <li>Newest film runs:</li>
-<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
-<li>Logged attempts: 641 kept, 81 reverted, 55 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [14, 12, 11]</li>
+<li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 18</li>
+<li>Logged attempts: 648 kept, 83 reverted, 56 inconclusive</li>
+<li>Mac load (1, 5, 15 min): [72, 67, 55]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

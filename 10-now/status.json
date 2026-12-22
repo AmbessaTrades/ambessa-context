@@ -1,8 +1,32 @@
 {
- "as_of": "18:29 EAT, Tue 22 Dec 2026",
+ "as_of": "20:37 EAT, Tue 22 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 298,
+   "title": "Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet.",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-22T16:40:52Z",
+   "merged": "2026-12-22T16:44:21Z",
+   "added": 1385,
+   "removed": 8
+  },
+  {
+   "number": 297,
+   "title": "Juju Lite 1.5.0: opens at once, loses nothing, updates without interrupting anybody",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-22T15:51:53Z",
+   "merged": "2026-12-22T15:53:21Z",
+   "added": 21668,
+   "removed": 687
+  },
   {
    "number": 296,
    "title": "fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44)",
@@ -756,32 +780,6 @@
    "merged": null,
    "added": 127,
    "removed": 7
-  },
-  {
-   "number": 238,
-   "title": "",
-   "state": "CLOSED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T21:59:51Z",
-   "merged": null,
-   "added": 507,
-   "removed": 24
-  },
-  {
-   "number": 237,
-   "title": "feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T21:39:06Z",
-   "merged": "2026-12-13T21:39:34Z",
-   "added": 4269,
-   "removed": 167
   }
  ],
  "ledger": {
@@ -906,22 +904,22 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "dc32fd1aa 22 Dec 08:17 fix(front-door): the voice has to match his LOT AUD tracks, in his words of 22 Dec [skip ci]",
-  "9e58ed344 22 Dec 08:17 fix(front-door): the page check also holds where only git's files exist; his newest words show start and end [skip ci]",
-  "099fa801b 22 Dec 08:08 fix(front-door): give every agent what Ambi said and built with Gemini, mend the dead pointers [skip ci]",
-  "f5d5498e7 21 Dec 20:22 fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44) (#296)",
-  "a8d913105 21 Dec 07:52 feat(seals-150c): mirrorable S4 popout, upright F1/F2/F4 lock, 4-slot concrete WTF harvester & 7-day master board (#295)",
-  "8fc2ad723 21 Dec 07:28 feat(voice): ABV V9 Turbo v3 LoRA (~15-20m) + 3-way Drama-3 zero-shot head-to-head benchmark (#294)",
-  "5f8d1912c 21 Dec 00:05 fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback (#293)",
-  "18ff4e520 21 Dec 00:00 feat(seals-150b): OrangeSeal 1.5.0b action-only routes spec & verified 21/21 lock (#292)",
-  "a1407b4d6 20 Dec 23:47 feat(seals-150b): YellowSeal 1.5.0b routes contract (Witness Interrupt x S5, H10 territories & 21/21 lock) (#291)",
-  "c63443f3a 20 Dec 23:39 feat(seals-150b): RedSeal 1.5.0b routes, 0.3s meaning recipes & verified 21/21 lock (#290)",
-  "702af9cc2 20 Dec 22:14 feat(seals-150b): white-on-orange, paper_white banner, zero-clip strips, curved meaning arrows & H10 action harvester (#289)",
-  "bf9d2f683 20 Dec 21:33 feat(seals-150): F1/F1b engine + S5_REAL_STAGE_RIP, F2/F2b South Indian/yogi harvester, F3 LOT Inspiration Vault & CSV CTR (#288)"
+  "997abc47e 22 Dec 19:44 Merge pull request #298 from AmbessaTrades/land/v150-title-voice",
+  "64617b3b8 22 Dec 19:39 Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet.",
+  "80309e71c 22 Dec 19:31 fix(packaging): \"why not\" excuses nothing, \"or\" and \"then\" end a clause too, notes above a list never replace its titles [skip ci]",
+  "86c03f9b8 22 Dec 19:26 fix(packaging): nothing excuses a harmful order across a comma or an \"&\", and \"tonight\" beside one is always an order [skip ci]",
+  "8436794b0 22 Dec 19:18 fix(packaging): the harm rule tells an order from a fact, and the writer is asked to look for it too; numbered answers, bad escapes and curly quotes are read right [skip ci]",
+  "b8f1d52e0 22 Dec 19:09 fix(packaging): the harm rule knows the shape of an order, not a list of sentences; damaged answers lose no title in silence; the used list cannot be broken or doubled [skip ci]",
+  "065a8d54e 22 Dec 18:53 Merge pull request #297 from AmbessaTrades/v150/juju-lite-150",
+  "a9eda1068 22 Dec 18:42 Juju Lite 1.5.0: the archive button counts the film it clears, however new it is [skip ci]",
+  "504a4733e 22 Dec 18:34 Juju Lite 1.5.0: a light copy is never a film of its own beside a note, the archive button writes down only a film it sees, a film still being written does not count yet, and one unreadable file holds up nobody [skip ci]",
+  "8fb43ade3 22 Dec 18:17 Juju Lite 1.5.0: one place knows which film is today's; the archive button and the sync job write it down, and every order of events is played in a check [skip ci]",
+  "5f9bcf0c0 22 Dec 17:47 Juju Lite 1.5.0: a film sent through the page beats every older one on the web shelf, and the archive button notes what it cleared [skip ci]",
+  "efc67c691 22 Dec 17:38 Juju Lite 1.5.0: the web shelf remembers when its film is old, so clearing files later never brings it back [skip ci]"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "641 kept, 81 reverted, 55 inconclusive",
+ "attempts": "648 kept, 83 reverted, 56 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -931,7 +929,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 3, behind 0, uncommitted files outside runs/ 50"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 42"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +974,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now dc32fd1 with 50, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 997abc4 with 42, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1040,11 +1038,11 @@
   }
  ],
  "newest_runs": "",
- "live_agents": 3,
+ "live_agents": 18,
  "load": [
-  42,
-  39,
-  49
+  72,
+  67,
+  55
  ],
- "sheet_written": false
+ "sheet_written": true
 }
