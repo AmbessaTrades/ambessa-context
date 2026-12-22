@@ -1,6 +1,80 @@
 # Juju day log, newest first
 
-Rebuilt 16:45 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 18:29 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 18:32 EAT — TEHUTI — Juju films: bank of turn-around lines and craft words for the three channels
+<!-- type: event -->
+**From:** TEHUTI
+
+- Changed: new files in the Juju films work folder (not in git): 90 sourced turn-around lines (30 a channel), 15 ways of making more, a one-page instruction for a small model, 25 craft words.
+- Why/verdict: scripts needed plain new angles. Small model on the final page: 10 of 12 kept on tuned claims, 9 of 12 on fresh ones (judged by one reader).
+- Status/open: candidates only; no picture was searched for yet; nothing wired into the app. No paid call.
+- Related: runs/films_150/scripts/reframes.json, craft_words.json, check_reframes.py. Harness: Claude Code, research helper.
+
+---
+
+## 2026-12-22 18:25 EAT — TEHUTI — Juju Lite shelf review: stale-film fixes checked; 8fb43ade3 has two open findings
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite shelf review: stale-film fixes checked; 8fb43ade3 has two open findings
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session d24cf92f)
+- Ambi asked for read-only CLEAN/FINDINGS checks per head. 815603c2f: CLEAN. Failed res.text() now gives status 0; stub run: cut answer re-asked, stop ends about 50 ms after press. Test file not run.
+- 4518d47a3: FINDINGS. Clearing the heavy film file could bring an old film back to the shelf (juju_cloud_vault_sync.py:543). Ambi repaired it with an 'old' note.
+- Next head: an old film still came back if clearing ran before the note was written (juju_cloud_vault_sync.py:575). After the archived_film_bytes fix both routes held: CLEAN, with one narrow archived_at leftover.
+- 8fb43ade3 (film_of_today rebuild): FINDINGS. A second archive press can re-date an old note and bring an old film back (film_vault_sync.py:3868). One unreadable final.mp4 stops the whole web snapshot (media_transfer.py:104).
+- Files changed: (scratch) (scratch) (scratch)
+- Status: in-progress — 8fb43ade3 has two open findings (old-film re-date on second press; unreadable file stops web snapshot); no fix applied in this part.
+
+---
+
+## 2026-12-22 17:20 EAT — TEHUTI — Juju Lite 1.5.0: fixed lost saves, a privacy leak and old-film downloads; not merged yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0: fixed lost saves, a privacy leak and old-film downloads; not merged yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Blind test of old vs new Videos room: the new room won all 8 pairs. Fixed a wrong 'Step 1 of 7' label on films already scheduled on YouTube.
+- Fixed three faults a reader found: saves made while the studio was down were thrown away, one text leaked another channel's name while the Mac was off, and removed films could still be downloaded.
+- Privacy fix checked on a copy of the studio: cross-channel leak count went to zero. Six reader findings fixed, 17 checks pass. Final code is commit 201a35ae1.
+- Full check: 1,831 tests passed, nothing new failed. The last ten test files were still running. One upload test was red and is being checked alone against 1.4.3.
+- Still open: a final reader must confirm the six fixes, the last test files must finish, then 1.5.0 gets merged and Ambi is asked whether it goes live.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/server.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/test_safety_150.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite-local/juju_local_node.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/scripts/juju_cloud_vault_sync.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/taste/editor.py
+- Status: in-progress — 1.5.0 not merged; awaiting final reader verdict and the last test files.
+
+---
+
+## 2026-12-22 16:52 EAT — TEHUTI — Juju Lite 1.5.0: seven update-safety repairs done, two reviewers say clean, merge and go-live still pending
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0: seven update-safety repairs done, two reviewers say clean, merge and go-live still pending
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi asked for a full 1.5.0 review. Neon and Sonnet found faults in updating, uploads and chat numbering; all were repaired and committed in the 1.5.0 worktree.
+- Verified: an upload of a 58 MB film at 41% survived a studio restart and arrived whole. The page now holds still while someone is typing and updates by itself when nobody is.
+- Also fixed: a change request on a finished film was always refused (now accepted), Breakouts refresh crashed (now about 0.6 s), and a broken-picture icon showed on films with no cover.
+- Both reviewers returned CLEAN on head 815603c2f. The full check is about one third done; 1.5.0 is not merged and is not live. Ambi's yes is needed before go-live.
+- Videos room version A is committed as 6b76c278e, not pushed. Version B is still in progress, and the old-vs-new comparison goes to Ambi only after a blind reader checks it.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/upload_cockpit.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/api.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/server.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/test_smooth_update_150.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/scripts/juju-land.py
+- Status: in-progress — 1.5.0 built, tested and reviewed clean, awaiting the full check, the merge and Ambi's go-live yes
+
+---
+
+## 2026-12-22 16:52 EAT — TEHUTI — Juju Lite 1.5.0: seven update-safety repairs done, two reviewers say clean, merge and go-live still pending
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0: seven update-safety repairs done, two reviewers say clean, merge and go-live still pending
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi asked for a full 1.5.0 review. Neon and Sonnet found faults in updating, uploads and chat numbering; all were repaired and committed in the 1.5.0 worktree.
+- Verified: an upload of a 58 MB film at 41% survived a studio restart and arrived whole. The page now holds still while someone is typing and updates by itself when nobody is.
+- Also fixed: a change request on a finished film was always refused (now accepted), Breakouts refresh crashed (now about 0.6 s), and a broken-picture icon showed on films with no cover.
+- Both reviewers returned CLEAN on head 815603c2f. The full check is about one third done; 1.5.0 is not merged and is not live. Ambi's yes is needed before go-live.
+- Videos room version A is committed as 6b76c278e, not pushed. Version B is still in progress, and the old-vs-new comparison goes to Ambi only after a blind reader checks it.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/upload_cockpit.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/api.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/server.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/test_smooth_update_150.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/scripts/juju-land.py
+- Status: in-progress — 1.5.0 built, tested and reviewed clean, awaiting the full check, the merge and Ambi's go-live yes
 
 ---
 
