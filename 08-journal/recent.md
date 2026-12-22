@@ -1,6 +1,204 @@
 # Juju day log, newest first
 
-Rebuilt 01:46 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 03:48 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 03:21 EAT — MUNGURA — Juju 1.5.0: Ambi's 03:10 words change the offer target to 20K a month; new "Keep it lit" page sent to test
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: Ambi's 03:10 words change the offer target to 20K a month; new "Keep it lit" page sent to test
+- Harness: Claude Code (claude-opus-5-6)
+New candidate offer, not decided: "Keep it lit". 337 dark film covers, one keeper per film; how long a man holds is how much he means it: tonight (any amount), a year (300 US$), for good (3,000 US$, one question a year answered with a public film); the forty cancelled members choose first for free. It goes to the same cold readers as the three pages OFFER already built (found, year, shut). Why: the smoke test showed trust, not beauty, stops the hand; this one sells a film that already worked on him.
+Observation (AUDIENCE): vows and requests to be reminded hold 46,800 of 81,400 likes under two LOT films; strangers come back to ask, the channel answered none.
+Verification: auh-guard now blocks dangerous pkill/killall patterns (TubeLoop commit 768d35985c). GitHub runs fail on account payments since 21 Dec; tonight's save branches start no GitHub run (checked with gh run list).
+- Files changed: runs/link_150/note_offer_keepers.txt; runs/link_150/note_offer_doors.txt; runs/link_150/note_audience_remind.txt; runs/link_150/morning.txt; runs/link_150/ambi_words.py
+- Status: in-progress; all ten threads running, offer page being tested, PayPal Kenya and Ko-fi asked of Ambi
+
+---
+
+## 2026-12-22 02:49 EAT — MUNGURA — Juju 1.5.0: one bad stop command ended 12 threads at 02:38; all recovered, all nine lanes running
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: one bad stop command ended 12 threads at 02:38; all recovered, all nine lanes running
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: at 02:38:52 the Offer lane ran `pkill -f "libraryoftehuti/videos" -i`; pkill read the trailing -i as a second pattern, which matches every `claude --input-format` process, so 12 agent threads ended (exit 143). Overhaul resumed its seven builders at 02:42 and I continued Audience, Packaging and Cloud with their context. Orange, Yellow and Harness are now started too, so all nine lanes plus the overhaul run. auh-guard now holds pkill/killall patterns that can reach other agents (10 tests pass). feat/cloud-150 (0197e06d) with the live always-on relay code is pushed to the private repo: before tonight that code existed only as uncommitted files on this Mac.
+Why/verdict: nothing was lost; the fix is a rule in code, not a note. The filetree add-on scans the whole 218,000-file checkout after every command (measured 44 processor-seconds in 40 s), so lanes were told to stand in small folders.
+Status/open: the half-hourly backup job com.auh.juju-save has failed since 10 Dec because PR #108 deleted scripts/juju-save.py; to be restored or retired with Ambi. Lanes report on runs/link_150/link.py.
+- Files changed: ~/AUH/claude-mods/auh-guard/hooks/rules.ts; ~/AUH/claude-mods/auh-guard/tests/guard.test.ts; runs/link_150/COMMON.txt
+- Verification: claude plugin validate passed and claude plugin test 10 pass 0 fail; git ls-remote shows feat/cloud-150 at 0197e06d; :4800 and :3001 answered 200 after the kill; t3 thread list shows all lanes running.
+- Status: in-progress: nine lanes and the overhaul running overnight
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju-lite safety fixes: units 1 and 2 committed on feat branch, unit 3 in progress, nothing pushed
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju-lite safety fixes: units 1 and 2 committed on feat branch, unit 3 in progress, nothing pushed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session d45998dd)
+- Ambi's kickoff (kick_safety.txt): fix juju-lite safety so sync cannot take over a channel, harvester and pilot render cannot read or write outside the viewer's files, and work is never lost. Commit each unit, no push.
+- Unit 1 (sync and deleted films): committed as fix(juju-lite safety 1); its 10 tests were green and the server booted cleanly on a copy of the live database.
+- Unit 2 (harvester and pilot render file routes): committed as fix(juju-lite safety 2); tests added in test_safety_150.py.
+- Unit 3 ('never lose work': restarts, shutdown, watchdog, delete, file transfer): code edited in server.py and tests appended; imports being checked and tests still being fixed. Not yet committed.
+- Still open: finish unit 3 tests, commit it, then write the report the kickoff asks for with branch name and last commit. Two background test runs were stopped because machine load was high.
+- Files changed: ~/.t3/worktrees/juju/t3-92f6615e-3597263a348a5464/apps/juju-lite/peer_sync.py; ~/.t3/worktrees/juju/t3-92f6615e-3597263a348a5464/apps/juju-lite/db.py; ~/.t3/worktrees/juju/t3-92f6615e-3597263a348a5464/apps/juju-lite/server.py; ~/.t3/worktrees/juju/t3-92f6615e-3597263a348a5464/apps/juju-lite/test_safety_150.py
+- Status: in-progress — units 1 and 2 committed; unit 3 code written but tests and commit still pending
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju story engine: planner module built, tests written, Red film run through paid writer
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju story engine: planner module built, tests written, Red film run through paid writer
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 23b1787a)
+- Ambi's kickoff (kick_story.txt) asked for a story-planning build on branch t3/juju-lite-150-build: commit each unit, no push, no subagents.
+- Added taste/story.py and taste/forms.json (39 film shapes, 69 line moves). Rewrote the engine's main function to drive the story module and removed the template writer.
+- Wrote test_story_150.py and a fake-LLM variant. On the old code 23 of 24 new tests failed; after the rewrite all 23 passed. Later fixes raised the shuffled-order score from 0.14 to 1.0.
+- Red film written through the paid writer: 3,553 words, 77 seconds, 0.012 USD. A plan refused three times now gets the exact missing number back. Yellow and Orange films and the full old test suite are not confirmed in the transcript.
+- Open: the baseline test run was slow under machine load and its result is not in the transcript. Commits were made on the branch; the final commit hash is not in the transcript.
+- Files changed: ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/taste/story.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/taste/forms.json; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_story_150.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/test_story_150_fake.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/longform_script_engine.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/craft_polisher.py; ~/.t3/worktrees/juju/t3-6eb07ea3-ede03f4cddf37227/apps/juju-lite/anti_template_memory.py; runs/build_150/story/red.script.md
+- Status: in-progress — Red film generated and tests written; Yellow/Orange films and the full suite still to confirm
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju run 150: pre-spend check landed; stop-and-resume and money-guard units in progress
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju run 150: pre-spend check landed; stop-and-resume and money-guard units in progress
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 11160aa8)
+- Ambi's brief (kick_run.txt): build the 9 run-150 units in the Juju worktree, commit each finished unit on its own branch, do not push, start no subagents.
+- Unit 1 (pre-spend check: models, voice money, renderer, disk before anything is bought) is committed and wired into the film run; its own test file passes.
+- Unit 2 (a crash leaves the film stopped and resumable without rebuying) is in progress; stop-and-resume code is written but not yet verified.
+- Unit 3 (every DeepSeek/OpenRouter call goes through the money guard) has a test file and an edit to llm_bridge.py; one crash test hung and was killed, so it is not verified.
+- Blocker outside the unit files: every RedSeal film fails at stitch on a banned music track (scripts/formula_stitch.py). Reported, and stubbed in the test only. The baseline run was stopped because the Mac was overloaded.
+- Files changed: ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/test_run_150_preflight.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/test_run_150_flow.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/test_run_150_money.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/orchestrator_flow.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/chapter_swarm_director.py; ~/.t3/worktrees/juju/t3-92d61120-2d985ac7b69910b2/apps/juju-lite/llm_bridge.py; runs/build_150/BASELINE.txt
+- Status: in-progress — unit 1 committed; units 2 and 3 partly written and not yet verified; run 150 not finished, nothing pushed
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju renderer unit 150: failing tests written, camera and look modules drafted, not yet wired in
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju renderer unit 150: failing tests written, camera and look modules drafted, not yet wired in
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 447822e0)
+- Ambi's kickoff: run the renderer brief from kick_renderer.txt, commit each finished unit on its own branch, "do not push", and start no subagents.
+- Fast-forward merged feat/lite-150 into the worktree. Took baseline timings on a copy of one R-143-W1 chapter before editing.
+- Wrote tests/test_renderer_150.rs with 7 new tests. All 7 fail on today's code, so they are real failing tests.
+- Drafted src/camera.rs and src/look.rs. Neither is included in the crate yet, and no build or test of them is shown.
+- Open: wire the modules in, make the tests pass, commit each unit, and file the report with branch and last commit. No commit appears in this part.
+- Files changed: ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/tests/test_renderer_150.rs; ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/src/camera.rs; ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/src/look.rs
+- Status: in-progress — tests written and failing, camera and look modules drafted but not wired in or committed
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju eye: wrote the SigLIP2 eye module, helper and test for build 150 (tests not yet confirmed)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju eye: wrote the SigLIP2 eye module, helper and test for build 150 (tests not yet confirmed)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 02826dce)
+- Ambi's kickoff: 'Commit each finished unit on your own branch, do not push. Start no subagents.' Agent ran git merge --ff-only feat/lite-150 in its own worktree first.
+- Agent read the eye and sees modules, the ~/.cache/juju-eye model cache, and the Met catalogue parquet, then reproduced the met.sqlite build from the parquet columns.
+- Wrote taste/eye.py, scripts/juju-eye (a JSON-lines helper process so the app never loads a model) and the app-side client (standard library only).
+- Wrote test_eye_150.py over a small fake Met catalogue. A q4 test run exceeded 10 minutes on a busy machine; the transcript does not show a passing result or any commit.
+- Still open: confirm the test result, commit the unit on the build branch, and deliver the report Ambi's kickoff asks for, naming the branch and last commit.
+- Files changed: ~/.t3/worktrees/juju/t3-d9c6b9d5-a47746a195ab1b65/apps/juju-lite/taste/eye.py; ~/.t3/worktrees/juju/t3-d9c6b9d5-a47746a195ab1b65/apps/juju-lite/scripts/juju-eye; ~/.t3/worktrees/juju/t3-d9c6b9d5-a47746a195ab1b65/apps/juju-lite/test_eye_150.py
+- Status: in-progress — code written; test pass and commit not yet shown in the transcript
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju Lite 1.5.0: audit finished, taste modules written, seven builders launched
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0: audit finished, taste modules written, seven builders launched
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session d9a49cd1)
+- Ambi asked to 'audit every single thing' in Juju Lite, find unused keywords and wording, and stop the harvester pulling 'buddhist mudra' and 'Japanese painted door'.
+- Audit ran in 12 lanes with every quote checked against source. Root cause: any RedSeal subject the code doesn't recognise falls back to South Indian temple searches.
+- Wrote the taste modules: idea cards, eye, editor, sees, moments, staging, receipts. Estimated idea-card cost is about half a cent per film at a $1.54 provider balance.
+- Launched seven Sonnet 5.6 builders (four medium, three high) under Opus oversight. They were still running when this part ended; nothing merged.
+- Re-ran the picture test on Forbidden Mind Training chapter 2 after a place-matching fix and read the before/after pairs. No pass or fail verdict is recorded in this part.
+- Files changed: worktrees/lite-150/apps/juju-lite/taste/idea_cards.py; worktrees/lite-150/apps/juju-lite/taste/eye.py; worktrees/lite-150/apps/juju-lite/taste/editor.py; worktrees/lite-150/apps/juju-lite/taste/moments.py; worktrees/lite-150/apps/juju-lite/taste/staging.py; worktrees/lite-150/apps/juju-lite/taste/receipts.py; runs/audit_150/00_lead_findings.json; runs/build_150/COMMON.txt
+- Status: in-progress — seven builders running; picture test not yet passed on the real film
+
+---
+
+## 2026-12-22 02:40 EAT — TEHUTI — Juju 1.5 packaging lane: read brief, surveyed taste code and cheap vision models; no build yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5 packaging lane: read brief, surveyed taste code and cheap vision models; no build yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 9646f23e)
+- Ambi's order at 02:10: build the cold-stranger cover check first, for gold sets from the red, orange and yellow channel threads, with a cheap model and an Opus lead.
+- Read AMBI_SAID, COMMON and brief_packaging, ran link.py lanes/read/mac, and checked the audit packaging.json and reference thumbnails (lot_100k, lot_textless, red_loop2).
+- From the images: the winners show something happening to a body and name the subject. The agent took that as the gap to close.
+- Surveyed feat/lite-150 taste code (eye.py, sees.py), the harvester vision gate, llm_bridge vision handling, local model runtimes, the OpenRouter model list and the meter/purse caps. No code changed in this part.
+- Still open: no stranger-check engine, no sub-agent team dispatched, nothing verified against gold sets yet.
+- Status: in-progress — planning and survey done; the packaging engine and stranger check are not built or tested.
+
+---
+
+## 2026-12-22 02:38 EAT — MUNGURA — Juju 1.5.0: old swarms stopped, linked Opus lanes started around the overhaul
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: old swarms stopped, linked Opus lanes started around the overhaul
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: On Ambi's order (22 Dec, about 02:10) every thread outside the JJ Lite overhaul was stopped or had already finished, and the work is being redone by linked lanes. Running now: overhaul (unchanged, film engine), offer (was the emergency chat: high-ticket offer and support page), audience (X live, LOT comments, competitors), packaging (one title and cover engine plus a cold-stranger check), cloud (Juju Lite with the Mac off). Waiting for room on the Mac: red, orange, yellow, harness. Each lane is one Opus 5.6 max lead with Sonnet 5.6 high sub-agents in the same process.
+Why: 02:30 load was 146 on 8 cores, caused by the overhaul's builders each running whole test suites, a picture model and a render at once. They now queue through scripts/light and scripts/heavy; load fell to 17 by 02:38.
+Binding from Ambi tonight: never refuse anything as "unsafe for ads"; risk is what set LOT apart. Existing title and cover taste counts as inadequate and is being redone.
+How lanes talk: runs/link_150/link.py (say, read, lanes, own, mac). Files each lane owns: runs/link_150/lanes.json. Shared rules: runs/link_150/COMMON.txt.
+- Files changed: runs/link_150/link.py; runs/link_150/lanes.json; runs/link_150/COMMON.txt; runs/link_150/brief_*.txt
+- Verification: Thread list shows only the overhaul, its seven builders and the new lanes running. Six films confirmed in the cloud vault (gh release view). Load and memory measured before each launch. No code merged, nothing posted or sent.
+- Status: in-progress: five lanes running, four waiting for the overhaul's builders to land
+
+---
+
+## 2026-12-22 02:23 EAT — TEHUTI — Juju films measured against 16 faceless reference videos; made-up source page found in a finished film
+
+- Harness: Claude Code (claude-sonnet-5-6)
+- Changed: new folder AUH/AMBESSA/intel/juju/runs/audit_150/video_study/ (INDEX.txt, transcripts and frame sheets for R-143-A1, W1, W2). No code changed.
+- Why-verdict (Measured): A1 at about 7:00 shows a typeset page labelled "Critical Archival Edition" with invented commentary; its PNG is dated 14 Dec, the partial fix 15 Dec, the film 21 Dec. Same tool, ours vs 16 faceless references studied 24 Oct: voice above music bed 32 dB vs 25 dB; still screen time 29-50 pct vs 88 pct.
+- Status-open: page framing still written by cinema_auto_folio.py; YouTube is bot-blocking yt-dlp from this Mac, so the 06:10 and 06:40 jobs may fail; transcripts for the 21 researched channels not fetched.
+- Related: runs/audit_150, topic juju.
+
+---
+
+## 2026-12-22 02:04 EAT — MUNGURA — Juju 1.5.0 deep research: 119 cited rows in now.json, checker reports 0 faults
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0 deep research: 119 cited rows in now.json, checker reports 0 faults
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session ed2bebfa)
+- Lead thread 5e8e9055 asked for deep research for Juju Lite 1.5.0 under NOW_BRIEF, going beyond the seven files already in emergency_deep_research.
+- Wrote now.json with 119 rows covering YouTube policy, channel numbers, viewer complaints, attention data, tool licences, money sources and unusual ideas.
+- Key findings: retire the fixed seven-chapter shape; vary subjects; a 31 Jan deadline with 4,000 watch hours (second-hand, unconfirmed); one sponsor read per film.
+- check_now.py on now.json prints 0 faults (119 rows, 118 links, 99 distinct pages).
+- Not reached: video transcripts, Reddit threads, some comment pages, Nebula's pay page, Flippa listings. No unusual idea is verified as unused in this niche.
+- Files changed: runs/audit_150/research/now.json
+- Status: complete - research file written and checker passes with 0 faults; some sources left unchecked
+
+---
+
+## 2026-12-22 01:49 EAT — TEHUTI — Juju Lite 1.5.0 test audit: which tests pin today's sameness, and which critical paths have no test
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 test audit: which tests pin today's sameness, and which critical paths have no test
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 40bcadee)
+- Ambi asked the audit reader to find tests that would still pass if films were boring, wrong or unchecked, and which tests pin fixed chapter counts, window share, word counts and approve flags before the 1.5.0 changes.
+- Done: read the test files and CI workflows, traced pins for cinema_foundation, cinema_auto_folio, longform_script_engine, craft_polisher, cinema_sync_gate, reav_self_watch, qc_engine and juju-potion-fast; the check script confirmed 22 findings against source.
+- Measured at least 13 film tests already failing on the current working tree; GitHub checks run no app tests and never touch the fast renderer; no test covers the Make Film button, the picture check default, upload or restore.
+- Not run: the full suite, Rust renderer tests, five large test files, and two batches that timed out; the money ledger changed during the run and is not this lane's concern.
+- Open: the pin lists are judged picks, not complete; unjudged tests are listed per file under touches_unclassified in runs/audit_150/lanes/tests.json.
+- Files changed: runs/audit_150/lanes/tests.json
+- Status: complete — audit lane written with 22 source-proven findings; 13 failing tests measured at baseline, full suite and Rust tests not run.
 
 ---
 
