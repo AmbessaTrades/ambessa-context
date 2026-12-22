@@ -1,5 +1,5 @@
 {
- "as_of": "07:00 EAT, Tue 22 Dec 2026",
+ "as_of": "08:12 EAT, Tue 22 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -785,10 +785,10 @@
   }
  ],
  "ledger": {
-  "calls": 16479,
-  "usd_total": 54.911,
+  "calls": 16528,
+  "usd_total": 54.9726,
   "usd_by_service": {
-   "deepseek": 11.8302,
+   "deepseek": 11.8918,
    "openrouter": 12.726,
    "google": 11.7224,
    "inworld": 17.3784,
@@ -799,9 +799,9 @@
  },
  "service_calls": {
   "deepseek": {
-   "ok": 7658,
-   "refused_or_failed": 102,
-   "last_ok": "22 Dec 04:15 EAT"
+   "ok": 7698,
+   "refused_or_failed": 111,
+   "last_ok": "22 Dec 07:39 EAT"
   },
   "openrouter": {
    "ok": 6048,
@@ -906,6 +906,7 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "099fa801b 22 Dec 08:08 fix(front-door): give every agent what Ambi said and built with Gemini, mend the dead pointers [skip ci]",
   "f5d5498e7 21 Dec 20:22 fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44) (#296)",
   "a8d913105 21 Dec 07:52 feat(seals-150c): mirrorable S4 popout, upright F1/F2/F4 lock, 4-slot concrete WTF harvester & 7-day master board (#295)",
   "8fc2ad723 21 Dec 07:28 feat(voice): ABV V9 Turbo v3 LoRA (~15-20m) + 3-way Drama-3 zero-shot head-to-head benchmark (#294)",
@@ -916,12 +917,11 @@
   "702af9cc2 20 Dec 22:14 feat(seals-150b): white-on-orange, paper_white banner, zero-clip strips, curved meaning arrows & H10 action harvester (#289)",
   "bf9d2f683 20 Dec 21:33 feat(seals-150): F1/F1b engine + S5_REAL_STAGE_RIP, F2/F2b South Indian/yogi harvester, F3 LOT Inspiration Vault & CSV CTR (#288)",
   "3bcadca42 20 Dec 18:58 feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 structural contracts, deterministic validator, and REAV upgrade report (#287)",
-  "6216b5c0d 20 Dec 11:13 feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) (#286)",
-  "7c7de9722 20 Dec 11:12 docs(seals-150): add foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit (#285)"
+  "6216b5c0d 20 Dec 11:13 feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3) (#286)"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "633 kept, 80 reverted, 55 inconclusive",
+ "attempts": "641 kept, 81 reverted, 55 inconclusive",
  "clauses": [
   {
    "clause": "trunk.no_open_prs",
@@ -931,7 +931,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 43"
+   "detail": "branch main, ahead 1, behind 0, uncommitted files outside runs/ 45"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -976,7 +976,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now f5d5498 with 43, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 099fa80 with 45, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -991,7 +991,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "54.9110 spent and 0.0000 held of 10.00 US over 16479 rows (cap file 55.0, Ambi's ceiling 10.0)"
+   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 55.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1040,11 +1040,11 @@
   }
  ],
  "newest_runs": "",
- "live_agents": 17,
+ "live_agents": 16,
  "load": [
-  62,
-  79,
-  144
+  27,
+  27,
+  34
  ],
- "sheet_written": false
+ "sheet_written": true
 }

@@ -4,6 +4,117 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 08:12 EAT, Tue 22 Dec 2026
+
+## Changed since the last sheet
+
+As of 08:12 EAT, Tue 22 Dec 2026. Last sheet: 06:07 EAT, Tue 22 Dec. Times EAT (UTC+3) unless marked.
+
+- Facts now (08:12): paid calls 16,528 (was 16,479). Spend $54.9726 (was $54.9110). DeepSeek 7,698 ok (was 7,658), 111 failed (was 102), last ok 22 Dec 07:39. Other services unchanged.
+- Mac load (1, 5, 15 min): 27, 27, 34 (was 77, 119, 121). The lead's own gauge of 149 waiting programs at 06:48 is older and not in facts.
+- Logged attempts: 641 kept (was 631), 81 reverted (was 77), 55 inconclusive.
+- Agent transcripts written in last 10 minutes: 16 (was 2). Running agents: still unknown; the live agent page did not answer.
+- Pull requests: 0 open, 58 merged, 2 closed. Unchanged. Head 099fa801b (08:08, "give every agent what Ambi said", skip ci) is on main.
+- Not changed: Rust 54,500 lines in 11 crates. Skills 60. Rooms drawn 0. Decisions 0. APK files 1. Finish check 1 of 23. Whole-film `juju make` runs on disk: none.
+- New in messages: the audience lane closed at 08:01 (TEHUTI). The worker reports 08:02 a 13-year-old asking for help under the 7 Stages film, unanswered for a year.
+- Dropped: the 06:07 "Waiting on Ambi" items about the 20K target and the undated "no more image generation" rule are still open and kept below.
+
+## What worked and what failed
+
+"Reported" means the lead, a worker, MUNGURA or TEHUTI said it. Ambi has judged nothing new since the last sheet.
+
+**Worked (reported)**
+- Film One voice: spoken and checked on the Google machine for 0 US$, 208 lines, 33 min 25 s, "both ears clean" (MUNGURA, 07:13). Measured only by its makers.
+- Film One title "They Left the Son Standing Outside His Father's Tomb": 7 of 10 picked in a model's feed test, chance 3 of 10 (MUNGURA, 07:13, Judged).
+- Covers: 48 new covers, a colour rule per channel (MUNGURA, 06:13). Lead reports 14 of 21 at the bar (06:09). Three cover chats restarted on 14 Dec covers (worker, 08:03).
+- Honesty build: chapter 2 passes the picture gate with 0 failures; freeze, flash and black frames block approval (TEHUTI, 06:14–06:15). Not countersigned. Head-cut check ran on 0 of 19 tall pictures.
+- Casting by world: "egypt" means ancient Egypt, 18,854 to 13,485 pictures. Woodson and Lyon read onto the shelf. A museum shelf of 1,248 people photographs (TEHUTI, 06:52, 06:55; proof sheets looked at by TEHUTI).
+- Renderer: 1024 default frames identical to the old binary (measured). No measured speed gain (TEHUTI, 07:21, 07:42).
+- Audience lane closed (TEHUTI, 08:01): 39 viewer comments asking to buy, join, be taught or meet. 20 of 20 tests pass; quotes checked against saved comments.
+- Age rule for viewers under 18 widened: it catches 25 comments where the old rule caught 14, none lost (TEHUTI, 08:01).
+
+**Failed or refused (found in the logs)**
+- Make Film with an idea card writes a beat film on stand-ins only. A live app run is not proven (TEHUTI, 06:55).
+- Listener pass on the thief sheet tried and reverted: 1.67 to 1.17 stops per reading, no gain (TEHUTI, 06:40, 06:54).
+- Renderer: 4 unit tests fail; one is a 1-second timing limit (TEHUTI, 07:21). The speed gain is not proven.
+- 33 older script tests red; none from the latest unit (TEHUTI, 06:54).
+- Drama 3 voice: 24-hour training ran on Fish S2, not Drama 3, and used skipped LOT audio. Worker says this is corrected: Drama 3 only, S2 out (07:58, 08:02).
+- Ambi's refusals on record (his sense, not softened): 6 Dec a one-minute depiction "very weak"; 8 Dec Juju Lite films "such terrible slop"; 9 Dec the teacup film "the worst video I've ever seen"; 12 Dec pictures did not match the spoken line; "no more image generation" (undated); 25 Nov storyboard pictures "garbage", a script line "What kind of slop is that?". Ambi's 20 Dec decision: no AI-generated thumbnails. No new refusal since 06:07.
+
+## App engine and films
+
+- Whole-film runs on disk: none. Finish check 1 of 23.
+- Film One: voice done (reported). Pictures: 66 of 106 in at 08:12 (worker). Pictures were stopped and restarted; drawing waits on pictures.
+- Make Film door: story beat planner wired; a cheap writer planned a 10-scene sheet in 2 tries (TEHUTI, 05:51). Live app run not proven.
+- Picture casting: a card names its worlds; only those shelves are offered. Lead merged at 8c90c4db5 (TEHUTI, 06:55). Thin cast: no true picture for several sentences (empty chair, old man's hands, silent grown son).
+- Renderer: camera path, dark wall, place labels built on branch t3/juju-renderer-build-150, not pushed (TEHUTI, 07:21). Lead must confirm the binary.
+- Honesty gate: pictures that look alike are refused at 0.45 (judgement, would refuse 4 of 11 films). Countersign needed.
+- Not yet built or unclear: learning by film age; prompt chat rules; RedSeal music pin.
+
+## Web app and rooms
+
+- Rooms drawn: 0. Decisions recorded: 0.
+- Offer page "Don't play it yet" stands on the Mac from first screen to last; walked on 23 screens with 0 page faults (MUNGURA, 06:13). Not public, nothing charged.
+- Night page ("longest night", 337 windows): walks loud, quiet and friend with 0 faults; auto mode has 3 faults, open (MUNGURA, 07:13).
+- App: all rooms use the cover look; a press script pressed 172 desktop buttons and flagged 8, six being checked (worker, 08:06–08:07). The front page and sharing script changed at 08:05 with a check for pointers to deleted pieces (worker).
+- Make Film, covers, offer and the app are not public. Server faults fixed earlier are verified only in tests.
+
+## Mac app and APK
+
+- APK: 1 built. No run on a phone on record. Not tested.
+- No Mac app build on record.
+- Checks: every pull request from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.
+- GitHub runs fail on account payments since 21 Dec (MUNGURA, 03:21). No Actions run starts.
+- Git: a stale lock on main blocked commits from 01:19; the worker moved it aside, not deleted, at 08:08.
+- Branches not pushed or merged: t3/juju-lite-150-build (head 9779e51f6); t3/juju-150-honesty-build (47de17f3a); t3/juju-renderer-build-150 (f1e81b4a7); t3/lite-150-implementation; t3/juju-150-audience (bf4522e3c); feat/crew-150 (3442847b4).
+
+## Agents running now
+
+- Count unknown. Live agent page did not answer. 16 transcripts written in last 10 minutes.
+- Worker (08:12): fleet of 20 ideas, three rounds of attacks; five fresh agents attacking one new idea. Merge of all branches to main as 1.5.0 due by 08:25.
+- Lead: last messages 06:08 (six agents sent). Nothing from the lead after it.
+- TEHUTI: audience lane closed at 08:01. No later lane reported.
+
+## Money spent on services
+
+Total $54.9726 over 16,528 calls.
+
+- Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).
+- DeepSeek $11.8918 (7,698 ok, 111 failed; last ok 22 Dec 07:39 EAT).
+- OpenRouter $12.726 (6,048 ok, 120 failed; last ok 22 Dec 03:06 EAT).
+- Google $11.7224 (170 ok, 16 failed; last ok 9 Dec 10:35 EAT).
+- WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).
+- Unsettled $0.966 (32 failed, none ok). Lead-test $0.00 (3 failed).
+- Film One voice: 0 US$ on the Google machine (MUNGURA, 07:13).
+- Lead reports a real provider balance of $1.54 (01:36 sheet, not in facts).
+- Stripe needs Ambi's own sign-in; not created.
+
+## Broken, blocked or open
+
+- Checks: every pull request from 236 to 296 reads FAILURE or SKIPPED. Cause not confirmed.
+- No whole film on disk. No real one-tap film. No phone run. No live app run of Make Film.
+- Renderer speed not proven. 4 renderer tests fail.
+- 33 older script tests red.
+- Honesty gate: countersign needed; head-cut check not run on 19 tall pictures.
+- Auto night-page mode: 3 faults (MUNGURA, 07:13).
+- Stripe: no account on the named address; old 2019 account with a negative balance. Open.
+- Offer target 20K a month (MUNGURA, 03:21, 06:13): not confirmed by Ambi.
+- Pulled-out Mac backup job com.auh.juju-save failed since 10 Dec. Open with Ambi.
+- Silent failure: with no working model the brain writes a template and marks it done (01:46). Not re-checked.
+- RedSeal: every film failed at stitch on a banned music track (TEHUTI, 02:40). Not confirmed fixed.
+
+## Waiting on Ambi
+
+1. Answer the 13-year-old who asked for help under the 7 Stages film, in public, pointing to a parent, school nurse or doctor (worker, 08:02). Then the 10 people in danger in the `by_hand` list. Nobody has answered this child in a year.
+2. Say yes or no to one plain warning sentence for kundalini films (worker, 08:02, TEHUTI 08:01).
+3. Try Studio > Earn > Memberships > Download for lost members; not checked whether it opens (worker, 08:02).
+4. Choose one price idea, expected about 08:30 (worker, 08:12). No page is built until he says yes.
+5. Record or confirm the voice choice: the worker says Drama 3 is the only voice, trained on his LOT audio. Not confirmed by Ambi.
+6. Confirm the 20K a month offer target (MUNGURA, 03:21). Not decided.
+7. Decide on the backup job com.auh.juju-save (MUNGURA, 02:49).
+8. Rule on "no more image generation" (undated) against the 20 Dec thumbnail decision and the 1.5.0 picture plan.
+9. Watch and judge Film One once it is drawn. No judgment yet.
+
 # Sheet of 06:07 EAT, Tue 22 Dec 2026
 
 ## Changed since the last sheet
@@ -114,6 +225,7 @@ Total $54.9110 over 16,479 calls. Meter: $54.91 of a $55.00 cap (MUNGURA, 05:37)
 5. Confirm the 15 Dec voice order (all seals on abv_v9). Not confirmed in code.
 6. Watch and judge Film One once it is voiced and drawn. No judgment yet.
 
+
 # Sheet of 01:46 EAT, Tue 22 Dec 2026
 
 ## Changed since the last sheet
@@ -223,6 +335,7 @@ Total $53.6339 over 15,549 calls. Meter: $53.63 of a $55.00 cap (worker).
 1. Confirm whether the 15 Dec voice order (all seals on abv_v9) stands. The code does not show it.
 2. Rule on "no more image generation", which conflicts with the bake-off and the 1.5.0 plan.
 3. No message yet asks Ambi which audit findings to fix first. Workers advise fixing silent failures before rewriting searches.
+
 
 
 # Sheet of 23:45 EAT, Mon 21 Dec 2026
@@ -338,6 +451,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 7. YellowSeal: start the 120 rewrites, or not.
 8. The 1.5.0 plan, open since 20 Dec: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
 9. PRs 288, 295 and 296 are merged. Confirm whether their lines were part of the plan, and whether PRs 283 to 296 belong on main.
+
 
 
 
@@ -461,6 +575,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 
 
 
+
 # Sheet of 19:43 EAT, Mon 21 Dec 2026
 
 ## Changed since the last sheet
@@ -580,6 +695,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 
 
 
+
 # Sheet of 17:42 EAT, Mon 21 Dec 2026
 
 ## Changed since the last sheet
@@ -692,6 +808,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 7. YellowSeal: start the 120 rewrites, or not.
 8. The 1.5.0 plan, open since 20 Dec: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
 9. PR 288 and PR 295 are merged. Confirm whether their lines were part of the plan, and whether PRs 283 to 295 belong on main.
+
 
 
 
@@ -819,6 +936,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 
 
 
+
 # Sheet of 10:43 EAT, Mon 21 Dec 2026
 
 ## Changed since the last sheet
@@ -934,6 +1052,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 7. YellowSeal: start the 120 rewrites, or not.
 8. The 1.5.0 plan, open since the 20 Dec call: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
 9. PR 288 and PR 295 are merged. Confirm whether their lines were part of the plan, and whether PRs 283 to 295 belong on main.
+
 
 
 
@@ -1066,6 +1185,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 
 
 
+
 # Sheet of 06:40 EAT, Mon 21 Dec 2026
 
 ## Changed since the last sheet
@@ -1180,6 +1300,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 7. YellowSeal: start the 120 rewrites, or not.
 8. The 1.5.0 plan, open since the 20 Dec call: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
 9. PR 288 is merged. Confirm whether its 11,312 lines were part of the plan.
+
 
 
 
@@ -1314,6 +1435,7 @@ Total $53.6322 over 15,547 calls. Unchanged.
 
 
 
+
 # Sheet of 02:38 EAT, Mon 21 Dec 2026
 
 ## Changed since the last sheet
@@ -1424,6 +1546,7 @@ Total $53.6322 over 15,547 calls. Unchanged since 20:31 EAT, 20 Dec.
 7. YellowSeal: start the 120 rewrites, or not.
 8. 1.5.0 plan, open after the 20 Dec call: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
 9. PR 288 is merged. Confirm whether its 11,312 lines were part of the plan.
+
 
 
 
@@ -1549,6 +1672,7 @@ Total $53.6322 over 15,547 calls. Unchanged since 20:31 EAT, 20 Dec.
 7. YellowSeal: start the 120 rewrites, or not.
 8. 1.5.0 plan, open after the 20 Dec call: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only); whether to test cover 1 (TV version) and cover 2 (classic middle strip) on Test and Compare, as the lead proposes.
 9. PR 288 is merged. Confirm whether its 11,312 lines were part of the plan.
+
 
 
 
@@ -1690,6 +1814,7 @@ Total $53.6322 over 15,547 calls. Unchanged since 20:31 EAT.
 
 
 
+
 # Sheet of 20:31 EAT, Sun 20 Dec 2026
 
 ## Changed since the last sheet
@@ -1795,6 +1920,7 @@ Total $53.6322 over 15,547 calls. Unchanged since 18:30 EAT.
 7. YellowSeal: start the 120 rewrites, or not.
 8. 1.5.0 plan, still open after the 20 Dec call: whether the bake-off runs, given "no more image generation"; the image budget line; Yellow's ground (three documents disagree); how the first shot meets the cover; whether a Nano Banana green-screen cut-out of a real painted figure is allowed under "no AI-made covers" (the plan assumes BiRefNet only).
 9. PR 288: is it part of the plan, and should it merge?
+
 
 
 
@@ -1941,6 +2067,7 @@ Total $53.6322 over 15,547 calls. Unchanged since 16:29.
 
 
 
+
 # Sheet of 16:29 EAT, Sun 20 Dec 2026
 
 ## Changed since the last sheet
@@ -2053,6 +2180,7 @@ Total $53.6322 over 15,547 calls.
 6. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
 7. YellowSeal audit: 120 slots flagged, no rewrites started. Decide whether to start them.
 8. The 1.5.0 memo: decide the corrected plan, including the image model for the bake-off and whether to run it, the image budget line, Yellow's ground (three documents disagree), and how the film's first shot meets the cover.
+
 
 
 
@@ -2190,6 +2318,7 @@ Total $53.6322 over 15,547 calls.
 
 
 
+
 # Sheet of 12:22 EAT, Sun 20 Dec 2026
 
 ## Changed since the last sheet
@@ -2296,6 +2425,7 @@ Total $53.6322 over 15,547 calls.
 5. Orange and Yellow sets: review. Ambi has judged none of the three sets.
 6. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
 7. YellowSeal audit: 120 slots flagged, no rewrites started. Decide whether to start them.
+
 
 
 
@@ -2440,6 +2570,7 @@ Total $53.3593 over 15,535 calls.
 
 
 
+
 # Sheet of 08:19 EAT, Sun 20 Dec 2026
 
 ## Changed since the last sheet
@@ -2542,6 +2673,7 @@ Total $52.8834 over 15,516 calls. Unchanged.
 4. Red set: review before packaging (lead, 04:04). Decide on the Lalibela photo: keep it, or replace it with a historical source.
 5. Orange and Yellow sets: review. Ambi has judged none of the three sets.
 6. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
+
 
 
 
@@ -2668,6 +2800,7 @@ Total $52.8834 over 15,516 calls. Unchanged.
 3. The 15 BnF pictures: clear the licence, or swap them out.
 4. Red set: review before packaging (lead, 04:04). Decide on the Lalibela photo: keep it, or replace it with a historical source.
 5. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
+
 
 
 
@@ -2817,6 +2950,7 @@ Total $52.8834 over 15,516 calls. Unchanged since 02:14.
 
 
 
+
 # Sheet of 02:14 EAT, Sun 20 Dec 2026
 
 ## Changed since the last sheet
@@ -2912,6 +3046,7 @@ Total $52.8834 over 15,516 calls. Last sheet: $50.9953 over 15,413.
 2. Thumbnails C1 to C3: C1 is flagged for nudity, and C1 to C3 show art not in the film. Remake or retire.
 3. The 15 BnF pictures: clear the licence, or swap them out.
 4. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
+
 
 
 
@@ -3039,6 +3174,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 2. Thumbnails C1 to C3: the worker flags C1 for nudity, and C1 to C3 show art not in the film. Remake or retire.
 3. The 15 BnF pictures: clear the licence, or swap them out.
 4. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
+
 
 
 
@@ -3194,6 +3330,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 
 
 
+
 # Sheet of 20:11 EAT, Sat 19 Dec 2026
 
 ## Changed since the last sheet
@@ -3294,6 +3431,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 2. Thumbnails C1 to C3: the worker flags C1 for nudity, and C1 to C3 show art not in the film. Remake or retire.
 3. The 15 BnF pictures: clear the licence, or swap them out.
 4. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
+
 
 
 
@@ -3448,6 +3586,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 
 
 
+
 # Sheet of 16:08 EAT, Sat 19 Dec 2026
 
 ## Changed since the last sheet
@@ -3546,6 +3685,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 2. Thumbnails C1 to C3: C1 is flagged for nudity by the worker. C1 to C3 show art not in the film. Remake or retire.
 3. The 15 BnF pictures: clear the licence, or swap them out.
 4. Ambi's 15 Dec order (all seals on abv_v9): not carried out in the code.
+
 
 
 
@@ -3738,6 +3878,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 
 
 
+
 # Sheet of 00:35 EAT, Wed 16 Dec 2026
 
 ## Changed since the last sheet
@@ -3869,6 +4010,7 @@ Total $50.9953 over 15,413 calls. Unchanged.
 15. GitHub account limit that skips checks; pushing the local Wave 2 branches: no decision.
 16. Stylesheet order: confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -4051,6 +4193,7 @@ Total $50.9953 over 15,413 calls.
 
 
 
+
 # Sheet of 20:31 EAT, Tue 15 Dec 2026
 
 ## Changed since the last sheet
@@ -4199,6 +4342,7 @@ Total $50.8911 over 15,408 calls. Ledger as of 20:31 EAT:
 
 
 
+
 # Sheet of 15:15 EAT, Tue 15 Dec 2026
 
 ## Changed since the last sheet
@@ -4309,6 +4453,7 @@ Total $48.5779 over 15,277 calls. Ledger totals, as of 15:15 EAT:
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -4490,6 +4635,7 @@ Total $48.5779 over 15,277 calls. Ledger totals, as of 13:15 EAT:
 
 
 
+
 # Sheet of 11:09 EAT, Tue 15 Dec 2026
 
 ## Changed since the last sheet
@@ -4596,6 +4742,7 @@ Total $48.5779 over 15,277 calls. Ledger totals, as of 11:09 EAT:
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -4769,6 +4916,7 @@ Total $47.0286 over 15,205 calls. Unchanged since 07:07.
 
 
 
+
 # Sheet of 07:07 EAT, Tue 15 Dec 2026
 
 ## Changed since the last sheet
@@ -4877,6 +5025,7 @@ Total $47.0286 over 15,205 calls. Unchanged since 05:05.
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -5062,6 +5211,7 @@ Total $47.0286 over 15,205 calls (was $44.5136 over 15,079 at 03:04).
 
 
 
+
 # Sheet of 03:04 EAT, Tue 15 Dec 2026
 
 ## Changed since the last sheet
@@ -5172,6 +5322,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 16:53 and at 03:04.
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -5364,6 +5515,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 16:53, and at 01:03.
 
 
 
+
 # Sheet of 23:01 EAT, Mon 14 Dec 2026
 
 ## Changed since the last sheet
@@ -5475,6 +5627,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 16:53, and still at 23:01.
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -5670,6 +5823,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 16:53, and still at 20:59.
 
 
 
+
 # Sheet of 18:55 EAT, Mon 14 Dec 2026
 
 ## Changed since the last sheet
@@ -5780,6 +5934,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 16:53.
 15. Pushing the local Wave 2 branches: no decision.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: decide on the open items (details withheld).
+
 
 
 
@@ -5980,6 +6135,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 14:51.
 
 
 
+
 # Sheet of 14:51 EAT, Mon 14 Dec 2026
 
 ## Changed since the last sheet
@@ -6098,6 +6254,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 12:50.
 16. Stylesheet order (daf130d9 is on main): confirm; change the lint in the same PR if needed.
 17. Privacy wall: fix or accept the two write routes and the open security item.
 18. Which merge time for #247 is right: 08:44, 11:44 or 12:22.
+
 
 
 
@@ -6324,6 +6481,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 10:49.
 
 
 
+
 # Sheet of 10:49 EAT, Mon 14 Dec 2026
 
 ## Changed since the last sheet
@@ -6451,6 +6609,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 08:46.
 16. Pushing the local Wave 2 branches: no decision on record.
 17. Stylesheet order: main commit daf130d9 says the sheet loads after responsive; the lint pins the old order. Confirm, and change the lint in the same PR if needed.
 18. One security item on the privacy wall: fix or accept.
+
 
 
 
@@ -6685,6 +6844,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 06:39.
 
 
 
+
 # Sheet of 06:39 EAT, Mon 14 Dec 2026
 
 ## Changed since the last sheet
@@ -6813,6 +6973,7 @@ Total $44.5136 over 15,079 calls. Unchanged since 04:37.
 14. Merging with failing checks on every recent PR: no decision on record.
 15. GitHub account limit that skips checks: no decision on record.
 16. Pushing the local Wave 2 branches: no decision on record.
+
 
 
 
@@ -7036,6 +7197,7 @@ Total $44.5136 over 15,079 calls. No change since 02:35.
 
 
 
+
 # Sheet of 02:35 EAT, Mon 14 Dec 2026
 
 ## Changed since the last sheet
@@ -7153,6 +7315,7 @@ Total $44.5136 over 15,079 calls. Up $1.0531 since the last sheet, all Inworld.
 11. Formula migration, live server restart, and the five failing tests (lead decision).
 12. The 31 shared and 96 bad pictures: restart the picture audit, or stop the batch line.
 13. Merging with failing checks on every recent PR (229 to 240): no decision on record.
+
 
 
 
@@ -7371,6 +7534,7 @@ Total $43.4605 over 14,779 calls. Up $0.1085 since the last sheet, all Inworld.
 
 
 
+
 # Sheet of 22:32 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -7495,6 +7659,7 @@ Total $43.3520 over 14,743 calls. Up $0.5974 from the last sheet, all Inworld.
 13. Formula migration go-ahead, live server restart, and the five failing tests (lead decision).
 14. The 31 shared pictures and 96 bad pictures: restart the picture audit, or stop the batch line.
 15. PR 229 and the rest merged with checks failing on every PR. No decision on record for merging with failing checks.
+
 
 
 
@@ -7736,6 +7901,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 
 
 
+
 # Sheet of 18:30 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -7920,6 +8086,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 
 
 
+
 # Sheet of 16:29 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -8045,6 +8212,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 12. Blackout tail: approve a re-encode, or accept the grey tail.
 13. Formula migration go-ahead, live server restart, and the five failing tests (lead decision).
 14. The 31 shared pictures and the 96 bad pictures: whether to restart the picture audit or stop the batch line.
+
 
 
 
@@ -8288,6 +8456,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 
 
 
+
 # Sheet of 12:27 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -8410,6 +8579,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 11. Blackout tail: approve a re-encode, or accept the grey tail.
 12. Magritte "Lovers" (Y-05): copyright decision for the pack.
 13. Formula migration go-ahead, live server restart, and the five failing tests (lead decision).
+
 
 
 
@@ -8651,6 +8821,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 
 
 
+
 # Sheet of 08:25 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -8773,6 +8944,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 11. Blackout tail: approve a re-encode, or accept the grey tail.
 12. Magritte "Lovers" (Y-05): copyright decision for the pack.
 13. Formula migration go-ahead, live server restart, and the five failing tests (lead decision).
+
 
 
 
@@ -9021,6 +9193,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 
 
 
+
 # Sheet of 04:21 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -9202,6 +9375,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 
 
 
+
 # Sheet of 02:19 EAT, Sun 13 Dec 2026
 
 ## Changed since the last sheet
@@ -9318,6 +9492,7 @@ Total $42.7546 over 14,659 calls. Unchanged.
 9. Blackout tail: approve a re-encode, or accept the grey tail.
 10. Magritte "Lovers" (Y-05): copyright decision for the published pack.
 11. Formula migration go-ahead; restart the live server if the newest code is needed; five failing tests (lead decision).
+
 
 
 
@@ -9564,6 +9739,7 @@ Total $42.7546 over 14,659 calls. Unchanged since 20:14.
 
 
 
+
 # Sheet of 22:17 EAT, Sat 12 Dec 2026
 
 ## Changed since the last sheet
@@ -9685,6 +9861,7 @@ Total $42.7546 over 14,659 calls. Unchanged since 20:14.
 11. Restart the live server, if the newest code is needed.
 12. Five failing main tests: move SKILL detail to references, or raise the threshold (lead decision).
 13. Y-12 pull from the live pack, or keep (lead asks, 19:26).
+
 
 
 
@@ -9948,6 +10125,7 @@ Total $42.7546 over 14,659 calls. Unchanged since 18:11.
 
 
 
+
 # Sheet of 18:11 EAT, Sat 12 Dec 2026
 
 ## Changed since the last sheet
@@ -10142,6 +10320,7 @@ Total $42.7546 over 14,659 calls. It was $41.4358 over 14,250 at 16:10.
 
 
 
+
 # Sheet of 16:10 EAT, Sat 12 Dec 2026
 
 ## Changed since the last sheet
@@ -10261,6 +10440,7 @@ Total $41.4358 over 14,250 calls. Unchanged since 14:09 and FACTS at 16:10.
 12. Branches V140 live models and layered prompts: whether they go to main. No decision on record.
 13. Branch FD5 glue (b11b0ec3): push and PR decision not on record.
 14. Five failing main tests: move SKILL detail to references, or raise the threshold. Lead decision on record as needed.
+
 
 
 
@@ -10529,6 +10709,7 @@ Total $41.4358 over 14,250 calls. Unchanged since 10:05 and FACTS at 14:09.
 
 
 
+
 # Sheet of 12:07 EAT, Sat 12 Dec 2026
 
 ## Changed since the last sheet
@@ -10653,6 +10834,7 @@ Total $41.4358 over 14,250 calls. Unchanged since 10:05.
 10. Restart the live server, if the newest code is needed.
 11. Ambi's 09:50 polish ask: P2 to P5 built and merged. No reply on record.
 13. One real YouTube Studio export for the Numbers importer.
+
 
 
 
@@ -10915,6 +11097,7 @@ Total $41.4358 over 14,250 calls. Unchanged since 08:03.
 
 
 
+
 # Sheet of 08:03 EAT, Sat 12 Dec 2026
 
 ## Changed since the last sheet
@@ -11029,6 +11212,7 @@ Total $41.4358 over 14,250 calls. Unchanged since the last sheet.
 8. Google balance: no top-up or spend decision on record. Voice cap $41.44 of $45.
 9. Formula migration: go-ahead to move run folders and change database ids.
 10. Restart the live server, if the newest code is needed.
+
 
 
 
@@ -11287,6 +11471,7 @@ Total $41.4358 over 14,250 calls. Unchanged since the last sheet.
 
 
 
+
 # Sheet of 04:01 EAT, Sat 12 Dec 2026
 
 ## Changed since the last sheet
@@ -11391,6 +11576,7 @@ Total $41.4358 over 14,250 calls. Unchanged since the last sheet.
 7. Google balance: no top-up or spend decision on record. Voice cap: $41.44 of $45.
 8. Formula migration: go-ahead to move run folders and change database ids.
 9. Watch one Pizza master in full. No outside viewer has.
+
 
 
 
@@ -11648,6 +11834,7 @@ Total $41.4358 over 14,250 calls. Unchanged since the last sheet.
 
 
 
+
 # Sheet of 23:57 EAT, Fri 11 Dec 2026
 
 ## Changed since the last sheet
@@ -11758,6 +11945,7 @@ Total $41.4358 over 14,250 calls.
 6. Voice cap: ledger at $41.44 of $45. Raise before any new voice run.
 7. Formula migration: go-ahead to move the run folder and change database ids (SW5).
 8. Watch one Pizza master in full. No outside viewer on record has.
+
 
 
 
@@ -12037,6 +12225,7 @@ Total $41.4145 over 14,197 calls (unchanged since last sheet).
 
 
 
+
 # Sheet of 19:49 EAT, Fri 11 Dec 2026
 
 ## Changed since the last sheet
@@ -12150,6 +12339,7 @@ Total $41.4145 over 14,197 calls (was $39.9821 over 13,810).
 3. **Voice cap:** the main ledger is at $39.98 of $40. A real voice run needs the cap raised to $45.
 4. **Pissarro:** Yellow keeps two different Pissarro paintings of one boulevard (ch2_p32 and ch5_s04). Left as his call.
 5. **Watch the Pizza masters.** No viewer on record has judged a full master by eye.
+
 
 
 
@@ -12418,6 +12608,7 @@ Total $39.9821 over 13,810 calls. Unchanged.
 
 
 
+
 # Sheet of 15:44 EAT, Fri 11 Dec 2026
 
 ## Changed since the last sheet
@@ -12524,6 +12715,7 @@ Total $39.9821 over 13,810 calls. Unchanged.
 5. The lead's 10 Dec setup plan: no decision on record.
 6. Pissarro: Yellow keeps two different Pissarro paintings of one Paris boulevard. The worker left it as Ambi's call.
 7. The Pizza audio beds: nobody has heard them.
+
 
 
 
@@ -12797,6 +12989,7 @@ Total $39.9821 over 13,810 calls. Unchanged.
 
 
 
+
 # Sheet of 11:37 EAT, Fri 11 Dec 2026
 
 ## Changed since the last sheet
@@ -12913,206 +13106,3 @@ Total $39.9821 over 13,810 calls. Unchanged.
 3. A replacement voice for the banned Inworld voice. No listen on record.
 4. Google balance: no top-up or spend decision on record.
 5. The lead's 10 Dec 11:03 setup plan: no decision on record.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Sheet of 09:33 EAT, Fri 11 Dec 2026
-
-## Changed since the last sheet
-
-As of 09:33 EAT, Fri 11 Dec 2026. Last sheet: 07:32 EAT.
-
-- **Pull requests:** 0 open, 60 merged, 0 closed. Last sheet: 1 open (116), 59 merged. PR 116 now reads MERGED at 07:32. The earlier OPEN reading is corrected. Merged since 07:32: 117 (07:58), 118 (08:55), 119 and 120 (09:06), 121 (09:31). Every listed PR, 62 to 121, shows FAILURE and SKIPPED checks. No reason is on record.
-- **Code:** 38,114 lines in 10 crates, up from 36,521. Skills 60, unchanged.
-- **Unchanged:** 13,810 paid calls, $39.9821. Finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD, none since 25 Nov 11:25. Rooms drawn 0. Decisions 0. APK files 1. Logged attempts 581 kept, 76 reverted, 52 inconclusive.
-- **New:** three 20-minute scripts were written, RedSeal, YellowSeal and OrangeSeal (lead and worker, 08:45 to 08:53). They are not rendered and not in the run list.
-- **New:** Juju Lite gained LAN streaming, a six-candidate picker, QA sheets and a LAN host option (Tehuti, 08:47 to 09:28). Claimed. No one else has tested it.
-- **Mac load** (1, 5, 15 min): 2, 2, 3, was 3, 4, 5. Agent transcripts written in the last 10 minutes: 0. The live agent page did not answer.
-
-## What worked and what failed
-
-**Worked (measured):** 4 whole-film runs are DONE on disk. Newest: strip-japan, 60 s, 0.008751 US, 25 Nov 08:34.
-
-**Worked (reported by Tehuti, no other check on record):** a 236 MB 1080p film seeks in 8.5 ms with correct partial-content replies. A warm harvest rerun serves 6 of 6 from cache in 0.69 ms. The blank-breath frame drops from 18,037 bright pixels to 2. Tests reported: 101 passed, 1 skipped (09:28).
-
-**Claimed, not tested:** Rust full-frame cinema, 85 of 86 pass in its worktree, and the one failure passes in the real checkout (09:00). A seven-beat real-picture proof rendered (08:57). Six-candidate live harvest, 6 of 6 on-topic (09:25). PRs 62 to 121 and their commits, except the measured items above.
-
-**Failed or open:**
-- Rust still draws faint ambient dust on empty beats (Tehuti, 09:28).
-- Harvest at 08:57 returned museum dishes and coins. The 09:25 run reports on-topic results. The newer result stands.
-- None of the book-page plates in the three new scripts shows its quote. The worker lists the wrong pages for five of six RedSeal plates. The lead lists five wrong plates for YellowSeal and all six for OrangeSeal, which it marks unverified. The lead still marks YellowSeal's exit check TRUE in the same message.
-- One line in the YellowSeal opening has no source (lead).
-
-**Picture drift** (lead 17:58 and Tehuti 17:57, 10 Dec). Five causes:
-1. Storyboard notes copy the narration.
-2. Search drops nouns and adds mood words.
-3. Two of three sources ignore the query.
-4. Rejected pictures still ship (Orange: 6 approved, 10 used).
-5. The edit merges three sentences into one stack and uses no book quotes.
-
-No fix for causes 1, 4 or 5 is on record. The harvester PRs claim on-topic results. Not tested against causes 2 and 3.
-
-**Frame reviews** (reviewers' own judgments, not Ambi's), 10 Dec: one stock picture carries many frames in two films. Centre cards fire early or sit over the clock. The street and dinner film has no dinner table and a blank black beat.
-
-**Seal tests** (lead, 10 Dec): orange has zero coherence. Red and yellow drift after 1:00. No re-test on record since PR 116.
-
-**Ambi's refusals and verdicts** (his sense, not softened):
-- 24 Nov: code-drawn storyboard frames "garbage". Script line "the sun gave nothing": "What kind of slop is that?" McDonald's dot strip: "the worst looking thing ive ever seen". Sheet of 36 palettes: "Just like some slideshows. 2017".
-- 6 Dec: one-minute depiction "very weak". Screen clutter: "a mess". Agent spend: "useless".
-- 8 Dec, via the lead: Juju Lite films "such terrible slop".
-- 9 Dec, via the worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".
-- Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in the facts.
-
-## App engine and films
-
-- **Finish check:** 1 of 23 clauses true, so not done. The facts do not name the clause.
-- **Whole-film runs:** 4 DONE, 4 FAILED, 24 HOLD. Newest HOLD: ottoman12f, 25 Nov 11:25, stopped at Pictures and form. Newest FAILED: proof12c, 25 Nov 09:47, stopped at Render and mix.
-- **Seven-beat proof** (Tehuti, 08:57) is not in the run list.
-- **Direct compile:** one shot per beat, claimed by Tehuti. Not tested beyond the proof above.
-- **Scripts** (hand-written reference files, no voice, none rendered):
-  - RedSeal (worker): 137 shots, 3,571 words, average sentence 14.6 words, about 20:25 estimated.
-  - YellowSeal (lead): 137 shots, 3,531 words, 12.01 words per sentence.
-  - OrangeSeal (lead): 138 shots, 3,556 words, 13.78 words per sentence, 20:50 estimated.
-- **Voice:** no voice in any real film. No sound check result on record.
-
-## Web app and rooms
-
-- **Rooms drawn:** 0. The mockups were purged. No web suite run since 5 Dec.
-- **Juju Lite** (Tehuti, 08:47 to 09:28): LAN streaming for other laptops on the same Wi-Fi, a six-candidate picker, QA sheets, and a LAN host option. The default is local only. Ambi's stated goal is to watch on two laptops. Nothing on record shows a second laptop connected. A 390 px phone layout check is reported (08:52).
-- **Studio tests:** 64 of 65 (08:52). One guard passes after commit. The full run result is not on record.
-- **Approvals banner** shows machinery counters at rest. A reviewer says this breaks Ambi's rule of no scores on the surface. Not fixed on record.
-- **Not built, as far as on record:** the Guide and Tips switch, and the sign-in lockout.
-
-## Mac app and APK
-
-- One APK file built. No record of a shipped build. No Mac app build named.
-- PR 39 (7 Dec) claims native Mac and APK builders. Not verified.
-- The release lock stays closed until both suites pass on one build. No record that they pass.
-- The phone suite has not run since 5 Dec. Nothing has run on a real phone.
-
-## Agents running now
-
-- The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.
-- Lead: last message 08:52, 11 Dec (scripts).
-- Worker: last message 08:53, 11 Dec (RedSeal script).
-- Tehuti: last day-log entry 09:28, 11 Dec. Delegates named in the log: A1, A2, A3, E1. E1 is in progress, with the Rust dust open. Which commit belongs to which delegate is not on record.
-- Commits from 06:37 to 09:31, 11 Dec (PRs 113 to 121) are on main. The day log claims them for Tehuti's delegates.
-- Who made the 21:36 and 22:40 commits on 10 Dec is not on record.
-
-## Money spent on services
-
-Total $39.9821 over 13,810 calls. Unchanged.
-
-- DeepSeek: $11.1336, 7,287 ok, 23 failed. Last ok 29 Nov.
-- OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.
-- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec 10:35.
-- Inworld: $4.3336, 669 ok, 2 failed. Last ok 10 Dec 16:34.
-- WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
-- Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
-- Fish Audio: no ledger line.
-- Google account balance: −CA$4.67, read 09 Dec 10:39, not re-read. API voice and images blocked until above $0. No top-up on record.
-- No spend rule from Ambi since "useless" (6 Dec).
-
-## Broken, blocked or open
-
-- Google balance below $0: API voice and images blocked.
-- No voice in any real film.
-- Three 20-minute scripts: plate pages wrong, not rendered.
-- Picture drift: no fix for causes 1, 4 and 5.
-- Seal tests of 10 Dec: PR 116 claims auto-polish. Not tested.
-- Every listed PR shows FAILURE and SKIPPED. Cause not on record.
-- Full studio test result: not on record.
-- Claims in PRs 62 to 121 and their commits: not tested. "10x faster" not measured.
-- Design bake-off iteration 1: no result on record.
-- DeepSeek status: one source says retired, another says default. Not checked live.
-- Sentence limit: 13.8 words in one rule, 18.0 in code.
-- VPN: the plan and PR 82 name different providers. Which one ships is not on record.
-
-## Waiting on Ambi
-
-1. Which upload, which channel, how long. The worker's deadline passed 23:52, 09 Dec. No answer on record.
-2. The worker's five questions, no answer on record: keep 3D paused; lift the 8 Dec ban on coded scenes, with conditions; use the silence-panic cold open as pilot voice; hand-direct the pilot as the gold example; no bodies drawn in code.
-3. A replacement voice for the banned Inworld voice. ABV v10 (PRs 83, 93): no listen on record.
-4. Story Drama 2D: direction on the season engine and the unfinished sound check.
-5. Google balance: no top-up or spend decision on record.
-6. The lead's 10 Dec 11:03 setup plan: no decision on record.

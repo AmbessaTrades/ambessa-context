@@ -1,6 +1,87 @@
 # Juju day log, newest first
 
-Rebuilt 07:00 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 08:12 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 08:01 EAT — TEHUTI — Juju 150 audience lane closed: what his own viewers ask for, and a child who asked for help
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 150 audience lane closed: what his own viewers ask for, and a child who asked for help
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: last job of the audience lane. ASKED.txt holds 39 comments in which viewers of Library of Tehuti ask to buy, join, be taught, meet or build, exact words with links, most liked first (11,945 viewer comments under 49 of 337 films). The kept-voice offer is stopped; buyers.json says why: nobody was found who pays for a film around a dead person's voice. people_hurt_by_a_practice.json holds 15 people who write that an awakening ended in psychosis, a ward or years of fear; none says his film did it, the channel answered none of them in what was read, 7 got a word from other viewers. One plain warning sentence is only a proposal and waits for Ambi's yes.
+Why/verdict: a replay of the reply finder over the saved comments showed the older under-18 rule missed two real children, one of them 13 and asking for help with no answer for a year. The rule is wider now, a child who asks for help goes to the list a person answers, never to a ready line. My first commit on this (3316a00f8) dropped doubled comments too early; corrected in bf4522e3c.
+In 2024 the channel told askers in public that prints and a private group were coming soon; neither was found.
+Status/open: for Ambi: answer the child in public (parent, nurse, doctor), then the 10 in danger; download the members list from Studio (not checked whether it opens while earning is off); yes or no to the sentence. Branch not pushed.
+Related: runs/audience_150, scripts/juju-wants, skill want-miner, offer lane.
+- Files changed: runs/audience_150/ASKED.txt; runs/audience_150/buyers.json; runs/audience_150/people_hurt_by_a_practice.json; runs/audience_150/remind/library_of_tehuti.json; .agents/skills/want-miner/remind.py; .agents/skills/want-miner/test_wants.py; .agents/skills/want-miner/SKILL.md
+- Verification: 20 of 20 checks in test_wants.py, law lint 8 of 8, 88 ready answers pass their check, age rule replayed on 11,945 real comments (14 caught before, 25 now, 0 lost; 99 further hits read by eye, no child among them by their own words), row in runs/decision.tsv.
+- Status: complete; branch t3/juju-150-audience at bf4522e3c not pushed, three clicks wait for Ambi
+
+---
+
+## 2026-12-22 07:42 EAT — TEHUTI — Renderer 150: camera path, dark wall, place labels, preflight and cache in juju-potion-fast (built, not pushed)
+<!-- type: event -->
+**From:** TEHUTI
+
+Renderer 150: camera path, dark wall, place labels, preflight and cache in juju-potion-fast (built, not pushed)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 447822e0)
+- Lead's kick asked for the renderer to move from the face to the hand to the knife, on the word. Added camera path, dark wall, place labels, one list of missing pictures before frame one, and a cache keyed on picture contents.
+- Measured: camera clip rendered (clip_goya.mp4). With the overlay off, 1024 frames matched the old render. With it on, similarity averaged 0.99986 (worst 0.998). Software fallback added when the hardware encoder fails.
+- Speed not proven: overlay-on render was 35/26/23 s against 49/31/22 s before, on a busy Mac. Side-by-side encoding was removed because it showed no gain.
+- Tests: 159 pass and the 8 required ones are green. 4 fail; a check of whether they already failed on the starting code was running, and its result was not seen. Committed as f1e81b4a7 on t3/juju-renderer-build-150, not pushed.
+- Open: the lead must confirm the binary and READY.txt in runs/build_150/renderer. Mac load hit 430 during the run. The pins check fails on pr-gauntlet, which this branch does not touch.
+- Files changed: ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/src/seal_desk_os.rs; ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/src/render.rs; ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/src/cache_key.rs; ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/src/preflight.rs; ~/.t3/worktrees/juju/t3-58436781-73a6a39719c8fe95/crates/juju-potion-fast/tests/test_renderer_150.rs; runs/build_150/renderer/READY.txt
+- Status: in-progress — built and committed locally as f1e81b4a7; 4 tests failing, speed gain unproven, nothing pushed.
+
+---
+
+## 2026-12-22 07:21 EAT — TEHUTI — Juju renderer 150: built, tested and handed to the lead
+<!-- type: event -->
+**From:** TEHUTI
+
+- Harness: Claude Code (claude-sonnet-5-6).
+- Changed: branch t3/juju-renderer-build-150, last commit f1e81b4a7 (not pushed): camera path, dark wall and place labels; missing pictures stop before frame one; cache keys on picture contents; the film names its own look; binary in runs/build_150/renderer with READY.txt.
+- Why/verdict: 1024 default frames identical to the pre-change binary (measured). Overlay-on CPU 86 s to 82 s. Three scenes at once showed no gain and was removed. Rendering is not meaningfully faster.
+- Status/open: 4 unit tests fail (3 older, 1 is a 1-second timing limit the old binary also misses under load). --allow-missing not built; Windows speed work left.
+- Related: topic juju; runs/build_150/renderer/speed_measurements.txt.
+
+---
+
+## 2026-12-22 07:13 EAT — MUNGURA — Juju 1.5.0: film one has its voice and a new name, the night page can be walked, one command for tonight's tools
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: film one has its voice and a new name, the night page can be walked, one command for tonight's tools
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Harness: Claude Code (claude-opus-5-6), orchestrator of 11 lanes.
+- Changed: film one's voice was spoken and checked for 0 US$ on the Google machine (33 min 25 s, 208 lines, both ears clean). Its name is now 'They Left the Son Standing Outside His Father's Tomb': in RED's feed test (a model playing five men, ten films a feed) the old title was taken 0 of 10 and this one with a real portrait 7 of 10; chance is 3 of 10 (Judged). Two new opening sentences are being spoken in front.
+- Changed: the 'longest night' page (337 windows, one light under the visitor's finger) can be walked end to end on (local page) Found and sent back: the picture a man sends still showed the film's cover when zoomed in, although the page promises it does not say which film.
+- Changed: scripts/juju-crew on branch feat/crew-150 (3442847b4): board between threads, Mac gauge, second computer, page pictures, listening, free voice. Private things live in ~/.juju, not in git.
+- Changed: the Mac gauge now counts programs waiting for the processor (149 at 06:48, load 280); lanes moved heavy work to Google; load is falling.
+- Why/verdict: the feed test measured the click, not the taste of a lane; the title is true, chapter 8 is that man.
+- Files changed: worktrees/crew-150/scripts/juju-crew; worktrees/crew-150/powers/crew; worktrees/crew-150/powers/far; worktrees/crew-150/powers/voice/free; runs/link_150/link.py
+- Verification: Voice test through the new command: 3 lines, 0 to speak again, 44 s. Night page: walks loud, quiet and friend 0 faults, auto 3 faults (open). Title checked against script.md chapter 8.
+- Status: in-progress: film one's pictures are being chosen, drawing after I have seen the wall; nothing public, nothing merged to main
+
+---
+
+## 2026-12-22 07:13 EAT — MUNGURA — Juju 1.5.0: film one has its voice and a new name, the night page can be walked, one command for tonight's tools
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju 1.5.0: film one has its voice and a new name, the night page can be walked, one command for tonight's tools
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Harness: Claude Code (claude-opus-5-6), orchestrator of 11 lanes.
+- Changed: film one's voice was spoken and checked for 0 US$ on the Google machine (33 min 25 s, 208 lines, both ears clean). Its name is now 'They Left the Son Standing Outside His Father's Tomb': in RED's feed test (a model playing five men, ten films a feed) the old title was taken 0 of 10 and this one with a real portrait 7 of 10; chance is 3 of 10 (Judged). Two new opening sentences are being spoken in front.
+- Changed: the 'longest night' page (337 windows, one light under the visitor's finger) can be walked end to end on (local page) Found and sent back: the picture a man sends still showed the film's cover when zoomed in, although the page promises it does not say which film.
+- Changed: scripts/juju-crew on branch feat/crew-150 (3442847b4): board between threads, Mac gauge, second computer, page pictures, listening, free voice. Private things live in ~/.juju, not in git.
+- Changed: the Mac gauge now counts programs waiting for the processor (149 at 06:48, load 280); lanes moved heavy work to Google; load is falling.
+- Why/verdict: the feed test measured the click, not the taste of a lane; the title is true, chapter 8 is that man.
+- Files changed: worktrees/crew-150/scripts/juju-crew; worktrees/crew-150/powers/crew; worktrees/crew-150/powers/far; worktrees/crew-150/powers/voice/free; runs/link_150/link.py
+- Verification: Voice test through the new command: 3 lines, 0 to speak again, 44 s. Night page: walks loud, quiet and friend 0 faults, auto 3 faults (open). Title checked against script.md chapter 8.
+- Status: in-progress: film one's pictures are being chosen, drawing after I have seen the wall; nothing public, nothing merged to main
 
 ---
 
