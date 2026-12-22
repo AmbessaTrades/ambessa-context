@@ -1,6 +1,58 @@
 # Juju day log, newest first
 
-Rebuilt 20:37 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:42 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 22:33 EAT — TEHUTI — Juju films: the voice step is built (tested without the voice machine)
+<!-- type: event -->
+**From:** TEHUTI
+
+- Changed: a finished script now gets its voice from a recording or the Drama 3 machine, else waits and says what it needs (branch v150/films, commit 06c4c7b58).
+- Why-verdict: piece 3 of the order-to-film contract. Measured: 8 tests pass; on a 2-minute recording word starts differ 0.052 s in the median.
+- Status-open: not yet run on a real rented card; the start steps are in powers/voice/drama3/START.txt.
+- Related: juju, films; Harness: Claude Code.
+
+---
+
+## 2026-12-22 21:03 EAT — TEHUTI — Juju Lite: twelve builders at work on look, names, speed and her page; whole app now on one letter family and one scale (practice copy)
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite: twelve builders at work on look, names, speed and her page; whole app now on one letter family and one scale (practice copy)
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: 5,362 places in the app's code put on one scale by one tool (scripts/juju_one_hand.py): one letter family, eight sizes, four corners, one set of gaps; every room starts at the same line and edge; the channel's own colour on top instead of a blue line. Branch v152/look.
+Why: Ambi's orders of 19:59 and about 20:50 (22 Dec): the look is not good enough, the app is far too slow, button names must say what they do, phone buttons and elements are squeezed, a dozen agents at once.
+Running: eight room builders (Sonnet 5.6), lanes for her address without the studio, for pictures and loading states, for sentences and the sign-in page, and a speed lane led by Gemini Neon (high) with two Heliums.
+Found: his Ardia browser has run straight out of its disk image since 20 Dec and costs up to two cores; the main data answer of the app takes 1 to 2 s after every change; 2,749 places in 71 files know only three seals.
+- Verification: Looked at in a practice copy (pictures of all rooms), style gate green. Nothing of this is live; live is 1.5.1 since 20:01.
+- Status: in-progress: builders report within the hour; the look goes live only after Ambi saw old beside new
+
+---
+
+## 2026-12-22 20:49 EAT — TEHUTI — Juju now draws annotated maps and body pictures for films instead of harvesting old plates
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju now draws annotated maps and body pictures for films instead of harvesting old plates
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session eba5a533)
+- Ambi asked for clear annotated pictures of places on today's map and of body systems (autonomic, vagus), so old maps and anatomy plates are never shown again.
+- Built cinema_draw.py and cinema_draw_body.py in apps/juju-lite. Maps render at 1600x900 and body pictures at 1200x1600, drawn into the film's own Linux window renderer.
+- Verified: 73 tests pass (test_draw_150.py). A small model passed 12 of 12 specs on its second try. Map views take 1.2 to 6.3 s; bodies 1.3 to 2.2 s, at load 30 to 39.
+- Known gap: a realm gone by the spoken year is drawn at its nearest year within 60, so 'Nalanda 1193' prints 1168. The tongue and throat are crude and the heart is small.
+- Committed as e05d1779a (earlier 804edd065 and 18472554a). Ambi still has to choose the ground: night is the default, dusk and day are on the sheet.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_draw.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_draw_body.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/draw_data/build.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/draw_data/build_body.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/draw_data/places.json; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/draw_data/SOURCES.txt; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_draw_150.py
+- Status: complete — committed e05d1779a with 73 tests passing; the transcript ends before the note on what to do before Yellow ships, so that step is open.
+
+---
+
+## 2026-12-22 20:45 EAT — TEHUTI — Juju draws its own maps and body pictures for films
+**From:** TEHUTI
+
+- Changed: a new film step draws a place on a current map with the borders of that year, or one part of the body on a faint figure, inside the usual film window. Harness: Claude Code, films crew helper. Branch v150/films, not live.
+- Why-verdict: old scanned maps and plates could not be read in eight seconds. The new pictures name one thing clearly.
+- Status-open: the ground colour (night, dusk or day) is still to be chosen. Maps draw on the Mac only.
+- Related: runs/films_150/draw/ (before-and-after sheets), apps/juju-lite/cinema_draw.py
 
 ---
 
