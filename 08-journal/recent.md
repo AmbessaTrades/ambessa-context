@@ -1,6 +1,139 @@
 # Juju day log, newest first
 
-Rebuilt 14:25 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:27 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 16:25 EAT — MUNGURA — Cover style hunt for Juju: six rounds of covers, a look chosen from his pins, and an idea engine built
+<!-- type: event -->
+**From:** MUNGURA
+
+Cover style hunt for Juju: six rounds of covers, a look chosen from his pins, and an idea engine built
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 3c8073d3)
+- Ambi said none of round 1 had the exact feel, maybe one or three were close, and he liked the very big font. Round 2 settled on flat black body with one thick blue line.
+- Drew rounds 2 to 4 (12, 9 and 14 pictures) and built an engine that deals 370 cover ideas with no repeat idea on the same body. Round 5 was judged a clear no and stopped.
+- Round 6 (8 pictures) is in. Best four were checked at full size and phone size; a cheap-model test of six ideas is still drawing, so it is unproven.
+- Ambi's yes/no on the round 2 look and his choice of number are still unanswered. Some Pinterest suggestions were wrongly pulled in and were discarded.
+- Files changed: runs/juju_150/covers/COVERS.txt; runs/juju_150/covers/sheet_r2.jpg; runs/juju_150/covers/sheet_r4.jpg; runs/juju_150/covers/best_r6.jpg; runs/juju_150/covers/library/ideas.json; runs/juju_150/covers/verdicts.jsonl
+- Status: in-progress — style not yet confirmed by Ambi; round 6 engine test pending.
+
+---
+
+## 2026-12-22 16:21 EAT — TEHUTI — Juju Lite 1.5.0 review at a41ee5ec4: four earlier faults closed, four new ones found
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 review at a41ee5ec4: four earlier faults closed, four new ones found
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session d24cf92f)
+- Asked to re-check the four repairs at head a41ee5ec4 within 12 minutes, covering restore, views_basis, the catalogue lock and the upload that waits for a restart.
+- Re-ran rt.py, nm.py and pc.py on the new head: all four earlier faults are closed.
+- New faults: upload_cockpit.js:4576 stops retrying 500/520/524 and aborts, discarding sent pieces; the fix is to treat every status from 500 up as away.
+- New faults: server.py:16307 leaves a folder in trash when its move fails but the paper is deleted; server.py:16220 writes no paper for a vault film archived then deleted; yt_numbers.py:2278 labels a revenue-only report with gained views as 'report'. Smallest repairs are noted for each. Nothing was c
+- Files changed: worktrees/review-150/apps/juju-lite/server.py; worktrees/review-150/apps/juju-lite/web/js/upload_cockpit.js; worktrees/review-150/apps/juju-lite/yt_numbers.py; worktrees/review-150/apps/juju-lite/web/js/api.js
+- Status: in-progress — review only; four new faults open, repairs not yet written; the transcript ends before the yt_numbers.py repair is stated
+
+---
+
+## 2026-12-22 16:09 EAT — TEHUTI — Juju Lite 1.5.0 built and committed; review fixes in, not yet live
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 built and committed; review fixes in, not yet live
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi asked for 1.5.0 reviewed before going live. Reviews found a restored film losing its cover hold and waiting approvals, and a views label that misread gains (9.1K shown as 15 films). All fixed, with tests.
+- Reviewer found scripts/juju-save.py pushing secret-looking keys. A repair was applied and a dry run was started on the real repo; the dry-run result is not shown in this part.
+- Test run: 2017 passed. Of 6 new reds, 3 were already red in 1.4.3 and 1 is fixed. One real new red (always-on snapshot check) was still under investigation at the end of this part.
+- Committed 1.5.0. Rehearsed going live and back, forward and back twice, on a fresh copy (79 files). A browser on 1.4.3 turned into 1.5.0 by itself. Nothing is live.
+- Open: two reviewers still reading, then merge. Ambi's yes is needed before going live. The Videos room's first version was started in its own folder and is not approved.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/db.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/server.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/yt_numbers.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/views/videos.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/test_safety_150.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/scripts/juju-save.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/scripts/juju-land.py
+- Status: in-progress — 1.5.0 committed and rehearsed; two reviews pending, merge and go-live await Ambi's yes
+
+---
+
+## 2026-12-22 16:06 EAT — TEHUTI — Juju Lite 1.5.0 server review: restore and views faults measured, no fixes applied yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 server review: restore and views faults measured, no fixes applied yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session d24cf92f)
+- Ambi's brief: review the studio server diff dc32fd1aa to 973079ebd, with most care on delete, bring back, delete again, and the restart timeout.
+- Measured: restoring a posted film whose YouTube video was linked to another film skips the row, deletes the paper and returns a 500. The film is lost from both studio and trash.
+- Measured: the Numbers page labels day-to-day view gains as 'Views so far, your newest N films' (151,000 gained reads as 1,000). Likely live today; the page was not opened.
+- Measured: a vault film deleted twice comes back without its open question or cover, because the second delete overwrites the paper. Small pictures can also turn sideways. The report is cut off at item 4.
+- Checks ran against a throwaway database. No repo files were edited. Proposed repairs are written but not applied, and the restart timeout item is not in the transcript.
+- Status: in-progress — review findings written and partly measured; no repo changes made, and the restart-timeout item is not reported
+
+---
+
+## 2026-12-22 15:40 EAT — TEHUTI — Juju Lite 1.5.0 review of e3eb2559e: two real findings, no code changed
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 review of e3eb2559e: two real findings, no code changed
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session c97a319c)
+- Ambi asked for a fresh pre-merge review of Juju Lite 1.5.0 at e3eb2559e. The reviewer changed no code and went straight at the listed risks.
+- Risks 2, 3 and 4 held up in throwaway-database tests.
+- Finding 1: a deleted film restored from the trash loses its cover reservation, ledger and waiting approvals (db.py:4943-4947, server.py:16211-16229). Measured with its own test.
+- Finding 2: scripts/juju-save.py can push secrets. Unquoted keys and some prefixes slip past it, and committed files of 4 MB or more and commit messages are never scanned. Measured with fake keys.
+- Repairs are proposed, not applied: save and re-take the cover on restore, reopen only what a delete closed, make quotes optional, widen the prefixes, and scan big files and messages.
+- Status: complete — review delivered with two findings; repairs proposed but not applied, no code changed
+
+---
+
+## 2026-12-22 15:39 EAT — TEHUTI — Juju Lite 1.5.0 built on a branch: faster opens, covers at the right size, controls guarded; not live yet
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 built on a branch: faster opens, covers at the right size, controls guarded; not live yet
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi asked to pick back up and make Juju Lite work better as full software. Builder fixed slow opens: first data went from about 6 seconds to 0.03, and the app opens in under 2 seconds instead of 9 on the test copy.
+- Covers now sent at the size they are drawn (they were 1280 wide for 340 px slots). Sound now plays after the first press instead of freezing it for about half a second.
+- Money page now says what it counts: views so far on the newest 15 films. A new check fails if any 1.4.3 button or menu goes missing.
+- Desk and phone rooms compared side by side against 1.4.3: the face matches; only Numbers differs (6%), checked by eye. Commit made on v150/juju-lite-150.
+- Still open: two fresh reviewers and the full test run were still going, then the merge. Nothing is switched live; that waits for Ambi's yes. Videos comparison is next.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/server.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/pipeline.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/yt_numbers.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/api.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/js/sound.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/web/sw.js; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/test_controls_kept_150.py
+- Status: in-progress — 1.5.0 committed on branch v150/juju-lite-150; reviews and full checks running, not merged or live until Ambi says yes
+
+---
+
+## 2026-12-22 15:18 EAT — TEHUTI — Juju Lite 1.5.0 held for Ambi's yes; title test won by his own titles; 1.5.0 look rejected
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 held for Ambi's yes; title test won by his own titles; 1.5.0 look rejected
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 2496930d)
+- Ambi asked (14:33) that the cover come first and the title answer it. Test on his 8 best covers: the model got picture and words only, and his own titles beat its output.
+- Backup: all code saved to private GitHub. Ambi approved the 360 scripts, father script and voice method. His private messages and viewers' health words stay on this Mac only.
+- Ambi said 1.5.0 is a downgrade (lost chats, Board, List, Sync Vault, Launch Swarm). Agent withdrew its yes; builder must list every 1.4.3 button and fix page by page after Ambi's yes. Open: 3 safety faults to fix before merge.
+- Files changed: worktrees/titles-150/packaging/title_words.json
+- Status: in-progress — 1.5.0 not live and waiting on Ambi's yes; title maker still losing to his own titles; safety faults open
+
+---
+
+## 2026-12-22 14:41 EAT — TEHUTI — Juju Lite: title lane now picks the title first; Seal stop order relayed; 1.5.0 speed fix in progress
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite: title lane now picks the title first; Seal stop order relayed; 1.5.0 speed fix in progress
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 2496930d)
+- Ambi's stop order (22 Dec, ~08:36): halt Red, Yellow and Orange Seal, no new pictures, covers, titles, files or tests. The agent sent the stop to the Seal threads; delivery was not confirmed in the transcript.
+- After the outage, the title test was rerun with a claim-first step. The subject-before-title check was written to board.json and title_voice.py was patched.
+- Juju law lint was run after the patch; the transcript shows only the tail of its output, so the pass result is not confirmed here.
+- Juju Lite 1.5.0 is being finished by the builder. The first data load is reported at 0.03 s, down from about 6 s. It goes live on this Mac only once merged and no film is being made.
+- Open: the 1.5.1 Ideas page and round-2 covers are not confirmed done. Covers fall under Ambi's stop order.
+- Files changed: worktrees/titles-150/packaging/title_voice.py; runs/juju_150/board.json; ~/.claude/projects/-Users-Mungura-AUH-AMBESSA-intel-juju/memory/claim-first-then-the-film.md
+- Status: in-progress — 1.5.0 unfinished; the Seal stop was sent but its delivery is unconfirmed; covers and the Ideas page are not done.
+
+---
+
+## 2026-12-22 14:39 EAT — MUNGURA — Juju title maker works: claim first, then the film; the 360 scripts have the wrong subjects
+<!-- type: event -->
+**From:** MUNGURA
+
+Juju title maker works: claim first, then the film; the 360 scripts have the wrong subjects
+- Harness: Claude Code (claude-opus-5-6)
+- Verification: 4 tests of the title maker green; law check 9 of 9 on main; app on :4800 still answers 1.4.3 at 14:35.
+- Status: in-progress: 1.5.0 not live yet, title maker waits to be wired into the Ideas page
 
 ---
 
