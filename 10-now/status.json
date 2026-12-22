@@ -1,8 +1,789 @@
 {
- "as_of": "12:15 EAT, Tue 22 Dec 2026",
+ "as_of": "14:25 EAT, Tue 22 Dec 2026",
  "workshop": "down",
  "jobs": [],
- "pull_requests": null,
+ "pull_requests": [
+  {
+   "number": 296,
+   "title": "fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-21T17:21:54Z",
+   "merged": "2026-12-21T17:22:20Z",
+   "added": 680,
+   "removed": 96
+  },
+  {
+   "number": 295,
+   "title": "feat(seals-150c): S4 1-of-10 winner engine, H11 WTF occult harvester & 7-day master board",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-21T04:37:50Z",
+   "merged": "2026-12-21T04:52:13Z",
+   "added": 1743,
+   "removed": 32
+  },
+  {
+   "number": 294,
+   "title": "feat(voice): v3 Turbo ABV V9 LoRA training (~15-20m) + 3-way Drama-3-Int4 ear-test",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-21T04:12:58Z",
+   "merged": "2026-12-21T04:28:20Z",
+   "added": 658,
+   "removed": 177
+  },
+  {
+   "number": 293,
+   "title": "fix(juju-lite): define _renderFullCockpit, save MP4 to Downloads & add direct fallback",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T21:04:14Z",
+   "merged": "2026-12-20T21:05:23Z",
+   "added": 62,
+   "removed": 15
+  },
+  {
+   "number": 292,
+   "title": "seals(orange): add OrangeSeal 1.5.0b action-only routes spec",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T20:48:49Z",
+   "merged": "2026-12-20T21:00:27Z",
+   "added": 235,
+   "removed": 0
+  },
+  {
+   "number": 291,
+   "title": "feat(seals-150): YellowSeal 1.5.0b routes contract (Witness Interrupt x S5, H10 territories & 21/21 lock)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T20:36:37Z",
+   "merged": "2026-12-20T20:47:51Z",
+   "added": 284,
+   "removed": 0
+  },
+  {
+   "number": 290,
+   "title": "feat(seals-150b): add RedSeal 1.5.0b routes, 0.3s meaning recipes & verified 21/21 week-1 slate",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T19:48:19Z",
+   "merged": "2026-12-20T20:39:01Z",
+   "added": 227,
+   "removed": 0
+  },
+  {
+   "number": 289,
+   "title": "feat(seals-150b): white-on-orange, paper_white banner, zero-clip strips, curved arrows & H10 action harvester",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T18:58:36Z",
+   "merged": "2026-12-20T19:14:21Z",
+   "added": 1442,
+   "removed": 59
+  },
+  {
+   "number": 288,
+   "title": "feat(seals-150): F1 engine evolution, F2 harvester H1-H9 South Indian fix, F3 LOT Inspiration Vault & CSV impressions/CTR",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T16:29:24Z",
+   "merged": "2026-12-20T18:33:41Z",
+   "added": 11312,
+   "removed": 130
+  },
+  {
+   "number": 287,
+   "title": "feat(orangeseal-143): DeepSeek V4.1-Flash-1214 12x3 contracts, validator & REAV upgrade report",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T11:06:39Z",
+   "merged": "2026-12-20T15:58:18Z",
+   "added": 1740,
+   "removed": 0
+  },
+  {
+   "number": 286,
+   "title": "feat(juju-lite): wire Ardia-first browser & computer-use bridge with per-Seal isolation (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T08:09:39Z",
+   "merged": "2026-12-20T08:13:07Z",
+   "added": 1719,
+   "removed": 4
+  },
+  {
+   "number": 285,
+   "title": "docs(seals-150): foundational LOT all-time DNA autopsy, 3-seal split & 360-vault audit",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T07:58:50Z",
+   "merged": "2026-12-20T08:12:56Z",
+   "added": 205,
+   "removed": 0
+  },
+  {
+   "number": 284,
+   "title": "fix(video-craft): hard-cut default, accessible word highlights, 6 DeepSeek-proof gates & motion audit",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T06:46:00Z",
+   "merged": "2026-12-20T06:51:02Z",
+   "added": 1793,
+   "removed": 75
+  },
+  {
+   "number": 283,
+   "title": "feat(vault-2027): add perpetual 360-script locator CLI, tests, and master map pointers",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T05:54:48Z",
+   "merged": "2026-12-20T06:46:11Z",
+   "added": 698,
+   "removed": 15
+  },
+  {
+   "number": 282,
+   "title": "fix(voice): backport 5 live Colab A100-80GB Python 3.13 / CUDA 13 training fixes (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T05:16:42Z",
+   "merged": "2026-12-20T05:16:46Z",
+   "added": 92,
+   "removed": 26
+  },
+  {
+   "number": 281,
+   "title": "feat(orangeseal): Wave 1A 144-frame REAV Craft Bible (Laws 11–13) & OrangeSeal-Only Gates",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T03:17:56Z",
+   "merged": "2026-12-20T03:32:22Z",
+   "added": 715,
+   "removed": 17
+  },
+  {
+   "number": 280,
+   "title": "feat(vault-2027): 360-slot continuity plan, SEALS 1.5.0 dedup validator, and Colab A100 queue packager",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-20T00:06:27Z",
+   "merged": "2026-12-20T00:07:03Z",
+   "added": 1424,
+   "removed": 0
+  },
+  {
+   "number": 279,
+   "title": "feat(juju-lite 1.4.3): add 6 repeatable-NOW SEALS 1.5.0 archetypes + HyperboreanKnowledge & 462-row Notion REAV",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T22:53:32Z",
+   "merged": "2026-12-19T22:53:58Z",
+   "added": 156,
+   "removed": 5
+  },
+  {
+   "number": 278,
+   "title": "feat(juju-lite 1.4.3): JUJU SEALS 1.5.0 Empirical CTR Test-Lab & Non-SR Outlier Research",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T22:49:31Z",
+   "merged": "2026-12-19T22:49:57Z",
+   "added": 2137,
+   "removed": 1
+  },
+  {
+   "number": 277,
+   "title": "feat(juju-lite 1.4.3): DeepSeek V4.1-Flash 5-cage harness, JUJU-AUTO-DISTILL 4-layer self-learning loop & FLAC auto-archive",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T22:30:16Z",
+   "merged": "2026-12-19T22:30:40Z",
+   "added": 4467,
+   "removed": 47
+  },
+  {
+   "number": 276,
+   "title": "fix(juju-lite): verified 8MB range-chunked MP4 download + byte-count integrity guard (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-19T12:47:48Z",
+   "merged": "2026-12-19T12:48:11Z",
+   "added": 730,
+   "removed": 23
+  },
+  {
+   "number": 275,
+   "title": "fix(juju-lite): fix Board/Settings auto-refresh scroll glitch + YouTube Guide interactive player (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-18T06:58:54Z",
+   "merged": "2026-12-18T06:59:15Z",
+   "added": 572,
+   "removed": 214
+  },
+  {
+   "number": 274,
+   "title": "feat(juju-lite): YouTube Guide visual overhaul with 27 real screenshots (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-18T06:51:33Z",
+   "merged": "2026-12-18T06:52:07Z",
+   "added": 421,
+   "removed": 455
+  },
+  {
+   "number": 273,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T16:53:23Z",
+   "merged": "2026-12-17T16:53:41Z",
+   "added": 1527,
+   "removed": 49
+  },
+  {
+   "number": 272,
+   "title": "Juju Lite 1.4.3: permanent private tunnel behind the fixed address",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T16:12:54Z",
+   "merged": "2026-12-17T16:13:30Z",
+   "added": 96,
+   "removed": 16
+  },
+  {
+   "number": 271,
+   "title": "Juju Lite 1.4.3: fix video file-handle leak that took the studio offline",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T15:56:45Z",
+   "merged": "2026-12-17T15:57:16Z",
+   "added": 188,
+   "removed": 11
+  },
+  {
+   "number": 270,
+   "title": "Juju Lite 1.4.3: relay route store -> Durable Object (instant failover)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T11:17:11Z",
+   "merged": "2026-12-17T11:17:30Z",
+   "added": 78,
+   "removed": 45
+  },
+  {
+   "number": 269,
+   "title": "Juju Lite 1.4.3: permanent free studio address (Cloudflare Worker relay)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T11:11:28Z",
+   "merged": "2026-12-17T11:11:47Z",
+   "added": 320,
+   "removed": 11
+  },
+  {
+   "number": 268,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-17T10:48:41Z",
+   "merged": "2026-12-17T10:49:02Z",
+   "added": 1402,
+   "removed": 57
+  },
+  {
+   "number": 267,
+   "title": "Hotfix 1.4.3: Fix stray template close in settings.js causing black screen",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T15:15:05Z",
+   "merged": "2026-12-16T15:15:20Z",
+   "added": 16,
+   "removed": 3
+  },
+  {
+   "number": 266,
+   "title": "Juju Lite 1.4.3: Unlock Creator Settings Suite + Cohere 2 Flash Dictation Parity",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T15:02:43Z",
+   "merged": "2026-12-16T15:03:20Z",
+   "added": 375,
+   "removed": 80
+  },
+  {
+   "number": 265,
+   "title": "fix(juju-lite 1.4.3): first-time password setup for paired users (no guessing factory default)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T14:32:33Z",
+   "merged": "2026-12-16T14:33:04Z",
+   "added": 36,
+   "removed": 18
+  },
+  {
+   "number": 264,
+   "title": "fix(juju-lite 1.4.3): zero-zip 1-click Windows setup + single-file Desktop shortcut (no WinRAR)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T10:46:32Z",
+   "merged": "2026-12-16T10:47:07Z",
+   "added": 107,
+   "removed": 10
+  },
+  {
+   "number": 263,
+   "title": "feat(juju-lite 1.4.3): Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T08:55:49Z",
+   "merged": "2026-12-16T08:56:18Z",
+   "added": 2939,
+   "removed": 10
+  },
+  {
+   "number": 262,
+   "title": "fix(juju-lite 1.4.3): realtime Joint Channel sync for YellowSeal (covers, schedules, custom covers & T3 vault drops)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-16T07:15:42Z",
+   "merged": "2026-12-16T07:16:08Z",
+   "added": 424,
+   "removed": 17
+  },
+  {
+   "number": 261,
+   "title": "fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T15:45:19Z",
+   "merged": "2026-12-15T15:45:56Z",
+   "added": 790,
+   "removed": 29
+  },
+  {
+   "number": 260,
+   "title": "fix(juju-lite): migrate preexisting SQLite DBs cleanly before creating idx_channels_joint_code (1.4.3)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T13:55:27Z",
+   "merged": "2026-12-15T13:55:51Z",
+   "added": 56,
+   "removed": 1
+  },
+  {
+   "number": 259,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T13:48:31Z",
+   "merged": "2026-12-15T13:49:10Z",
+   "added": 4199,
+   "removed": 109
+  },
+  {
+   "number": 258,
+   "title": "feat(juju-lite 1.4.3): persistent C1/C2/C3/custom cover swap & Calendar YouTube visibility states (zero strikethrough)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T12:44:11Z",
+   "merged": "2026-12-15T12:44:51Z",
+   "added": 981,
+   "removed": 75
+  },
+  {
+   "number": 257,
+   "title": "fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T12:33:49Z",
+   "merged": "2026-12-15T12:34:50Z",
+   "added": 801,
+   "removed": 51
+  },
+  {
+   "number": 256,
+   "title": "fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T10:01:10Z",
+   "merged": "2026-12-15T10:01:32Z",
+   "added": 400,
+   "removed": 31
+  },
+  {
+   "number": 255,
+   "title": "feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T09:07:28Z",
+   "merged": "2026-12-15T09:08:43Z",
+   "added": 19487,
+   "removed": 920
+  },
+  {
+   "number": 254,
+   "title": "feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-15T02:24:16Z",
+   "merged": "2026-12-15T02:25:52Z",
+   "added": 16260,
+   "removed": 1028
+  },
+  {
+   "number": 253,
+   "title": "feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T19:00:44Z",
+   "merged": "2026-12-14T19:01:20Z",
+   "added": 8613,
+   "removed": 558
+  },
+  {
+   "number": 252,
+   "title": "feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T14:31:41Z",
+   "merged": "2026-12-14T14:32:53Z",
+   "added": 12925,
+   "removed": 981
+  },
+  {
+   "number": 251,
+   "title": "feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T12:22:48Z",
+   "merged": "2026-12-14T12:22:52Z",
+   "added": 990,
+   "removed": 92
+  },
+  {
+   "number": 250,
+   "title": "feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor)",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T12:14:41Z",
+   "merged": "2026-12-14T12:14:57Z",
+   "added": 15052,
+   "removed": 859
+  },
+  {
+   "number": 249,
+   "title": "feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T10:43:51Z",
+   "merged": "2026-12-14T10:44:24Z",
+   "added": 3299,
+   "removed": 267
+  },
+  {
+   "number": 248,
+   "title": "feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T10:35:12Z",
+   "merged": "2026-12-14T10:35:44Z",
+   "added": 982,
+   "removed": 2
+  },
+  {
+   "number": 247,
+   "title": "feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T08:43:43Z",
+   "merged": "2026-12-14T08:44:43Z",
+   "added": 7464,
+   "removed": 701
+  },
+  {
+   "number": 246,
+   "title": "feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T07:39:35Z",
+   "merged": "2026-12-14T07:40:56Z",
+   "added": 3049,
+   "removed": 485
+  },
+  {
+   "number": 245,
+   "title": "feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T06:09:29Z",
+   "merged": "2026-12-14T06:09:33Z",
+   "added": 48,
+   "removed": 6
+  },
+  {
+   "number": 244,
+   "title": "feat(juju-lite): Wave 2 super harness — zero-lag channel switch, Specialist Brains, Raycast / palette & live Numbers telemetry",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T06:05:56Z",
+   "merged": "2026-12-14T06:06:24Z",
+   "added": 4350,
+   "removed": 85
+  },
+  {
+   "number": 243,
+   "title": "feat(juju-lite): human Director chat, live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T05:49:02Z",
+   "merged": "2026-12-14T05:49:43Z",
+   "added": 1475,
+   "removed": 93
+  },
+  {
+   "number": 242,
+   "title": "feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T05:23:06Z",
+   "merged": "2026-12-14T05:23:10Z",
+   "added": 1365,
+   "removed": 179
+  },
+  {
+   "number": 241,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-14T04:50:46Z",
+   "merged": "2026-12-14T04:51:21Z",
+   "added": 11634,
+   "removed": 2187
+  },
+  {
+   "number": 240,
+   "title": "feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T23:17:12Z",
+   "merged": "2026-12-13T23:20:18Z",
+   "added": 69,
+   "removed": 1
+  },
+  {
+   "number": 239,
+   "title": "fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync",
+   "state": "CLOSED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T22:00:09Z",
+   "merged": null,
+   "added": 127,
+   "removed": 7
+  },
+  {
+   "number": 238,
+   "title": "",
+   "state": "CLOSED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T21:59:51Z",
+   "merged": null,
+   "added": 507,
+   "removed": 24
+  },
+  {
+   "number": 237,
+   "title": "feat(cinema): Unified 1.4.3+ Foundation — Full-Color Revival, Star+Vintage 0.35, Layered Pacing & Resolve Word Highlight",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-13T21:39:06Z",
+   "merged": "2026-12-13T21:39:34Z",
+   "added": 4269,
+   "removed": 167
+  }
+ ],
  "ledger": {
   "calls": 16528,
   "usd_total": 54.9726,
@@ -145,12 +926,12 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "gh failed: error connecting to api.github.com\ncheck your internet connection or https://git open pull requests"
+   "detail": "5 open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "git fetch failed, so origin/main is not known: fatal: unable to access 'https://github.com/AmbessaTrades/juju.git/': Could not resolve host: github.com"
+   "detail": "branch main, ahead 3, behind 0, uncommitted files outside runs/ 50"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -261,9 +1042,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  5,
-  4,
-  6
+  8,
+  6,
+  5
  ],
- "sheet_written": false
+ "sheet_written": true
 }

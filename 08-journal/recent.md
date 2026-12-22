@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 12:15 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 14:25 EAT, Tue 22 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-22 14:23 EAT — TEHUTI — Juju Lite 1.5.0 built in a worktree: version fixed to one source, first rooms redrawn, merge not finished
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.0 built in a worktree: version fixed to one source, first rooms redrawn, merge not finished
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 5826c313)
+- Ambi's order: Juju Lite 1.5.0 live at (local page), the number rises everywhere, no work can get lost, and it looks better in the first second.
+- Merged last night's safe relay and always-on file commit (dae7367ae) into the 1.5.0 branch; added bump_version.py and a one-source version test.
+- Redrew Today/Chat, Films (Videos) and Ideas on a separate look-150 branch; checked screenshots on a private practice copy, not the live app.
+- Open: 8 test failures not in the baseline, causes unchecked; Ideas cover switches still on cards; the 1.5.0 merge and live check were not finished.
+- Before changing anything, started pushing unpushed local branches to private save names; the push result was not confirmed in the transcript.
+- Files changed: ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/scripts/bump_version.py; ~/.t3/worktrees/juju/v150-juju-lite-150-2fa1307730abc110/apps/juju-lite/test_app_version_one_source_143.py; worktrees/look-150/apps/juju-lite/web/js/today_stage.js; worktrees/look-150/apps/juju-lite/web/styles/v2_today.css; worktrees/look-150/apps/juju-lite/web/js/views/ideas.js; worktrees/look-150/apps/juju-lite/web/styles/v2_ideas.css
+- Status: in-progress — 1.5.0 is not yet merged or verified live; session ended on an API DNS error (ENOTFOUND)
 
 ---
 
