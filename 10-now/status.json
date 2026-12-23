@@ -1,8 +1,20 @@
 {
- "as_of": "11:14 EAT, Wed 23 Dec 2026",
+ "as_of": "13:24 EAT, Wed 23 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 302,
+   "title": "Juju Lite 1.5.4: Ask for a title and a cover in the chat and you get one in your new look. A film starts from your finished covers first. [skip ci]",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-23T09:20:10Z",
+   "merged": "2026-12-23T09:35:03Z",
+   "added": 1068,
+   "removed": 249
+  },
   {
    "number": 301,
    "title": "Four new channels: 40 scripts, their looks, and a batch voice run for Colab",
@@ -765,19 +777,6 @@
    "merged": "2026-12-14T05:49:43Z",
    "added": 1475,
    "removed": 93
-  },
-  {
-   "number": 242,
-   "title": "feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T05:23:06Z",
-   "merged": "2026-12-14T05:23:10Z",
-   "added": 1365,
-   "removed": 179
   }
  ],
  "ledger": {
@@ -906,29 +905,145 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "88ac6821f 23 Dec 10:13 Merge pull request #300 from AmbessaTrades/land/v153-next",
-  "2e3fe99bf 23 Dec 10:10 Juju Lite 1.5.3: Your new covers stand in Ideas and the chat knows their look. A film that loses a picture finds another one and goes on. [skip ci]",
-  "b4f7021ef 23 Dec 10:00 Juju Lite: the covers page goes by the channel's colour, so Orange Seal and Yellow Seal hold it too; the title examples the Director reads are allowed on all three [skip ci]",
-  "0011258ef 23 Dec 09:57 Covers: the page names no way of working that is gone [skip ci]",
-  "70927d795 23 Dec 09:48 Juju Lite: the Director answers cover and title wishes in the new look, every film gets a word of its own; his short page stands behind the older skill, and his fixed part is back under its size limit [skip ci]",
-  "bee944f33 23 Dec 09:45 Juju Lite: a true story goes only to a film of its own colour, a folder that points elsewhere is no package, the covers script stays in its folder, and a channel's helpers read only their own line of the covers page [skip ci]",
-  "075ff7ac4 23 Dec 09:40 films: the word with the slash is the command and never the title; an idea with an open number says how many minutes; whoever joined a shared channel can make films there [skip ci]",
-  "ec3da5330 23 Dec 09:39 Covers: the page names no way of working that is gone [skip ci]",
-  "2d1e6d56f 23 Dec 09:37 Juju Lite: the Director says in short what the covers page says [skip ci]",
-  "5dc7b7e6b 23 Dec 09:36 The covers page for the bots joins [skip ci]",
-  "b51543b55 23 Dec 09:33 Covers: the page is written for the bots in the chat: what each channel is, what wins over the old look, how to answer him, what he refused [skip ci]",
-  "58db67563 23 Dec 09:33 The film road's last step back joins [skip ci]"
+  "6e2f86bdd 23 Dec 12:35 Merge pull request #302 from AmbessaTrades/land/v154-final",
+  "858926de1 23 Dec 12:19 Juju Lite 1.5.4: Ask for a title and a cover in the chat and you get one in your new look. A film starts from your finished covers first. [skip ci]",
+  "0a5a6c272 23 Dec 12:04 Juju Lite: 1,100 combinations of a film order and a title go where they belong [skip ci]",
+  "9ffdc8727 23 Dec 12:02 Juju Lite: 'use that title for my next video' without an idea before it goes its old way [skip ci]",
+  "80a0b9ffc 23 Dec 12:01 Juju Lite: 'make a video of it' right after an idea is about that idea [skip ci]",
+  "2af144c61 23 Dec 11:59 Juju Lite: right after an idea an order for a film of another colour stays an order [skip ci]",
+  "728c610bf 23 Dec 11:55 Juju Lite: three tests of the older picker know that a finished idea stands alone and that a brainstorm is a wish for a title [skip ci]",
+  "5d7f62e54 23 Dec 11:52 Juju Lite: an order from Ideas stays an order, 'make this film' takes the last idea, a question starts no film [skip ci]",
+  "f3f7bbc93 23 Dec 11:50 Juju Lite: long notes behind the button stay a wish for a title; one finished idea is shown at once instead of waiting for older sets [skip ci]",
+  "4e578833e 23 Dec 11:48 Juju Lite: the test of the commands' words knows what /forge brings now [skip ci]",
+  "37869f70b 23 Dec 11:43 Juju Lite: 'use this one' brings the idea back with its film button; another one keeps the colour of the last idea [skip ci]",
+  "efed1ab47 23 Dec 11:40 Juju Lite: a title asked for beside a film is a title, a film order that names a title is a film; a helper reads the notes of his channel and its owner alone; he may say that it was no wish [skip ci]"
  ],
- "finish_check": "not read",
+ "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
  "attempts": "661 kept, 84 reverted, 56 inconclusive",
- "clauses": [],
+ "clauses": [
+  {
+   "clause": "trunk.no_open_prs",
+   "ok": false,
+   "detail": "6 open pull requests"
+  },
+  {
+   "clause": "trunk.main_is_origin_and_clean",
+   "ok": false,
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 42"
+  },
+  {
+   "clause": "trunk.gate_open_at_head",
+   "ok": false,
+   "detail": "no receipt; make it: scripts/exit-predicate gate"
+  },
+  {
+   "clause": "app.server_answers",
+   "ok": true,
+   "detail": "/api/health (local page) gave {\"ok\":true} 200"
+  },
+  {
+   "clause": "app.core_rooms_walked_live_both_sizes",
+   "ok": false,
+   "detail": "0 of 22 room and size pairs pressed; no walk yet; make it: scripts/exit-predicate walk"
+  },
+  {
+   "clause": "app.zero_dead_controls",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_layout_faults",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_page_errors",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.soon_marks_at_most_two",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_sample_tags",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.receipt_is_of_this_head",
+   "ok": false,
+   "detail": "walk made at None with None uncommitted files, now 6e2f86b with 42, no-paid None"
+  },
+  {
+   "clause": "film.exists_10_to_20_min_with_picture_and_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "film.loudness_minus_14_lufs",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "money.ledger_within_cap",
+   "ok": false,
+   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 55.0, Ambi's ceiling 10.0)"
+  },
+  {
+   "clause": "film.voice_is_inworld_real_calls",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the voice"
+  },
+  {
+   "clause": "film.wavespeed_thumbnail_real",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the thumbnail"
+  },
+  {
+   "clause": "film.render_at_most_1_0_s_per_film_s",
+   "ok": false,
+   "detail": "could not be read: ValueError: render.json is missing or empty"
+  },
+  {
+   "clause": "film.earshot_heard_it_real_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: earshot.json is missing or empty"
+  },
+  {
+   "clause": "film.timing_laws_measured",
+   "ok": false,
+   "detail": "could not be read: ValueError: timing.json is missing or empty"
+  },
+  {
+   "clause": "film.zero_visual_faults_by_code",
+   "ok": false,
+   "detail": "could not be read: ValueError: faults.json is missing or empty"
+  },
+  {
+   "clause": "film.blind_sheet_passes",
+   "ok": false,
+   "detail": "could not be read: ValueError: blind.json is missing or empty"
+  },
+  {
+   "clause": "film.lead_pass",
+   "ok": false,
+   "detail": "could not be read: ValueError: LEAD-PASS.json is missing or empty"
+  },
+  {
+   "clause": "film.root_countersign",
+   "ok": false,
+   "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
+  }
+ ],
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  194,
-  131,
-  79
+  62,
+  55,
+  37
  ],
  "sheet_written": true
 }

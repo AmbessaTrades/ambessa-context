@@ -1,6 +1,63 @@
 # Juju day log, newest first
 
-Rebuilt 11:14 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:24 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 12:55 EAT — TEHUTI — Juju Lite 1.5.4 shipped: chat titles and covers in new look, faster replies
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.4 shipped: chat titles and covers in new look, faster replies
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- The chat's own Claude reply dropped from 44 seconds to 6-11, and Ambi's private notes stay out of the app's chat. Whether the film road has the same drag was not confirmed in this part.
+- Verified: privacy tests 46 of 46 green; wide test run found nothing newly red against today's live build; practice-copy walk gave titles and covers in 3-11 seconds each.
+- Film engine: a missing picture now stops and names the picture instead of drawing a hole. It cuts exactly on the word, checked on a six-second strip against the old engine.
+- Still open: the first full film from the new film maker is not confirmed (films chat expected 13:15-13:45); one last version with the new-channel form and film repairs is planned for about 14:30.
+- Files changed: worktrees/finish-154/apps/juju-lite/cover_talk.py; worktrees/finish-154/apps/juju-lite/llm_bridge.py; worktrees/finish-154/apps/juju-lite/server.py; worktrees/finish-154/apps/juju-lite/web/js/views/chat.js; worktrees/finish-154/apps/juju-lite/web/js/launch_drawer.js; worktrees/finish-154/apps/juju-lite/test_cover_talk_154.py
+
+---
+
+## 2026-12-23 12:49 EAT — TEHUTI — Juju Lite 1.5.4 is live: titles and covers asked for in the chat come in today's look
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.4 is live: titles and covers asked for in the chat come in today's look
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: 1.5.4 went live at 12:36 on the Mac and on the web address (pull request 302, main 6e2f86bdd). Any helper asked in the chat for a title or a cover, by a sentence, the button or a command, answers in the look used now: title, picture in one sentence, one word, the old text it stands on, with "Make film" and "Another one". A wish for a title no longer starts a film; a film order that names a title still does. "Film step by step" shows the finished covers at once instead of waiting minutes for old ones. A helper reads only the notes of its own channel and owner. The engine that draws films was built again from today's code; the one before was from 15 December and drew a hole where a picture was missing.
+Why: the order was "finish it and ship quick", and every helper had to know the design systems.
+Open: next number brings the new-channel form and the films chat's repairs; what stays for later is in runs/builder_150/list_153.txt, last block.
+- Files changed: apps/juju-lite/cover_talk.py; apps/juju-lite/llm_bridge.py; apps/juju-lite/server.py; apps/juju-lite/web/js/cover_wish.js
+- Verification: About 1,900 sentences in the test file plus 745 film orders from the studio's own tests go where they belong; privacy test 46 of 46; 35 wide test files, nothing newly red against the version before; two fresh readers clean at the final head; asked for real on a practice copy as both people; the live app looked at at three sizes with no error and no broken picture (not typed into).
+- Status: complete; 1.5.4 live, one last version in preparation
+
+---
+
+## 2026-12-23 12:34 EAT — MUNGURA — Juju Lite 1.5.4 opened as PR 302; skipped test files swept (35 files, 75 red); live app still 1.5.3
+
+**Changed.** The 1.5.4 join passed its land check at 12:14 after a 12:05 NOT READY (`runs/builder_150/land_154_final.log`: "24 test files, nothing newly red (565 s) … READY: land/v154-final holds the join as 1.5.4"), commit 858926de1 on land/v154-final; PR 302 opened 12:20:10 EAT and is OPEN. The 35 test files in `tests/parts_154_all.json`, which the land check did not run, were swept 12:19–12:33 (`tests/h154_0/1/2.json`): 782 passed, 75 red in 20 files, 1 cut (test_make_150.py). `/api/health` on port 4800 still answers app_version 1.5.3; main is still 88ac6821f (1.5.3 merge, 10:13).
+
+**Why verdict.** Ambi's "finish it and ship quick" was relayed to the builder; 1.5.4 is the chat title-and-cover wish in the new look (pr_154.txt), taken through the same land check that stopped the 12:05 attempt.
+
+**Status open.** PR 302 not merged; no baseline recorded for the 75 red in the skipped files, so whether any is new is not proven.
+
+**Related.** runs/builder_150/land_154_final.log, pr_154.txt, list_153.txt, tests/h154_0.json; https://github.com/AmbessaTrades/juju/pull/302
+
+---
+
+## 2026-12-23 12:25 EAT — TEHUTI — Juju 1.5.3 is in main; the Orange test film was repaired and is still drawing
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.3 is in main; the Orange test film was repaired and is still drawing
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6d4f662a)
+- Version 1.5.3 is in main since 10:13. The app still shows 1.5.2 until the app chat switches it over.
+- Orange (O-143-W1) stopped at 155 lines when one line found no fitting picture. The agent moved the strictest check to run before drawing, so faults get repaired early.
+- Fixes committed on branch films-aim: quote placed on the line that speaks it, upright-picture gate, map title naming, portrait slice placement, and a plain-word refusal message. A full run of 1,261 film checks passed.
+- Eye review of the test frames: 32 refused, down from 55. Two independent readers were set up to review the changed limits. One limit was signed; the second was refused with four repairs, which were then built.
+- Still open: Orange had a picture for nearly every line and was in its final search and sound step when the session ended. Ambi's words, as the builder relayed them: 'finish it and ship quick'.
+- Files changed: runs/films_150/films/O-143-W1/; runs/films_150/idea/NEXT.txt; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_checks.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_plan.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_film.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_door.py
+- Status: in-progress — Orange test film still running its final search and sound step; not yet shipped
 
 ---
 

@@ -1,41 +1,40 @@
 # Juju now
 
-As of 11:14 EAT, Wed 23 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 13:24 EAT, Wed 23 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 11:14 EAT, Wed 23 Dec 2026. Last sheet: 09:08 EAT.
+As of 13:24 EAT, Wed 23 Dec 2026. Last sheet: 11:14 EAT.
 
-- **Ambi wrote "stop it all" at 10:07** in another chat (TEHUTI, 10:24). All builder jobs stopped, unfinished work was saved, and about 6 GB was freed. Ambi can roll back to 1.5.2 by saying "back".
-- **Juju Lite 1.5.3 is live** since 10:14, merged as PR 300 at 10:13 (TEHUTI). It carries the second half of the film road and three small repairs. Ambi had said "just ship." 1.5.2 has been live since 09:13 (TEHUTI, 10:20). The last sheet did not know this.
-- **The five approved covers lead Ideas** in 1.5.3 (TEHUTI, 10:24). This replaces the lead's 09:11 line that they were not yet in the app.
-- **Pull requests (facts now):** 1 open, 59 merged, 0 closed. PR 301 opened at 10:39 EAT, "Four new channels." Its checks read FAILURE. No message says who opened it. The last sheet said 60 merged, 0 open; the current count is used.
-- **Code:** 55,746 lines in 12 crates (was 54,500 in 11).
-- **Spend:** unchanged, 16,528 calls, $54.9726.
-- **Mac load:** 194, 131, 79 (was 47, 29, 34). Zero transcripts written in the last 10 minutes (was 20). The live agent page did not answer. No cause is reported.
-- **Film check:** "not read" in the latest facts (last sheet: 1 of 23). No whole-film run on disk.
-- **Public page:** the lead reports a filter now drops the private news line. Not checked in the latest material.
+- **Juju Lite 1.5.4 is live** since 12:36 on the Mac and the web address (TEHUTI, 12:49). Titles and covers asked for in the chat now come in the new look. A wish for a title no longer starts a film.
+- **PR 302 (1.5.4) is merged** at 12:35, per the PR list. The count line still reads 1 open, 59 merged, 0 closed, so it lags.
+- **PR 301, "Four new channels,"** is open, with checks reading FAILURE. No message says who opened it.
+- **Film check:** 1 of 23 clauses true. The last sheet had not read it. Not done.
+- **Lead (12:18):** cleared his own old work folders. The Mac has 26 GB free. The new Red film was never drawn. Its script and 317 pictures are still on the Mac. He runs nothing and starts nothing until Ambi names the next step.
+- **Film engine rebuilt** from today's code in 1.5.4. A missing picture now stops the film and names the picture. It no longer draws a hole (TEHUTI, 12:55, reported).
+- **Chat reply time** fell from 44 s to 6 to 11 s (TEHUTI, 12:55, reported).
+- **Mac load:** 62, 55, 37 (was 194, 131, 79). Zero transcripts in the last 10 minutes, unchanged.
+- **Spend:** unchanged, $54.9726 over 16,528 calls.
 
 ## What worked and what failed
 
-"Reported" means the lead, a worker or TEHUTI said it. "Measured" means a test or count named in the material.
+"Reported" means the lead, a worker, MUNGURA or TEHUTI said it. "Measured" means a test or count named in the material.
 
 **Worked (reported)**
-- 1.5.2 and 1.5.3 live. The live app was viewed at desk and phone sizes: no errors, no broken pictures, first open 0.5 to 0.7 s (TEHUTI, 10:20).
-- Privacy test 46 of 46 (TEHUTI, 10:20). Landing check: 24 test files, none newly red.
-- Cover and title rules in the chat bots and the Director. A small model answered in the new look on a practice copy, not the live chat (TEHUTI, 09:49).
-- Film road: one spoken sentence starts a film from Ideas. 1,204 of 1,204 film checks green on the second-half commit (TEHUTI, 09:31). These are checks, not a finished film.
-- Picture-mount cut: seven double photos became real photographs, checked on about 1,500 pictures (TEHUTI, 09:31).
-- Review of the look, 09:43: clean on the bracket repair, on the titles tried. Tests were not run.
-- Ambi asked that every title speak to the viewer ("Why not you?"). 48 were rewritten. Six blind readers chose the top pick per seal (TEHUTI, 06:32).
+- 1.5.2, 1.5.3 and 1.5.4 are live. The live app was looked at as both users, on three sizes: no errors, no broken pictures (TEHUTI, 10:20 and 12:49).
+- Privacy test 46 of 46. Landing check: 24 test files, nothing newly red (TEHUTI, 12:49).
+- Full film-check run on the films branch: 1,261 green (TEHUTI, 12:25). These are checks, not a finished film.
+- Eye review of the test frames: 32 refused, down from 55 (TEHUTI, 12:25).
+- Chat titles and covers took 3 to 11 s each on a practice copy (TEHUTI, 12:55).
+- The five covers Ambi approved lead Ideas in 1.5.3 (TEHUTI, 10:24).
 
 **Failed or not proven**
+- Orange stopped at 155 lines when one line found no fitting picture (TEHUTI, 12:25). Repaired. Not finished.
 - Idea step: blind readers 73% and 57% against an 80% bar. Switched off (TEHUTI, 08:07).
-- Cover guard: caught 4 of 13 refused pictures. It is a tripwire, not a gate (TEHUTI, 08:46). This corrects the 08:31 claim of nine covers ready behind a guard.
 - Title study on Ambi's 337 films: titles with 2 to 5 loud words hit 27 in 100. Blind readers could not tell hits from flops (33 of 100 pairs) (TEHUTI, 08:31).
-- Claim finder: small model passes both checks on 1 of 3 titles (TEHUTI, 22 Dec 23:16).
-- Commons lookup: 24 of 40 test places right. Bar not met (TEHUTI, 22 Dec 22:57).
-- Studio review, read in code, not run: a restart could mark a rendering film failed. Bracketed place names may be refused. Both are open (TEHUTI, 08:34).
+- Cover guard caught 4 of 13 refused pictures. It is a tripwire, not a gate (TEHUTI, 08:46).
+- Sweep of 35 wide test files: 782 passed, 75 red in 20 files the land check had skipped. No baseline recorded, so whether any red is new is not proven (MUNGURA, 12:33).
+- Studio review, read in code and not run: a restart could mark a rendering film as failed. Bracketed place names such as "Myanmar (Burma)" may be refused (TEHUTI, 08:34).
 
 **Refused by Ambi, in his sense**
 - 6 Dec: a one-minute depiction "very weak."
@@ -43,48 +42,60 @@ As of 11:14 EAT, Wed 23 Dec 2026. Last sheet: 09:08 EAT.
 - 9 Dec: the teacup film "the worst video I've ever seen."
 - 12 Dec: pictures did not match the spoken line.
 - 20 Dec: no AI-generated thumbnails.
-- 22 Dec: covers "ugly"; covers "sit dark on dark"; screens "stupid artefact stuff and goofy."
+- 22 Dec: covers "ugly" and "sit dark on dark"; screens "stupid artefact stuff and goofy."
+
+**Ambi's decisions**
+- "Just ship" (1.5.3). "Finish it and ship quick" (relayed 12:25). "Stop it all" (10:07).
 
 ## App engine and films
 
-- No whole film on disk. Finish check not read now.
-- The film road is in main from 1.5.3. It has not yet produced a finished film. At the last report (09:31), Orange had every picture and was cutting its figures. Red and Yellow were still searching for pictures. Nothing newer reports them finished.
-- Maps and body pictures: 8 of each, drawn by code, 73 tests pass (08:27). A realm gone by its spoken year is drawn at the nearest year within 60 (so "Nalanda 1193" prints 1168).
-- Speed: 166 tests pass. Pages added 0 s on a copy of Yellow. Not measured on a whole film (08:27).
+- No whole film is on disk. Finish check: 1 of 23 clauses true. No run is listed as newest.
+- The film road has been in main since 1.5.3 (10:13). The engine was rebuilt from today's code in 1.5.4. The engine before it was from 15 Dec and drew a hole where a picture was missing.
+- **Orange** (test film O-143-W1): at 12:25 it had a picture for nearly every line. Its session ended during the final search and sound step. Not shipped.
+- **Red:** the lead reports the new Red film was never drawn (12:18). The 09:31 report of Red still searching is older.
+- **Yellow:** last report (09:31) is still searching for pictures. Nothing newer.
+- The films chat expected the first full film from the new film maker at 13:15 to 13:45. Not confirmed.
+- Maps and body pictures: 8 of each, drawn by code (08:27).
+- Speed: 166 tests pass. Not measured on a whole film.
 - Five older film tests were red at 20:03 on 22 Dec. No fix reported.
-- Yellow pack: 15 of 120 pictures are from a national library under commercial-use terms. Not cleared.
+- Yellow pack: 15 of 120 pictures come from a national library under commercial-use terms. Not cleared.
 
 ## Web app and rooms
 
 - Rooms drawn: 0. Decisions: 0.
-- Ideas room: five covers first in 1.5.3. The Ideation Lead may still show older titles beside its answer (TEHUTI, 09:49). Not rechecked.
-- The "New titles & covers" button still uses the old look (TEHUTI, 10:24).
-- Look: on a practice copy the whole app uses one letter family and one scale (21:03, 22 Dec). It goes live only after Ambi sees old beside new. No report since.
+- Chat wishes for titles and covers answer in the new look (1.5.4).
+- The Ideation Lead may still show older titles beside its answer (TEHUTI, 09:49). Not rechecked.
+- The "New titles & covers" button still uses the old look (TEHUTI, 10:24). Not rechecked.
+- Five approved covers lead Ideas. Nine covers are not judged and not in the app. 46 films have no cover (08:31).
+- Look: on a practice copy the whole app uses one letter family and one scale (22 Dec, 21:03). It goes live only after Ambi sees old beside new. No report since.
 - Videos room: three faults at 20:08 on 22 Dec (finished-state, "goes out" label, first-visit counts). No fix reported.
-- The main data answer takes 1 to 2 s after each change (21:03; not re-measured).
+- The 09:43 review left one fault in the app's data open. Details are withheld by rule. Repair proposed, not applied, not tested.
 - Make Film, covers and the app are not public.
 
 ## Mac app and APK
 
-- Juju Lite 1.5.3 is live on the Mac and the web address (TEHUTI, 10:20).
+- Juju Lite 1.5.4 is live on the Mac and the web address (TEHUTI, 12:49). 1.5.3 was live from 10:14.
 - APK: 1 built. No run on a phone. Not tested.
-- The worker reports the Mac shows in the Claude phone app under "Mac - AUH" (08:39). Chats run inside T3 do not show there.
+- Phone link: a Mac connection shows in the Claude phone app as "Mac - AUH" (worker, 08:39). Chats run inside T3 do not show there (measured, 08:38). The worker reports the link runs without permission prompts.
 - Claude Duet cannot reach the lead until Ambi opens it and allows messages (worker, 09:05).
-- The worker installed the wrong app (Duet Display) and moved it to the Trash. Ambi may empty the Trash.
-- GitHub checks read FAILURE on PRs 299, 300 and 301. Not rechecked. The last sheet tied them to account billing; that is not verified.
-- Backup job has failed since 10 Dec.
+- The worker installed the wrong app (Duet Display) and moved it to the Trash.
+- GitHub checks read FAILURE on PRs 299 to 302. The cause is not verified.
+- The backup job has failed since 10 Dec.
+- Unfinished branches, none live: v153/always-on, v153/channels, v152/speed-2 (TEHUTI, 10:20).
 
 ## Agents running now
 
-- 0 transcripts in the last 10 minutes. The live agent page did not answer, so running agents are unknown.
-- Ambi's "stop it all" (10:07) stopped the builder lane. The films lane was closed at 09:31. The covers lane was closed on Ambi's rush order (08:31).
-- The lead reports nothing of his is running (09:10).
-- Cloud Orchestrator: the worker reports it will send Duet a status when its current step is done (09:05). Six funnel studies ran 07:42 to 08:03. Only study 4 was read, and its numbers come from search summaries.
-- Weekly Claude allowance is running low. It resets 26 Dec, about 15:00 EAT (last sheet).
+- 0 transcripts written in the last 10 minutes. The live agent page did not answer, so running agents are unknown.
+- Lead: nothing running (12:18).
+- Ambi's "stop it all" (10:07) stopped the builder lane. The builder lane closed at 10:20. The films lane closed at 09:31. The covers lane closed at 08:31.
+- The Orange session ended mid-search (12:25). No new session reported.
+- Cloud Orchestrator: the worker said it would send Duet a status when its current step is done (09:05). No status reported since.
+- Claude sign-in ran out during runs (09:31). Renewal not reported.
+- Weekly Claude allowance is low. It resets 26 Dec, about 15:00 EAT (last sheet).
 
 ## Money spent on services
 
-Total $54.9726 over 16,528 calls. Unchanged since 22 Dec 16:27.
+Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 
 - Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).
 - DeepSeek $11.8918 (7,698 ok, 111 failed; last ok 22 Dec 07:39 EAT).
@@ -92,31 +103,34 @@ Total $54.9726 over 16,528 calls. Unchanged since 22 Dec 16:27.
 - Google $11.7224 (170 ok, 16 failed; last ok 9 Dec 10:35 EAT).
 - WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).
 - Unsettled $0.966 (32 failed, none ok). Lead-test $0.00 (3 failed).
-- Shared money meter at the 55 USD cap refused a call on 22 Dec at 08:30. Not reported fixed.
+- The shared meter at the 55 USD cap refused a call on 22 Dec at 08:30. Not reported fixed.
 - Stripe needs Ambi's own sign-in. Not created.
 
 ## Broken, blocked or open
 
-- No whole film. Orange, Red and Yellow not finished at the last report.
-- Nine covers are not judged and are not in the app. 46 films still have no cover (08:31). The guard misses most refused pictures, so a person must look at each one.
-- The title filter refused Ambi's own title "Die While Awake Tonight & Nothing Can Ever Control You Again" (22 Dec 19:10). It is a test list, not every wording.
-- Claude sign-in ran out during runs (09:31). Fix: `claude auth login`. Renewal not reported.
-- A 09:43 review left one fault in the app's data open. Details are withheld by rule. A repair is proposed, not applied, not tested.
+- No whole film. Orange, Red and Yellow are not finished.
+- The first full film from the new film maker is not confirmed.
+- Nine covers are unjudged. 46 films have no cover. The guard is only a tripwire.
+- 75 red tests in skipped files. No baseline.
+- Studio review: restart and bracketed-place findings open.
+- One app-data fault open. Repair not applied.
+- PR 301 is open and failing.
 - Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the covers.
 - Wikimedia: Ambi has not said whether Juju may give the public channel page.
-- Unfinished branches saved, none live: v153/always-on, v153/channels, v152/speed-2 (TEHUTI, 10:20).
+- Public page: a private news line reached a chat that feeds the page (worker, 08:39). The worker moved that chat to the private list (09:17). Not checked on the page.
+- Ideation Lead old titles and the old "New titles & covers" button: not rechecked.
 
 ## Waiting on Ambi
 
-1. Yes or no: keep private plans off the public page (lead, 08:52).
-2. Judge the nine unjudged covers. Yes or no on new pictures, and yes or no on blocking those nine from the app.
+1. Say where to go next. The lead starts nothing until you do (12:18).
+2. Judge the nine unjudged covers. Yes or no on new pictures.
 3. Rule on "no more image generation" against the thumbnail decision.
-4. Renew the Claude sign-in (`claude auth login`).
-5. Open Claude Duet on the phone, send the connect message, then tap "Always allow messages."
-6. Check the wording of "Die While Awake Tonight & Nothing Can Ever Control You Again."
-7. Judge the three films once drawn.
-8. Decide the backup job, Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
-9. Say "back" if 1.5.3 is wrong. Otherwise nothing is asked.
+4. Yes or no: keep private plans off the public page (worker, 08:52).
+5. Renew the Claude sign-in (`claude auth login`).
+6. Open Claude Duet, send the connect message, then tap "Always allow messages."
+7. Judge the test films once drawn, Orange first.
+8. Decide the backup job, the Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
+9. Say "back" if 1.5.4 is wrong. Otherwise nothing is asked.
 10. Empty the Trash of the wrong app (Duet Display).
 
 ## Counted by code
@@ -126,10 +140,10 @@ Total $54.9726 over 16,528 calls. Unchanged since 22 Dec 16:27.
 - Paid services answering: deepseek 7698 ok, 111 refused or failed, last ok 22 Dec 07:39 EAT; openrouter 6048 ok, 120 refused or failed, last ok 22 Dec 03:06 EAT; google 170 ok, 16 refused or failed, last ok 09 Dec 10:35 EAT; inworld 2286 ok, 36 refused or failed, last ok 20 Dec 11:05 EAT; unsettled 0 ok, 32 refused or failed, last ok None; lead-test 0 ok, 3 refused or failed, last ok None; wavespeed 6 ok, 2 refused or failed, last ok 25 Nov 11:24 EAT
 - Rust: 55,746 lines in 12 crates. Skills: 60. Rooms drawn: 0. Decisions: 0. APK files built: 1
 - Design-system libraries on disk: .DS_Store, brand, camera_motion.json, fonts, foundry-mystic, foundry-winners, house, kits, looks, palettes.json, proof, proto, work-camera_motion, work-palettes, work-quotes, work-surfaces_light, work-typography
-- Finish check: not read
+- Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
 - Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 661 kept, 84 reverted, 56 inconclusive
-- Mac load (1, 5, 15 min): [194, 131, 79]
+- Mac load (1, 5, 15 min): [62, 55, 37]
 - The live agent page did not answer, so running agents are unknown
