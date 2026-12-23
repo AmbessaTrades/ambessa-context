@@ -1,29 +1,30 @@
 # Juju now
 
-As of 18:50 EAT, Wed 23 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 20:51 EAT, Wed 23 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 18:50 EAT, Wed 23 Dec 2026. Last sheet: 16:49 EAT, Wed 23 Dec 2026.
+As of 20:51 EAT, Wed 23 Dec 2026. Last sheet: 18:50 EAT, Wed 23 Dec 2026.
 
-- **Pull requests: not known now.** GitHub did not answer at 18:50. The last sheet said 1 open, 59 merged. PR 303 was merged at 14:44 (merge 690fe58ad).
-- **No new film run is reported.** The Orange run was still searching for picture lines at 15:49. Nothing later was reported about it.
-- **No new build is reported.** The newest landed work is Juju Lite 1.5.5, live since 14:52.
-- **Mac load:** 6, 5, 8 (was 3, 7, 10).
+- **Pull requests: not known.** GitHub did not answer at 20:51. Last sheet also said not known. PR 303 was merged at 14:44 (merge 690fe58ad). That is the newest merge in the commit list.
+- **No new film run is reported.** The Orange run was last reported at 15:49 still searching for picture lines. Nothing later says otherwise.
+- **No new build is reported.** Newest landed work is Juju Lite 1.5.5, live since 14:52.
+- **Mac load:** 5, 15, 28 (was 6, 5, 8). The 15-minute figure rose sharply.
+- **Agent transcripts written in the last 10 minutes:** 2 (was 0).
 - **Spend:** unchanged, $54.9726 over 16,528 calls.
-- **Message from the lead (12:18):** nothing of the lead's is running. The lead will not start anything until Ambi says where to go.
-- **New work, not Juju:** a worker reports (18:01) a DeepSeek chat page and CLI, `deepseek_agent_ui.py`. Tests pass 47 of 47 against a mock model. It has not run against the real model. Files are new and uncommitted.
+- **New, not Juju, reported by the lead (20:01 to 20:43):** the lead is building a correction checker for the repo. It read 1,092 lessons from Ambi's history and reduced them to 153 repeating mistakes. Only 27 are blocked today. The lead says it found the repo's own safety check has been crashing since 7 Dec. It is fixing that in a separate copy. Nothing reports it merged or live.
+- **DeepSeek chat page (worker, 18:01):** built, 47 of 47 tests pass against a mock model. Not run against the real model. Files new and uncommitted.
 
 ## What worked and what failed
 
-"Reported" means the lead, a worker, MUNGURA or TEHUTI said it. "Measured" means a test or count named in the material.
+"Reported" means the lead, a worker or TEHUTI said it. "Measured" means a test or count named in the material.
 
 **Worked (reported)**
 - Juju Lite 1.5.5 is live (TEHUTI, 14:52). Landed as PR 303, merge 690fe58ad (TEHUTI, 14:59).
 - Film name rules: 75 of 75 names, plus film and going-on tests, planted faults 3 of 3 (TEHUTI, 14:59).
 - 17 new name tests pass on the fix branch, 13 fail on base (TEHUTI, 15:49).
 - Film checks: 1,365 of 1,365 green on the join (TEHUTI, 13:44). Not a finished film.
-- Measured: 661 attempts kept, 84 reverted, 56 inconclusive (facts).
+- Lead's reading of Ambi's history: 1,092 lessons grouped into 153 repeating mistakes (lead, 20:43). Measured by count only; the lead has not reported how many are now blocked beyond 27.
 - DeepSeek chat page: 47 of 47 tests pass; headless Chrome walk against a mock model is clean (worker, 18:01). Judged clean by the worker, not by Ambi.
 
 **Failed or not proven**
@@ -32,6 +33,7 @@ As of 18:50 EAT, Wed 23 Dec 2026. Last sheet: 16:49 EAT, Wed 23 Dec 2026.
 - One film test went red under load and passed alone (TEHUTI, 13:44). Read as the busy Mac, not confirmed.
 - Sweep of 35 wide test files: 782 passed, 75 red in 20 files the land check had skipped. No baseline recorded (MUNGURA, 12:33). Not rechecked.
 - Open hole, found by a reader at 09:43: a second creator could copy an owner's idea through one door. Repair proposed, not applied (TEHUTI, 09:43). Not reported fixed.
+- The lead's correction checker: written and compiling at 20:35. Three checking agents still going at that time. Not reported working.
 - DeepSeek chat page: not run against the real model. Real tool calls, the Thinking switch, a real tunnel and Stop over https are not tested (worker, 18:01).
 
 **Refused by Ambi, in his sense**
@@ -72,14 +74,14 @@ As of 18:50 EAT, Wed 23 Dec 2026. Last sheet: 16:49 EAT, Wed 23 Dec 2026.
 - The Mac restarted at about 14:48 during the live look. The studio came back by itself (TEHUTI, 14:52).
 - APK: 1 built. No run on a phone. Not tested.
 - Phone link: Claude Duet could not reach the lead until Ambi allowed messages (worker, 09:05). Not reported fixed.
-- GitHub checks read FAILURE on PRs 299 to 303 at the last sheet. The cause is not verified. PR 301 was open and failing; its state now is not known.
+- GitHub checks read FAILURE on PRs 299 to 303 at an earlier sheet. The cause is not verified. PR state now is not known.
 - The backup job has failed since 10 Dec.
 - Unfinished branches, none live: v153/always-on, v152/speed-2 (TEHUTI, 10:20).
 
 ## Agents running now
 
-- Transcripts written in the last 10 minutes: 0 (facts). The live agent page did not answer, so running agents are unknown.
-- Lead: nothing running (12:18).
+- Live agent page did not answer. Running agents are unknown. Two agent transcripts were written in the last 10 minutes (facts), but whose they are is not known.
+- Lead: active from 20:01 to 20:43 on the correction checker. Last report at 20:43. Nothing after it.
 - The Orange film run was last reported running at 15:49. Not confirmed since.
 - The builder lane and the fixer fleet were still running at 14:52 (TEHUTI). Nothing later reports them finished.
 - Ambi asked the builder chat not to be woken again (TEHUTI, 15:49). Respect this.
@@ -108,7 +110,8 @@ Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 - 75 red tests in skipped files. No baseline.
 - Studio review: restart and bracketed-place findings open. Not rechecked.
 - One hole open: a second creator could copy an owner's idea through one door. Repair proposed, not applied.
-- PR state unknown at 18:50 (GitHub did not answer).
+- PR state unknown at 20:51 (GitHub did not answer).
+- Repo safety check reported crashing since 7 Dec (lead, 20:09). Fix in a separate copy. Not reported merged.
 - Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the covers.
 - Wikimedia: Ambi has not said whether Juju may give the public channel page.
 - Disk: 18 GB free during the Orange run; drawing needs 25 GB. Later reported 50 GB free.
@@ -116,7 +119,7 @@ Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 
 ## Waiting on Ambi
 
-1. Say where to go next. The lead starts nothing until you do (12:18).
+1. Say where to go next. The lead starts nothing until you do (12:18, not changed since).
 2. Judge the nine unjudged covers. Yes or no on new pictures.
 3. Rule on "no more image generation" against the thumbnail decision.
 4. Decide whether the older Red film (gJnWf8kQ1XE) stays public. It may publish at 02:15 with made-up book text.
@@ -125,7 +128,8 @@ Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 7. Judge the test films once drawn, Orange first.
 8. Decide the backup job, the Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
 9. Decide whether the DeepSeek chat page is kept, and whether it runs on Colab or the Mac.
-10. Say "back" if 1.5.5 is wrong. Otherwise nothing is asked.
+10. Decide whether the lead's correction checker, which blocks repeated mistakes, goes into the repo.
+11. Say "back" if 1.5.5 is wrong. Otherwise nothing is asked.
 
 ## Counted by code
 
@@ -137,7 +141,7 @@ Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
-- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
+- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 2
 - Logged attempts: 661 kept, 84 reverted, 56 inconclusive
-- Mac load (1, 5, 15 min): [6, 5, 8]
+- Mac load (1, 5, 15 min): [5, 15, 28]
 - The live agent page did not answer, so running agents are unknown

@@ -1,5 +1,5 @@
 {
- "as_of": "18:50 EAT, Wed 23 Dec 2026",
+ "as_of": "20:51 EAT, Wed 23 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": null,
@@ -149,12 +149,12 @@
   {
    "clause": "trunk.no_open_prs",
    "ok": false,
-   "detail": "6 open pull requests"
+   "detail": "gh failed: error connecting to api.github.com\ncheck your internet connection or https://git open pull requests"
   },
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 49"
+   "detail": "git fetch failed, so origin/main is not known: fatal: unable to access 'https://github.com/AmbessaTrades/juju.git/': Could not resolve host: github.com"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -263,11 +263,11 @@
   }
  ],
  "newest_runs": "",
- "live_agents": 0,
+ "live_agents": 2,
  "load": [
-  6,
   5,
-  8
+  15,
+  28
  ],
  "sheet_written": true
 }
