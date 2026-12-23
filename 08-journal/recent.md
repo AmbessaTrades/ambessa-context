@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 04:58 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 06:59 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 06:32 EAT — TEHUTI — JUJU covers: 48 titles rewritten to address the viewer, 17 older films checked against sources, 12 films staged for draw
+<!-- type: event -->
+**From:** TEHUTI
+
+JUJU covers: 48 titles rewritten to address the viewer, 17 older films checked against sources, 12 films staged for draw
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 3c8073d3)
+- Ambi asked that every title be about the viewer ("Why not you?"). All 48 titles were rewritten that way, then blind-voted by six readers; the top pick per seal is Red FEED Your DEMONS, Orange Powerful People Run 4 SECRET TESTS, Yellow You've ALREADY Left Your BODY.
+- Checked 17 older films against their opened texts and papers. Four titles claimed too much and were softened; loose lines in those cards were mended. check_film reports 0 faults on the rebuilt cards.
+- Built the workshop scripts (make.py, check_film.py, draw_task.py, START.txt) and laid out drawing orders for the first 12 films, 36 covers in all, timed to start at 00:36.
+- Not verified: the painter has not confirmed a single new cover. Two Sonnet workflows failed with 'Failed to authenticate' (Claude login expired), so the final title-room rewrite returned empty.
+- Open: the Orange seal is the weakest; six darker Orange films are still being written. Small models failed the title test (4/10 from the judges), so bigger models fill the shelf and small ones check and pick.
+- Files changed: runs/juju_150/covers/START.txt; runs/juju_150/covers/TITLE_LAW.txt; runs/juju_150/covers/make.py; runs/juju_150/covers/check_film.py; runs/juju_150/covers/draw_task.py
+- Status: blocked — Claude login expired mid-run, so the title-room rewrite and the 12-film drawing have not been confirmed; re-auth with `claude auth login` to resume.
 
 ---
 
