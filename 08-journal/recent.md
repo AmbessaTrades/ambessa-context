@@ -1,6 +1,61 @@
 # Juju day log, newest first
 
-Rebuilt 13:24 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 16:49 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 15:49 EAT — TEHUTI — Juju 1.5.5 film-picture fixes landed; Orange test film still being drawn
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.5 film-picture fixes landed; Orange test film still being drawn
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6d4f662a)
+- Ambi asked the builder to fix the picture-matching rules for films. Fixes covered name mix-ups, 'of' names, rank words in titles, and closer-look crops that loosened pictures that already fit the screen.
+- Each builder commit was checked against its test cases before landing. Eleven Sonnet helpers wrote and ran tests: 17 new name tests pass on the fix branch (13 fail on base). The builder landed 1.5.5 as PR 303 (merge 690fe58ad).
+- A Mac restart and a T3 server restart stopped the Orange film run. It was restarted from the landed version and is still searching for its last picture lines, then sound and drawing.
+- Disk fell to 18 GB free during the run; drawing needs 25 GB. Space was reported at 50 GB free later. The Orange film is not yet drawn or watched end to end.
+- Open: the Red film (gJnWf8kQ1XE) may publish around 02:15 with nine book pages carrying made-up text. Ambi was told he can set it to Private in YouTube Studio. Ambi then asked the builder chat not to be woken again.
+- Files changed: ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_look.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_checks.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_plan.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/test_names_155.py; ~/.t3/worktrees/juju/films-aim/apps/juju-lite/test_film_150.py; runs/films_150/go_on.sh; runs/films_150/wait_big.sh
+- Status: in-progress — fixes landed as 1.5.5; Orange test film still searching for pictures and not yet drawn or watched
+
+---
+
+## 2026-12-23 14:59 EAT — TEHUTI — Juju 1.5.5 landed: film name and round repairs, new-channel helper fixes, PR 303 merged
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.5 landed: film name and round repairs, new-channel helper fixes, PR 303 merged
+- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session 5826c313)
+- Ambi asked to land the film name rules and round-keeping repairs (v155/both), plus new-channel fixes, then go live. Film head 3193a7654 then cd360049c: 75/75 names, film and going_on tests, planted faults 3/3.
+- New-channel helper fixed: borrowed colour opens nothing in shelf tools; step-by-step film no longer takes covers from the colour it borrows. Test added in test_new_channel_153.py.
+- Files changed: worktrees/channels-154/apps/juju-lite/llm_bridge.py; worktrees/channels-154/apps/juju-lite/pipeline.py; worktrees/channels-154/apps/juju-lite/test_new_channel_153.py
+
+---
+
+## 2026-12-23 14:52 EAT — TEHUTI — Juju Lite 1.5.5 live: new channel in four answers, films no longer stop for a few lines
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.5 live: new channel in four answers, films no longer stop for a few lines
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Changed: 1.5.5 is live on the Mac and on the second creator's page (main 690fe58ad, PR 303). A new channel is made in four answers with its own colour and opens nothing of the channel whose look it borrows. A film no longer stops because a few lines found no picture (two threshold changes, each signed by readers who did not write them). Why/verdict: ordered "finish it" with a fleet of 11 Sonnet. Status/open: no whole film from the new film road yet; no new Juju work until Ambi says. The Mac restarted at about 14:48 during the live look; the studio came back by itself. Way back: python3 runs/builder_150/tools/golive.py back 1223_144520. Related: runs/builder_150/list_153.txt. Harness: Claude Code.
+- Status: complete: live on 1.5.5; live screen look still to be done after the restart
+
+---
+
+## 2026-12-23 13:44 EAT — TEHUTI — Juju 1.5.5 films and new-channel fixes committed and readied; not yet live
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.5 films and new-channel fixes committed and readied; not yet live
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi's order: fix the film road so a line with no picture doesn't stop the film, tall portraits stay whole, and a cut-off film resumes. Films chat committed 975f10c78 on v154/films-aim, unpushed.
+- Reader 3 found one bug: a cut-off try counted as made. Repaired as the reader wrote it; the new check fails on the old code. Films chat reports 1,365 of 1,365 tests green on the join.
+- New-channel fixes committed in channels-154: a borrowed colour no longer opens the source channel's folders, titles, commands or names. Ambi's screenshots checked: form and own colour look right.
+- Second new-channel reader found a ruler-portrait fault; the film repairs and this were joined with no merge clash. One film test went red under load and passed alone, so it was the busy Mac.
+- Still open: no whole film has come out of this road yet; Orange is on its second round of pictures; landing checks and the fixer fleet are still running. Nothing is live beyond 1.5.4.
+- Files changed: ~/.t3/worktrees/juju/films-aim/apps/juju-lite/cinema_make.py; worktrees/channels-154/apps/juju-lite/server.py; worktrees/channels-154/apps/juju-lite/web/js/looks.js; runs/films_150/checks/last/pr_text.md
+- Status: in-progress — new-channel and film fixes are committed and joined, but landing checks and the final readers are still running, so nothing is live
 
 ---
 

@@ -1,8 +1,20 @@
 {
- "as_of": "13:24 EAT, Wed 23 Dec 2026",
+ "as_of": "16:49 EAT, Wed 23 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 303,
+   "title": "Juju Lite 1.5.5: Make a new channel in four answers, with its own colour. A film no longer stops because a few lines found no picture, and faces stay whole. [skip ci]",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-23T11:44:03Z",
+   "merged": "2026-12-23T11:44:18Z",
+   "added": 3844,
+   "removed": 486
+  },
   {
    "number": 302,
    "title": "Juju Lite 1.5.4: Ask for a title and a cover in the chat and you get one in your new look. A film starts from your finished covers first. [skip ci]",
@@ -764,19 +776,6 @@
    "merged": "2026-12-14T06:06:24Z",
    "added": 4350,
    "removed": 85
-  },
-  {
-   "number": 243,
-   "title": "feat(juju-lite): human Director chat, live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T05:49:02Z",
-   "merged": "2026-12-14T05:49:43Z",
-   "added": 1475,
-   "removed": 93
   }
  ],
  "ledger": {
@@ -905,18 +904,18 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "6e2f86bdd 23 Dec 12:35 Merge pull request #302 from AmbessaTrades/land/v154-final",
-  "858926de1 23 Dec 12:19 Juju Lite 1.5.4: Ask for a title and a cover in the chat and you get one in your new look. A film starts from your finished covers first. [skip ci]",
-  "0a5a6c272 23 Dec 12:04 Juju Lite: 1,100 combinations of a film order and a title go where they belong [skip ci]",
-  "9ffdc8727 23 Dec 12:02 Juju Lite: 'use that title for my next video' without an idea before it goes its old way [skip ci]",
-  "80a0b9ffc 23 Dec 12:01 Juju Lite: 'make a video of it' right after an idea is about that idea [skip ci]",
-  "2af144c61 23 Dec 11:59 Juju Lite: right after an idea an order for a film of another colour stays an order [skip ci]",
-  "728c610bf 23 Dec 11:55 Juju Lite: three tests of the older picker know that a finished idea stands alone and that a brainstorm is a wish for a title [skip ci]",
-  "5d7f62e54 23 Dec 11:52 Juju Lite: an order from Ideas stays an order, 'make this film' takes the last idea, a question starts no film [skip ci]",
-  "f3f7bbc93 23 Dec 11:50 Juju Lite: long notes behind the button stay a wish for a title; one finished idea is shown at once instead of waiting for older sets [skip ci]",
-  "4e578833e 23 Dec 11:48 Juju Lite: the test of the commands' words knows what /forge brings now [skip ci]",
-  "37869f70b 23 Dec 11:43 Juju Lite: 'use this one' brings the idea back with its film button; another one keeps the colour of the last idea [skip ci]",
-  "efed1ab47 23 Dec 11:40 Juju Lite: a title asked for beside a film is a title, a film order that names a title is a film; a helper reads the notes of his channel and its owner alone; he may say that it was no wish [skip ci]"
+  "690fe58ad 23 Dec 14:44 Merge pull request #303 from AmbessaTrades/land/v155-both",
+  "7b03012d4 23 Dec 14:43 Juju Lite 1.5.5: Make a new channel in four answers, with its own colour. A film no longer stops because a few lines found no picture, and faces stay whole. [skip ci]",
+  "5747582e7 23 Dec 14:30 Join: a new channel's films take no borrowed covers [skip ci]",
+  "7b840588a 23 Dec 14:30 New channels: a step-by-step film never takes covers from the colour it borrowed, even when a title is the same (reader) [skip ci]",
+  "81f662cb6 23 Dec 14:23 Join: the new channel mends from its readers [skip ci]",
+  "36c3282ae 23 Dec 14:23 New channels: talk that only mentions covers or titles reaches the helper; a request starts with its verb (reader) [skip ci]",
+  "3687e5ab8 23 Dec 14:22 Join: film repairs, a line without a picture no longer stops the film [skip ci]",
+  "2d7df3515 23 Dec 14:22 Join: the new channel in four answers, with its own colour in every room [skip ci]",
+  "637451cb7 23 Dec 14:21 New channels: a step-by-step film says there is no cover yet instead of announcing three it did not make (reader) [skip ci]",
+  "2225204e2 23 Dec 14:16 films: a closer look loosens nothing that fits the screen, neither in the check nor in the placing (signer of the landing) [skip ci]",
+  "5154d18be 23 Dec 14:10 New channels: a borrowed colour opens nothing in the older chat helpers, tools, /make or the vault; only a colour its maker has can be borrowed (readers) [skip ci]",
+  "cd360049c 23 Dec 14:03 films: of may join one man when the plan knows only him; a picture titled after the other man of a wish is not lent (readers of the landing) [skip ci]"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -930,7 +929,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 42"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 43"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -975,7 +974,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 6e2f86b with 42, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 690fe58 with 43, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1041,9 +1040,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  62,
-  55,
-  37
+  3,
+  7,
+  10
  ],
  "sheet_written": true
 }
