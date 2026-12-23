@@ -1,6 +1,48 @@
 # Juju day log, newest first
 
-Rebuilt 20:51 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 22:54 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 22:54 EAT — TEHUTI — Juju: mistakes that came back are now refused on save and before the command, in every harness
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju: mistakes that came back are now refused on save and before the command, in every harness
+- Harness: Claude Code (claude-sonnet-5-6)
+- What happened: Changed: three weeks of chats, logs and fix notes (1,092 lessons) became contracts/corrections.json (152 rows) plus crates/juju-correct: ten checks on every save and four command refusals (Claude, Antigravity, Hermes once approved). Skill juju-correct; `scripts/juju-correct before <surface>` before showing anything. PR 304 merged; main at c688e991f. auh-guard no longer refuses text inside heredocs (tubeloop commit).
+Why-verdict: Ambi's order that every correction becomes something that stops it repeating (method: Lauren Tan's /correct, cursor/plugins pstack). Only a few rows are fully held; most are listed with who should build the block.
+Status-open: Hermes hook needs one approval in a terminal chat. GitHub checks cannot run (billing). A stale git lock had blocked saves in the Juju main folder since 15:01; moved aside. The private backup (tubeloop-private) skipped a save, over its size guard.
+Related: Harness: claude-code (Sonnet 5.6).
+- Files changed: juju/contracts/corrections.json; juju/crates/juju-correct/; juju/scripts/githooks/; juju/.claude/settings.json; juju/.agents/hooks.json; juju/AGENTS.md; ~/.hermes/HERMES.md; ~/.hermes/SOUL.md; ~/AUH/claude-mods/auh-guard/hooks/rules.ts
+- Verification: 15 crate tests; replay over 250 commits and 93,027 past agent commands; planted mistake refused in the real repo; a real Claude run was refused; juju law lint 10/10.
+- Status: complete: merged and switched on; Hermes approval and the unbuilt rows remain
+
+---
+
+## 2026-12-23 21:53 EAT — TEHUTI — Turn three weeks of corrections into a checker that blocks repeat mistakes (juju-correct)
+<!-- type: event -->
+**From:** TEHUTI
+
+Turn three weeks of corrections into a checker that blocks repeat mistakes (juju-correct)
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session acfd1e3f)
+- Ambi asked: mine the last 2-3 weeks of corrections and mistakes, turn each into a lesson, and make sure the agent can never repeat it (Poteto's pstack 'correct' approach).
+- Mined about 1,300 back-and-forths and 154 admitted mistakes. Readers reduced 1,092 lessons to 153 recurring mistakes; only 27 were blocked before this work.
+- Built juju-correct (Rust) on branch feat/never-twice: save check, command blocker, lesson table, skill pack. Replay over 250 saves; 14 tests pass; 10 break cases behave.
+- Two fresh reviewers found holes (save check never switched on, blocker gaps); fixed. Pushed to origin/feat/never-twice. Not merged; not yet switched on for every chat. Second review still running.
+- Files changed: ~/.t3/worktrees/juju/never-twice/crates/juju-correct/src/guard.rs; ~/.t3/worktrees/juju/never-twice/crates/juju-correct/src/rules.rs; ~/.t3/worktrees/juju/never-twice/crates/juju-correct/src/ledger.rs; ~/.t3/worktrees/juju/never-twice/crates/juju-correct/src/main.rs; ~/.t3/worktrees/juju/never-twice/crates/juju-skills/packs/juju-correct/SKILL.md; ~/AUH/claude-mods/auh-guard/hooks/rules.ts; ~/AUH/claude-mods/auh-guard/tests/guard.test.ts
+- Status: in-progress — checker built and pushed to a side branch; awaiting final review before merge and switch-on
+
+---
+
+## 2026-12-23 20:56 EAT — TEHUTI — Juju films lane closed: film road landed in 1.5.5, test film parked
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films lane closed: film road landed in 1.5.5, test film parked
+- Harness: Claude Code
+- What happened: undefined
+- Status: undefined
 
 ---
 
