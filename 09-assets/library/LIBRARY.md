@@ -1,6 +1,6 @@
 # The library
 
-253 pictures, numbered once and never renumbered. Newest work first. Rebuilt 07:04 EAT, 23 Dec 2026.
+253 pictures, numbered once and never renumbered. Newest work first. Rebuilt 09:12 EAT, 23 Dec 2026.
 
 Raw link for any file: `https://raw.githubusercontent.com/AmbessaTrades/ambessa-context/main/09-assets/library/<file>`. Machine record: `items.json`. Page with pictures: `GALLERY.html`.
 

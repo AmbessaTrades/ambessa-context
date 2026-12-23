@@ -1,10 +1,11 @@
 # Pull requests on the private Juju repo
 
-As of 06:59 EAT, Wed 23 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 09:08 EAT, Wed 23 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 299 | merged | failure | Juju Lite 1.5.2: Say which film you want and every room shows what it is doing. Rooms open at once, words are plain, and on the phone nothing is hidden. [skip ci] | +56376 -13770 |
 | 298 | merged | failure | Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet. | +1385 -8 |
 | 297 | merged | failure | Juju Lite 1.5.0: opens at once, loses nothing, updates without interrupting anybody | +21668 -687 |
 | 296 | merged | failure, skipped | fix(juju-lite): 6x parallel verified MP4 download, preload=none & fast delivery copies (gold-44) | +680 -96 |
@@ -45,7 +46,7 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 261 | merged | failure, skipped | fix(juju-lite 1.4.3): always-on macOS LaunchAgent + self-healing auto-reconnect boot | +790 -29 |
 | 260 | merged | failure, skipped | fix(juju-lite): migrate preexisting SQLite DBs cleanly before creating idx_channels_joint_code (1.4.3) | +56 -1 |
 | 259 | merged | failure, skipped |  | +4199 -109 |
-| 258 | merged | failure, skipped | feat(juju-lite 1.4.3): persistent C1/C2/C3/custom cover swap & Calendar YouTube visibility states (zero strikethrough) | +981 -75 |
+| 258 | merged | failure, skipped |  | +981 -75 |
 | 257 | merged | failure, skipped | fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates | +801 -51 |
 | 256 | merged | failure, skipped | fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard) | +400 -31 |
 | 255 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler | +19487 -920 |
@@ -64,7 +65,41 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 242 | merged | failure, skipped | feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup | +1365 -179 |
 | 241 | merged | failure, skipped |  | +11634 -2187 |
 | 240 | merged | failure, skipped | feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test | +69 -1 |
-| 239 | closed | failure, skipped | fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync | +127 -7 |
+
+## 299. Juju Lite 1.5.2: Say which film you want and every room shows what it is doing. Rooms open at once, words are plain, and on the phone nothing is hidden. [skip ci]
+
+Two halves that belong together: the calmer, faster app and the film road behind its buttons. One version, tested as one.
+
+**What a person notices**
+
+- Every room starts on the same line and edge, with one letter family, eight letter sizes, four corners, one set of gaps, and one clear main button. Buttons say what they do and each has a help line (hover, keyboard focus, long press).
+- Rooms open in 20 to 100 ms on a loaded computer; a room one comes back to is there at once and always shows the newest state. On a slow line (1.6 Mbit) the first screen stands after 4 s instead of 15, because rooms nobody opened wait their turn.
+- One sentence in the chat, a title in Ideas or the Make films panel starts a film: a claim from a real old book, a script from it, the voice, the pictures, the drawing.
+- A film in the making says the same in every room: what it does now or what it waits for. It has its own buttons there: Stop, Go on, Send my recording. A film that is not made is never called finished, and deleting one stops its maker.
+- A paid voice is never bought by itself. The film road uses a recording or our own voice and waits when there is neither.
+- A finished film says "Finished" on the board, its yes is the main button, and a film already set on YouTube stands under "On YouTube".
+- An update shows two to three seconds after opening instead of sixteen, with one reload and nothing typed lost. The studio opens its door at once after a restart, and films that were running are taken up again, each one once.
+- On the phone nothing is cut or hidden; with the keyboard up the message box and Send stay in sight. After signing out nothing of the last person stays on the screen.
+
+**How**
+
+- `film_road.js` is the one place that knows what a film in the making can be asked; the board, the list, the steps, the chat card and the film's page all ask it. The server asks the film maker's own note in the film's folder (`make.json`), never an old event.
+- `pipeline.advance_video` leaves a film alone while its maker has it in hand, whoever asks (a press, the automatic loop, the chat).
+- A recording that cannot be read leaves nothing behind and never replaces a good one.
+- `scripts/juju_one_hand.py` keeps letters, corners, gaps and heights on one scale (0 places off); `scripts/juju_words_lint.py` keeps the sentences plain; both prove themselves with planted faults.
+- Kept answers per person carry a stamp of everything they were made from; the check of the house documents needs 0.9 s of processor time instead of 9 and no longer stands in anybody's way.
+- What the app remembers about a film file hangs on inode and change time too, so another film can never pass for it.
+- One style file made at the start of the server; `test_css_bundle_152.py` proves it says what the separate files say.
+
+**Tried by hand on a practice copy:** Stop, Go on, a file that is no recording, a good recording, delete, every room as both people on a large screen, a small laptop and a phone.
+
+**Tests:** the whole suite (179 files) ran on the join of both halves; what was newly red is repaired, and the last changes were run again by their own files.
+
+**Read by fresh readers who wrote none of it.** Four rounds on the app half (27, 11, 8 and 4 findings, all repaired; the last four are in the last commits), and the film road had its own rounds. The last round found nothing in the studio half.
+
+**Checks that changed with the app, and why:** a page of an old book is only shown when a real page is there, so two older checks ask for that; the bench measures the studio once it is warm, because the studio now answers while it is still warming up; `test_mobile_remote_css_untouched_by_this_lane` compared a style file with an old commit and is gone.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 298. Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet.
 
@@ -99,7 +134,6 @@ Merging changes nothing for anybody; going live is a step of its own.
 - **An update waits for the person.** A page never turns while somebody has words standing in a box; a button says a new version is there. An upload goes on by itself across a restart (58 MB, stopped at 41 %, arrived byte for byte, twice).
 - **Buttons that could not be used work again.** Deleting with a typed word, connecting YouTube, a second upload of the same film, asking for a change on a finished film, and refreshing Breakouts.
 - **The web address keeps its word while the studio is away.** A cover or title changed in that time waits and goes in; before it was thrown away after the page had said "saved". Names of channels a person has no part in stay hidden there too, and her own words stay as she wrote them. Only the film of today is handed out, and never half of one that is still being made.
-- **The money page says what it counts.** Without YouTube's own report it shows the new views of the days counted so far and says so. Money per view only appears from a real report.
 
 ## How
 
@@ -767,7 +801,7 @@ Ships **Juju Lite `1.4.3`** Strict Multi-Channel Isolation + Bidirectional Passc
   - `test_living_harness_20_143.py` + `test_visual_admin_2026.py` (**19/19**)
   - `test_bugs_owner_scope_143.py` + `test_juju_143_autonomous_studio_os.py` (**31/31**)
 
-## 258. feat(juju-lite 1.4.3): persistent C1/C2/C3/custom cover swap & Calendar YouTube visibility states (zero strikethrough)
+## 258. 
 
 ## Summary
 Closes two live **Juju Lite `1.4.3`** UX defects caught while scheduling Batch-3 films (`R-143-W4`, `R-143-W5`):
@@ -1173,52 +1207,3 @@ Permanent Cinema Core + Spiritual Ear + 5x Speedup (Overlord Directive 18):
 - `python3 scripts/juju_law_lint.py`: `8/8 passed`
 - `python3 scripts/overlord_canary.py --fast --branch-only`: `CANARY: PASS` (`0` Tier-0 protected files touched)
 - `seals_bridge.get_seals_catalog("red")` returns all `7` new `R-143-W1..W7` rows (`21` thumbs + full `concept_brief`s); `get_seals_catalog("yellow")` returns `0` RedSeal leaks.
-
-## 239. fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync
-
-Maker: claude-code-opus-5.5-lead
-
-## What changes
-
-1. **`db.read_app_version`** now reads line 1 of `apps/juju-lite/VERSION`.
-   - Since 1.4.3, that file carries a release note on line 2. The old code required the whole file to be `X.Y.Z`, so it fell back to `"1.3.6"`.
-   - On every start it then wrote 1.3.6 into `workspace_settings.app_version` and into the Formula labels of the channel style guides. The app flipped versions and showed a false **"Updated to v1.3.6"** toast over the Chat composer.
-   - `scripts/bump_version.py` now uses the same line-1 rule as `server._read_app_version`, and `--bump` writes only the new version line.
-2. **Version labels at the end of a sentence** (`_DYN_SEALS_VER_RE`, `_DYN_NAMED_SEAL_VER_RE`, `_DYN_FORMULA_VER_RE`) now get synced too.
-   - The path guard refused any version followed by a dot. That left `"..., Formula 1.2.6. Hunt verified primary sources"` in all ten built-in agents, visible on Craft › brain instructions.
-   - A dot now blocks the rewrite only when a word character follows it, so `1.2.6.md` and `1.3.5.1` stay untouched.
-
-## Measured on a copy of the live database (the next restart of :4800 will do exactly this)
-
-- `workspace_settings.app_version` goes from 1.3.6 to **1.4.3**.
-- Each of the 3 channel style guides has two "Formula 1.3.6" headings; they become 1.4.3.
-- Ten agent instructions change from "Formula 1.2.6." to "Formula 1.4.3.".
-- Nothing else changes.
-- The 145-screen walk on the private copy shows the toast gone from Chat at 1440×900. The "Formula 1.2.6" stale-copy hits go from 5 to 0 after a restart.
-
-## Tests
-
-- `test_app_version_one_source_143.py`: 4 red before the fix, now 5 green.
-  - Line-1 read.
-  - Fallback when no version is present.
-  - db and server agree.
-  - The seed stores 1.4.3.
-  - The bump tool works on a two-line file.
-- `test_version_label_sentence_end_143.py`: red, now green. It covers the sentence-end rewrite and checks that file names and longer versions are left alone.
-- `test_setup_version_and_autoupdate_141.py`: green. 11 passed in total.
-- `juju_law_lint.py`: 8/8.
-
-## Red before and after this PR (not caused by it; checked on the commit before the fix)
-
-- `test_v140_launch_backend::test_version_is_140_and_the_law_version_stays_126` and `test_morning_3channel_multiuser_126::{test_version_file_is_the_one_source, test_workspace_settings_carry_the_version}` hard-code `"1.4.0"`. Before the fix the last one read 1.3.6; now it reads 1.4.3.
-- `test_morning_3channel_multiuser_126::test_gold_cleanup_fixes_the_dec9_rows_and_is_idempotent`, `test_w2_settings_numbers_gold_126::test_header_pill_is_formula_14_and_one_line` and `test_v140_launch_backend::test_seals_skills_and_harvester_enforce_half_european_shelf_cap` fail the same way before and after.
-
-## Open (not changed here)
-
-`migrate_dynamic_version_sync` silently skips skills and knowledge items. It queries columns those tables do not have (`skills.description`, `knowledge_items.title`), and `except sqlite3.OperationalError: pass` hides the error.
-
-## CI
-
-GitHub Actions cannot start any job on this account (billing: "the account is at its limit"). The merge door waits for green checks.
-
-🤖 Generated with [Claude Code](https://claude.com/claude-code)

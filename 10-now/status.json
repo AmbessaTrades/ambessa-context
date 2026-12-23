@@ -1,8 +1,20 @@
 {
- "as_of": "06:59 EAT, Wed 23 Dec 2026",
+ "as_of": "09:08 EAT, Wed 23 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 299,
+   "title": "Juju Lite 1.5.2: Say which film you want and every room shows what it is doing. Rooms open at once, words are plain, and on the phone nothing is hidden. [skip ci]",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-23T06:00:40Z",
+   "merged": "2026-12-23T06:07:34Z",
+   "added": 56376,
+   "removed": 13770
+  },
   {
    "number": 298,
    "title": "Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet.",
@@ -523,7 +535,7 @@
   },
   {
    "number": 258,
-   "title": "feat(juju-lite 1.4.3): persistent C1/C2/C3/custom cover swap & Calendar YouTube visibility states (zero strikethrough)",
+   "title": "",
    "state": "MERGED",
    "checks": [
     "FAILURE",
@@ -767,19 +779,6 @@
    "merged": "2026-12-13T23:20:18Z",
    "added": 69,
    "removed": 1
-  },
-  {
-   "number": 239,
-   "title": "fix(juju-lite): one version number again — the app stops flipping to 1.3.6; sentence-end version labels sync",
-   "state": "CLOSED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T22:00:09Z",
-   "merged": null,
-   "added": 127,
-   "removed": 7
   }
  ],
  "ledger": {
@@ -917,16 +916,132 @@
   "5f9bcf0c0 22 Dec 17:47 Juju Lite 1.5.0: a film sent through the page beats every older one on the web shelf, and the archive button notes what it cleared [skip ci]",
   "efc67c691 22 Dec 17:38 Juju Lite 1.5.0: the web shelf remembers when its film is old, so clearing files later never brings it back [skip ci]"
  ],
- "finish_check": "not read",
+ "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
- "attempts": "656 kept, 83 reverted, 56 inconclusive",
- "clauses": [],
- "newest_runs": "",
- "live_agents": 14,
- "load": [
-  156,
-  108,
-  81
+ "attempts": "661 kept, 84 reverted, 56 inconclusive",
+ "clauses": [
+  {
+   "clause": "trunk.no_open_prs",
+   "ok": false,
+   "detail": "5 open pull requests"
+  },
+  {
+   "clause": "trunk.main_is_origin_and_clean",
+   "ok": false,
+   "detail": "branch main, ahead 0, behind 372, uncommitted files outside runs/ 42"
+  },
+  {
+   "clause": "trunk.gate_open_at_head",
+   "ok": false,
+   "detail": "no receipt; make it: scripts/exit-predicate gate"
+  },
+  {
+   "clause": "app.server_answers",
+   "ok": true,
+   "detail": "/api/health (local page) gave {\"ok\":true} 200"
+  },
+  {
+   "clause": "app.core_rooms_walked_live_both_sizes",
+   "ok": false,
+   "detail": "0 of 22 room and size pairs pressed; no walk yet; make it: scripts/exit-predicate walk"
+  },
+  {
+   "clause": "app.zero_dead_controls",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_layout_faults",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_page_errors",
+   "ok": false,
+   "detail": "not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.soon_marks_at_most_two",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.zero_sample_tags",
+   "ok": false,
+   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
+  },
+  {
+   "clause": "app.receipt_is_of_this_head",
+   "ok": false,
+   "detail": "walk made at None with None uncommitted files, now 997abc4 with 42, no-paid None"
+  },
+  {
+   "clause": "film.exists_10_to_20_min_with_picture_and_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "film.loudness_minus_14_lufs",
+   "ok": false,
+   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
+  },
+  {
+   "clause": "money.ledger_within_cap",
+   "ok": false,
+   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 55.0, Ambi's ceiling 10.0)"
+  },
+  {
+   "clause": "film.voice_is_inworld_real_calls",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the voice"
+  },
+  {
+   "clause": "film.wavespeed_thumbnail_real",
+   "ok": false,
+   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the thumbnail"
+  },
+  {
+   "clause": "film.render_at_most_1_0_s_per_film_s",
+   "ok": false,
+   "detail": "could not be read: ValueError: render.json is missing or empty"
+  },
+  {
+   "clause": "film.earshot_heard_it_real_sound",
+   "ok": false,
+   "detail": "could not be read: ValueError: earshot.json is missing or empty"
+  },
+  {
+   "clause": "film.timing_laws_measured",
+   "ok": false,
+   "detail": "could not be read: ValueError: timing.json is missing or empty"
+  },
+  {
+   "clause": "film.zero_visual_faults_by_code",
+   "ok": false,
+   "detail": "could not be read: ValueError: faults.json is missing or empty"
+  },
+  {
+   "clause": "film.blind_sheet_passes",
+   "ok": false,
+   "detail": "could not be read: ValueError: blind.json is missing or empty"
+  },
+  {
+   "clause": "film.lead_pass",
+   "ok": false,
+   "detail": "could not be read: ValueError: LEAD-PASS.json is missing or empty"
+  },
+  {
+   "clause": "film.root_countersign",
+   "ok": false,
+   "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
+  }
  ],
- "sheet_written": false
+ "newest_runs": "",
+ "live_agents": 20,
+ "load": [
+  47,
+  29,
+  34
+ ],
+ "sheet_written": true
 }
