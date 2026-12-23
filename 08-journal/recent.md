@@ -1,6 +1,22 @@
 # Juju day log, newest first
 
-Rebuilt 22:54 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 00:57 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 23:01 EAT — TEHUTI — Juju save check and command blocks merged in PR 304; Hermes hook still needs one step
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju save check and command blocks merged in PR 304; Hermes hook still needs one step
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session acfd1e3f)
+- Reviewer round 2 found six gaps, including an Antigravity hook that might approve every command. Fixed; all 14 checker tests pass and the reviewer's exact cases now behave.
+- PR 304 opened, passed two fresh reviews after one more round of fixes to two bypasses, then merged into main.
+- A six-hour-old .git/index.lock with no process holding it had blocked saves since 3 pm. Moved it aside after checking nothing held it.
+- Save check is installed and refused a planted mistake. A command test was refused in a real Claude session; the Antigravity test was still running at the end.
+- Open: Ambi must run `hermes --accept-hooks chat` once for Hermes to enforce the blocks. 152 recurring mistakes found, about 100 not blocked. GitHub checks are not running due to a billing limit.
+- Files changed: contracts/corrections.json; AGENTS.md; ~/.hermes/SOUL.md; ~/.hermes/HERMES.md
+- Status: in-progress — PR 304 merged; Antigravity test running and Hermes hook needs Ambi's one command
 
 ---
 
@@ -1847,30 +1863,3 @@ Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
 **Status open.** context-repo 10-now/status.json (as_of 13:04 EAT) records workshop "down" and merged PRs #262–#267 with checks ['FAILURE','SKIPPED']; working tree still carries the same unrelated edits (.agents/skills/{orange,red,yellow}seal/SKILL.md, apps/juju-lite/powers_state.json, runs/decision.tsv, runs/meter/*) and untracked SealChannels/, bin/, scripts/kickoff-line.py.
 
 **Related.** ~/AUH/AMBESSA/intel/juju commits f0f772c3, 4ab9975c, 46a4435a, ffc040c8, 0230df15; PRs #264–#267; ~/AUH/AMBESSA/context-repo commit c549eb4 (13:04 EAT sync, pull-requests.md +1281 lines).
-
----
-
-## 2026-12-16 11:56 EAT — MUNGURA — juju-lite 1.4.3: three commits — REAV laws 8-10 gates, realtime Joint Channel sync, Studio Direct Vault + peer transfer
-
-**Changed.** ~/AUH/AMBESSA/intel/juju (main == origin/main): a1ab3e78 10:13 YellowSeal 1.4.3 rebuild REAV autopsy (Laws 8-10), polychrome lexicon, YellowSeal-only RWH/gray/OS-text gates (5 files, +222/-12; scripts/cinema_sync_gate.py +117, apps/juju-lite/cinema_search_lexicons.py +26, test_yellowseal_reav_batch1_hardening.py +46, 2 docs); 6430a665 10:16 fix(juju-lite 1.4.3) realtime Joint Channel sync for covers, schedules, custom covers & T3 vault drops (#262; 4 files +424/-17; DB backup runs/juju-lite/juju_lite.db.bak_pre_yellow_joint at 10:16); d833e8bf 11:56 feat(juju-lite 1.4.3) Studio Direct Vault MP4 download, Upload Kit zip & 8MB chunked bidirectional peer transfer (#263; 7 files +2939/-10; new apps/juju-lite/media_transfer.py 689 lines, server.py +580, test_v143_joint_media_transfer.py 740 lines). Live check: GET (local page) -> ok=true, app_version 1.4.3.
-
-**Why verdict.** Verified from git log/show --stat and the live health endpoint; three separate merges on main, none touching the film run folders.
-
-**Status open.** New tests were added but not re-run in this pass. Working tree still carries unrelated edits (.agents/skills/{orange,red,yellow}seal/SKILL.md, apps/juju-lite/powers_state.json, runs/decision.tsv, meter files) and untracked SealChannels/, bin/, scripts/kickoff-line.py.
-
-**Related.** ~/AUH/AMBESSA/intel/juju commits a1ab3e78, 6430a665, d833e8bf; PRs #262, #263; runs/juju-lite/remote_tunnel.json (trycloudflare tunnel, last probe ok).
-
----
-
-## 2026-12-16 04:23 EAT — TEHUTI — Juju Y-143 W1: 24:08 film rendered; post-verify blocked by Claude weekly limit
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju Y-143 W1: 24:08 film rendered; post-verify blocked by Claude weekly limit
-- Harness: Claude Code (auto-log by claude-haiku-5-5, SessionEnd, session f5038497)
-- Compiled the full-film manifest: 153 beats, 24.5-minute target, 31 clicks, pre-gate green. Phase-2 audio mix finished at -14.3 LUFS, -1.5 dBTP, all 31 clicks placed, voice hashes unchanged.
-- Still QA on all 153 beats passed in two passes (0 blank, 0 dark, 0 repeats). After pass 1 the af Klint physicist-line pictures and the Siena floor were swapped, and the dry run was clean.
-- Rendered final.mp4 at 1920x1080, 24 fps, AAC audio, 24:08 long, 2.06 GB. Post-render grids were produced and viewed.
-- Open: post-verify (sync gate, stream and loudness audits) failed because the Claude weekly limit was hit (resets Dec 19). Per the harvester, only 3 of 8 chapter-4 lines got full-bleed plates and ch4_b020 has none.
-- Files changed: runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/final.mp4; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/potion/manifest.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/visual_plan_acts1_2.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/visual_plan_acts3_4.json; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/UPLOAD_PACK.md; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/swarm/render.log; runs/overlord-143/yellowseal_143_rebuild/Y-143-W1/swarm/postverify.log
-- Status: in-progress — render finished; post-verify and the chapter-4 picture gaps are still open, blocked by the weekly limit

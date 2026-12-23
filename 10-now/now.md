@@ -1,38 +1,40 @@
 # Juju now
 
-As of 22:54 EAT, Wed 23 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
+As of 00:57 EAT, Thu 24 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.
 
 ## Changed since the last sheet
 
-As of 22:54 EAT, Wed 23 Dec 2026. Last sheet: 20:51 EAT, Wed 23 Dec 2026.
+As of 00:57 EAT, Thu 24 Dec 2026. Last sheet: 22:54 EAT, Wed 23 Dec 2026.
 
-- **Pull requests: 1 open, 59 merged, 0 closed.** PR 304 merged at 22:49 EAT (merge 13e65fe44). It is the correction checker ("Never twice"). The one open PR is 301, four new channels with 40 scripts, opened 10:39 EAT. Its checks read FAILURE and SKIPPED.
-- **Correction checker: merged and switched on** (TEHUTI, 22:54). The save check refused a planted mistake in the real repo (lead, 22:51). A real Claude run was refused (lead, 22:52). TEHUTI lists refusals in Claude and Antigravity. Hermes needs one approval in a terminal chat.
-- **Correction table count:** the lead said 153 repeating mistakes. TEHUTI's 22:54 report says the table has 152 rows. Only a few rows are fully held. Most are listed, with who should build each block.
-- **Tests and replay:** 15 crate tests pass (was 14). Replay over 250 commits and 93,027 past agent commands. The command blocker would have stopped 215 of them (lead, 21:07). Juju law lint 10 of 10 (TEHUTI).
-- **Heavy work refused:** at 22:51 the new rule refused a worker's build. The worker had to run heavy builds through the heavy wrapper. Mac load rose to 63, 34, 31 (was 5, 15, 28).
-- **Repo safety check:** commit 38f5caeb0 (21:18) on main says it removes links to deleted files that had crashed the tree check. Not tested beyond the commit.
-- **Film lane closed** at 20:56 (TEHUTI). The film road is in 1.5.5. The test film is parked. The entry gives no detail.
-- **GitHub checks cannot run** (TEHUTI, 22:54). The lead says at 22:53 it had named a wrong cause for these failures. No correct cause is stated.
-- **Agent transcripts written in the last 10 minutes:** 1 (was 2).
-- **Spend:** unchanged, $54.9726 over 16,528 calls.
-- **Size:** Rust 57,115 lines in 13 crates (was 55,746 in 12). Skills 61 (was 60).
+- **Hermes is not enforcing the blocks yet.** The lead reports at 23:09 that Hermes has not approved them. Ambi must run one command in a terminal. The "Hermes once approved" line in the 22:54 log is superseded.
+- **Antigravity test passed** (lead, 23:09). It was refused the same command Claude was, and it can see the new skill.
+- **GitHub cause corrected.** At 22:59 the lead said the cause of failing checks is a billing limit on the account. Earlier it named a crashing safety check. That check was patched in commit 38f5caeb0 (21:18). Not tested beyond the commit.
+- **Correction count.** The table has 152 rows (TEHUTI, 22:54). The lead's earlier figure of 153 is superseded. At 22:59 the lead said about 20 rows are caught only by a test, 30 need Ambi's eye, and about 100 have no block.
+- **Stale lock cleared.** A six-hour-old lock had blocked saves in the main folder since 3 pm. The lead moved it aside at 22:50.
+- **Heavy work refused.** A worker's build was refused at 22:51. Heavy builds must go through the heavy wrapper.
+- **Pull requests:** 1 open, 59 merged, 0 closed. Unchanged. PR 304 merged at 22:49 EAT. Main is at c688e991f.
+- **Agent transcripts written in the last 10 minutes:** 0 (was 1).
+- **Mac load:** 7, 7, 15 (was 63, 34, 31).
+- **Attempts log:** 661 kept, 84 reverted, 56 inconclusive.
+- **Spend and size:** unchanged.
 
 ## What worked and what failed
 
 "Reported" means the lead, a worker or TEHUTI said it. "Measured" means a named test or count.
 
 **Worked**
-- Correction checker merged and on (TEHUTI, 22:54). Measured: 15 crate tests, replay of 93,027 commands, planted mistake refused in the repo, lint 10 of 10.
-- Juju Lite 1.5.5 live (TEHUTI, 14:52), landed as PR 303 (14:44). Film name rules: 75 of 75 names, planted faults 3 of 3 (TEHUTI, 14:59). 17 new name tests pass on the fix branch, 13 fail on base (TEHUTI, 15:49).
-- Film checks: 1,365 of 1,365 green on the join (TEHUTI, 13:44). Not a finished film.
-- DeepSeek chat page: 47 of 47 tests pass against a mock model. Headless browser walk clean (worker, 18:01). Judged by the worker, not by Ambi.
+- Correction checker merged and switched on (PR 304). Measured: 15 crate tests pass; replay over 250 commits and 93,027 past agent commands; the command blocker would have stopped 215 of those (lead, 21:07); a planted mistake was refused in the real repo; a real Claude run was refused; juju law lint 10 of 10.
+- The source work: 154 admitted mistakes found in three weeks of chats and fix notes (lead, 20:04). Readers reduced 1,092 lessons to 153 repeats (lead, 20:43).
+- Juju Lite 1.5.5 is live (14:52), landed as PR 303. Film name rules: 75 of 75 names, planted faults 3 of 3 (TEHUTI, 14:59).
+- DeepSeek chat page: 47 of 47 tests pass against a mock model. Headless browser walk clean (worker, 18:01). Judged by the worker, not Ambi.
 
 **Failed or not proven**
-- No whole film. Orange was last reported still searching for picture lines (15:49). Parked since 20:56.
-- One film test went red under load and passed alone (13:44). Read as the busy Mac. Not confirmed.
-- Sweep of 35 wide test files: 782 pass, 75 red in 20 files the land check had skipped. No baseline (a worker, 12:33). Not rechecked.
-- Open hole: a second creator could copy an owner's idea through one door. Repair proposed, not applied (TEHUTI, 09:43). Not reported fixed.
+- No whole film. Orange has been parked since 20:56.
+- Most of the 152 correction rows are listed but not built.
+- Film work in older copies of Juju gets none of the blocks until those copies update (lead, 23:09).
+- GitHub checks cannot run. Every listed PR check reads FAILURE.
+- Sweep of 35 wide test files: 782 pass, 75 red in 20 files the land check had skipped. No baseline (worker, 12:33). Not rechecked.
+- One film test went red under load and passed alone (13:44). Not confirmed.
 - DeepSeek chat page: not run against the real model. Tool calls, the Thinking switch, a real tunnel and Stop over https are not tested.
 
 **Refused by Ambi, in his sense**
@@ -44,43 +46,42 @@ As of 22:54 EAT, Wed 23 Dec 2026. Last sheet: 20:51 EAT, Wed 23 Dec 2026.
 - 22 Dec: covers "ugly" and "sit dark on dark"; screens "stupid artefact stuff and goofy."
 
 **Ambi's decisions**
-- "Finish it and ship quick" (1.5.4). "Finish it" (1.5.5). "Stop it all" (10:07).
-- Every correction must become something that stops a repeat (21:53).
-- Asked the builder chat not to be woken again (15:49).
+- "Finish it and ship quick" (1.5.4). "Finish it" (1.5.5). "Stop it all" (10:07, 23 Dec).
+- Every correction must become something that stops a repeat (21:53, 23 Dec).
+- Asked the builder chat not to be woken again (15:49, 23 Dec).
 
 ## App engine and films
 
-- Whole films on disk: none. Finish check: 1 of 23 clauses true.
-- 1.5.5 film fixes are live: a line with no picture no longer stops the film, tall portraits stay whole, a cut-off film resumes (TEHUTI, 14:52).
+- Whole films on disk: none. Finish check: 1 of 23 clauses true, so not done.
+- Newest film run: none listed.
 - Orange (test film): parked. Not drawn or watched end to end.
-- Red: the older Red film may publish around 02:15 with nine book pages carrying made-up text (TEHUTI, 15:49). Not confirmed. Ambi was told he can set it to Private.
-- Yellow: no report since the earlier search for pictures.
+- Red: the older Red film may publish around 02:15 on 24 Dec with nine book pages carrying made-up text (TEHUTI, 15:49). Not confirmed. Ambi was told he can set it to Private.
+- Yellow: no report since the earlier search for picture lines.
 - The first full film from the new film maker: not confirmed.
 - Yellow pack: 15 of 120 pictures come from a national library under commercial-use terms. Not cleared.
 
 ## Web app and rooms
 
 - Rooms drawn: 0. Decisions: 0.
-- Juju Lite 1.5.5 is live on the second creator's page (14:52). The live screen look is not reported done.
-- The Ideation Lead may show older titles beside its answer (09:53). Not rechecked. The "New titles & covers" button may use the old look (10:24). Not rechecked.
-- Five approved covers lead Ideas. Nine covers are unjudged and not in the app. 46 films have no cover (08:31).
-- DeepSeek chat page: built, uncommitted at 18:01. No commit reported since.
+- Juju Lite 1.5.5 is live on the second creator's page (14:52). The live look is not reported done.
+- The Ideation Lead may show older titles beside its answer (09:53). Not rechecked.
+- The "New titles & covers" button may use the old look (10:24). Not rechecked.
+- Five approved covers lead Ideas. Nine covers are unjudged and not in the app. 46 films have no cover (08:31, 23 Dec).
+- DeepSeek chat page: built, uncommitted at 18:01. No commit reported since. Needs a safety read before Ambi uses it.
 - Make Film, covers and the app are not public.
 
 ## Mac app and APK
 
-- Juju Lite 1.5.5 is live on the Mac and the second creator's page (14:52). 1.5.4 was live from 12:36, 1.5.3 from 10:14.
-- The Mac restarted at about 14:48. The studio came back by itself.
+- Juju Lite 1.5.5 is live on the Mac (14:52). The Mac restarted at about 14:48 and the studio came back by itself.
 - APK: 1 built. No run on a phone. Not tested.
 - Phone link: Claude Duet could not reach the lead until Ambi allowed messages (09:05). Not reported fixed.
-- GitHub: every listed PR check reads FAILURE. Checks cannot run now (TEHUTI, 22:54).
-- The backup job has failed since 10 Dec. The private backup skipped a save over its size guard (TEHUTI, 22:54).
-- Unfinished branches, none live: v153/always-on and v152/speed-2 (TEHUTI, 10:20).
+- GitHub: every listed PR check reads FAILURE. Checks cannot run (lead, 22:59).
+- The private backup job has failed since 10 Dec. Tonight's run skipped its save because it passed a size guard (TEHUTI, 22:54). The lead says it needs fixing soon.
 
 ## Agents running now
 
-- The live agent page did not answer. Running agents are unknown. One agent transcript was written in the last 10 minutes; whose is not known.
-- Lead: active 20:01 to 22:55. Last message at 22:55, checking a public copy of the day log before the next publish. Nothing after that.
+- The live agent page did not answer. Running agents are unknown.
+- Lead: active 20:01 to 23:09. Last message at 23:09, waiting for Ambi to run the Hermes command. Nothing after that.
 - Builder lane: no report since the film lane closed at 20:56.
 - Ambi asked the builder chat not to be woken again (15:49). Respect this.
 - Claude sign-in ran out during runs (09:31). Renewal not reported.
@@ -88,7 +89,7 @@ As of 22:54 EAT, Wed 23 Dec 2026. Last sheet: 20:51 EAT, Wed 23 Dec 2026.
 
 ## Money spent on services
 
-Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
+Total $54.9726 over 16,528 calls. Unchanged.
 
 - Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).
 - DeepSeek $11.8918 (7,698 ok, 111 failed; last ok 22 Dec 07:39 EAT).
@@ -96,36 +97,35 @@ Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 - Google $11.7224 (170 ok, 16 failed; last ok 9 Dec 10:35 EAT).
 - WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).
 - Unsettled $0.966 (32 failed, none ok). Lead-test $0.00 (3 failed).
-- The shared meter at the 55 USD cap refused a call on 22 Dec at 08:30. Not reported fixed.
 - Stripe needs Ambi's own sign-in. Not created.
 
 ## Broken, blocked or open
 
 - No whole film. Orange is parked. Red and Yellow are not finished.
-- The older Red film may publish at 02:15 with made-up book text. Not confirmed.
+- Red may publish at 02:15 on 24 Dec with made-up book text. Not confirmed.
+- Hermes does not enforce the blocks until Ambi runs one command.
+- About 100 of the 152 correction rows have no block. About 30 need Ambi's eye.
+- GitHub checks cannot run because of a billing limit. PR checks read FAILURE.
 - Nine covers unjudged. 46 films have no cover.
 - 75 red tests in skipped files. No baseline.
 - Studio review findings open: restart and bracketed-place. Not rechecked.
-- One hole open: a second creator could copy an owner's idea. Repair not applied.
-- GitHub checks cannot run. PR checks read FAILURE.
-- Correction checker: most of the 152 rows are listed but not built. Hermes needs one approval. A worker's build was refused at 22:51.
 - Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the covers.
 - Wikimedia: Ambi has not said whether Juju may give the public channel page.
-- Disk: 18 GB free during the Orange run. Later reported 50 GB. Drawing needs 25 GB.
-- DeepSeek chat page: uncommitted, untested against the real model, and gives the model full command control when Tools are on.
+- Disk: 18 GB free during the Orange run; later reported 50 GB. Drawing needs 25 GB.
+- DeepSeek chat page: uncommitted and untested against the real model.
 
 ## Waiting on Ambi
 
-1. Say where to go next. The lead starts nothing until you do (12:18).
+1. In Terminal, run `hermes --accept-hooks chat`, then type `/quit` (lead, 23:09). This makes Hermes enforce the blocks.
 2. Judge the nine unjudged covers. Yes or no on new pictures.
 3. Rule on "no more image generation" against the thumbnail decision.
 4. Decide whether the older Red film stays public. It may publish at 02:15 with made-up book text.
 5. Renew the Claude sign-in (`claude auth login`).
 6. Open Claude Duet, send the connect message, then tap "Always allow messages."
-7. Approve the Hermes hook in a terminal chat (TEHUTI, 22:54).
-8. Judge the test films once they are drawn. Orange first, when it is restarted.
-9. Decide the backup job, the Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
-10. Decide whether the DeepSeek chat page is kept, and whether it runs on Colab or the Mac.
+7. Judge the test films once drawn. Orange first, when restarted.
+8. Decide the backup job, the Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
+9. Decide whether the DeepSeek chat page is kept, and whether it runs on Colab or the Mac.
+10. Fix the GitHub billing limit so checks can run.
 11. Say "back" if 1.5.5 or the correction checker is wrong. Otherwise nothing is asked.
 
 ## Counted by code
@@ -138,7 +138,7 @@ Total $54.9726 over 16,528 calls. Unchanged since the last sheet.
 - Finish check: 1 of 23 clauses true, so not done
 - Whole-film runs of `juju make` on disk: none
 - Newest film runs: 
-- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 1
+- Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0
 - Logged attempts: 661 kept, 84 reverted, 56 inconclusive
-- Mac load (1, 5, 15 min): [63, 34, 31]
+- Mac load (1, 5, 15 min): [7, 7, 15]
 - The live agent page did not answer, so running agents are unknown
