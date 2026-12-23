@@ -1,8 +1,33 @@
 {
- "as_of": "09:08 EAT, Wed 23 Dec 2026",
+ "as_of": "11:14 EAT, Wed 23 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 301,
+   "title": "Four new channels: 40 scripts, their looks, and a batch voice run for Colab",
+   "state": "OPEN",
+   "checks": [
+    "FAILURE",
+    "SKIPPED"
+   ],
+   "opened": "2026-12-23T07:39:43Z",
+   "merged": null,
+   "added": 44420,
+   "removed": 6
+  },
+  {
+   "number": 300,
+   "title": "Juju Lite 1.5.3: Your new covers stand in Ideas and the chat knows their look. A film that loses a picture finds another one and goes on. [skip ci]",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-23T07:13:25Z",
+   "merged": "2026-12-23T07:13:37Z",
+   "added": 16753,
+   "removed": 312
+  },
   {
    "number": 299,
    "title": "Juju Lite 1.5.2: Say which film you want and every room shows what it is doing. Rooms open at once, words are plain, and on the phone nothing is hidden. [skip ci]",
@@ -753,32 +778,6 @@
    "merged": "2026-12-14T05:23:10Z",
    "added": 1365,
    "removed": 179
-  },
-  {
-   "number": 241,
-   "title": "",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T04:50:46Z",
-   "merged": "2026-12-14T04:51:21Z",
-   "added": 11634,
-   "removed": 2187
-  },
-  {
-   "number": 240,
-   "title": "feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-13T23:17:12Z",
-   "merged": "2026-12-13T23:20:18Z",
-   "added": 69,
-   "removed": 1
   }
  ],
  "ledger": {
@@ -841,6 +840,10 @@
    "files": 5,
    "lines": 416
   },
+  "juju-cover-press": {
+   "files": 7,
+   "lines": 834
+  },
   "juju-lite-fastboot": {
    "files": 1,
    "lines": 463
@@ -854,8 +857,8 @@
    "lines": 0
   },
   "juju-potion-fast": {
-   "files": 19,
-   "lines": 37760
+   "files": 21,
+   "lines": 38172
   },
   "juju-reliquary": {
    "files": 12,
@@ -878,7 +881,7 @@
    "lines": 5209
   }
  },
- "rust_lines": 54500,
+ "rust_lines": 55746,
  "rooms": 0,
  "decisions": 0,
  "apk_files": 1,
@@ -903,145 +906,29 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "997abc47e 22 Dec 19:44 Merge pull request #298 from AmbessaTrades/land/v150-title-voice",
-  "64617b3b8 22 Dec 19:39 Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet.",
-  "80309e71c 22 Dec 19:31 fix(packaging): \"why not\" excuses nothing, \"or\" and \"then\" end a clause too, notes above a list never replace its titles [skip ci]",
-  "86c03f9b8 22 Dec 19:26 fix(packaging): nothing excuses a harmful order across a comma or an \"&\", and \"tonight\" beside one is always an order [skip ci]",
-  "8436794b0 22 Dec 19:18 fix(packaging): the harm rule tells an order from a fact, and the writer is asked to look for it too; numbered answers, bad escapes and curly quotes are read right [skip ci]",
-  "b8f1d52e0 22 Dec 19:09 fix(packaging): the harm rule knows the shape of an order, not a list of sentences; damaged answers lose no title in silence; the used list cannot be broken or doubled [skip ci]",
-  "065a8d54e 22 Dec 18:53 Merge pull request #297 from AmbessaTrades/v150/juju-lite-150",
-  "a9eda1068 22 Dec 18:42 Juju Lite 1.5.0: the archive button counts the film it clears, however new it is [skip ci]",
-  "504a4733e 22 Dec 18:34 Juju Lite 1.5.0: a light copy is never a film of its own beside a note, the archive button writes down only a film it sees, a film still being written does not count yet, and one unreadable file holds up nobody [skip ci]",
-  "8fb43ade3 22 Dec 18:17 Juju Lite 1.5.0: one place knows which film is today's; the archive button and the sync job write it down, and every order of events is played in a check [skip ci]",
-  "5f9bcf0c0 22 Dec 17:47 Juju Lite 1.5.0: a film sent through the page beats every older one on the web shelf, and the archive button notes what it cleared [skip ci]",
-  "efc67c691 22 Dec 17:38 Juju Lite 1.5.0: the web shelf remembers when its film is old, so clearing files later never brings it back [skip ci]"
+  "88ac6821f 23 Dec 10:13 Merge pull request #300 from AmbessaTrades/land/v153-next",
+  "2e3fe99bf 23 Dec 10:10 Juju Lite 1.5.3: Your new covers stand in Ideas and the chat knows their look. A film that loses a picture finds another one and goes on. [skip ci]",
+  "b4f7021ef 23 Dec 10:00 Juju Lite: the covers page goes by the channel's colour, so Orange Seal and Yellow Seal hold it too; the title examples the Director reads are allowed on all three [skip ci]",
+  "0011258ef 23 Dec 09:57 Covers: the page names no way of working that is gone [skip ci]",
+  "70927d795 23 Dec 09:48 Juju Lite: the Director answers cover and title wishes in the new look, every film gets a word of its own; his short page stands behind the older skill, and his fixed part is back under its size limit [skip ci]",
+  "bee944f33 23 Dec 09:45 Juju Lite: a true story goes only to a film of its own colour, a folder that points elsewhere is no package, the covers script stays in its folder, and a channel's helpers read only their own line of the covers page [skip ci]",
+  "075ff7ac4 23 Dec 09:40 films: the word with the slash is the command and never the title; an idea with an open number says how many minutes; whoever joined a shared channel can make films there [skip ci]",
+  "ec3da5330 23 Dec 09:39 Covers: the page names no way of working that is gone [skip ci]",
+  "2d1e6d56f 23 Dec 09:37 Juju Lite: the Director says in short what the covers page says [skip ci]",
+  "5dc7b7e6b 23 Dec 09:36 The covers page for the bots joins [skip ci]",
+  "b51543b55 23 Dec 09:33 Covers: the page is written for the bots in the chat: what each channel is, what wins over the old look, how to answer him, what he refused [skip ci]",
+  "58db67563 23 Dec 09:33 The film road's last step back joins [skip ci]"
  ],
- "finish_check": "1 of 23 clauses true, so not done",
+ "finish_check": "not read",
  "film_runs": "none",
  "attempts": "661 kept, 84 reverted, 56 inconclusive",
- "clauses": [
-  {
-   "clause": "trunk.no_open_prs",
-   "ok": false,
-   "detail": "5 open pull requests"
-  },
-  {
-   "clause": "trunk.main_is_origin_and_clean",
-   "ok": false,
-   "detail": "branch main, ahead 0, behind 372, uncommitted files outside runs/ 42"
-  },
-  {
-   "clause": "trunk.gate_open_at_head",
-   "ok": false,
-   "detail": "no receipt; make it: scripts/exit-predicate gate"
-  },
-  {
-   "clause": "app.server_answers",
-   "ok": true,
-   "detail": "/api/health (local page) gave {\"ok\":true} 200"
-  },
-  {
-   "clause": "app.core_rooms_walked_live_both_sizes",
-   "ok": false,
-   "detail": "0 of 22 room and size pairs pressed; no walk yet; make it: scripts/exit-predicate walk"
-  },
-  {
-   "clause": "app.zero_dead_controls",
-   "ok": false,
-   "detail": "not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.zero_layout_faults",
-   "ok": false,
-   "detail": "not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.zero_page_errors",
-   "ok": false,
-   "detail": "not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.soon_marks_at_most_two",
-   "ok": false,
-   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.zero_sample_tags",
-   "ok": false,
-   "detail": "could not be read: ValueError: not known: 0 of 22 room and size pairs were pressed"
-  },
-  {
-   "clause": "app.receipt_is_of_this_head",
-   "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 997abc4 with 42, no-paid None"
-  },
-  {
-   "clause": "film.exists_10_to_20_min_with_picture_and_sound",
-   "ok": false,
-   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
-  },
-  {
-   "clause": "film.loudness_minus_14_lufs",
-   "ok": false,
-   "detail": "could not be read: ValueError: ffprobe: runs/films/ten/final.mp4: No such file or directory"
-  },
-  {
-   "clause": "money.ledger_within_cap",
-   "ok": false,
-   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 55.0, Ambi's ceiling 10.0)"
-  },
-  {
-   "clause": "film.voice_is_inworld_real_calls",
-   "ok": false,
-   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the voice"
-  },
-  {
-   "clause": "film.wavespeed_thumbnail_real",
-   "ok": false,
-   "detail": "could not be read: ValueError: FINAL.json names no ledger_times for the thumbnail"
-  },
-  {
-   "clause": "film.render_at_most_1_0_s_per_film_s",
-   "ok": false,
-   "detail": "could not be read: ValueError: render.json is missing or empty"
-  },
-  {
-   "clause": "film.earshot_heard_it_real_sound",
-   "ok": false,
-   "detail": "could not be read: ValueError: earshot.json is missing or empty"
-  },
-  {
-   "clause": "film.timing_laws_measured",
-   "ok": false,
-   "detail": "could not be read: ValueError: timing.json is missing or empty"
-  },
-  {
-   "clause": "film.zero_visual_faults_by_code",
-   "ok": false,
-   "detail": "could not be read: ValueError: faults.json is missing or empty"
-  },
-  {
-   "clause": "film.blind_sheet_passes",
-   "ok": false,
-   "detail": "could not be read: ValueError: blind.json is missing or empty"
-  },
-  {
-   "clause": "film.lead_pass",
-   "ok": false,
-   "detail": "could not be read: ValueError: LEAD-PASS.json is missing or empty"
-  },
-  {
-   "clause": "film.root_countersign",
-   "ok": false,
-   "detail": "could not be read: ValueError: ROOT-PASS.json is missing or empty"
-  }
- ],
+ "clauses": [],
  "newest_runs": "",
- "live_agents": 20,
+ "live_agents": 0,
  "load": [
-  47,
-  29,
-  34
+  194,
+  131,
+  79
  ],
  "sheet_written": true
 }

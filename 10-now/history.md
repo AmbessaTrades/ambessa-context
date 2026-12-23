@@ -4,6 +4,125 @@ The last 84 two-hour sheets. Older ones are in the git history of this file.
 
 ---
 
+# Sheet of 11:14 EAT, Wed 23 Dec 2026
+
+## Changed since the last sheet
+
+As of 11:14 EAT, Wed 23 Dec 2026. Last sheet: 09:08 EAT.
+
+- **Ambi wrote "stop it all" at 10:07** in another chat (TEHUTI, 10:24). All builder jobs stopped, unfinished work was saved, and about 6 GB was freed. Ambi can roll back to 1.5.2 by saying "back".
+- **Juju Lite 1.5.3 is live** since 10:14, merged as PR 300 at 10:13 (TEHUTI). It carries the second half of the film road and three small repairs. Ambi had said "just ship." 1.5.2 has been live since 09:13 (TEHUTI, 10:20). The last sheet did not know this.
+- **The five approved covers lead Ideas** in 1.5.3 (TEHUTI, 10:24). This replaces the lead's 09:11 line that they were not yet in the app.
+- **Pull requests (facts now):** 1 open, 59 merged, 0 closed. PR 301 opened at 10:39 EAT, "Four new channels." Its checks read FAILURE. No message says who opened it. The last sheet said 60 merged, 0 open; the current count is used.
+- **Code:** 55,746 lines in 12 crates (was 54,500 in 11).
+- **Spend:** unchanged, 16,528 calls, $54.9726.
+- **Mac load:** 194, 131, 79 (was 47, 29, 34). Zero transcripts written in the last 10 minutes (was 20). The live agent page did not answer. No cause is reported.
+- **Film check:** "not read" in the latest facts (last sheet: 1 of 23). No whole-film run on disk.
+- **Public page:** the lead reports a filter now drops the private news line. Not checked in the latest material.
+
+## What worked and what failed
+
+"Reported" means the lead, a worker or TEHUTI said it. "Measured" means a test or count named in the material.
+
+**Worked (reported)**
+- 1.5.2 and 1.5.3 live. The live app was viewed at desk and phone sizes: no errors, no broken pictures, first open 0.5 to 0.7 s (TEHUTI, 10:20).
+- Privacy test 46 of 46 (TEHUTI, 10:20). Landing check: 24 test files, none newly red.
+- Cover and title rules in the chat bots and the Director. A small model answered in the new look on a practice copy, not the live chat (TEHUTI, 09:49).
+- Film road: one spoken sentence starts a film from Ideas. 1,204 of 1,204 film checks green on the second-half commit (TEHUTI, 09:31). These are checks, not a finished film.
+- Picture-mount cut: seven double photos became real photographs, checked on about 1,500 pictures (TEHUTI, 09:31).
+- Review of the look, 09:43: clean on the bracket repair, on the titles tried. Tests were not run.
+- Ambi asked that every title speak to the viewer ("Why not you?"). 48 were rewritten. Six blind readers chose the top pick per seal (TEHUTI, 06:32).
+
+**Failed or not proven**
+- Idea step: blind readers 73% and 57% against an 80% bar. Switched off (TEHUTI, 08:07).
+- Cover guard: caught 4 of 13 refused pictures. It is a tripwire, not a gate (TEHUTI, 08:46). This corrects the 08:31 claim of nine covers ready behind a guard.
+- Title study on Ambi's 337 films: titles with 2 to 5 loud words hit 27 in 100. Blind readers could not tell hits from flops (33 of 100 pairs) (TEHUTI, 08:31).
+- Claim finder: small model passes both checks on 1 of 3 titles (TEHUTI, 22 Dec 23:16).
+- Commons lookup: 24 of 40 test places right. Bar not met (TEHUTI, 22 Dec 22:57).
+- Studio review, read in code, not run: a restart could mark a rendering film failed. Bracketed place names may be refused. Both are open (TEHUTI, 08:34).
+
+**Refused by Ambi, in his sense**
+- 6 Dec: a one-minute depiction "very weak."
+- 8 Dec: Juju Lite films "such terrible slop."
+- 9 Dec: the teacup film "the worst video I've ever seen."
+- 12 Dec: pictures did not match the spoken line.
+- 20 Dec: no AI-generated thumbnails.
+- 22 Dec: covers "ugly"; covers "sit dark on dark"; screens "stupid artefact stuff and goofy."
+
+## App engine and films
+
+- No whole film on disk. Finish check not read now.
+- The film road is in main from 1.5.3. It has not yet produced a finished film. At the last report (09:31), Orange had every picture and was cutting its figures. Red and Yellow were still searching for pictures. Nothing newer reports them finished.
+- Maps and body pictures: 8 of each, drawn by code, 73 tests pass (08:27). A realm gone by its spoken year is drawn at the nearest year within 60 (so "Nalanda 1193" prints 1168).
+- Speed: 166 tests pass. Pages added 0 s on a copy of Yellow. Not measured on a whole film (08:27).
+- Five older film tests were red at 20:03 on 22 Dec. No fix reported.
+- Yellow pack: 15 of 120 pictures are from a national library under commercial-use terms. Not cleared.
+
+## Web app and rooms
+
+- Rooms drawn: 0. Decisions: 0.
+- Ideas room: five covers first in 1.5.3. The Ideation Lead may still show older titles beside its answer (TEHUTI, 09:49). Not rechecked.
+- The "New titles & covers" button still uses the old look (TEHUTI, 10:24).
+- Look: on a practice copy the whole app uses one letter family and one scale (21:03, 22 Dec). It goes live only after Ambi sees old beside new. No report since.
+- Videos room: three faults at 20:08 on 22 Dec (finished-state, "goes out" label, first-visit counts). No fix reported.
+- The main data answer takes 1 to 2 s after each change (21:03; not re-measured).
+- Make Film, covers and the app are not public.
+
+## Mac app and APK
+
+- Juju Lite 1.5.3 is live on the Mac and the web address (TEHUTI, 10:20).
+- APK: 1 built. No run on a phone. Not tested.
+- The worker reports the Mac shows in the Claude phone app under "Mac - AUH" (08:39). Chats run inside T3 do not show there.
+- Claude Duet cannot reach the lead until Ambi opens it and allows messages (worker, 09:05).
+- The worker installed the wrong app (Duet Display) and moved it to the Trash. Ambi may empty the Trash.
+- GitHub checks read FAILURE on PRs 299, 300 and 301. Not rechecked. The last sheet tied them to account billing; that is not verified.
+- Backup job has failed since 10 Dec.
+
+## Agents running now
+
+- 0 transcripts in the last 10 minutes. The live agent page did not answer, so running agents are unknown.
+- Ambi's "stop it all" (10:07) stopped the builder lane. The films lane was closed at 09:31. The covers lane was closed on Ambi's rush order (08:31).
+- The lead reports nothing of his is running (09:10).
+- Cloud Orchestrator: the worker reports it will send Duet a status when its current step is done (09:05). Six funnel studies ran 07:42 to 08:03. Only study 4 was read, and its numbers come from search summaries.
+- Weekly Claude allowance is running low. It resets 26 Dec, about 15:00 EAT (last sheet).
+
+## Money spent on services
+
+Total $54.9726 over 16,528 calls. Unchanged since 22 Dec 16:27.
+
+- Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).
+- DeepSeek $11.8918 (7,698 ok, 111 failed; last ok 22 Dec 07:39 EAT).
+- OpenRouter $12.726 (6,048 ok, 120 failed; last ok 22 Dec 03:06 EAT).
+- Google $11.7224 (170 ok, 16 failed; last ok 9 Dec 10:35 EAT).
+- WaveSpeed $0.288 (6 ok, 2 failed; last ok 25 Nov 11:24 EAT).
+- Unsettled $0.966 (32 failed, none ok). Lead-test $0.00 (3 failed).
+- Shared money meter at the 55 USD cap refused a call on 22 Dec at 08:30. Not reported fixed.
+- Stripe needs Ambi's own sign-in. Not created.
+
+## Broken, blocked or open
+
+- No whole film. Orange, Red and Yellow not finished at the last report.
+- Nine covers are not judged and are not in the app. 46 films still have no cover (08:31). The guard misses most refused pictures, so a person must look at each one.
+- The title filter refused Ambi's own title "Die While Awake Tonight & Nothing Can Ever Control You Again" (22 Dec 19:10). It is a test list, not every wording.
+- Claude sign-in ran out during runs (09:31). Fix: `claude auth login`. Renewal not reported.
+- A 09:43 review left one fault in the app's data open. Details are withheld by rule. A repair is proposed, not applied, not tested.
+- Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the covers.
+- Wikimedia: Ambi has not said whether Juju may give the public channel page.
+- Unfinished branches saved, none live: v153/always-on, v153/channels, v152/speed-2 (TEHUTI, 10:20).
+
+## Waiting on Ambi
+
+1. Yes or no: keep private plans off the public page (lead, 08:52).
+2. Judge the nine unjudged covers. Yes or no on new pictures, and yes or no on blocking those nine from the app.
+3. Rule on "no more image generation" against the thumbnail decision.
+4. Renew the Claude sign-in (`claude auth login`).
+5. Open Claude Duet on the phone, send the connect message, then tap "Always allow messages."
+6. Check the wording of "Die While Awake Tonight & Nothing Can Ever Control You Again."
+7. Judge the three films once drawn.
+8. Decide the backup job, Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
+9. Say "back" if 1.5.3 is wrong. Otherwise nothing is asked.
+10. Empty the Trash of the wrong app (Duet Display).
+
 # Sheet of 09:08 EAT, Wed 23 Dec 2026
 
 ## Changed since the last sheet
@@ -19,7 +138,6 @@ As of 09:08 EAT, Wed 23 Dec 2026. Last sheet: 20:37 EAT, Tue 22 Dec.
 - **Covers:** five covers Ambi already liked (O02, R05, R06, R13, Y08) are ready. They reach the app in the version after this morning's. Nine more are drawn but not judged. The worker's 08:31 claim of nine ready covers was corrected at 08:46 (TEHUTI).
 - **Films:** no whole film finished yet. At 08:48 TEHUTI said the film road is committed and is making Orange, Red and Yellow.
 - **Phone:** the lead reports the Mac appears in the Claude phone app under "Mac - AUH" and that the link starts at login (08:39). The lead reports Claude Duet cannot reach it yet.
-- **Public page:** a worker found that the day log, copied to a public page every two hours, could carry private news. It says the job now reads zero lines about it. The 09:00 run is not checked.
 
 ## What worked and what failed
 
@@ -76,7 +194,6 @@ As of 09:08 EAT, Wed 23 Dec 2026. Last sheet: 20:37 EAT, Tue 22 Dec.
 - Per the worker's status at 09:07 (not checked by this sheet): JJ-FILMS and JJlite-BUILDER running; JJ-COVERS busy; CLOUD ORCHESTRATOR marked cancelled, but its session still shows busy.
 - 15 helper sessions busy on the Mac: 12 film research (Himalayan Buddhist pictures, mirror-lag and sound), 3 "juju-think". Owner not confirmed.
 - Covers chat stopped. No new pictures ordered until Ambi says so.
-- Six CLOUD ORCHESTRATOR studies finished 07:42 to 08:03 on spirituality businesses. Only study 4 was read (Astrotalk, Gaia, Mindvalley). Its numbers come from search summaries.
 - Weekly Claude allowance running low. It resets 26 Dec, about 15:00 EAT.
 
 ## Money spent on services
@@ -116,6 +233,7 @@ Total $54.9726 over 16,528 calls. Unchanged since 22 Dec 16:27.
 9. Rule on "no more image generation" against the thumbnail decision.
 10. Judge the three films once drawn.
 11. Decide the backup job, Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.
+
 
 # Sheet of 20:37 EAT, Tue 22 Dec 2026
 
@@ -9682,128 +9800,3 @@ Total $41.4358 over 14,250 calls.
 6. Voice cap: ledger at $41.44 of $45. Raise before any new voice run.
 7. Formula migration: go-ahead to move the run folder and change database ids (SW5).
 8. Watch one Pizza master in full. No outside viewer on record has.
-
-
-# Sheet of 21:53 EAT, Fri 11 Dec 2026
-
-## Changed since the last sheet
-
-As of 21:53 EAT, Fri 11 Dec 2026. Last sheet: 19:49 EAT.
-
-- **Pizza masters re-rendered.** RedSeal's 1080p render was restarted at 21:30 after a crop fault on ch6_s09 (the wide scroll covered the lamp cut-out). The lead says RedSeal is re-rendering (about 27 minutes). No finish on record. The lead also reports ch5_s05 had the same fault, already fixed.
-- **OrangeSeal and YellowSeal are rendered and verified by the lead.** Sync checked by eye (lead, 20:54 and 21:21). OrangeSeal's blackout tail was flagged at 20:30 for a grey cast; the lead reports that this check was on RedSeal only.
-- **Grey tail on RedSeal.** The lead found the last second of the blackout at luma about 5, not 0. The re-render at 21:30 may or may not address it. Not on record as fixed.
-- **Voice spend.** Lead reports $1.43 for all three films (RedSeal $0.47, OrangeSeal $0.49, YellowSeal $0.00 rerun from cache plus the original $0.47). The main ledger is at $41.41 of a $45 cap (lead, 20:00).
-- **YellowSeal parade.** The lead reports all five figures now stand upright (20:12). At 21:22 the lead reports four figures at mid-shot, with the fifth opening later.
-- **Motion QA and listening check.** Queued at 21:25. Not on record as done.
-- **Pull requests:** 60 merged at last sheet; now 72 PRs in the list, 60 to 131 merged after that. 0 open, 0 closed. Every PR still shows FAILURE and SKIPPED checks. Cause not on record.
-- **Money:** $41.4145 over 14,197 calls (unchanged since last sheet). Inworld unchanged at $5.7659, last ok 11 Dec 19:46.
-- **Rust:** 41,348 lines in 10 crates (was 40,521).
-- **Mac load** (1, 5, 15 min): 41, 39, 34 (was 21, 25, 27).
-- **Logged attempts:** 586 kept, 77 reverted, 52 inconclusive (was 582 kept).
-- **Unchanged:** finish check 1 of 23. Whole-film runs 4 DONE, 4 FAILED, 24 HOLD. Rooms drawn 0. Decisions 0. APK files 1.
-- **Correction to the last sheet:** the last sheet said Pizza films use the 1080p render with "a 31-min attempt that hung". That is from the worker's report and stands.
-
-## What worked and what failed
-
-**Worked (measured or judged by the named writer):**
-- Pizza masters rendered at 1080p30 by the worker (18:24). Probe checks and range requests passed then.
-- Voice and retime for all three Pizza films (lead, 19:45 to 20:12). Voice caller dry run cost $0.47 / $0.49 / $0.47 (V1, 18:27). Real voice cost is on record for RedSeal and OrangeSeal only.
-- Sync held on OrangeSeal and YellowSeal by eye (lead, 20:54 and 21:21).
-- Renderer hang fix claimed by S1 (17:34); the lead's render ran in a background job and did not stall (not stated as proven).
-- Still QA: 131 beats to 23 sheets in 9.2 s (S1, 17:34).
-- Cross-city remote link: 3 devices paired on a real Cloudflare address; logging one out left the others in (SW4, 19:22).
-- Juju Lite readiness: Pizza films score 100 on the scorer (S3, 16:49; worker reports the old 61/69/74 were a counting fault).
-
-**Failed or open:**
-- PR #122 renderer deadlock: still reported by the worker (18:24). The lead's RedSeal and YellowSeal renders ran past a 30-minute background limit, which stopped RedSeal at 94% (20:00). Restarted with a 2-hour limit.
-- Renderer speed target 5 times not met: 2.19 times raster, 1.69 times end to end (S1). Another lane (SW1) reports 1.4 to 1.6 times, bit-exact, with the harvest not faster (20:44).
-- Cold harvest about 15 minutes a film (estimate, S2). Under 2 hours for three films not shown.
-- Blackout tail on RedSeal not black: luma about 5 (lead, 20:29). Not on record as fixed.
-- RedSeal ch6_s09 wide scroll covering the lamp cut-out (lead, 21:28). Re-render in progress.
-
-**Ambi's refusals and verdicts (his sense, not softened):**
-- 24 Nov: code-drawn storyboard frames "garbage". Script line "the sun gave nothing": "What kind of slop is that?" McDonald's dot strip: "the worst looking thing ive ever seen". 36-palette sheet: "Just like some slideshows. 2017".
-- 6 Dec: one-minute depiction "very weak". Screen clutter "a mess". Agent spend "useless".
-- 8 Dec, via the lead: Juju Lite films "such terrible slop".
-- 9 Dec, via the worker: teacup film "worst video I've ever seen". "None of this is the 4phy system".
-- Undated, via the lead: "Understood: no more image generation". Ambi's own words are not in the facts.
-
-## App engine and films
-
-- **Finish check:** 1 of 23 clauses true, so not done. The facts do not name the clause.
-- **Whole-film runs, unchanged:** newest HOLD is ottoman12f (11:25). Newest FAILED is proof12c (09:47). strip-japan is DONE (60 s, 0.008751 US, 08:34).
-- **Pizza films (21 minutes, 1080p30):**
-  - RedSeal: re-render started 21:30, about 27 minutes. Not finished on record. Grey tail and ch6_s09 fix pending in it.
-  - OrangeSeal: rendered 20:53, sync checked by eye 20:54.
-  - YellowSeal: rendered by 21:21, sync checked by eye 21:21. Parade shows four figures at mid-shot (lead, 21:22).
-- **Voice:** all three voiced and retimed (lead, 20:12). Quote fixes checked by eye on OrangeSeal only (19:45).
-- **Stand-ins:** an Egyptian ostracon for the stone; a Met scroll, not the Tao Te Ching; a painted portrait for Castiglione; a Tuscan farmhouse; a Roberts Abu Simbel lithograph for the parade hero; a Hiroshige rain print replaced for the umbrella. Several web scans have no proven licence.
-- **Pissarro:** Yellow keeps two different Pissarro paintings of one boulevard. Ambi's call.
-- **Reviews:** frames are judged only by their writers. No outside review on record.
-
-## Web app and rooms
-
-- **Rooms drawn:** 0. Studio tests: 144 pass (V1, 18:27); 132 pass (SW4, 19:22). SW5 reports 226 passed, 5 skipped (20:44 entry, 21:23).
-- **Juju Lite:** LAN video with seeking; cross-city link with per-device QR pairing (SW4). Calendar, Steps, Ideas launch buttons and agent menu checked at two widths by SW3 (20:20). The final full test run was not on record at the last sheet; SW5 reports 226 passed.
-- **Launch 21m** on idea cards posts through the API and keeps its length (SW3, 20:20). Make-videos path was fixed by SW5 (21:23).
-- **Live server (port 4800):** started 10 Dec. Lacks the timeline route until restarted. Worker and SW4 both said it must restart. No restart on record.
-- **Still QA toggle:** not wired. Turning it off would mark films render-ready with no QA (SW5, 21:23).
-- **Stage column:** raw "edit" on the Pizza rows (S3). Set to "Final QC" by the worker at 18:12.
-- **Formula rename:** the temporary long-form name was retired by SW5 (21:23). Ids are `vid_<seal>_20m`; the run folder is to be migrated by the coordinator. Not on record as migrated.
-
-## Mac app and APK
-
-- One APK file built. No shipped build on record. No Mac app build named.
-- PR 39 (7 Dec) claims native Mac and APK builders. Not verified.
-- Every listed PR shows FAILURE and SKIPPED checks. Cause not on record.
-- Claims in PRs 62 to 131 and their commits: not tested.
-- Nothing has run on a real phone.
-- Rust: 41,348 lines in 10 crates. Skills: 60.
-
-## Agents running now
-
-- The live agent page did not answer. Running agents are unknown. This is not proof that nothing runs.
-- Lead: last message 21:30 EAT. RedSeal re-render running (about 27 minutes from 21:30). Motion QA running on all three films (21:30).
-- Worker (Tehuti): last message 18:24 in the messages on record.
-- Sub-agents S1, S2, S3, V1, SW1, SW2, SW3, SW4, SW5: each reports pushed work and stopped. Not running on record.
-- The fact count shows zero agent transcripts written in the last 10 minutes. The lead's messages show work to 21:30. The two do not agree.
-
-## Money spent on services
-
-Total $41.4145 over 14,197 calls (unchanged since last sheet).
-
-- DeepSeek: $11.1336, 7,287 ok, 23 failed. Last ok 29 Nov.
-- OpenRouter: $12.368, 5,574 ok, 49 failed. Last ok 28 Nov.
-- Google: $11.7224, 170 ok, 16 failed. Last ok 09 Dec.
-- Inworld: $5.7659, 1,056 ok, 2 failed. Last ok 11 Dec 19:46. Voice for RedSeal $0.47, OrangeSeal $0.49. YellowSeal voice $0.47, rerun from cache $0.00 (lead).
-- WaveSpeed: $0.288, 6 ok, 2 failed. Last ok 25 Nov.
-- Unsettled: $0.1365, 9 failed. Lead-test: $0.00, 3 failed.
-- Google balance: −CA$4.67, read 09 Dec, not re-read. API voice and images blocked until above $0. No top-up on record.
-- Main ledger: $41.41 of a $45 cap (lead, 20:00). Voice spend for all three films $1.43 (lead, 20:00).
-
-## Broken, blocked or open
-
-- Renderer deadlock: PR #122 binary hangs on a lock (worker, 18:24). Lead reports 30-minute background limit stopped RedSeal at 94% (20:00).
-- RedSeal blackout tail not pure black: luma about 5 in the last second (lead, 20:29). Not on record as fixed.
-- RedSeal ch6_s09 wide-scroll fault: re-render in progress (lead, 21:30).
-- Live server: restart needed for the timeline route and the remote link.
-- Bench video overwritten at 15:08 by a `--help` run. Not restored on record.
-- Repeats: 16 swapped; 8 kept on purpose. Haremhab and Scribe clash from the 13:23 hash check is not named as settled.
-- Quotes: checked by eye on OrangeSeal only (19:45). Red and Yellow quotes not on record as looked at in a still.
-- End-of-film motion flag on each master: the worker reads it as a rounding edge, not fixed.
-- Audio beds were not heard by anyone; measured and ear-checked only (ear score 90).
-- Render sizes: masters at -16 LUFS; YouTube plays at -14.
-- Remote link: quick mode changes address on restart. Final full test run not on record as passed.
-- Lead reports motion QA and a listening check queued (21:25). Not on record as done.
-- Pizza RedSeal master file not registered as a deliverable (SW3, 20:20).
-- Not checked live: DeepSeek status (one source says retired). VPN provider (plan and PR 82 name different ones).
-
-## Waiting on Ambi
-
-1. **Restart the live server (port 4800).** Needed for the app to open the timelines and for the remote link.
-2. **Google balance:** no top-up or spend decision on record.
-3. **Voice cap:** main ledger at $41.41 of $45. Raise it further before any new voice run.
-4. **Pissarro:** Yellow keeps two different Pissarro paintings of one boulevard. Left as his call.
-5. **Watch the Pizza masters.** No viewer on record has judged a full master by eye outside the writers.
-6. **Formula migration:** the coordinator needs a go-ahead to move `runs/pizza-20m` to `runs/longform-20m` and change the DB ids (SW5, 21:23).

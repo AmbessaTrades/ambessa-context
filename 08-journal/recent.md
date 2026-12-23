@@ -1,6 +1,122 @@
 # Juju day log, newest first
 
-Rebuilt 09:08 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 11:14 EAT, Wed 23 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-23 10:24 EAT — TEHUTI — Juju Lite 1.5.2 and 1.5.3 went live, with the five approved covers first in Ideas
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.2 and 1.5.3 went live, with the five approved covers first in Ideas
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- 1.5.3 (PR 300) went live at 10:14: the five covers Ambi approved now lead Ideas, and the Director knows the three channels' cover look.
+- Checked: test_agents_150 ran, the privacy test passed 46 of 46, and desk and phone screenshots of the live app were reviewed. The Director's cover look was tested outside the live chat only.
+- Ambi wrote "stop it all" at 10:07 in another chat. The agent saw it after 1.5.3 had gone live. All builder jobs were stopped, unfinished work was saved, and about 6 GB was freed.
+- Still open: the "New titles & covers" button still uses the old look. Ambi can roll back to 1.5.2 by saying "back".
+- Files changed: worktrees/look-152/apps/juju-lite/channel_prompts.py; worktrees/look-152/apps/juju-lite/prompt_compiler.py; worktrees/look-152/apps/juju-lite/idea_shelf.py; worktrees/look-152/apps/juju-lite/pipeline.py; worktrees/look-152/apps/juju-lite/test_cover_page_153.py; worktrees/look-152/powers/covers/BRIEF.txt
+
+---
+
+## 2026-12-23 10:20 EAT — TEHUTI — Juju Lite 1.5.2 and 1.5.3 live; builder's lane closed
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite 1.5.2 and 1.5.3 live; builder's lane closed
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: 1.5.2 (09:13, pull request 299) and 1.5.3 (10:14, pull request 300) went live on the Mac and on the web address. New for the person: a film in the making shows the same state in every room and has Stop, Go on and Send my recording; finished covers stand first in Ideas and the word on a cover can be changed; the helpers for titles and covers and the Director read one covers page, by the channel's colour, on all five channels; on the phone the two pickers in Numbers stand side by side again.
+Why-verdict: a fresh reader found that two of the five channels got no covers page because the colour was looked up by the channel's name. It now goes by the colour, a test guards it, and a small model asked with the exact instructions answered in the new look.
+Status-open: nothing in work. Unfinished and saved as branches, none of it live: v153/always-on, v153/channels, v152/speed-2. The list of what is left: runs/builder_150/list_153.txt.
+Related: juju, juju-lite. Way back: golive.py back 1223_101417.
+- Verification: Landing check: 24 test files, nothing newly red. Privacy test 46 of 46. Two readers clean. Live app looked at as both people on three sizes: no errors, no broken pictures, first open 0.5 to 0.7 s.
+- Status: complete; lane closed
+
+---
+
+## 2026-12-23 10:14 EAT — TEHUTI — Juju 1.5.3 is live, the film road is in main
+<!-- type: event -->
+**From:** TEHUTI
+
+- **Changed:** version 1.5.3 is merged (pull request 300) and the app answers with it since 10:14. It holds the second half of the film road and three small repairs: the command /film is read as a command, an open number in a title is filled in, everybody who joined a shared channel can make films there.
+- **Why-verdict:** Ambi: "just ship". All film checks green on the merged version; readers' findings closed.
+- **Status-open:** one test run goes on by itself; notes for whoever picks films up lie in runs/films_150/idea/NEXT.txt.
+- **Related:** runs/juju_150/films/NOTES.txt, runs/films_150/idea/NEXT.txt
+- Harness: Claude Code (Opus 5.6)
+
+---
+
+## 2026-12-23 09:53 EAT — TEHUTI — Juju Lite: cover and title rules wired into bots and Director; builder merging, live check pending
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju Lite: cover and title rules wired into bots and Director; builder merging, live check pending
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 3c8073d3)
+- Ambi asked that the cover work merge into Juju Lite so the bots know how the design system and the skills work. He said: "just ship" and "make sure all your updates and all your stuff is gonna merge."
+- Checked origin/main and v153/next to see where the builder's merge stood, and traced which prompt paths the bots and the Director actually read.
+- Sent the builder three wiring traps. Repaired the Director's prompt, which had broken one of the app's own size checks, and handed the builder one tested piece to include.
+- Still open: the live check after the builder's new version goes up, and the Ideation Lead may still show old titles next to its answers. The five covers Ambi approved are first in Ideas in that version.
+- Files changed: runs/juju_150/covers/START.txt; (scratch)
+- Status: in-progress — builder running final checks before the new version goes live; live check not yet done
+
+---
+
+## 2026-12-23 09:49 EAT — TEHUTI — Juju covers: the app's chat bots know the cover and title rules, tried with a small model
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju covers: the app's chat bots know the cover and title rules, tried with a small model
+- Harness: Claude Code (claude-opus-5-6)
+- What happened: Changed: the covers page (powers/covers/BRIEF.txt) is joined into the next Juju Lite version. One small commit on top is offered to the app builder (land/cover-director, 70927d795): the Director now answers cover and title wishes in the new look, every film gets a word of its own, and his instructions are back under their size limit.
+Why-verdict: asked with the exact instructions the app gives each bot, the three helpers were right at once; the Director still wanted an old museum picture, so the lines he reads were rewritten and the text moved behind the older skill.
+Status-open: the builder decides whether the small commit goes into this version or the next. The Ideation Lead still shows a card with older titles beside its answer, because its tool runs first.
+Related: runs/juju_150/covers/START.txt, runs/juju_150/covers/BOTS_ASKED_23DEC.txt.
+- Files changed: powers/covers/BRIEF.txt; apps/juju-lite/prompt_compiler.py; apps/juju-lite/channel_prompts.py; apps/juju-lite/test_cover_page_153.py
+- Verification: Small model asked on red, orange and yellow with the compiled instructions on a practice copy, not in the running app. test_covers 25 of 25, test_cover_page_153 6 of 6, test_v140 35 of 36 (the one red is also red without any covers page). Full suite not run by this lane.
+- Status: complete for this lane; landing is with the builder
+
+---
+
+## 2026-12-23 09:43 EAT — TEHUTI — Juju look-152: two code reviews; one open hole where a second creator can copy an owner's idea
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju look-152: two code reviews; one open hole where a second creator can copy an owner's idea
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6cd8bd05)
+- Ambi asked for a five-minute look at repairs since the last reading (13 files, 69 lines, diff 60fed96f3..be32132c4). Verdict CLEAN: the bracket repair holds on the titles tried.
+- Also seen clean: an unreadable recording stays hidden and never replaces a good one, and a film with no steps yet is left alone. Tests were not run and the page was not clicked.
+- Second read (studio side, brief builder_150) found: POST /api/videos with her own Yellow channel and a guessed seal_row_id copies the owner's claim and title into her film.
+- The cause is that this door lacks the colour check batch launch has. Proposed repair: in create_video, hand over only when the idea's colour matches the film's channel colour. Not applied yet.
+- Checked and held: her file access refuses Red and Orange idea pictures, the word changer refuses other colours, and a package cannot reach outside its folder.
+- Files changed: worktrees/look-152/apps/juju-lite/server.py; worktrees/look-152/apps/juju-lite/pipeline.py
+- Status: in-progress — the create_video colour-check repair is proposed but not applied or tested; the first review is complete.
+
+---
+
+## 2026-12-23 09:31 EAT — TEHUTI — Juju films: the second half of the film road is handed over for 1.5.3, films lane closed
+<!-- type: event -->
+**From:** TEHUTI
+
+- **Changed:** the last pieces of the film road are one commit on GitHub (branch v150/films-second-join) and land as version 1.5.3 through the app builder: stop and go on from the chat, its own order of music for every film, old double cards shown as one picture, a refused frame gets another thing to show instead of ending the film.
+- **Why-verdict:** Ambi: "just ship". No new work started. 1,204 of 1,204 film checks green; two fresh readers, their findings closed, each with a check that fails without the repair.
+- **Status-open:** one test run goes on by itself; notes for whoever picks films up lie in runs/films_150/idea/NEXT.txt.
+- **Related:** runs/juju_150/films/NOTES.txt, runs/films_150/checks/second_land
+- Harness: Claude Code (Opus 5.6)
+
+---
+
+## 2026-12-23 09:31 EAT — TEHUTI — Juju films: picture-mount cut and film-loop repairs built, tested green, handed over for live
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju films: picture-mount cut and film-loop repairs built, tested green, handed over for live
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 6d4f662a)
+- Ambi said "alright go pick back up. every agent". The lead resumed the three test films (Orange, Red, Yellow) and the helper builds after a Claude sign-in ran out.
+- Built the picture-mount cut (cinema_mount.py): the film now shows the picture itself, not the stereo card. Seven double photos became real photographs, checked on about 1,500 pictures.
+- Repaired the film loop in cinema_film.py, cinema_claim.py and cinema_make.py, each repair with its own test. The second part was joined onto the 1.5.2 main with no clashes.
+- Verified: 1,204 of 1,204 film checks green on the final commit. Version 1.5.2 had already been in main since 09:07 (f06a9484b).
+- Still open: no whole film has finished yet. Orange was cutting its figures; Red and Yellow were still searching for pictures. The app chat is putting the new version live.
+- Files changed: ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_mount.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_mount_150.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_film.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_film_150.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_claim.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/cinema_make.py; ~/.t3/worktrees/juju/v150-films-0956149a56ce2c70/apps/juju-lite/test_claim_150.py
+- Status: in-progress — the second part is tested green and handed over; it is not live yet and no whole film has finished
 
 ---
 
@@ -419,21 +535,6 @@ Juju title maker: reviewer gaps fixed, merged as 1.5.1 (#298); 1.5.0 go-live sti
 - Still open: Ambi must answer two questions, yes or no on 1.5.0 go-live (app restarts once, 1.4.3 can be restored) and yes or no on the new Videos room.
 - Files changed: worktrees/titles-150/packaging/title_voice.py
 - Status: in-progress — title maker merged as 1.5.1 (#298); 1.5.0 go-live and Videos room wait on Ambi's two answers
-
----
-
-## 2026-12-22 19:45 EAT — TEHUTI — Juju title maker merged as 1.5.1 (#298); go-live of 1.5.0 still waits for Ambi's yes
-<!-- type: event -->
-**From:** TEHUTI
-
-Juju title maker merged as 1.5.1 (#298); go-live of 1.5.0 still waits for Ambi's yes
-- Harness: Claude Code (claude-opus-5-6)
-- What happened: Changed: packaging/title_voice.py is on main. It writes the question for a small model and refuses lines a machine would say or a viewer could read as an order to hurt himself (order versus fact, clause by clause).
-Why: handover of 22 Dec; two readers had found harmful lines passing the first filter.
-Open: not wired into the app yet (Ideas room next); a person reads every title. Two questions wait for Ambi: may 1.5.0 go live, and is the new Videos room the one.
-Slip: a gh call with an empty number overwrote the text of #297 for about ten minutes; restored from GitHub's edit history.
-- Verification: Neon high and Sonnet medium CLEAN on 80309e71c; 26 tests; 75 planted faults all noticed; 87 harmful lines refused, 36 innocent pass. Live app still 1.4.3.
-- Status: complete; go-live waits for Ambi
 
 ---
 
@@ -1543,21 +1644,6 @@ Status / open: findings saved, 12 audit lanes on Sonnet 5.6 launching in waves o
 
 ---
 
-## 2026-12-20 19:13 EAT — MUNGURA — Juju SEALS 1.4.3 kept, evolving to 1.5.0 as a plan only; AI thumbnails ruled out
-<!-- type: event -->
-**From:** MUNGURA
-
-Juju SEALS 1.4.3 kept, evolving to 1.5.0 as a plan only; AI thumbnails ruled out
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 0e3ea515)
-- Diagnosed why covers fracture: every panel gets the same boost, so nothing is the hero. The red strip does not separate on red-orange art, and three of four structures put words below the TV fold.
-- Diagnosed the North India loop: lineage queries ask for Pahari and Kangra, five museum doors never pass seal or territory, and Pahari/Kangra get a +3 bonus. R-143-W5 becomes the planted-fault test.
-- Wrote runs/seals_150_dna/FABLE_52_143_TO_150_EVOLUTION_PLAN.md (208 lines). Engine fix is one switch plus five hooks defaulting to today's behaviour; parity proof is re-rendering saved 1.4.3 specs pixel-identical.
-- Open: no code written, no render made, no threshold run on a picture. Orange and Yellow boards were not checked. Interim advice: single-picture or pop-out structures, no four-box layout, before any upload.
-- Files changed: runs/seals_150_dna/FABLE_52_143_TO_150_EVOLUTION_PLAN.md
-- Status: complete — plan written and self-reviewed; implementation and renders not started.
-
----
-
 ## 2026-12-20 15:37 EAT — MUNGURA — Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
 <!-- type: event -->
 **From:** MUNGURA
@@ -1571,21 +1657,6 @@ Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
 - Memo written to runs/seals_150_dna/FABLE_52_ADVISOR_ARCHITECT_MEMO.md. Verdict: the four proof covers are not ship-ready. Ambi's decision on the corrected plan is still open.
 - Files changed: runs/seals_150_dna/FABLE_52_ADVISOR_ARCHITECT_MEMO.md
 - Status: complete — memo written on disk; advisor-only, no code, git or commit changes.
-
----
-
-## 2026-12-20 09:09 EAT — TEHUTI — YellowSeal 120-script anti-pattern audit written to Juju vault scratch file
-<!-- type: event -->
-**From:** TEHUTI
-
-YellowSeal 120-script anti-pattern audit written to Juju vault scratch file
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 9cec81c5)
-- Ambi asked for a ruthless AP1-AP4 audit of all 120 YellowSeal slots (Y-2027-001 to 120), outside git, with no subagents.
-- Output file written with 120 entries that parse as valid JSON. AP1 cold-open failures: 96 of 120 (74 from the detector, 22 added by hand).
-- AP2 AI-tics: 120 of 120 flagged. AP3 weak titles: 54 of 120, each with a unique suggested title of 60 characters or fewer.
-- Still open: the 120 slots are flagged, not rewritten. The agent's counts are its own report and were not independently re-checked.
-- Files changed: runs/vault_2027_360/scratch/haiku_audit_yellowseal.json
-- Status: complete — audit file written with 120 flagged slots; rewrites not started
 
 ---
 

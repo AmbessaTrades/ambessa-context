@@ -1,6 +1,6 @@
 # The Juju skills
 
-As of 09:08 EAT, Wed 23 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
+As of 11:14 EAT, Wed 23 Dec 2026. One folder per skill in the private repo (`crates/juju-skills/packs`), each a page for agents plus a JSON the app embeds. Agents use them while building; the app must act on them while making a film. Bodies stay private; this is the map.
 
 | Skill | What it does, and when |
 |---|---|
@@ -27,7 +27,7 @@ As of 09:08 EAT, Wed 23 Dec 2026. One folder per skill in the private repo (`cra
 | `graft-to-bloom-comment-miner` | Pick idea sources by upload count; mine comments for demand. |
 | `idea-before-picture` | Decide the thought a still must cause before what it shows. |
 | `impeccable-juju-ui` | Design and judge Sanctuary desktop screens. |
-| `juju-director` | Review and cut a storyboard before drawing it. |
+| `juju-director` | Review and cut a storyboard before drawing it. Map and kinetic films only. |
 | `juju-poteto-autopilot` | Run a build to its exit predicate, then prove it. |
 | `juju-roots` | Map history from the world book, a people's account first. |
 | `jujulogov01-svg-animator` | Motion states for the app's witch-cat mascot. |

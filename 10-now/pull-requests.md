@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 09:08 EAT, Wed 23 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 11:14 EAT, Wed 23 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 301 | open | failure, skipped | Four new channels: 40 scripts, their looks, and a batch voice run for Colab | +44420 -6 |
+| 300 | merged | failure | Juju Lite 1.5.3: Your new covers stand in Ideas and the chat knows their look. A film that loses a picture finds another one and goes on. [skip ci] | +16753 -312 |
 | 299 | merged | failure | Juju Lite 1.5.2: Say which film you want and every room shows what it is doing. Rooms open at once, words are plain, and on the phone nothing is hidden. [skip ci] | +56376 -13770 |
 | 298 | merged | failure | Juju Lite 1.5.1: A title maker is built in, for the Ideas room to use next. Nothing changes on your screen yet. | +1385 -8 |
 | 297 | merged | failure | Juju Lite 1.5.0: opens at once, loses nothing, updates without interrupting anybody | +21668 -687 |
@@ -63,8 +65,64 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 244 | merged | failure, skipped | feat(juju-lite): Wave 2 super harness — zero-lag channel switch, Specialist Brains, Raycast / palette & live Numbers telemetry | +4350 -85 |
 | 243 | merged | failure, skipped | feat(juju-lite): human Director chat, live film heartbeat card, Dog Pound delete & 90s YouTube Upload Pack | +1475 -93 |
 | 242 | merged | failure, skipped | feat(cinema-core): hard spoken-sync, dHash64 dedup, Three Pillars layering, Spiritual Ear & 5x Jury speedup | +1365 -179 |
-| 241 | merged | failure, skipped |  | +11634 -2187 |
-| 240 | merged | failure, skipped | feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test | +69 -1 |
+
+## 301. Four new channels: 40 scripts, their looks, and a batch voice run for Colab
+
+Before: Juju Lite knew three channels, and one voice (the owner's recordings) spoke all of them. Speaking a batch of scripts meant one film at a time through the desk, and the old Colab notebook never got past its first 90 files.
+
+After: four further channels load from one file each (`failedpart`, `whogetspaid`, `thisroom`, `nightferry`). They bring 40 finished scripts, 40 covers, sample frames and a first video plan each. One Colab notebook gives every channel a voice of its own that copies nobody, then speaks any number of scripts, goes on where it stopped, and can be shared by two machines.
+
+Start with `apps/juju-lite/film_data/channels/START_HERE.md`.
+
+## What it adds
+- `powers/voice/drama3/cast.py` lets Drama 3 audition with no recording to copy, measures the tries and keeps the best fitting one. `batch.py` gathers lines by voice over several films, runs the existing `speak.py`, joins each film and writes the `voice.wav`, `words.json` and `voice.json` that Juju's own voice step accepts. `make_notebook.py` packs it all into one file. `up.sh` gets a `JUJU_BATCH` switch that opens no tunnel.
+- `cinema_voice.py`: a channel with a `cast.json` is never spoken in the owner's voice.
+- `cinema_think.py`: a new `open:` thinker for a model the owner runs himself. No key is sent and nothing is paid.
+- `scripts/channel_check.py` refuses scripts with missing sources, wrong lengths or worn-out lines. `scripts/next_script.py` lets a cheaper model write the next one and looks for every quoted source line in the sources that were read.
+- `same_words.py`: "seven three seven" and "737" count as the same said thing.
+- `test_channels_apart_150.py` took "all channels" to mean every row. It now means the three that stand in the code, and it also watches for the names of file channels.
+
+## How it was checked
+On Linux, with no card.
+- New: `test_channels_voice_150.py`, 9 tests. They run the real batch, cast and speaking programs and the whole notebook against a pretend voice server and a pretend listener.
+- All 40 scripts pass the checker and are read by `cinema_door`.
+- 390 claims in the 30 true films were looked up again; 114 were corrected, softened or cut (`checked.json` beside each script).
+- The other suites that touch the changed files give the same results as `v150/films-first`. The 64 failures there are the same on both sides: `httpx`, the Mac `timemap` program and Windows modules are missing on the machine I used.
+
+## Not verified
+- Nothing has run on a real card yet, and no film has been put together from these scripts.
+- The four design systems in `systems/` are drafts and need the owner's yes. Until then each channel borrows a tint.
+
+Based on `v150/films-first`, not `main`. Not to be merged by me.
+
+---
+_Generated by [Claude Code](https://claude.ai/code)_
+
+## 300. Juju Lite 1.5.3: Your new covers stand in Ideas and the chat knows their look. A film that loses a picture finds another one and goes on. [skip ci]
+
+The second half of today's work: the film road's last piece, finished covers in Ideas, and one repair on the phone.
+
+**What a person notices**
+
+- A film whose drawn frame is refused and has no second picture gets another thing to show and goes on. Before, it ended there with an error; nearly every film would have met it.
+- Stop, Go on and Sign in again work from the chat. A title the app took by itself is swapped at once when no old book has its story; a title somebody chose is never swapped.
+- Whoever joined a shared channel can make films there. A stranger is still refused.
+- Every film gets its own order of the music. A print on its old card becomes the picture itself.
+- Finished ideas (title, cover, true story) stand first in Ideas. The word on a cover can be changed: press it, type, and it is printed again on the untouched drawing; one press brings the old one back. The true story goes along with the film.
+- The helpers for titles and covers, and the Director, know the look of their channel from one page (`powers/covers/BRIEF.txt`), read from the file each time. The channel's colour decides which line they read, whatever the channel is called.
+- On the phone the channel and the time in Numbers stand side by side again.
+
+**How**
+
+- `apps/juju-lite/idea_shelf.py` reads a folder of packages (`JUJU_IDEAS_IN`, by default `runs/juju-lite/ideas_in`), checks each one once per change and never writes to it; `scripts/ideas_from_covers.py` makes the packages; `crates/juju-cover-press` prints the word.
+- A true story is handed over only to a film of its own colour, at both doors a film can start from. A package that is only a link to another folder is not read. A channel's helpers read only their own channel's line of the covers page.
+- New steps of the film road that no whole film has proven yet are in the code and switched off.
+
+**Tests:** 1,204 film checks, 30 for the idea shelf, 8 for the covers page, 25 for its program, the prompt tests on both versions side by side, and the landing check with 24 files; nothing newly red.
+
+**Read by fresh readers who wrote none of it.** Film piece: two readers, five findings, then one, all repaired. Covers and helpers: two readers; what they found is repaired and read again.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
 
 ## 299. Juju Lite 1.5.2: Say which film you want and every room shows what it is doing. Rooms open at once, words are plain, and on the phone nothing is hidden. [skip ci]
 
@@ -1164,46 +1222,3 @@ Permanent Cinema Core + Spiritual Ear + 5x Speedup (Overlord Directive 18):
 - **Fix 5 (164 WPM Clock):** Calibrates 21m -> 3,450 words, 30m -> 4,900 words; preserves Red/Orange/Yellow Seal isolation.
 - **Fix 6 (5x Faster Harvest & Batched Vision Jury):** Pre-filters stock/modern domains + dHash64 locally before Jury; raises batch_size=14, max_workers=4, reasoning_effort=low.
 - **Gate A Proof:** R-143-A1 0:00-1:30 rendered in 83.2s (1.08x realtime), cinema_sync_gate.py 100% green (0 quote mismatches, 0 fake folios, 0 dHash dups, 9 opening-20s events, 4 overlapping OS cascades, ambient_bongos/ancient_rite, -14.3 LUFS, 0% gray/blue), 30-frame eye-check verified.
-
-## 241. 
-
-## Summary
-
-### What Shipped
-- **Programmatic 2026 Design System & Cascade Authority (`index.html`, `tokens.css`, `design_system_2026.css`, `v2_*.css`, `docs/JUJU-DESIGN-SYSTEM-2026.md`, `scripts/juju_ui_design_lint.py`):**
-  - Bundled foundry fonts served via `/api/fonts/` (`Switzer`, `Satoshi`, `Playfair Display`, `Space Mono` tabular numerals).
-  - Obsidian surface ladder (`#09090B` void, `#111114` panel, `#18181C` elevated cards with `1px` specular catchlight), `#F3EFE6` warm archival ivory primary CTAs, surgical Seals 1.4.3 pigments (`#DC141A` / `#FF4D00` / `#FFD000` with `#0A0D0E` obsidian ink on Yellow), and subtle Web Audio studio foley (`sound.js`) + Settings toggle.
-  - `design_system_2026.css` and all six `v2_*.css` sheets now load **last** after `responsive.css` and `mobile_remote.css` (locked by `juju_ui_design_lint.py`).
-  - Pure-CSS chevrons replacing missing-glyph dots, active Seal-tinted rail/tab badges, frosted glass mobile dock, and `sw.js` bumped to `juju-lite-v126-gold-24`.
-- **Global Shell & Director Chat (`ui_kit.js`, `app.js`, `state.js`, `chat.js`, `v2_shell.css`, `v2_chat.css`):**
-  - Unified `getWaitingCount()` / `getWaitingApprovals()` across rail, Activity drawer, Chat, and Approvals.
-  - Merged Feed + Behind the curtain into one **Activity** drawer.
-  - Removed orphan floating green `New film` pill above composer, collapsed helper chains / 4-pill clutter behind one quiet `Details` fold, quiet 1-line sidebar footer, borderless editorial assistant prose, and floating obsidian glass single-row mobile composer.
-- **Ideas — Platinum Seals 1.4.3 Hero Gallery (`ideas.js`, `v2_ideas.css`):**
-  - Real **Platinum Seals 1.4.3 Packs** (`C1 / C2 / C3` + their real matching titles, including PR `#240` 7-Day RedSeal packs) lead straight at the top of Ideas.
-  - Killed `"Ranked Concepts"` and deleted all `sealPreviews[...]` thumbnail-borrowing fallbacks — zero unrelated thumbnails slapped onto text concepts or breakouts.
-  - Kept bent breakouts cleanly inside the `Breakouts` sub-tab, and added an obsidian folio poster fallback so zero cards ever render an empty black box.
-- **Videos Screening Room & Approvals Review Deck (`videos.js`, `approvals.js`, `modals.js`, `v2_videos.css`, `v2_review.css`):**
-  - Compact 3-zone Board cards (`Details` disclosure), 2-column Cinema Screening Room (300px plain-word 7-step rail + 16:9 dark stage, zero red-striped boxes), unclipped mobile `+ New` and 44px `From Vault`.
-  - Removed guessed `/approval-sheet` 404 requests (`0` console/HTTP errors), dot-rail step indicators, and 44px warm ivory mobile `Approve` + `Needs Fix` decision dock cleanly above the tab bar.
-  - Quiet `—` unmeasured tiles + single `"Bring numbers in"` banner (8 buttons → 1), de-duplicated cost-per-film reader, hairline Settings rows, unclipped sidebar version pill, single primary CTA on Channels.
-
-### Verification
-- `python3 scripts/juju_law_lint.py` — **8/8 passed**
-- `python3 scripts/juju_ui_design_lint.py` — **OK**
-- `node --check` on all 14 touched JS files — **14/14 OK**; `_setAutoLoad.reset(` count = **13**
-- Unified `pytest` (`11` test suites covering PR #1, persistence, shell kit, chat, ideas, 10-door privacy wall, all 3 visual suites, Emil motion craft, banned words) — **183 passed (0 failed)** + **22/22 passed** on final Ideas steer commit
-- Live `:4800` and `cloudflared` were never restarted or touched.
-
-## 240. feat(seals-143): prioritize newer 1.4.3 packs in seals_bridge & add 7-day RedSeal multi-pack test
-
-## Summary
-- Updates `apps/juju-lite/seals_bridge.py` (`_load_seals_13_packs`) with a deterministic same-semver folder-name tie-breaker (`(semver, dir.name)` descending) so newer numbered Seals `1.4.3` packs (`11_SEALS_1.4.3_REDSEAL_7DAY_VIRAL_PACK`) surface cleanly ahead of earlier same-semver packs (`10_SEALS_1.4.3_COLLAGE_MASTERWORK`) without hiding prior rows.
-- Ships the complete untracked 7-Day RedSeal Viral Pack (`11_SEALS_1.4.3_REDSEAL_7DAY_VIRAL_PACK`: `7` titles × `3` variants = `21` Platinum JPEGs + `21` SVGs + `7` daily strips + `7×3` Master Board + `168px` Blind Feed Board + `manifest.json`) and Wake-Up Receipt at `runs/overlord-143/REDSEAL_7DAY_21TN_RECEIPT.md`.
-
-## Verification
-- `./scripts/redseal doctor --all-seals`: `9/9 PASS` (`IMMORTAL & LOCKED`)
-- `python3 -m pytest apps/juju-lite/test_seals_141_overlord_chaos.py -q`: `12 passed, 0 failed`
-- `python3 scripts/juju_law_lint.py`: `8/8 passed`
-- `python3 scripts/overlord_canary.py --fast --branch-only`: `CANARY: PASS` (`0` Tier-0 protected files touched)
-- `seals_bridge.get_seals_catalog("red")` returns all `7` new `R-143-W1..W7` rows (`21` thumbs + full `concept_brief`s); `get_seals_catalog("yellow")` returns `0` RedSeal leaks.
