@@ -1,10 +1,15 @@
 # Pull requests on the private Juju repo
 
-As of 09:05 EAT, Thu 24 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 11:06 EAT, Thu 24 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 311 | merged | failure | Juju Lite 1.5.12: clean Settings version pill, auto-synced Seals version & current docs/prompts | +299 -132 |
+| 310 | merged | failure | Juju Lite 1.5.11: Welcome guide auto-pops on open until turned off | +223 -52 |
+| 309 | merged | failure | Juju Lite 1.5.10: Remodeled How to Use Guide with arrow screenshots + spotlight tour | +1053 -29 |
+| 308 | merged | failure | Juju Lite 1.5.9: Chat Stop button, Models & Every-step hub, mystical Yellow packaging, 12-agent taste wiring | +4055 -386 |
+| 307 | merged | failure | Juju Lite 1.5.8: J-Stacked cognitive taste brain, belief-flip /7 ideation, blunt human thumbnail punches, and Juju AGENTS.md Overlord protocol | +1464 -348 |
 | 306 | merged | failure | Juju Lite 1.5.7: /7 & /make 7 titles/thumbnails shortcuts, 5-week taste pattern engine, and 25s Helium 7-packs | +3193 -93 |
 | 305 | merged | failure |  | +4840 -183 |
 | 304 | merged | failure | Never twice: mistakes that came back are now refused on save and before the command [skip ci] | +1873 -693 |
@@ -60,11 +65,69 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 254 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control | +16260 -1028 |
 | 253 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate | +8613 -558 |
 | 252 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew | +12925 -981 |
-| 251 | merged | failure, skipped | feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD | +990 -92 |
-| 250 | merged | failure, skipped | feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor) | +15052 -859 |
-| 249 | merged | failure, skipped | feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor | +3299 -267 |
-| 248 | merged | failure, skipped | feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite | +982 -2 |
-| 247 | merged | failure, skipped | feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync | +7464 -701 |
+
+## 311. Juju Lite 1.5.12: clean Settings version pill, auto-synced Seals version & current docs/prompts
+
+## Summary
+- **Single clean Settings version pill:** Removed `· Seals 1.4.3` from the Settings sidebar pill (`apps/juju-lite/web/js/views/settings.js`) so Settings displays one clean version (`Juju Lite 1.5.12`).
+- **Continuous automatic Seals version sync:** `apps/juju-lite/seals_bridge.py` (`live_seals_version()`, `SEALS_FALLBACK_VERSION`), `server.py`, `db.py`, `tools_engine.py`, `prompt_compiler.py`, `specialist_brains.py`, `llm_bridge.py`, `settings.js`, `ideas.js`, and `chat.js` now automatically follow `apps/juju-lite/VERSION` on every release with zero hardcoded `1.4.3` strings left in live UI/runtime/prompts.
+- **Synced packaging brief, Seal skills & front-door docs:** Updated `powers/covers/BRIEF.txt` (simple mystical + synchronicity + 8 non-templated Yellow visual styles), `.agents/skills/{redseal,orangeseal,yellowseal}/SKILL.md`, `AGENTS.md`, `crates/juju-skills/packs/ask-juju/SKILL.md`, and added living-spec pointers on historical `docs/*143*` / `150` files so every agent works from the latest studio rules.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **10/10 PASS** at `1.5.12`.
+- `pytest`: **432+ passed**, including new `apps/juju-lite/test_seals_version_sync_1512.py` (proving single clean pill, live auto-bump sync to future versions, zero hardcoded `Seals 1.4.3`, and valid JS syntax).
+
+## 310. Juju Lite 1.5.11: Welcome guide auto-pops on open until turned off
+
+## Summary
+- **Auto-popup stays ON until explicitly turned off** (`apps/juju-lite/web/js/guide.js`, `apps/juju-lite/web/js/app.js`): The welcome spotlight guide now loads reliably on every connection (~900ms after first paint, never blocked by an empty auto-focused chat box or legacy `tour_status: 'done'/'skipped'`) and keeps popping up on open until the user explicitly turns it off.
+- **Clear turn-off at the end of the guide**: On the final step (`5 of 5` for creators / `6 of 6` for owner), the card explains *"This guide pops up each time you open Juju until you turn it off. Tap Don't show again if you don't want to see it again."* with a one-click **`Don't show again`** button beside `Done`. Clicking `Done` or `×` closes it for that visit only.
+- **Easy toggle inside `How to Use Guide` & `Settings → General`**: Added a live **Welcome Guide Auto-Popup** card at the bottom of `How to Use Guide` (`Turn off auto-popup` / `Turn auto-popup back on`) and a matching **Pop up guide on open** switch under Settings → Guide & Tips, synced per user via `/api/settings/guide_<user>`.
+
+## Verification
+- `python3 scripts/juju_law_lint.py` — 10/10 PASS (`1.5.11`).
+- `pytest apps/juju-lite/test_how_to_guide_159.py apps/juju-lite/test_app_version_one_source_143.py apps/juju-lite/test_ui_banned_words_w2.py` (21 passed) + `test_shell_kit_w2_u1.py -k test_tour_` (2 passed).
+
+## 309. Juju Lite 1.5.10: Remodeled How to Use Guide with arrow screenshots + spotlight tour
+
+## Summary
+- **New `How to Use Guide` tab right underneath `YouTube Guide`** (`apps/juju-lite/web/js/views/how_to_guide.js`, visible to both Owner and Creator roles in Settings + linked from the Account Guide card and YouTube Guide header).
+- **7 real arrow-annotated `1.5.9/1.5.10` screenshots** (`apps/juju-lite/web/assets/how-to-guide/01..07_*.jpg`) with crisp red & gold callouts pointing directly at: `Models` header button, `Every step` hub (`Helium Smart Recommended`, `All Helium Low`, `Apply to all`, `Titles -> Medium`), top-of-modal `Every step (Full pipeline) ->`, `/` slash shortcuts (`/make 7 yellow`, `/make 3 yellow`), `■ Stop` buttons, `Videos` progress, and `Approvals`.
+- **Plain-English step-by-step flow** (6 interactive steps with progress bar, fullscreen zoom lightbox, model & shortcut cheat sheets, quick fixes card, and live 1-click jump buttons to `Open Models`, `/7`, `Videos`, `Approvals`, and `YouTube Guide`).
+- **Remodeled live interactive Spotlight Tour** (`apps/juju-lite/web/js/guide.js`) aligned with `Models`, `7 for the week` / `/7`, `■ Stop`, `Videos`, `Approvals`, and the new Settings guides, with zero owner-only leakage to creators and zero banned UI words.
+- **Responsive desktop & mobile CSS** (`apps/juju-lite/web/styles/v2_admin.css`) for 3-column and 4-column cheat-sheet rows, plus unified version bump to `1.5.10` so browsers refresh immediately.
+
+## Verification
+- `python3 scripts/juju_law_lint.py` — 10/10 PASS (`1.5.10`).
+- `python3 -m pytest apps/juju-lite/test_how_to_guide_159.py apps/juju-lite/test_app_version_one_source_143.py apps/juju-lite/test_ui_banned_words_w2.py apps/juju-lite/test_stop_chat_159.py apps/juju-lite/test_step_models_156.py apps/juju-lite/test_privacy_wall_w2.py -q` — 78 passed.
+
+## 308. Juju Lite 1.5.9: Chat Stop button, Models & Every-step hub, mystical Yellow packaging, 12-agent taste wiring
+
+## Summary
+- **Chat Stop button & accidental double-click guard**: Added `POST /api/threads/{thread_id}/stop` with strict per-thread task cancellation and owner/creator isolation, wired `AbortController` + per-thread busy guard in `chat.js`, and added unmistakable `■ Stop` buttons in both the composer and active working bubble.
+- **One-click Models & Every-step reasoning hub**: Added a `Models` pill in the chat header beside `Film step by step`, surfaced `Every step (Full pipeline) →` at the top of the Agent `Model` modal, added `Helium Smart (Recommended)` + `All Helium Medium` presets, an atomic `Set all steps at once` bulk bar (`apply_all`), room pills, per-step `XHigh` support, and `Rec: Med` / `Rec: Low` guidance badges.
+- **Simpler mystical Yellow packaging & non-templated visuals**: Upgraded Yellow's J-Stack kernel and 12 pillars to simple mystical timing, synchronicity, detachment, spoken-word/frequency laws, and everyday reality shifts; purged academic lab trivia and therapy tails; rotated 8 non-templated visual archetypes × 4 ground tones × 4 camera angles; added internal causal `value_promise` validation.
+- **12-agent J-Stack taste wiring**: Injected role-scoped, owner-isolated `jstack_taste.agent_slice()` into `variable_suffix` for the 12 relevant studio seats (`fixed_prefix` unchanged, zero cross-owner leakage).
+
+## Verification
+- `python3 scripts/juju_law_lint.py` — 10/10 PASS (`1.5.9` unified across all 6 version files).
+- `node --check` on all edited frontend JS files — OK.
+- `pytest` targeted + full suite (`test_stop_chat_159.py`, `test_step_models_156.py`, `test_agent_context_wiring_159.py`, `test_non_templated_value_159.py`, `test_jstack_taste_158.py`, `test_title_checks_156.py`, `test_finish_batch_157.py`, `test_slash_7_157.py`, `test_cover_talk_154.py`, `test_cover_page_153.py`, `test_new_channel_153.py`, `test_app_version_one_source_143.py`, `test_server_156.py`, `test_inworld_voice_156.py`, `test_privacy_wall_w2.py`, `test_ux_standalone_126.py`, `test_6bot_handoff_126.py`, `powers/covers/test_covers.py`) — 503+ passed.
+- Live Ardia UI check verified Stop button cancellation, `Models` header pill, and `Every step` modal with zero JS errors and zero horizontal overflow; live Gemini Helium low `/7 yellow` run generated 7 clean non-templated cards in 26.67s.
+
+## 307. Juju Lite 1.5.8: J-Stacked cognitive taste brain, belief-flip /7 ideation, blunt human thumbnail punches, and Juju AGENTS.md Overlord protocol
+
+Ships Juju Lite 1.5.8 (distilled from 20+ anti-slop skills, 502-thumbnail math, live all-time YT analytics, and his_winners.json via 20 Helium XHigh agents):
+- New J-Stacked Cognitive Kernel (apps/juju-lite/jstack_taste.py): <=2400-char compressed brain encoding Fourth-Pass belief-flipping (ban_p1_obvious -> believed_before -> after -> voice_in_head), Word 1-4 Bomb Law, Title -> Thumbnail Punch Chain (abstract punch grammar, zero stock-label parroting), 168px visual rotation, and topic-filtered owner-isolated live winner hints (seal-neutral universal core for custom 'own' channels)
+- Flipped generation order in cover_talk.py & click_patterns.py: High-TAM Layer 4-5 human belief-flip buckets, decoupled visual_arch rotation, 6-kill Call 2 Fourth-Pass + 42-Tic anti-slop upgrade, concise <=25w prop-anchored Pictures
+- Liberated title_checks.py & slimmed BRIEF.txt (-52% chars): permits real blunt human YouTube punches (NOT BOREDOM, HANDS OFF, STILL WORKS, TIME GONE, NOT ABOVE, DEAD ALREADY, NEVER PAID, STILL YOURS) and single em-dash / 'you'd' / bookend contrast repeats while deterministically blocking fake AI mood-gerunds (Face slipping…, Lucid turn…, Silent turn…, Second sleep…)
+- Reconfigured Juju repo AGENTS.md (strictly Juju-only, AUH Solutions untouched) with the 12-Skill Pack, J-Stack Taste Index, and 4-Stage Overlord Cross-Retest Law
+
+Verified:
+- Juju Law Lint: 10/10 passed at 1.5.8 (L_FRONT_DOOR_ALIVE: 152 named paths)
+- 23-file pytest suite: 600 passed, 0 failed
+- 4 1.4.3 Studio OS & isolation harnesses: 33 passed, 0 failed
+- Live Helium low /7 Yellow test: 22.27s, 2 calls, 7/7 cards (plus Red 12.44s & Orange 15.98s)
 
 ## 306. Juju Lite 1.5.7: /7 & /make 7 titles/thumbnails shortcuts, 5-week taste pattern engine, and 25s Helium 7-packs
 
@@ -1151,104 +1214,3 @@ Delivers **Overlord 23 — JUJU SEAL CADENCE V2/V3** + the **Harvest-Boosted `12
   - `blur_violation_count = 0` (`max_blur_px_seen = 3.0`), `focal_collision_count = 0`, `opaque_sticker_violation_count = 0`, `stage_bg_over_reuse_count = 0`, `duplicate_window_dhash_count = 0`, `opening_35s_os_window_count = 0`, `os_window_beats = 2` (`11.11%`), `lufs = -14.2`, `gray_pct = 6.25%`, `blue_pct = 0.0%`
   - `reav_self_watch --vision-mode swarm-native`: **`ok = true`, `reav_blockers = 0`**
   - Direct visual eyeball on `qa_sheet_01..03.jpg` + `cut_transitions_strip.jpg`: approved clean.
-
-## 251. feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD
-
-## Summary
-Follow-up visual polish & 9x3 Live Swarm HUD on top of PR #250:
-- **A1 Strict Beat-Locked Entity Cutouts**: `NAMED_FIGURE` emits `locked_entity_name` + `strict_entity_beat_lock=True` and never borrows another named person's portrait onto a different beat.
-- **A2 Negative-Lock & Slop Guard**: bans Tibetan/thangka/fencing/tricorn/parked-car/street/neon/spiral-notebook/wall-canvas leaks on South Indian Tamil & emotion beats.
-- **A3 Flat Grey Gradient Guard**: fast Pillow central-60% crop (`center_std < 12.0`) rejects blank/flat gradients before entering any pool + deterministic `flat_gradient_frame` gate in `cinema_sync_gate.py` & `reav_self_watch.py`.
-- **A4 Primary Translated Verse Folio**: maps verse-number narrator intros (Tirumandiram 725, Chandogya 8.1.3, Gover 1871, Sherrington 1906, Medici 1435, Kybalion) to their authentic translated primary verse maxim with monotonic word-box sync.
-- **A5 Contrast Halo on Light-Bg Word Highlights**: lowers `dim_plate_factor=0.42` and adds `contrast_halo` / `scrim_alpha` / `shadow_alpha` on bright / `EMOTION_BW_LINEART` frames.
-- **B1/B2 9x3=27 Swarm Architecture & Always-Visible Live Swarm HUD**: atomic 9-agent `swarm_state.json` + `GET /api/swarms/live` + responsive pinned Live Swarm Pill & Expandable Drawer (zero `cloudflared` touch).
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
-- Cinema + Seals pytest suite: **117/117 PASS**
-- `node --check apps/juju-lite/web/js/app.js`: **PASS**
-
-## 250. feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor)
-
-## Summary
-Unifies Juju Lite UI (`apps/juju-lite/pipeline.py` + `specialist_brains.py`) and T3 CLI (`apps/juju-lite/formula_cinema_runner.py`) onto ONE canonical cinema engine (`apps/juju-lite/cinema_foundation.py`) across all 3 Seals (RedSeal, OrangeSeal, YellowSeal):
-
-- **Exact 0.0s Word-Clock Sync** (`cinema_word_clock.py`): locks every beat and split strictly to `words_tight.json` sentence/clause boundaries (deletes `dur / n_parts` forever).
-- **True `WORD_PICTURE_BOND` Sentence Director** (`cinema_bond_director.py`): zero `% 4` modulo math, Dynamic Tradition -> Specialist Archive Atlas, 3-Seal Regional Negative-Lock, 80/20 `SEAL_DIRECTOR_LEXICON`, ~35-45% layered cutout/roster staging starting inside `0:00–1:30`.
-- **Tiered Entity & Archive Harvester** (`cinema_entity_harvester.py` + `scripts/formula_harvest.py`): Tier-1 0.5s Wikipedia/Wikimedia portrait priority, Pinterest B&W editorial line art for emotions, Wellcome somatic anatomy, Himalayan Art / Gallica / IA IIIF, Cooldown Ledger (`packaging/image_cooldown.py`), cross-slot dedup, universal slop ban, zero silent cross-world borrowing.
-- **100% Auto-Folio Engine** (`cinema_auto_folio.py`): checks real pre-1929 plates first, else auto-typesets museum-grade aged parchment letterpress page synced to `words_tight.json` for Rust `folio_page_live`.
-- **Turbo Pre-Render REAV & Zero-Anthropic Vision** (`reav_self_watch.py`, `vision_decision_gate.py`, `cinema_sync_gate.py`): `0.84s` Rust `still-qa` pre-render audit with side-by-side reference sheets (`assets/formula_reference_frames/`), `1.21s` `-skip_frame nokey` motion scan (106x faster), fail-loud non-Anthropic Vision cascade + `--vision-mode swarm-native`.
-- **Unified UI/CLI + Cross-Platform Portability**: `--canary-150s`, `--batch`, `--codec auto` (macOS VideoToolbox / Windows NVENC/MF / x264), zero hardcoded user paths, live `cinema_events.jsonl` visibility, and One-Sentence Full-Suite Trigger (zero `cloudflared` touch).
-- **Seals 1.4.3+ Region Lock** (`packaging/seals_142_archive_harvester.py`) + upgraded 1.4.3 canonical docs & `docs/JUJU-FORMULA-PLAYBOOK-143.md`.
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS**
-- Cinema + Seals pytest suite: **110/110 PASS**
-- `--canary-150s` (`R-143-A1`, `0:00–2:30`): **PASS** (`0.0s` early-cut drift, `0.84s` `still-qa`, `1.21s` `nokey` scan, `38.89%` layered cutouts, both Chandogya Upanishad & Tirumandiram Verse 725 zoomed folios verified visually on dense 2-second contact sheet, zero leaks, zero Anthropic calls).
-
-## 249. feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor
-
-## Summary
-Permanent Dual-Lane Harvester + Wide-Cutout Edge-Square Fix + Stage 5B REAV Self-Watch + **80% Turbo Cinema Upgrade** built cleanly on top of PR #246 & PR #248 (`packaging.image_cooldown`).
-
-### Craft & Canon Upgrades (Verified on Locked `R-143-A1` Master)
-- **Dual-Lane Pinterest Rabbit-Hole + Wellcome + Museum Harvester:** Wired `apps/juju-lite/harvester/pinterest_connector.py` (`pinterest_anatomy`, `pinterest_modern`, `pinterest_ideas`), `web_crawl_connector.py`, and `scripts/formula_harvest.py` (`DOMAIN_SOURCE_ROUTING`) with 4-domain `(prev_2s, current, next_2s)` beat classification (`energetic_anatomy`, `modern_human`, `named_figure_or_text`, `ancient_mythic_lineage`), strict 2-way domain isolation, `manuscript_spam_60s_max <= 2`, `mean_luma >= 28`, and `center_std >= 15`.
-- **Wide-Cutout Right-Edge Floating Square Fix (Rust + Python):** Fixed `crates/juju-potion-fast/src/seal_desk_os.rs` (`resolve_fullbleed_mode` no longer inflates `cutout_alpha` anchors to `WideAtmosphericBleed` or squishes `< 30%` right-edge evidence squares) and `apps/juju-lite/seal_desk_engine.py`, plus `wide_cutout_edge_square_count == 0` enforcement in `scripts/cinema_sync_gate.py`.
-- **Stage 5B REAV Self-Watch (`scripts/reav_self_watch.py` & `apps/juju-lite/reav_deconstructor.py`):** 7-chapter parallel rapid-fire Vision watcher fleet + deterministic gate defects + automatic targeted single-beat auto-patch.
-- **Canonical Docs Synced:** Updated `docs/JUJU-WORD-PICTURE-BOND-143.md` and `docs/JUJU-TOP-DOWN-MASTER-PLAN-143.md`.
-
-### 6 Turbo Cinema Speed Wins (~80% Runtime Cut, ZERO Quality Regressions)
-1. **Pre-Render `still-qa` REAV Self-Watch FIRST (`2.5–3.5s` Rust sheets):** Runs `juju-potion-fast still-qa` + 7-ch REAV Self-Watch BEFORE MP4 encode; auto-patches blocker beats -> re-runs `still-qa` (`2.5s`) + Vision re-check ONLY on patched chapters -> **ONLY THEN runs 1 single final MP4 encode**.
-2. **Rust Closed-GOP Segment Cache (`--cache-dir`):** Passes `--cache-dir <out>/potion/.juju_scene_cache` to `juju-potion-fast render` (activates closed-GOP segment caching + `<1s` splice in `render.rs`).
-3. **28× Faster FFmpeg Motion Scan (`128.8s -> 4.53s`):** Uses `-discard nokey -skip_frame nokey -hwaccel videotoolbox` at `160x90` ONCE post-render; skips FFmpeg scan completely during Pre-Render `still-qa` REAV.
-4. **Native `24fps` + Explicit `--codec videotoolbox`:** Matches native `star_vintage_720p24.mp4` (`-20%` encode time, cleaner motion).
-5. **Unified 1-Pass Harvest (`workers=18`, `count=2`, `timeout=4.5s`) + Fixed `cache_hits` + Shared `sha256` Vision Cache + Live `packaging.image_cooldown` Binding + Overlapped Audio/BiRefNet:** Fixes worktree `open_index` fallback to populated 6,264-asset `visual_cache`, domain-hygiene cache claims (`0.23s`/slot!), cross-film `vision_verdicts_sha256.json`, live `packaging.image_cooldown` filtering & recording, and overlapped `juju_ear_v2` audio mix + `CUT_WORKERS=2` BiRefNet pre-warm.
-6. **`--canary-60s` + `--batch` Assembly-Line Conveyor:** Parallel prep across films (`<1.5GB RAM`) followed by strictly serialized 1-by-1 M1 VideoToolbox `scripts/heavy` renders with explicit wall-clock stopwatch.
-
-### Verification
-- `python3 scripts/juju_law_lint.py` -> **8/8 PASSED** (`37.55ms`)
-- `pytest apps/juju-lite/test_cinema_core_5x_143.py apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_wave2_super_harness_143.py apps/juju-lite/test_overlord_fit_hygiene_141.py apps/juju-lite/harvester/test_deep_harvester.py packaging/test_image_cooldown.py -q` -> **121/121 PASSED**
-- `cargo test --manifest-path crates/juju-potion-fast/Cargo.toml blur_stage_composite` -> **2/2 PASSED**
-- Live `--canary-60s` end-to-end verified: `0.30–0.44s` Rust `still-qa`, `17` visual_cache hits, `7` sha256 Vision hits, `26.1s` 1080p24 VideoToolbox render (`27` `.juju_scene_cache` files), `0.67s` keyframe FFmpeg scan (`4.53s` on full 15m `R-143-A1` master).
-
-## 248. feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite
-
-## Summary
-- Adds shared WAL-mode SQLite Image Cooldown Ledger (`packaging/image_cooldown.py`, resolved via `git --git-common-dir` so Red, Orange, Yellow, Juju Lite, and all worktrees share `runs/media_cooldown_ledger.sqlite`).
-- Rules: `0d` within one title (`project_key` C1/C2/C3), `7d` same-seal video beats, `14d` same-seal thumbnails, `30d` cross-seal air-gap — matching normalized URLs (Wikimedia/IIIF/Pinterest size variants), `sha256`, and perceptual `dhash64` (Hamming <= 10), auto-expiring once the cooldown window elapses.
-- Hooks `packaging/seals_142_archive_harvester.py` (`search_all_6_doors`), `packaging/seals_142_lineage_antidupe.py` (`audit_3axis_antidupe_142`), and Juju Lite API (`/api/media/cooldown/{stats,backfill,clear}` with owner-only guards on mutations).
-- Backfilled `917` live records across `10..13_SEALS_1.4.3` packs + Formula manifests.
-
-## Verification
-- `pytest packaging/test_image_cooldown.py` + studio suite + `test_living_harness_20_143.py`: PASS
-- `python3 scripts/juju_law_lint.py`: 8/8 PASS
-
-## 247. feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync
-
-## Summary
-Delivers Juju Lite **Living Harness 2.0** cleanly on top of `origin/main` (`c601aa0d`, PRs `#241–#245`):
-
-### 1. Ghost Purge, Fuzzy `/` Palette & Viewer-Scoped Composer Hotkeys
-- Wiped `"Catch up"` (`/ketchup`, `/catchup`, `#btn-stage-ketchup`, `Shift+K`) across header, slash palette, tips & backend registry.
-- Purged legacy ghosts (`Seals 1.2.1`, `Chrono-Atlas Parchment Maps`, `Juju Potion (SFE-KING)`) across `tools_config`, `skills`, `/` drawer, Connected Tools, and Settings › Skills; surfaced active `1.4.3+` stack (`Formula Cinema Core`, `Seals 1.4.3 Forge`, `REAV Self-Watch`, `Pinterest Rabbit Hole`, `TubeLab Outlier Radar`, `Spiritual Ear`, `Studio Vault`, `YouTube Auto-Sync`).
-- Added instant fuzzy subsequence + alias ranking in `/` (`/r7`, `/o7`, `/y7`, `/film`, `/dog`, `/hook`, `/num`, `/watch`) and 6 category tabs + instant search-as-you-type in Settings › Skills.
-
-### 2. Living Harness 2.0 Architecture, Sidebar V2 Timers, Chat↔Steps Fusion & Auto-Sync
-- Added durable SQLite `job_events` table + WS broadcasts (`job.activity`, `job.sprite`, `job.heartbeat`, `seals.updated`) and viewer-scoped endpoints `GET /api/harness/live`, `GET /api/videos/{id}/events`, `POST /api/videos/sweep-empty-drafts`, `POST /api/videos/{id}/schedule`, `POST /api/videos/{id}/reav-watch`, `GET /api/ideas/thumblytics-neighbors`.
-- Added T3-style Sidebar V2 live ticking `Working MMm SSs` clocks + pulsing status rings + mobile top live pill + Autopilot live status strip.
-- Added inline expandable **Live Steps + Sprite Filmstrip Drawer** right inside Chat + **Sitting Unapproved Film Check-In Strip** (with Director room-reading instinct in `specialist_brains.py` & `llm_bridge.py` + 1-click `Schedule tomorrow · Fix a beat · Trash (Dog Pound) · Start fresh`).
-- Replaced nagging `Last sync failed: YouTube is not answering` errors with silent exponential-backoff background auto-sync + live `TNs Juju-seal` hot-reload watcher.
-
-### 3. Native Thumblytics-Grade YouTube Feed Mockup + 100% Real Seals Cards + `Make Film` Wiring
-- Fixed nested pack cache signatures + worktree fallback in `seals_bridge.py` and `_is_blocked_private_media_path` in `server.py` so all 21 Red, 21 Orange (`O-143-W1..W7`), and 21 Yellow (`Y-143-W1..W7`) JPEGs render crisp with zero placeholders.
-- Added native YouTube Feed Previewer (Desktop Home Grid, Mobile `168px` blind-squint test, Up-Next Sidebar, YT Dark/Light, real local outlier vault neighbors + Shuffle, `21:08`/`30:14` duration badge collision check, `68`-char title truncation check, `C1/C2/C3` switch, and 1-click `Lock Winner & Make Film`).
-
-### 4. Desktop + Mobile Calendar, Sweep Empty Drafts, Executive Approvals Deck & Native `reav-self-watch`
-- Fixed `Videos › Steps` so it never defaults to an abandoned `Untitled Seal Desk Study` void; added docked inline Director Chat bar + **Deep Watch QC (REAV)** button.
-- Upgraded Desktop Calendar (7d/14d/4w grid, Seal pigment chips, 1-click `+ Schedule` popover) and Mobile (`390px`) vertical day agenda (zero horizontal overflow).
-- Added 1-click **Sweep Empty Drafts** in `Videos › List` & `Board`, upgraded Approvals into an Executive Screening Deck (`Approve & Copy 90s Upload Pack`, `1-Line Fix`, `Deep Watch QC (REAV)`, `Dog Pound`), and installed built-in `apps/juju-lite/skills/reav-self-watch/SKILL.md` + `/watch`.
-- Bumped `sw.js` cache to `juju-lite-v126-gold-27`.
-
-## Verification
-- **Pytest Regression Suites** (`test_living_harness_20_143.py` + 5 core suites): **76/76 PASSED**.
-- **Syntax & Lints:** `node --check` (all JS + `sw.js`), `py_compile`, `juju_law_lint.py` (8/8), `juju_ui_design_lint.py` (OK).

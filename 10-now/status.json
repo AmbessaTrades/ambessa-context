@@ -1,8 +1,68 @@
 {
- "as_of": "09:05 EAT, Thu 24 Dec 2026",
+ "as_of": "11:06 EAT, Thu 24 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 311,
+   "title": "Juju Lite 1.5.12: clean Settings version pill, auto-synced Seals version & current docs/prompts",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T08:04:47Z",
+   "merged": "2026-12-24T08:05:05Z",
+   "added": 299,
+   "removed": 132
+  },
+  {
+   "number": 310,
+   "title": "Juju Lite 1.5.11: Welcome guide auto-pops on open until turned off",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T07:43:21Z",
+   "merged": "2026-12-24T07:43:43Z",
+   "added": 223,
+   "removed": 52
+  },
+  {
+   "number": 309,
+   "title": "Juju Lite 1.5.10: Remodeled How to Use Guide with arrow screenshots + spotlight tour",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T07:31:15Z",
+   "merged": "2026-12-24T07:31:41Z",
+   "added": 1053,
+   "removed": 29
+  },
+  {
+   "number": 308,
+   "title": "Juju Lite 1.5.9: Chat Stop button, Models & Every-step hub, mystical Yellow packaging, 12-agent taste wiring",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T06:58:57Z",
+   "merged": "2026-12-24T06:59:16Z",
+   "added": 4055,
+   "removed": 386
+  },
+  {
+   "number": 307,
+   "title": "Juju Lite 1.5.8: J-Stacked cognitive taste brain, belief-flip /7 ideation, blunt human thumbnail punches, and Juju AGENTS.md Overlord protocol",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T06:09:22Z",
+   "merged": "2026-12-24T06:10:08Z",
+   "added": 1464,
+   "removed": 348
+  },
   {
    "number": 306,
    "title": "Juju Lite 1.5.7: /7 & /make 7 titles/thumbnails shortcuts, 5-week taste pattern engine, and 25s Helium 7-packs",
@@ -708,71 +768,6 @@
    "merged": "2026-12-14T14:32:53Z",
    "added": 12925,
    "removed": 981
-  },
-  {
-   "number": 251,
-   "title": "feat(cinema): Polish A1-A5 visual craft & B1-B2 9x3 Always-Visible Live Swarm HUD",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T12:22:48Z",
-   "merged": "2026-12-14T12:22:52Z",
-   "added": 990,
-   "removed": 92
-  },
-  {
-   "number": 250,
-   "title": "feat(cinema): Unified Juju Cinema Foundation 1.4.3+ (0.0s Word-Clock, Bond Director, Entity Harvester, Auto-Folio, 0.84s still-qa REAV & Turbo Conveyor)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T12:14:41Z",
-   "merged": "2026-12-14T12:14:57Z",
-   "added": 15052,
-   "removed": 859
-  },
-  {
-   "number": 249,
-   "title": "feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T10:43:51Z",
-   "merged": "2026-12-14T10:44:24Z",
-   "added": 3299,
-   "removed": 267
-  },
-  {
-   "number": 248,
-   "title": "feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T10:35:12Z",
-   "merged": "2026-12-14T10:35:44Z",
-   "added": 982,
-   "removed": 2
-  },
-  {
-   "number": 247,
-   "title": "feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T08:43:43Z",
-   "merged": "2026-12-14T08:44:43Z",
-   "added": 7464,
-   "removed": 701
   }
  ],
  "ledger": {
@@ -905,18 +900,18 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "a4745646b 24 Dec 11:05 Merge pull request #311 from AmbessaTrades/v1512/seals-sync-and-docs",
+  "5beb83eeb 24 Dec 11:04 Juju Lite 1.5.12: single Settings version pill, continuous Seals version sync, and current docs/skills/BRIEF [skip ci]",
+  "b9ee4520e 24 Dec 10:43 Merge pull request #310 from AmbessaTrades/v1511/guide-auto-popup",
+  "b127cc7de 24 Dec 10:43 Juju Lite 1.5.11: welcome guide auto-pops on open until turned off [skip ci]",
+  "a1bde30ed 24 Dec 10:31 Merge pull request #309 from AmbessaTrades/v159/how-to-guide",
+  "c25e16818 24 Dec 10:30 Juju Lite 1.5.10: visual How to Use Guide with arrow screenshots + remodeled spotlight tour [skip ci]",
+  "db654fc4d 24 Dec 09:59 Merge pull request #308 from AmbessaTrades/v159/outlier-taste",
+  "0923929ff 24 Dec 09:58 Juju Lite 1.5.9: chat Stop button, Models & Every-step hub, mystical Yellow packaging, 12-agent taste wiring [skip ci]",
+  "0c6d84728 24 Dec 09:10 Merge pull request #307 from AmbessaTrades/v158/jstack-taste",
+  "dc53254bb 24 Dec 09:09 Juju Lite 1.5.8: J-Stacked cognitive taste kernel, flipped belief-flip chain, blunt human thumbnail punches, and Juju Overlord AGENTS.md [skip ci]",
   "46370a9ff 24 Dec 08:23 Merge pull request #306 from AmbessaTrades/v157/taste-seven",
-  "2c2be8b11 24 Dec 08:22 Juju Lite 1.5.7: /7 & /make 7 shortcuts, 5-week taste click-pattern engine, and fast 2-4 call Helium batch pipeline [skip ci]",
-  "ef2451ce3 24 Dec 07:52 Merge pull request #305 from AmbessaTrades/v156/helium-week",
-  "b05bce884 24 Dec 07:51 1.5.6: Yellow 2 AM voice, 11-Helium audit fixes, DeepSeek/model sync, and 1.5.6 bump [skip ci]",
-  "58f21e319 24 Dec 05:59 1.5.6: a short script is filled out before the fact proof; the length check is unchanged [skip ci]",
-  "395d104ad 24 Dec 05:06 1.5.6: a cover word never starts with The [skip ci]",
-  "76d1d53bf 24 Dec 05:04 1.5.6: chosen model reaches chat titles; her films default to Helium and Inworld by who ordered them; a creator skill never lands on a shared one [skip ci]",
-  "d6515ca7e 24 Dec 04:45 1.5.6: chat titles use the chosen model, read back before showing; broken cover words refused [skip ci]",
-  "4fe2fb56d 24 Dec 04:36 wip 1.5.6: handoffs joined [skip ci]",
-  "c688e991f 23 Dec 22:54 Never twice: two of today's own slips raise their rows [skip ci]",
-  "57a46b874 23 Dec 22:53 ask-juju: the row every worker sees for corrections [skip ci]",
-  "12ebcdd33 23 Dec 22:52 AGENTS.md: the never-twice rule every agent reads [skip ci]"
+  "2c2be8b11 24 Dec 08:22 Juju Lite 1.5.7: /7 & /make 7 shortcuts, 5-week taste click-pattern engine, and fast 2-4 call Helium batch pipeline [skip ci]"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -930,7 +925,7 @@
   {
    "clause": "trunk.main_is_origin_and_clean",
    "ok": false,
-   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 51"
+   "detail": "branch main, ahead 0, behind 0, uncommitted files outside runs/ 48"
   },
   {
    "clause": "trunk.gate_open_at_head",
@@ -975,7 +970,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now 46370a9 with 51, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now a474564 with 48, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1041,9 +1036,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  4,
-  4,
-  6
+  52,
+  24,
+  13
  ],
  "sheet_written": false
 }
