@@ -1,10 +1,12 @@
 # Pull requests on the private Juju repo
 
-As of 07:04 EAT, Thu 24 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 09:05 EAT, Thu 24 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 306 | merged | failure | Juju Lite 1.5.7: /7 & /make 7 titles/thumbnails shortcuts, 5-week taste pattern engine, and 25s Helium 7-packs | +3193 -93 |
+| 305 | merged | failure |  | +4840 -183 |
 | 304 | merged | failure | Never twice: mistakes that came back are now refused on save and before the command [skip ci] | +1873 -693 |
 | 303 | merged | failure | Juju Lite 1.5.5: Make a new channel in four answers, with its own colour. A film no longer stops because a few lines found no picture, and faces stay whole. [skip ci] | +3844 -486 |
 | 302 | merged | failure | Juju Lite 1.5.4: Ask for a title and a cover in the chat and you get one in your new look. A film starts from your finished covers first. [skip ci] | +1068 -249 |
@@ -63,8 +65,32 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 249 | merged | failure, skipped | feat(formula-cinema): Dual-Lane Pinterest/Wellcome + Wide-Cutout Fix + Pre-Render still-qa REAV + 80% Turbo Cinema Conveyor | +3299 -267 |
 | 248 | merged | failure, skipped | feat(packaging): shared cross-seal Image Cooldown Ledger across Seals, videos & Juju Lite | +982 -2 |
 | 247 | merged | failure, skipped | feat(juju-lite): Living Harness 2.0 — T3 timers, Thumblytics YouTube mockup, ghost purge, Calendar, REAV Self-Watch & auto-sync | +7464 -701 |
-| 246 | merged | failure, skipped | feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear | +3049 -485 |
-| 245 | merged | failure, skipped | feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains | +48 -6 |
+
+## 306. Juju Lite 1.5.7: /7 & /make 7 titles/thumbnails shortcuts, 5-week taste pattern engine, and 25s Helium 7-packs
+
+Ships Juju Lite 1.5.7:
+- 2-column desktop / 1-column mobile 7-card batch grid with 1/7..7/7 pills, visual deed subtitle, 1-click Make film, and '7 more' button
+- Fast 2-4 call batch pipeline (cover_talk.finish_batch): cuts 7-packs from 35-49 sequential calls (~5 min, Cloudflare 524 cliff) to 2-3 batch calls (~25s on Helium low, 88s remote cap, forwarded timeout_s, live agent.status progress)
+- Click-pattern & 5-week taste engine (click_patterns.py): 12 proven universal human-experience buckets per Seal, 7 Give-First curiosity frames, anti-creepypasta click_faults tripwire, Yellow double-first visuals, Orange institutional-scale guard, sentence-case cover enforcement, and collision-safe non-regressing repair merge
+- Cross-owner dedupe fix (snapshot_used uses target cover_wish channel, preserves title vs cover-word tuples)
+
+Verified:
+- Juju Law Lint: 10/10 passed at 1.5.7
+- 22-file pytest suite: 494 passed, 0 failed
+- Live Helium low /7 Yellow test: 24.93s, 3 calls, 7/7 cards
+
+## 305. 
+
+Ships Juju Lite 1.5.6:
+- Auto-populated new models (Helium, Sonnet 5.6, Opus 5.6, DeepSeek & future providers) with no manual hardcoding
+- Per-step model & reasoning picker ('Every step') right beside reasoning / Full modal, isolated per user
+- Yellow 2 AM direct-to-someone-else voice across brief, chat, 4-round word rewriter, and title checks (allowing clean two-sentence Yellow beats; refusing quiz openers, '&'-glue, clinical hedges, and blog headlines)
+- Chat order fixes ('make 3 helium lows', 'make 7 thumbnails/titles of ideation'), fill_short before fact-proof, and 11-Helium audit fixes
+
+Verified:
+- Juju Law Lint: 10/10 passed at 1.5.6
+- 1.5.6 + covers + voice + write test suite: 385 passed, 0 failed
+- Live Helium low Yellow title test: verified
 
 ## 304. Never twice: mistakes that came back are now refused on save and before the command [skip ci]
 
@@ -1226,41 +1252,3 @@ Delivers Juju Lite **Living Harness 2.0** cleanly on top of `origin/main` (`c601
 ## Verification
 - **Pytest Regression Suites** (`test_living_harness_20_143.py` + 5 core suites): **76/76 PASSED**.
 - **Syntax & Lints:** `node --check` (all JS + `sw.js`), `py_compile`, `juju_law_lint.py` (8/8), `juju_ui_design_lint.py` (OK).
-
-## 246. feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear
-
-## Summary
-Locks Juju's **1.4.3+ Formula Cinema Core** canon permanently inside `apps/juju-lite/`, `powers/ear/`, `scripts/cinema_sync_gate.py`, `scripts/formula_harvest.py`, and `docs/` (zero throwaway `stage3b` scripts).
-
-### 1. Canonical Master Docs Committed to `docs/`
-- `docs/JUJU-WORD-PICTURE-BOND-143.md`
-- `docs/JUJU-3SEAL-7CHAPTER-ATLAS-143.md`
-- `docs/JUJU-TOP-DOWN-MASTER-PLAN-143.md`
-- Wired directly into `apps/juju-lite/reav_bridge.py` and `apps/juju-lite/prompt_compiler.py`.
-
-### 2. All 5 Permanent Formula Cinema Engine Fixes
-1. **Calm Full-Bleed Cold Open (`0:00–0:35`) + True `WORD_PICTURE_BOND` Pacing:**
-   - Removed hyperactive panic quotas (`opening_20s_visual_events >= 5`, `events/min >= 20`, `multi_win >= 50%`, `full_bleed <= 45%`) across `chapter_swarm_director.py`, `storyboard_director.py`, `reav_bridge.py`, `seal_desk_engine.py`, `visual_cinema_invariants.py`, and `scripts/cinema_sync_gate.py`.
-   - Enforced `opening_35s_os_window_count == 0` (`4.5–8.5s` calm full-bleed `1.00->1.045x` push-in), selective 90s Linux OS windows (`12–18%`, Ch 2–6 only, distinct 2–3 word `Switzer-Bold` titlebars, `-36 dBFS` clicks), persistent blurred stages + worktree-aware BiRefNet cutouts, and Ch 7 stillness close.
-2. **Postage-Stamp Ban (`postage_stamp_window_count == 0`):**
-   - Enforced `w >= 0.30` and `h >= 0.30` on every non-backdrop window/panel/cutout in `seal_desk_engine.py`, `visual_cinema_invariants.py`, and `scripts/cinema_sync_gate.py`.
-3. **100% Vision-Verified Lock (`unverified_image_count == 0`) + Full-Film SHA/dHash64 Dedup:**
-   - Added batched `verify_candidate_pool_batch` (`batch_size=16`, `max_workers=4`, `reasoning_effort="low"`, persistent `pool_verdicts.json` cache) rejecting modern people, gallery visitors, folding tables, watermarks, modern signs, and Baroque filler.
-   - Fixed `vision_decision_gate.py` so rejected candidates never receive `vision_verified=True`.
-   - Enforced full-film SHA-256 + grayscale `dHash64` (`hamming > 10`) uniqueness across all windows and beats.
-4. **Melanated & Global Mystic Visual Bias (Eurocentric Fallback Purge):**
-   - Purged default `Rembrandt` / `Caravaggio` / `Vermeer` / `Hammershoi` / `Goya` / `Greek marble bust` / `Dutch chiaroscuro` fallbacks from `craft_polisher.py`, `prompt_compiler.py`, `harvester/query_architect.py`, and `scripts/formula_harvest.py`.
-5. **Protected Juju Signatures & Spiritual Ear 3-Seal Arcs:**
-   - Permanently banned `"mysterious_lights"` across `powers/ear/juju_ear_v2.py`, `scripts/potion_flow/os_director.py`, `director_engine.py`, `juju_veve_director.py`, `beat_contract.py`, `design_system_gallery.py`, and `visual_cinema_invariants.py`.
-   - Added exact Red / Orange / Yellow 7-chapter music arcs (`SEAL_7CH_MUSIC_ARCS`), `tonal_grade: "natural"`, `Star + Vintage 0.35`, clean complete `Switzer-Bold` fleeting chapter titles, complete-clause verbatim `Palatino Bold` Resolve Word Highlights (`#DCF4ED`/`#D5F0EA`/`#CC2222`), real spoken-synced `folio_page_live` only, and permanent `apps/juju-lite/formula_cinema_runner.py`.
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASSED** (`39.38 ms`)
-- `pytest apps/juju-lite/test_cinema_core_5x_143.py apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_wave2_super_harness_143.py apps/juju-lite/test_overlord_fit_hygiene_141.py apps/juju-lite/harvester/test_deep_harvester.py -q`: **110/110 PASSED** (`33.61 s`)
-- **Eye-Verified Full 1080p30 Proof (`R-143-A1`, `877.53s` / `14.6m`, `1.92x RT` via `scripts/heavy juju-potion-fast`):**
-  - Pre & Post-Render `scripts/cinema_sync_gate.py`: **100% GREEN** (`unverified=0`, `opening_35s_os=0`, `postage_stamp=0`, `quote_mismatch=0`, `folio_mismatch=0`, `dhash_dup=0`, `dup_os_titlebar=0`, `eurocentric_leak=0`, `os_share=14.43%`, `rwh=9.0%`, `gray=0.0%`, `blue=0.0%`, `-14.3 LUFS`, `ambient_bongos` Ch 1 -> full 7-ch RedSeal arc).
-  - Visually inspected both `0:00–0:45` 22-frame strip and `Ch 2–7` 20-frame filmstrip.
-
-## 245. feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains
-
-Wires `docs/JUJU-WORD-PICTURE-BOND-143.md`, `docs/JUJU-3SEAL-7CHAPTER-ATLAS-143.md`, and `docs/JUJU-TOP-DOWN-MASTER-PLAN-143.md` into `specialist_brains.py` (`Director`, `Scriptwriter`, `VO & Ear`, `Storyboarder & Cinema`) with Melanated & Global Mystic bias, zero Rembrandt/Caravaggio spam, and zero Eurocentric fallback bias. Verified with `pytest apps/juju-lite/test_wave2_super_harness_143.py` (5/5) + `juju_law_lint.py` (8/8).

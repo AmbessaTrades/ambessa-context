@@ -1,8 +1,32 @@
 {
- "as_of": "07:04 EAT, Thu 24 Dec 2026",
+ "as_of": "09:05 EAT, Thu 24 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 306,
+   "title": "Juju Lite 1.5.7: /7 & /make 7 titles/thumbnails shortcuts, 5-week taste pattern engine, and 25s Helium 7-packs",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T05:22:47Z",
+   "merged": "2026-12-24T05:23:12Z",
+   "added": 3193,
+   "removed": 93
+  },
+  {
+   "number": 305,
+   "title": "",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-24T04:51:58Z",
+   "merged": "2026-12-24T04:52:15Z",
+   "added": 4840,
+   "removed": 183
+  },
   {
    "number": 304,
    "title": "Never twice: mistakes that came back are now refused on save and before the command [skip ci]",
@@ -749,32 +773,6 @@
    "merged": "2026-12-14T08:44:43Z",
    "added": 7464,
    "removed": 701
-  },
-  {
-   "number": 246,
-   "title": "feat(formula-cinema): lock 1.4.3+ calm Cold Open, 100% Vision gate, Melanated Mystic bias & 3-Seal Spiritual Ear",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T07:39:35Z",
-   "merged": "2026-12-14T07:40:56Z",
-   "added": 3049,
-   "removed": 485
-  },
-  {
-   "number": 245,
-   "title": "feat(juju-lite): wire 3 canonical 1.4.3 cinema master docs into Specialist Brains",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T06:09:29Z",
-   "merged": "2026-12-14T06:09:33Z",
-   "added": 48,
-   "removed": 6
   }
  ],
  "ledger": {
@@ -907,18 +905,18 @@
  ],
  "teardowns": {},
  "main_commits": [
+  "46370a9ff 24 Dec 08:23 Merge pull request #306 from AmbessaTrades/v157/taste-seven",
+  "2c2be8b11 24 Dec 08:22 Juju Lite 1.5.7: /7 & /make 7 shortcuts, 5-week taste click-pattern engine, and fast 2-4 call Helium batch pipeline [skip ci]",
+  "ef2451ce3 24 Dec 07:52 Merge pull request #305 from AmbessaTrades/v156/helium-week",
+  "b05bce884 24 Dec 07:51 1.5.6: Yellow 2 AM voice, 11-Helium audit fixes, DeepSeek/model sync, and 1.5.6 bump [skip ci]",
+  "58f21e319 24 Dec 05:59 1.5.6: a short script is filled out before the fact proof; the length check is unchanged [skip ci]",
+  "395d104ad 24 Dec 05:06 1.5.6: a cover word never starts with The [skip ci]",
+  "76d1d53bf 24 Dec 05:04 1.5.6: chosen model reaches chat titles; her films default to Helium and Inworld by who ordered them; a creator skill never lands on a shared one [skip ci]",
+  "d6515ca7e 24 Dec 04:45 1.5.6: chat titles use the chosen model, read back before showing; broken cover words refused [skip ci]",
+  "4fe2fb56d 24 Dec 04:36 wip 1.5.6: handoffs joined [skip ci]",
   "c688e991f 23 Dec 22:54 Never twice: two of today's own slips raise their rows [skip ci]",
   "57a46b874 23 Dec 22:53 ask-juju: the row every worker sees for corrections [skip ci]",
-  "12ebcdd33 23 Dec 22:52 AGENTS.md: the never-twice rule every agent reads [skip ci]",
-  "13e65fe44 23 Dec 22:49 Merge pull request #304: Never twice, mistakes that came back are now refused [skip ci]",
-  "ed89d8a0b 23 Dec 22:44 Never twice: a comment joins no line, bash -c is judged in place, merges cannot carry private files [skip ci]",
-  "d901dbde2 23 Dec 22:21 Never twice: second review fixes; nothing ordinary is refused and no answer approves a command [skip ci]",
-  "efef54717 23 Dec 21:47 Never twice: the exception note names real exceptions only [skip ci]",
-  "1916f2212 23 Dec 21:46 Never twice: fixes from two fresh reviews; Hermes and Antigravity are refused the same commands [skip ci]",
-  "e8ab42dcf 23 Dec 21:18 Never twice: mistakes that came back are now refused on save and before the command [skip ci]",
-  "c592581e2 23 Dec 21:18 Cargo.lock: drop packages of crates deleted in the 10 Dec cleanup [skip ci]",
-  "38f5caeb0 23 Dec 21:18 Remove links to files the 10 Dec cleanup deleted; the tree check crashed on them [skip ci]",
-  "690fe58ad 23 Dec 14:44 Merge pull request #303 from AmbessaTrades/land/v155-both"
+  "12ebcdd33 23 Dec 22:52 AGENTS.md: the never-twice rule every agent reads [skip ci]"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -977,7 +975,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now c688e99 with 51, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now 46370a9 with 51, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -992,7 +990,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 55.0, Ambi's ceiling 10.0)"
+   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 65.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1044,8 +1042,8 @@
  "live_agents": 0,
  "load": [
   4,
-  5,
-  8
+  4,
+  6
  ],
  "sheet_written": false
 }
