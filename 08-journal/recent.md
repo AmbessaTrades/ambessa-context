@@ -1,6 +1,30 @@
 # Juju day log, newest first
 
-Rebuilt 11:06 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 13:08 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-24 12:22 EAT — MUNGURA — Juju Lite 1.5.10 to 1.5.12 shipped and live on :4800: How to Use Guide, auto-popping welcome guide, one Settings version pill
+
+**Changed.** PR #309 at 10:31 (`c25e16818`) 1.5.10: visual How to Use Guide with 7 arrow screenshots under YouTube Guide plus remodeled spotlight tour (`web/js/views/how_to_guide.js`, `web/assets/how-to-guide/`). PR #310 at 10:43 (`b127cc7de`) 1.5.11: welcome guide auto-pops on open until turned off. PR #311 at 11:05 (`5beb83eeb`) 1.5.12: single Settings version pill, Seals version sync on every update (`seals_bridge.py`, `test_seals_version_sync_1512.py`), refreshed docs/skills/BRIEF. Server on :4800 restarted 11:05 and answers HTTP 200 with `1.5.12` in the page; `apps/juju-lite/VERSION` = 1.5.12. Context-repo Juju context sync rebuilt generated files at 09:06 (`2bc139b`) and 11:08 (`693f8fe`).
+
+**Why verdict.** Each version merged through a PR, then the running app was checked by request rather than trusting the repo file alone.
+
+**Status open.** Uncommitted tracked/untracked edits remain in the juju main worktree; no other live check was run beyond the :4800 page.
+
+**Related.** `apps/juju-lite/VERSION`; `~/AUH/AMBESSA/context-repo` commits `2bc139b`, `693f8fe`; PRs #309–#311.
+
+---
+
+## 2026-12-24 12:21 EAT — MUNGURA — Juju Lite 1.5.6 to 1.5.9 shipped on main: Helium week merged, /7 taste engine, J-Stacked taste brain, chat Stop button
+
+**Changed.** PR #305 merged at 07:52 (`ef2451ce3`, `b05bce884`): Juju Lite 1.5.6 — Yellow 2 AM voice, 11-Helium audit fixes, DeepSeek/model sync; this carried the fill_short change the 07:42 entry left uncommitted in worktree helium-156. Then PR #306 at 08:23 (`2c2be8b11`) 1.5.7: `/7` and `/make 7` shortcuts, 5-week click-pattern taste engine (`click_patterns.py`), fast 2-4 call Helium batch pipeline. PR #307 at 09:10 (`dc53254bb`) 1.5.8: J-Stacked cognitive taste kernel (`jstack_taste.py`), belief-flip chain, thumbnail punches, Juju Overlord AGENTS.md. PR #308 at 09:59 (`0923929ff`) 1.5.9: chat Stop button, Models and Every-step hub, mystical Yellow packaging, 12-agent taste wiring. All on main of `~/AUH/AMBESSA/intel/juju`, in sync with `origin/main` (github.com/AmbessaTrades/juju).
+
+**Why verdict.** The 07:42 worktree change went out the same hour instead of sitting local, and each follow-up went through its own PR before merge.
+
+**Status open.** Main worktree still carries uncommitted edits (33 modified tracked files — mostly skill packs, AGENTS.md, powers_state.json — plus untracked `systems/gpu_factory/`, `SealChannels/`, `bin/`).
+
+**Related.** `~/AUH/AMBESSA/intel/juju`; PRs #305–#308; `apps/juju-lite/web/whats_new.json`; context-repo Juju context sync 09:06 (`2bc139b`).
 
 ---
 
