@@ -1,6 +1,21 @@
 # Juju day log, newest first
 
-Rebuilt 05:02 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 07:00 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-24 05:39 EAT — TEHUTI — Juju 1.5.6: chosen model reaches chat titles; reviewer faults fixed, not yet live
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.6: chosen model reaches chat titles; reviewer faults fixed, not yet live
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Two fresh reviewers found three faults in the change. The two 'Helium' titles were written by the small stand-in model, so the title step ignored the chosen model.
+- Each fault was fixed with a test. One new test caught a fourth bug. Review also flagged a creator skill POST that could overwrite a shared studio skill; the fix is in the same commit.
+- Committed the 1.5.6 change in the helium-156 worktree (local commit only, not pushed).
+- Helium drafted a full test film script in about 25 minutes. The writer was being taught to reach 21 minutes, and two readers were still checking the fixes.
+- Files changed: worktrees/helium-156/apps/juju-lite/step_models.py; worktrees/helium-156/apps/juju-lite/model_door.py; worktrees/helium-156/apps/juju-lite/test_server_156.py; worktrees/helium-156/apps/juju-lite/title_checks.py
+- Status: in-progress — fixes committed locally and tested in part; reviewer re-checks and live verification still pending
 
 ---
 
