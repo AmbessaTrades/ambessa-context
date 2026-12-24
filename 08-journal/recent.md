@@ -1,6 +1,6 @@
 # Juju day log, newest first
 
-Rebuilt 23:13 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 01:14 EAT, Fri 25 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
 
 ---
 
@@ -1919,15 +1919,3 @@ Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
 **Status open.** The 5 red tests: `test_notebook_valid_and_cells_parse[train]`, `test_notebook_gpu_tiers[train]`, `test_train_notebook_chains_and_merges_lora`, `test_infer_notebook_mirrors_antidrift_knobs` (both notebooks in `systems/gpu_factory/` are still the Dec 10 copies — no LoRA merge/chaining, no 0.56/0.74/1.12 knobs) and `test_builder_module_imports` (importlib dataclass annotation `Path` AttributeError at `scripts/build_abv_v9_training_corpus.py:840`). `runs/voice-training/abv_v9_dataset/` does not exist yet — the corpus builder has not been run. Nothing committed: all changes are working-tree only.
 
 **Related.** `docs/JUJU-ABV-V9-DRAMA3-A100-TRAINING-PLAN-143.md`, `powers/voice/fish_drama3_colab.py`, `powers/voice/test_fish_drama3_antidrift.py`, `scripts/build_abv_v9_training_corpus.py`; four test by-product queue batches `runs/juju-lite/fish_queue/batch_1797573328|1797573557|1797573893|1797573928` (title "API Queue Smoke", JF-16, a100_80gb).
-
----
-
-## 2026-12-17 13:11 EAT — MUNGURA — juju-lite 1.4.3: five more merges after the 11:56 note — Windows launcher, first-password fix, creator settings, settings.js hotfix, Camoufox + YouTube guide
-
-**Changed.** ~/AUH/AMBESSA/intel/juju (HEAD 0230df15, no commit after it): f0f772c3 16 Dec 13:47 #264 zero-zip 1-click Windows setup + single-file desktop shortcut (.cmd); 4ab9975c 17:33 #265 first-time password setup for paired users; 46a4435a 18:03 #266 creator settings suite + Cohere 2 Flash dictation parity (+375/-80); ffc040c8 18:15 #267 stray template brace in settings.js black-screen hotfix (+16/-3); 0230df15 18:57 Camoufox unlocked for Joint Channels, 1-click Windows/Mac launchers, 2026 YouTube Upload Academy with 6 animated GIFs (16 files, +4036/-42; powers/browser/camoufox_bridge.py, scripts/generate_yt_studio_guide_gifs.py, apps/juju-lite/web/js/views/yt_guide.js). camoufox_config.json written 18:25; camoufox_last_launch.log ends 21:16 after landing on accounts.google.com signin.
-
-**Why verdict.** Read from git log --since="2026-12-16 11:50", git show --stat and refs on disk; HEAD and latest commit are 0230df15.
-
-**Status open.** context-repo 10-now/status.json (as_of 13:04 EAT) records workshop "down" and merged PRs #262–#267 with checks ['FAILURE','SKIPPED']; working tree still carries the same unrelated edits (.agents/skills/{orange,red,yellow}seal/SKILL.md, apps/juju-lite/powers_state.json, runs/decision.tsv, runs/meter/*) and untracked SealChannels/, bin/, scripts/kickoff-line.py.
-
-**Related.** ~/AUH/AMBESSA/intel/juju commits f0f772c3, 4ab9975c, 46a4435a, ffc040c8, 0230df15; PRs #264–#267; ~/AUH/AMBESSA/context-repo commit c549eb4 (13:04 EAT sync, pull-requests.md +1281 lines).
