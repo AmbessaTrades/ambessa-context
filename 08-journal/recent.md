@@ -1,6 +1,21 @@
 # Juju day log, newest first
 
-Rebuilt 02:59 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 05:02 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-24 04:47 EAT — TEHUTI — Juju 1.5.6 Helium door and per-step model settings built; not live, readers still checking
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.6 Helium door and per-step model settings built; not live, readers still checking
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Helium door works: a plain Python process reached Gemini Helium low with no T3, no open chat and no API key. Per-step model menus and a per-person settings route (/api/step-models) were built and tested on the test client.
+- Chat titles now use the chosen model and are read back before display. Real Helium low titles were checked, and a cover-word and reused-picture check was added after one broken title.
+- Not verified yet: no live server, model or voice call ran in the build. Open handoffs: set voice_prefs:usr_mumu film_voice, and move tools_engine.py's old Inworld block to scope.inworld_open_for.
+- Two fresh readers are still checking for leaks, money and breakage. Ambi's 'do it now' was not sent in this part.
+- Files changed: worktrees/helium-156/apps/juju-lite/cinema_voice.py; worktrees/helium-156/apps/juju-lite/test_inworld_voice_156.py; worktrees/helium-156/apps/juju-lite/server.py; worktrees/helium-156/apps/juju-lite/test_title_pass_156.py; worktrees/helium-156/apps/juju-lite/title_checks.py; worktrees/helium-156/apps/juju-lite/cover_talk.py
+- Status: in-progress — built and partly tested with stand-ins and real Helium titles; not live, readers and open handoffs remain
 
 ---
 
