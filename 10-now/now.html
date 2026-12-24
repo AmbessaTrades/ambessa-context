@@ -1,42 +1,41 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Juju now</title><style>body{background:#fff;color:#111;font:18px/1.6 Georgia,serif;max-width:44em;margin:0 auto;padding:40px 20px 80px}h1{font-size:30px}h2{font-size:21px;margin:34px 0 6px}li{margin:4px 0}code{font-size:.85em}</style></head><body>
 <h1>Juju now</h1>
-<p>As of 00:57 EAT, Thu 24 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
+<p>As of 02:59 EAT, Thu 24 Dec 2026. Written every two hours by claude-haiku-5-5 (medium) from facts collected by code and the lead agent's own messages. Reports are not proof.</p>
 <h2>Changed since the last sheet</h2>
-<p>As of 00:57 EAT, Thu 24 Dec 2026. Last sheet: 22:54 EAT, Wed 23 Dec 2026.</p>
+<p>As of 02:59 EAT, Thu 24 Dec 2026. Last sheet: 00:57 EAT, same day.</p>
 <ul>
-<li><b>Hermes is not enforcing the blocks yet.</b> The lead reports at 23:09 that Hermes has not approved them. Ambi must run one command in a terminal. The "Hermes once approved" line in the 22:54 log is superseded.</li>
-<li><b>Antigravity test passed</b> (lead, 23:09). It was refused the same command Claude was, and it can see the new skill.</li>
-<li><b>GitHub cause corrected.</b> At 22:59 the lead said the cause of failing checks is a billing limit on the account. Earlier it named a crashing safety check. That check was patched in commit 38f5caeb0 (21:18). Not tested beyond the commit.</li>
-<li><b>Correction count.</b> The table has 152 rows (TEHUTI, 22:54). The lead's earlier figure of 153 is superseded. At 22:59 the lead said about 20 rows are caught only by a test, 30 need Ambi's eye, and about 100 have no block.</li>
-<li><b>Stale lock cleared.</b> A six-hour-old lock had blocked saves in the main folder since 3 pm. The lead moved it aside at 22:50.</li>
-<li><b>Heavy work refused.</b> A worker's build was refused at 22:51. Heavy builds must go through the heavy wrapper.</li>
-<li><b>Pull requests:</b> 1 open, 59 merged, 0 closed. Unchanged. PR 304 merged at 22:49 EAT. Main is at c688e991f.</li>
-<li><b>Agent transcripts written in the last 10 minutes:</b> 0 (was 1).</li>
-<li><b>Mac load:</b> 7, 7, 15 (was 63, 34, 31).</li>
-<li><b>Attempts log:</b> 661 kept, 84 reverted, 56 inconclusive.</li>
-<li><b>Spend and size:</b> unchanged.</li>
+<li><b>Title checks built, not landed.</b> TEHUTI reports (day log, 02:51) a title checker in a side worktree. It refuses rare words, bad lengths, repeats and used titles. Nothing is merged or live.</li>
+<li><b>Ambi's title feedback</b> (02:51, reported by TEHUTI): titles should sound the way a friend would say them. His example: "Your soul is back. So where did you go?" The cover rule blocked his best word, "out of body". The title writer should rearrange words over several rounds for tension.</li>
+<li><b>Helium route:</b> read-only trace. The Helium id is gemini-helium. No Antigravity provider is in the model bridge, and the Gemini CLI is not signed in. TEHUTI infers Helium likely cannot run without paid calls. Not tested.</li>
+<li><b>Helpers still running</b> on menus, Helium and per-step settings (TEHUTI, 02:51). Work needs Ambi's Inworld spending cap number.</li>
+<li><b>Red's 02:15 publish time has passed.</b> No report says whether it published. Not confirmed.</li>
+<li><b>Mac load</b> is 5, 26, 64 (1, 5, 15 min). Was 7, 7, 15.</li>
+<li>Unchanged: PR counts, money, attempt log, film count, rooms, decisions, and 0 agent transcripts written in the last 10 minutes.</li>
 </ul>
 <h2>What worked and what failed</h2>
 <p>"Reported" means the lead, a worker or TEHUTI said it. "Measured" means a named test or count.</p>
 <p><b>Worked</b></p>
 <ul>
-<li>Correction checker merged and switched on (PR 304). Measured: 15 crate tests pass; replay over 250 commits and 93,027 past agent commands; the command blocker would have stopped 215 of those (lead, 21:07); a planted mistake was refused in the real repo; a real Claude run was refused; juju law lint 10 of 10.</li>
-<li>The source work: 154 admitted mistakes found in three weeks of chats and fix notes (lead, 20:04). Readers reduced 1,092 lessons to 153 repeats (lead, 20:43).</li>
-<li>Juju Lite 1.5.5 is live (14:52), landed as PR 303. Film name rules: 75 of 75 names, planted faults 3 of 3 (TEHUTI, 14:59).</li>
-<li>DeepSeek chat page: 47 of 47 tests pass against a mock model. Headless browser walk clean (worker, 18:01). Judged by the worker, not Ambi.</li>
+<li>Correction checker: PR 304 merged and switched on. Measured: 15 crate tests; replay over 250 commits and 93,027 past agent commands, where the blocker would have stopped 215; a planted mistake refused in the real repo; a real Claude run refused; juju law lint 10 of 10. Antigravity test passed (lead, 23:09): refused the same command as Claude.</li>
+<li>Source work: 154 admitted mistakes found. 1,092 lessons reduced to 153 repeats (lead). The corrections table holds 152 rows.</li>
+<li>Juju Lite 1.5.5 live (14:52), PR 303. Film name rules: 75 of 75 names; planted faults 3 of 3 (TEHUTI, 14:59).</li>
+<li>DeepSeek chat page: 47 of 47 tests pass against a mock model. Walk clean (worker, 18:01). Judged by the worker, not Ambi.</li>
+<li>Stale git lock moved aside at 22:50 (lead). Saves work again.</li>
 </ul>
 <p><b>Failed or not proven</b></p>
 <ul>
-<li>No whole film. Orange has been parked since 20:56.</li>
+<li>No whole film. Orange parked since 20:56.</li>
 <li>Most of the 152 correction rows are listed but not built.</li>
 <li>Film work in older copies of Juju gets none of the blocks until those copies update (lead, 23:09).</li>
-<li>GitHub checks cannot run. Every listed PR check reads FAILURE.</li>
-<li>Sweep of 35 wide test files: 782 pass, 75 red in 20 files the land check had skipped. No baseline (worker, 12:33). Not rechecked.</li>
+<li>GitHub checks cannot run. Every listed PR check reads FAILURE (billing limit, lead 22:59). The earlier "crashing check" cause is withdrawn. Commit 38f5caeb0 patched that check; not tested beyond the commit.</li>
+<li>Sweep of 35 wide test files: 782 pass, 75 red in 20 files the land check skipped. No baseline (worker, 12:33). Not rechecked.</li>
 <li>One film test went red under load and passed alone (13:44). Not confirmed.</li>
-<li>DeepSeek chat page: not run against the real model. Tool calls, the Thinking switch, a real tunnel and Stop over https are not tested.</li>
+<li>DeepSeek chat page not run against the real model. Tool calls, the Thinking switch, a real tunnel and Stop over https are not tested.</li>
+<li>Title checks and Helium: not landed, not tested in use.</li>
 </ul>
 <p><b>Refused by Ambi, in his sense</b></p>
 <ul>
+<li>24 Nov: storyboard pictures of code shapes "garbage." A script line, "the sun gave nothing": "What kind of slop is that?" The McDonald's dot strip: "the worst looking thing ive ever seen."</li>
 <li>6 Dec: a one-minute depiction "very weak."</li>
 <li>8 Dec: Juju Lite films "such terrible slop."</li>
 <li>9 Dec: the teacup film "the worst video I've ever seen."</li>
@@ -48,16 +47,16 @@
 <ul>
 <li>"Finish it and ship quick" (1.5.4). "Finish it" (1.5.5). "Stop it all" (10:07, 23 Dec).</li>
 <li>Every correction must become something that stops a repeat (21:53, 23 Dec).</li>
-<li>Asked the builder chat not to be woken again (15:49, 23 Dec).</li>
+<li>Builder chat not to be woken again (15:49, 23 Dec).</li>
 </ul>
 <h2>App engine and films</h2>
 <ul>
 <li>Whole films on disk: none. Finish check: 1 of 23 clauses true, so not done.</li>
 <li>Newest film run: none listed.</li>
 <li>Orange (test film): parked. Not drawn or watched end to end.</li>
-<li>Red: the older Red film may publish around 02:15 on 24 Dec with nine book pages carrying made-up text (TEHUTI, 15:49). Not confirmed. Ambi was told he can set it to Private.</li>
+<li>Red: an older Red film was due to publish around 02:15 on 24 Dec with nine book pages carrying made-up text (TEHUTI, 15:49). Not confirmed. Ambi was told he can set it to Private.</li>
 <li>Yellow: no report since the earlier search for picture lines.</li>
-<li>The first full film from the new film maker: not confirmed.</li>
+<li>First full film from the new film maker: not confirmed.</li>
 <li>Yellow pack: 15 of 120 pictures come from a national library under commercial-use terms. Not cleared.</li>
 </ul>
 <h2>Web app and rooms</h2>
@@ -75,20 +74,22 @@
 <li>Juju Lite 1.5.5 is live on the Mac (14:52). The Mac restarted at about 14:48 and the studio came back by itself.</li>
 <li>APK: 1 built. No run on a phone. Not tested.</li>
 <li>Phone link: Claude Duet could not reach the lead until Ambi allowed messages (09:05). Not reported fixed.</li>
-<li>GitHub: every listed PR check reads FAILURE. Checks cannot run (lead, 22:59).</li>
-<li>The private backup job has failed since 10 Dec. Tonight's run skipped its save because it passed a size guard (TEHUTI, 22:54). The lead says it needs fixing soon.</li>
+<li>GitHub: every listed PR check reads FAILURE. Checks cannot run.</li>
+<li>The private backup job has failed since 10 Dec. Tonight's run skipped its save over its size guard (TEHUTI, 22:54). The lead says it needs fixing soon.</li>
+<li>Heavy builds must go through the heavy wrapper. A worker's build was refused at 22:51.</li>
+<li>Studio review findings open: restart and bracketed-place. Not rechecked.</li>
 </ul>
 <h2>Agents running now</h2>
 <ul>
 <li>The live agent page did not answer. Running agents are unknown.</li>
-<li>Lead: active 20:01 to 23:09. Last message at 23:09, waiting for Ambi to run the Hermes command. Nothing after that.</li>
+<li>Lead: last message at 23:09, waiting for Ambi to run the Hermes command. Nothing after.</li>
+<li>Helpers on menus, Helium and per-step settings: reported running by TEHUTI at 02:51.</li>
 <li>Builder lane: no report since the film lane closed at 20:56.</li>
-<li>Ambi asked the builder chat not to be woken again (15:49). Respect this.</li>
-<li>Claude sign-in ran out during runs (09:31). Renewal not reported.</li>
-<li>Weekly Claude allowance was low. It resets 26 Dec, about 15:00 EAT (last sheet).</li>
+<li>Claude sign-in ran out during runs (09:31, 23 Dec). Renewal not reported.</li>
+<li>Weekly Claude allowance was low. It resets 26 Dec, about 15:00 EAT.</li>
 </ul>
 <h2>Money spent on services</h2>
-<p>Total $54.9726 over 16,528 calls. Unchanged.</p>
+<p>Total $54.9726 over 16,528 calls. Unchanged since 00:57.</p>
 <ul>
 <li>Inworld $17.3784 (2,286 ok, 36 failed; last ok 20 Dec 11:05 EAT).</li>
 <li>DeepSeek $11.8918 (7,698 ok, 111 failed; last ok 22 Dec 07:39 EAT).</li>
@@ -100,26 +101,28 @@
 </ul>
 <h2>Broken, blocked or open</h2>
 <ul>
-<li>No whole film. Orange is parked. Red and Yellow are not finished.</li>
-<li>Red may publish at 02:15 on 24 Dec with made-up book text. Not confirmed.</li>
+<li>No whole film. Orange parked. Red and Yellow not finished.</li>
+<li>Red's possible 02:15 publish with made-up book text: not confirmed.</li>
 <li>Hermes does not enforce the blocks until Ambi runs one command.</li>
-<li>About 100 of the 152 correction rows have no block. About 30 need Ambi's eye.</li>
-<li>GitHub checks cannot run because of a billing limit. PR checks read FAILURE.</li>
+<li>About 100 of the 152 correction rows have no block. About 30 need Ambi's eye. About 20 are caught only by a test (lead, 22:59).</li>
+<li>Title checks and Helium: not landed, not live. Helium likely needs paid calls (inferred).</li>
+<li>GitHub checks cannot run (billing). PR checks read FAILURE.</li>
 <li>Nine covers unjudged. 46 films have no cover.</li>
 <li>75 red tests in skipped files. No baseline.</li>
-<li>Studio review findings open: restart and bracketed-place. Not rechecked.</li>
 <li>Rule conflict: "no more image generation" against the 20 Dec thumbnail decision and the covers.</li>
 <li>Wikimedia: Ambi has not said whether Juju may give the public channel page.</li>
 <li>Disk: 18 GB free during the Orange run; later reported 50 GB. Drawing needs 25 GB.</li>
+<li>Mac 15-minute load is 64 (was 15).</li>
 <li>DeepSeek chat page: uncommitted and untested against the real model.</li>
 </ul>
 <h2>Waiting on Ambi</h2>
 <ul>
-<li>In Terminal, run <code>hermes --accept-hooks chat</code>, then type <code>/quit</code> (lead, 23:09). This makes Hermes enforce the blocks.</li>
+<li>In Terminal, run <code>hermes --accept-hooks chat</code>, then type <code>/quit</code> (lead, 23:09). This makes Hermes enforce the blocks. Still not done.</li>
+<li>Give the Inworld spending cap number (TEHUTI, 02:51). Title and Helium work waits on it.</li>
 <li>Judge the nine unjudged covers. Yes or no on new pictures.</li>
 <li>Rule on "no more image generation" against the thumbnail decision.</li>
-<li>Decide whether the older Red film stays public. It may publish at 02:15 with made-up book text.</li>
-<li>Renew the Claude sign-in (<code>claude auth login</code>).</li>
+<li>Decide whether the older Red film stays public. It may have published around 02:15 with made-up book text.</li>
+<li>Renew the Claude sign-in.</li>
 <li>Open Claude Duet, send the connect message, then tap "Always allow messages."</li>
 <li>Judge the test films once drawn. Orange first, when restarted.</li>
 <li>Decide the backup job, the Stripe sign-in, the Yellow licence, and whether Wikimedia gets the page.</li>
@@ -139,7 +142,7 @@
 <li>Newest film runs:</li>
 <li>Agent transcripts written to in the last 10 minutes (all Claude work on this Mac, mostly Juju): 0</li>
 <li>Logged attempts: 661 kept, 84 reverted, 56 inconclusive</li>
-<li>Mac load (1, 5, 15 min): [7, 7, 15]</li>
+<li>Mac load (1, 5, 15 min): [5, 26, 64]</li>
 <li>The live agent page did not answer, so running agents are unknown</li>
 </ul>
 </body></html>

@@ -1,6 +1,20 @@
 # Juju day log, newest first
 
-Rebuilt 00:57 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 02:59 EAT, Thu 24 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+
+---
+
+## 2026-12-24 02:51 EAT — TEHUTI — Juju 1.5.5: model visibility, Helium test plan, title checks in a worktree, nothing live
+<!-- type: event -->
+**From:** TEHUTI
+
+Juju 1.5.5: model visibility, Helium test plan, title checks in a worktree, nothing live
+- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 5826c313)
+- Ambi's title feedback: write the way a friend would say it, e.g. 'Your soul is back. So where did you go?' The cover rule blocked his best word, 'out of body'. The title writer should rearrange words several rounds for tension.
+- Read-only traces: the Helium id is gemini-helium. No Antigravity provider exists in llm_bridge, and the Gemini CLI is not signed in, so Helium likely cannot run without paid calls (inferred, not tested).
+- Built in worktree /worktrees/helium-156 (branch v156/helium-week, off origin/main): title_checks.py and its test file. They refuse rare words, bad lengths, repeats and used titles. Nothing is landed or live.
+- Files changed: worktrees/helium-156/apps/juju-lite/title_checks.py; worktrees/helium-156/apps/juju-lite/test_title_checks_156.py
+- Status: in-progress — helpers on menus, Helium and per-step settings still running; nothing live; needs Ambi's Inworld cap number
 
 ---
 
