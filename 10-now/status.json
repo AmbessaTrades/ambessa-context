@@ -1,5 +1,5 @@
 {
- "as_of": "11:39 EAT, Sun 27 Dec 2026",
+ "as_of": "13:39 EAT, Sun 27 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -771,13 +771,13 @@
   }
  ],
  "ledger": {
-  "calls": 16528,
-  "usd_total": 54.9726,
+  "calls": 16580,
+  "usd_total": 55.4115,
   "usd_by_service": {
    "deepseek": 11.8918,
    "openrouter": 12.726,
    "google": 11.7224,
-   "inworld": 17.3784,
+   "inworld": 17.8173,
    "unsettled": 0.966,
    "lead-test": 0.0,
    "wavespeed": 0.288
@@ -800,9 +800,9 @@
    "last_ok": "09 Dec 10:35 EAT"
   },
   "inworld": {
-   "ok": 2286,
+   "ok": 2338,
    "refused_or_failed": 36,
-   "last_ok": "20 Dec 11:05 EAT"
+   "last_ok": "27 Dec 11:52 EAT"
   },
   "unsettled": {
    "ok": 0,
@@ -985,7 +985,7 @@
   {
    "clause": "money.ledger_within_cap",
    "ok": false,
-   "detail": "54.9726 spent and 0.0000 held of 10.00 US over 16528 rows (cap file 65.0, Ambi's ceiling 10.0)"
+   "detail": "55.4115 spent and 0.0000 held of 10.00 US over 16580 rows (cap file 65.0, Ambi's ceiling 10.0)"
   },
   {
    "clause": "film.voice_is_inworld_real_calls",
@@ -1036,9 +1036,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  5,
-  5,
-  5
+  4,
+  6,
+  6
  ],
  "sheet_written": false
 }
