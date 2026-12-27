@@ -1,8 +1,80 @@
 {
- "as_of": "15:40 EAT, Sun 27 Dec 2026",
+ "as_of": "17:44 EAT, Sun 27 Dec 2026",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
+  {
+   "number": 317,
+   "title": "Juju Lite 1.5.18: prefer calm place/sky fallbacks from nearby chapters over unrelated people scenes",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-27T14:31:39Z",
+   "merged": "2026-12-27T14:32:22Z",
+   "added": 26,
+   "removed": 15
+  },
+  {
+   "number": 316,
+   "title": "Juju Lite 1.5.17: prune recovered lines from cover quota before checking COVER_ONE_IN cap",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-27T14:17:01Z",
+   "merged": "2026-12-27T14:18:06Z",
+   "added": 14,
+   "removed": 9
+  },
+  {
+   "number": 315,
+   "title": "Juju Lite 1.5.16: use newly found own picture even when line was previously in cover",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-27T13:55:17Z",
+   "merged": "2026-12-27T13:56:18Z",
+   "added": 10,
+   "removed": 9
+  },
+  {
+   "number": 314,
+   "title": "Juju Lite 1.5.15: protect night-sky starfields from flat-frame gate & rank calm fallbacks first",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-27T13:47:06Z",
+   "merged": "2026-12-27T13:48:11Z",
+   "added": 21,
+   "removed": 11
+  },
+  {
+   "number": 313,
+   "title": "Juju Lite 1.5.14: allow non-adjacent same-chapter fallback picture on >16s beats",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-27T13:26:53Z",
+   "merged": "2026-12-27T13:27:42Z",
+   "added": 41,
+   "removed": 8
+  },
+  {
+   "number": 312,
+   "title": "Juju Lite 1.5.13: fix adjacent drawn-map crash before render & clear stopped live timer",
+   "state": "MERGED",
+   "checks": [
+    "FAILURE"
+   ],
+   "opened": "2026-12-27T13:02:20Z",
+   "merged": "2026-12-27T13:03:04Z",
+   "added": 94,
+   "removed": 8
+  },
   {
    "number": 311,
    "title": "Juju Lite 1.5.12: clean Settings version pill, auto-synced Seals version & current docs/prompts",
@@ -690,84 +762,6 @@
    "merged": "2026-12-15T12:44:51Z",
    "added": 981,
    "removed": 75
-  },
-  {
-   "number": 257,
-   "title": "fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-15T12:33:49Z",
-   "merged": "2026-12-15T12:34:50Z",
-   "added": 801,
-   "removed": 51
-  },
-  {
-   "number": 256,
-   "title": "fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard)",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-15T10:01:10Z",
-   "merged": "2026-12-15T10:01:32Z",
-   "added": 400,
-   "removed": 31
-  },
-  {
-   "number": 255,
-   "title": "feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-15T09:07:28Z",
-   "merged": "2026-12-15T09:08:43Z",
-   "added": 19487,
-   "removed": 920
-  },
-  {
-   "number": 254,
-   "title": "feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-15T02:24:16Z",
-   "merged": "2026-12-15T02:25:52Z",
-   "added": 16260,
-   "removed": 1028
-  },
-  {
-   "number": 253,
-   "title": "feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T19:00:44Z",
-   "merged": "2026-12-14T19:01:20Z",
-   "added": 8613,
-   "removed": 558
-  },
-  {
-   "number": 252,
-   "title": "feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew",
-   "state": "MERGED",
-   "checks": [
-    "FAILURE",
-    "SKIPPED"
-   ],
-   "opened": "2026-12-14T14:31:41Z",
-   "merged": "2026-12-14T14:32:53Z",
-   "added": 12925,
-   "removed": 981
   }
  ],
  "ledger": {
@@ -900,18 +894,18 @@
  ],
  "teardowns": {},
  "main_commits": [
-  "a4745646b 24 Dec 11:05 Merge pull request #311 from AmbessaTrades/v1512/seals-sync-and-docs",
-  "5beb83eeb 24 Dec 11:04 Juju Lite 1.5.12: single Settings version pill, continuous Seals version sync, and current docs/skills/BRIEF [skip ci]",
-  "b9ee4520e 24 Dec 10:43 Merge pull request #310 from AmbessaTrades/v1511/guide-auto-popup",
-  "b127cc7de 24 Dec 10:43 Juju Lite 1.5.11: welcome guide auto-pops on open until turned off [skip ci]",
-  "a1bde30ed 24 Dec 10:31 Merge pull request #309 from AmbessaTrades/v159/how-to-guide",
-  "c25e16818 24 Dec 10:30 Juju Lite 1.5.10: visual How to Use Guide with arrow screenshots + remodeled spotlight tour [skip ci]",
-  "db654fc4d 24 Dec 09:59 Merge pull request #308 from AmbessaTrades/v159/outlier-taste",
-  "0923929ff 24 Dec 09:58 Juju Lite 1.5.9: chat Stop button, Models & Every-step hub, mystical Yellow packaging, 12-agent taste wiring [skip ci]",
-  "0c6d84728 24 Dec 09:10 Merge pull request #307 from AmbessaTrades/v158/jstack-taste",
-  "dc53254bb 24 Dec 09:09 Juju Lite 1.5.8: J-Stacked cognitive taste kernel, flipped belief-flip chain, blunt human thumbnail punches, and Juju Overlord AGENTS.md [skip ci]",
-  "46370a9ff 24 Dec 08:23 Merge pull request #306 from AmbessaTrades/v157/taste-seven",
-  "2c2be8b11 24 Dec 08:22 Juju Lite 1.5.7: /7 & /make 7 shortcuts, 5-week taste click-pattern engine, and fast 2-4 call Helium batch pipeline [skip ci]"
+  "bf23bc06b 27 Dec 17:32 Merge pull request #317 from AmbessaTrades/v1518/fix-cover-calm-place-fallback",
+  "a125afe6d 27 Dec 17:31 Juju Lite 1.5.18: widen _cover() calm place/sky fallback to nearby chapters before borrowing people scenes [skip ci]",
+  "02960ea27 27 Dec 17:18 Merge pull request #316 from AmbessaTrades/v1517/prune-recovered-cover-slots",
+  "52524774d 27 Dec 17:16 Juju Lite 1.5.17: prune recovered lines from repairs.cover before checking COVER_ONE_IN cap [skip ci]",
+  "916cb3644 27 Dec 16:56 Merge pull request #315 from AmbessaTrades/v1516/fix-cover-ignores-new-own-pic",
+  "2a94ad8c6 27 Dec 16:55 Juju Lite 1.5.16: use a line's own newly found picture even if lid is in repairs.cover [skip ci]",
+  "057535dca 27 Dec 16:48 Merge pull request #314 from AmbessaTrades/v1515/fix-night-sky-and-cover-rank",
+  "4f23557f8 27 Dec 16:46 Juju Lite 1.5.15: exempt dark starfields from flat_gradient_frame and rank calm place/sky fallbacks first in _cover() [skip ci]",
+  "4548cb347 27 Dec 16:27 Merge pull request #313 from AmbessaTrades/v1514/fix-cover-nonadjacent-duration",
+  "84861758e 27 Dec 16:26 Juju Lite 1.5.14: allow _cover() to borrow a non-adjacent same-chapter picture on >16s beats [skip ci]",
+  "8677a143d 27 Dec 16:03 Merge pull request #312 from AmbessaTrades/v1513/fix-adjacent-map-crash-and-timer",
+  "f1fa35034 27 Dec 16:02 Juju Lite 1.5.13: fix adjacent drawn-map dHash crash in cinema_plan and clear live timer when a film stops [skip ci]"
  ],
  "finish_check": "1 of 23 clauses true, so not done",
  "film_runs": "none",
@@ -970,7 +964,7 @@
   {
    "clause": "app.receipt_is_of_this_head",
    "ok": false,
-   "detail": "walk made at None with None uncommitted files, now a474564 with 48, no-paid None"
+   "detail": "walk made at None with None uncommitted files, now bf23bc0 with 48, no-paid None"
   },
   {
    "clause": "film.exists_10_to_20_min_with_picture_and_sound",
@@ -1036,9 +1030,9 @@
  "newest_runs": "",
  "live_agents": 0,
  "load": [
-  30,
-  20,
-  14
+  8,
+  6,
+  6
  ],
  "sheet_written": false
 }

@@ -1,10 +1,16 @@
 # Pull requests on the private Juju repo
 
-As of 15:40 EAT, Sun 27 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
+As of 17:44 EAT, Sun 27 Dec 2026. The repo is private: the links need access, so each request's own description is copied here.
 One unit, one pull request, one review round (ADR 0020). The lead merges when fresh reviewers find nothing serious and the checks are green.
 
 | No. | State | Checks | Title | Lines |
 |---|---|---|---|---|
+| 317 | merged | failure | Juju Lite 1.5.18: prefer calm place/sky fallbacks from nearby chapters over unrelated people scenes | +26 -15 |
+| 316 | merged | failure | Juju Lite 1.5.17: prune recovered lines from cover quota before checking COVER_ONE_IN cap | +14 -9 |
+| 315 | merged | failure | Juju Lite 1.5.16: use newly found own picture even when line was previously in cover | +10 -9 |
+| 314 | merged | failure | Juju Lite 1.5.15: protect night-sky starfields from flat-frame gate & rank calm fallbacks first | +21 -11 |
+| 313 | merged | failure | Juju Lite 1.5.14: allow non-adjacent same-chapter fallback picture on >16s beats | +41 -8 |
+| 312 | merged | failure | Juju Lite 1.5.13: fix adjacent drawn-map crash before render & clear stopped live timer | +94 -8 |
 | 311 | merged | failure | Juju Lite 1.5.12: clean Settings version pill, auto-synced Seals version & current docs/prompts | +299 -132 |
 | 310 | merged | failure | Juju Lite 1.5.11: Welcome guide auto-pops on open until turned off | +223 -52 |
 | 309 | merged | failure | Juju Lite 1.5.10: Remodeled How to Use Guide with arrow screenshots + spotlight tour | +1053 -29 |
@@ -59,12 +65,36 @@ One unit, one pull request, one review round (ADR 0020). The lead merges when fr
 | 260 | merged | failure, skipped | fix(juju-lite): migrate preexisting SQLite DBs cleanly before creating idx_channels_joint_code (1.4.3) | +56 -1 |
 | 259 | merged | failure, skipped |  | +4199 -109 |
 | 258 | merged | failure, skipped |  | +981 -75 |
-| 257 | merged | failure, skipped | fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates | +801 -51 |
-| 256 | merged | failure, skipped | fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard) | +400 -31 |
-| 255 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler | +19487 -920 |
-| 254 | merged | failure, skipped | feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control | +16260 -1028 |
-| 253 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate | +8613 -558 |
-| 252 | merged | failure, skipped | feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew | +12925 -981 |
+
+## 317. Juju Lite 1.5.18: prefer calm place/sky fallbacks from nearby chapters over unrelated people scenes
+
+Prevents cinema_plan._cover() from borrowing unrelated people/hunter scenes (e.g. ch2_s02 Vedda hunters on ch2_s05 Sahara caravan) when a calm place/sky/object scene is available in a neighboring chapter.
+
+## 316. Juju Lite 1.5.17: prune recovered lines from cover quota before checking COVER_ONE_IN cap
+
+Fixes cinema_film.cover() counting lines that already recovered their own pictures (covered=None in pick.json) against the COVER_ONE_IN cap, which falsely stopped films when only 1 line was actually covered.
+
+## 315. Juju Lite 1.5.16: use newly found own picture even when line was previously in cover
+
+Fixes cinema_plan.choose() discarding newly harvested own candidates (e.g. ch1_s06.main.50 brass Islamic astrolabe) whenever lid remained in repairs.json['cover'] from an earlier pass.
+
+## 314. Juju Lite 1.5.15: protect night-sky starfields from flat-frame gate & rank calm fallbacks first
+
+Fixes two real snags caught by live monitoring of vid_4c83391e19: (1) dark night-sky/starfield photographs (mean < 55, peak range >= 90) are no longer falsely evicted by flat_gradient_frame; (2) cinema_plan._cover() ranks calm place/sky/object scenes ahead of unrelated narrative act scenes when borrowing a same-chapter fallback.
+
+## 313. Juju Lite 1.5.14: allow non-adjacent same-chapter fallback picture on >16s beats
+
+Fixes cinema_plan._cover() rejecting every non-adjacent same-chapter fallback picture when a single beat exceeds HOLD_MAX_S (16.0s), which stopped 21-minute films on a single missing picture even after cover() marked it covered. All 89/89 test_plan_150.py + law lint 10/10 pass.
+
+## 312. Juju Lite 1.5.13: fix adjacent drawn-map crash before render & clear stopped live timer
+
+## Summary
+- **Fix pre-render crash on adjacent drawn maps ():** When two adjacent lines draw the same Juju Map/plate (e.g. `ch7_s01.main.s1.png` and `ch7_s02.main.s1.png` with identical perceptual dHash), mark the second shot as `continuity_role = "detail"` before `compile_direct_v2_manifest()` so it compiles as a planned continuity shot instead of throwing `ValueError: perceptual grayscale dHash duplicate` right before rendering.
+- **Stop zombie live timers ():** `getLiveHarnessActiveJobs()` now clears any job whose video has `film_says.state` != running/in_line or `needs_attention` set, so a stopped film never keeps ticking up to 270+ minutes in the sidebar.
+
+## Verification
+- `python3 scripts/juju_law_lint.py`: **10/10 PASS** at `1.5.13`.
+- `pytest`: **110 passed** across `test_adjacent_drawn_and_timer_1513.py`, `test_plan_150.py`, `test_app_version_one_source_143.py`, `test_seals_version_sync_1512.py`.
 
 ## 311. Juju Lite 1.5.12: clean Settings version pill, auto-synced Seals version & current docs/prompts
 
@@ -1056,161 +1086,3 @@ Closes two live **Juju Lite `1.4.3`** UX defects caught while scheduling Batch-3
 - `python3 scripts/juju_ui_design_lint.py` — **OK**
 - `py_compile` & `node --check` — **PASS**
 - `pytest apps/juju-lite/test_juju_143_autonomous_studio_os.py apps/juju-lite/test_living_harness_30_cinema_os.py apps/juju-lite/test_visual_videos_approvals_2026.py -q` — **35 passed**
-
-## 257. fix(juju 1.4.3): approvals title & live auto-sync, YellowSeal routing, DeepSeek V4.1-Flash-1214 FP8 & Batch-3 cutout gates
-
-## Summary
-Atomic **Juju `1.4.3`** harness upgrade closing 6 live production findings right ahead of the YellowSeal & OrangeSeal `12-swarm` launches:
-
-1. **Upload Pack Timestamp-Colon Title Parser & Pending Approval Healing (`apps/juju-lite/film_vault_sync.py`)**
-   - `_extract_inline_after_label_colon()` ignores pure label lines ending in `:**`/`:` and never splits colons inside `(...)` or `` `...` `` (permanently curing the `12\` Runtime):` bug triggered by `22:12` in `R-143-W1/UPLOAD_PACK.md`).
-   - Fenced blocks under `mode == "primary"` cleanly populate/override `primary_title`; `- **Locked Title:** \`...\`` metadata header serves as explicit fallback; `_is_garbage_title_fragment()` blocks broken fragments.
-   - `_ensure_final_qc_approval()` refreshes stale/broken titles, subtitles, and `payload_json` on existing pending approvals during `sync_production_vault(force=True)`.
-2. **Live Approvals Auto-Sync & 20s Visibility-Aware Auto-Refresh (`apps/juju-lite/server.py`, `apps/juju-lite/web/js/views/approvals.js`)**
-   - `GET /api/swarms/live` invokes `_maybe_lazy_vault_sync(ttl_s=15.0)` whenever a swarm hits `done`/`completed`/`SHIPPED`/`COMPLETE` with `final_mp4_ready=True`.
-   - Approvals view polls every `20s` (when `!document.hidden`), updates nav badge counts immediately, and re-renders cleanly only when approval/video fingerprints change and no drawer/modal/input is open.
-3. **YellowSeal Channel Routing (`apps/juju-lite/film_vault_sync.py`)**
-4. **Batch-3 Cutout Visual Hardening (`scripts/cinema_sync_gate.py`)**
-   - Added fail-closed `duplicate_cutout_reuse_count == 0` (`max_uses=1`, allowing adjacent `continuous_chain` shots) and `opening_35s_cutout_count == 0` (enforced on full-length `>= 180s` manifests) across `audit_manifest_coherence_v5()` and `evaluate_cinema_sync_gate()`.
-5. **DeepSeek `V4.1-Flash-1214` Multimodal Vision + OpenRouter FP8 Sticky-Cache Pinning (`seed.py`, `llm_bridge.py`, `live_models.py`, `orchestrator_flow.py`)**
-   - OpenRouter default → `deepseek/deepseek-v4.1-flash-1214` (first in `FALLBACK_OPENROUTER_MODELS`, `PURSE_DEFAULT_MODELS["openrouter"]`, `_VISION_DEFAULT_MODELS_BY_PROVIDER["openrouter"]`).
-   - DeepSeek default → `deepseek-v4.1-flash` (`FALLBACK_DEEPSEEK_MODELS` unchanged; `seed._migrate_lot_core_and_routing()` migrates `deepseek-v4-pro` → `deepseek-v4.1-flash` and `anthropic/claude-sonnet-5-5` → `deepseek/deepseek-v4.1-flash-1214` without reverting).
-   - Fixed `_VISION_TEXT_ONLY_MODEL_RE` so `deepseek-v4.1-flash` / `deepseek-v4.1-flash-1214` are recognized as native multimodal vision while keeping `deepseek-v4-pro` & `deepseek-v4.1` text-only.
-   - `build_provider_http_request()` auto-attaches `provider: {order: ["StepFun", "Pareto Inference", "Inferact vLLM"], allow_fallbacks: True}` for OpenRouter `deepseek-v4.1-flash*` calls.
-6. **YellowSeal & OrangeSeal Cinema Craft Isolation (`seal_desk_engine.py`, `cinema_auto_folio.py`)**
-   - Seal-aware `DIRECT_SEAL_ACCENT_HEXES` (`#CC2222` / `#FF4D00` / `#FFD000`) and `DIRECT_SEAL_EMPHASIS_INK_HEXES` (`#CC2222` / `#E86A24` / `#E5B82E`) propagated through `_build_stage_text()`, `os_spec`, and folio payloads so YellowSeal never renders RedSeal crimson `#CC2222`.
-
-### Verification
-- `python3 scripts/juju_law_lint.py` — **8/8 PASS**
-- `python3 scripts/juju_ui_design_lint.py` — **OK**
-- `py_compile` & `node --check` — **PASS**
-- `pytest apps/juju-lite/test_juju_143_autonomous_studio_os.py apps/juju-lite/test_v140_live_models.py apps/juju-lite/test_visual_cohesion_143.py apps/juju-lite/test_cinema_auto_folio.py apps/juju-lite/test_living_harness_30_cinema_os.py -q` — **111 passed**
-
-## 256. fix(juju-lite 1.4.3): live swarm visibility (nested work mtime, 45m window & PHASE_3_REAV guard)
-
-## Summary
-Fixes live active films (like `R-143-W1` during deep `REAV_PRE` / Pass-2 harvest swaps or `R-143-W5` during post-render `PHASE_3_REAV`) vanishing from `/api/swarms/live`, Mission Control, and Ideas `In Production` in **Juju Lite 1.4.3**.
-
-### Root Causes Fixed
-1. **Bounded recursive nested work mtime probe (`apps/juju-lite/cinema_foundation.py`):** Replaced shallow top-level `dir.stat().st_mtime` checks with bounded BFS `os.scandir()` (`_probe_recent_work_mtime`, depth `<= 3`, `~4.4 ms` per active film) across `still_qa`, `harvest`, `scripts`, `voice`, `audio`, `auto_folios`, `cutouts`, `potion`, `potion/.juju_scene_cache`, `reav_post_render`, `reav_post`, `reav`, and `vision_verify`. Nested writes and in-place edits (e.g., `harvest/a7_mood/_p2_cands`, `scripts/harvest_a7_p2.py`, `still_qa/pass1/*`, `potion/.juju_scene_cache/beat_*.mp4`) now keep films live immediately.
-2. **Raised default `active_window_s` from `600s` (10m) to `2700s` (45m):** Deep thinking/REAV/encode stretches no longer drop out of `Live Now` while still honoring explicit caller overrides.
-3. **Post-render `PHASE_3_REAV` completion guard + live heartbeat telemetry:** Active post-render runs with freshly written `final.mp4` (`age_s <= 600s`) remain visible in `Live Now` with `final_mp4_ready: true` (`MP4 Ready · Post-REAV` badge + active Stage 6 stepper in `swarm_hud.js`), while unclosed stale runs still graduate cleanly to `Just Finished`. Exposes `last_activity_at` and `last_activity_age_s` on every swarm item (`Active · 1m ago` pill in Mission Control).
-
-### Verification
-- `python3 scripts/juju_law_lint.py` — **8/8 PASS** (1.4.3 unified VERSION SSOT intact)
-- `python3 scripts/juju_ui_design_lint.py` — **OK**
-- `python3 -m py_compile` & `node --check` — **PASS**
-
-## 255. feat(juju-lite): Juju Lite 1.4.3 Autonomous Studio OS — REAV Beat Surgeon, Launch Drawer, Cmd+K Palette, Empire Runway & Auto-Scheduler
-
-## Summary — Juju Lite 1.4.3 Autonomous Studio OS
-
-Upgrades **Juju Lite `1.4.3`** (strictly unified on `apps/juju-lite/VERSION` = `1.4.3`, PWA `juju-lite-v1.4.3-gold-30`) into an autonomous zero-T3 YouTube Cinema Studio OS across Red, Orange, and Yellow channels on Mac, Windows Pro x64, and Phone:
-
-- **Multi-Seal DB Hygiene & Audio/DSP Forensics (`db.py`, `film_vault_sync.py`, `seals_bridge.py`):**
-  - Hydrates vault masters (`W2/W3/W7`, `A1/A2/A3`, plus auto-discovery of `redseal_143_batch3/*`) with `design_system="formula_cinema"`, real `size_mb`, `true_peak_dbfs`, `voice_dsp_clean` (`Native 1.05x · Clean Voice` vs `Phase Vocoder Warning`), and `reav_post_render/` filmstrip priority.
-  - Evaluates the `1.3.8` visibility floor per-seal so `Orange Seal` (`ch_ac82aba62e`) and `Yellow Seal` (`ch_795706b3f2`) load all crisp `1.4.3` covers cleanly, while retiring stale Dec-9 `R-T10` Director welcome copy in favor of live inline action cards.
-- **Pillar A — Interactive REAV Beat Surgeon & Audio Ear Workbench (`beat_surgeon.py`, `upload_cockpit.js`, `v2_cockpit.css`):**
-  - Mode switcher (`Upload & Copy` | `Beats & REAV Surgeon`), 1-click Audio Naturalness Ear Checks (`Check Ch 1 Voice (0:30)`, `Check Mid-Film OS`, `Check Ch 7 Close`), Chapter/Template beat filters seeking the live HTML5 player to `t0`, Harvest Pool artwork swapper, 5-dot Ship Checklist, `Download Cover + Copy Pack`, and live YouTube Desktop/Mobile title truncation preview.
-- **Pillar B — Autonomous Swarm Launcher, Read-Only Meter Fuel Gauge & Mission Control Upgrade (`launch_drawer.js`, `swarm_hud.js`, `cinema_foundation.py`, `pipeline.py`):**
-  - Mission Control adds live `reav_post_render/` frame gallery, collapsible `phase_logs`, and `Steer`/`Pause`/`Resume`/`Retry` controls (`POST /api/swarms/{film_id}/control`).
-- **Pillar C — Command-First Co-Founder Chat & `Cmd+K` Global Command Palette (`command_palette.js`, `chat.js`, `specialist_brains.py`, `llm_bridge.py`, `slash_commands.py`):**
-  - All 6 Specialists wired to live channel-scoped vault truth with rich inline action cards and collapsible `Older archive` sidebar drawer.
-- **Pillar D & E — Cross-Seal Empire Runway, Weekly Auto-Scheduler (+ Undo) & Seal Empty-State Launchpads (`videos.js`, `approvals.js`, `numbers.js`, `server.py`):**
-  - Viewer-scoped Empire Runway strip (`GET /api/empire/runway`) with disambiguated channel names (`Orange Seal` vs `Ardhi Maps`), Calendar 1-click `Auto-Schedule Ready` preview/apply/undo (`POST /api/videos/auto-schedule` + `/undo`, never overwriting existing dates), Seal-accented empty launchpads, and `390px` mobile parity (`>= 44px` tap targets, `0px` overflow).
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS** (`1.4.3 unified VERSION parity verified across 6 files`, all 10 Tier-0 protected files intact)
-- `python3 scripts/juju_ui_design_lint.py` & `node --check` (+ strict `.mjs` ESM): **0 faults / PASS**
-- Full 10-suite pytest (`test_juju_143_autonomous_studio_os.py` 10/10 + `test_living_harness_30_cinema_os.py` 10/10 + 8 regression suites): **75/75 PASSED**
-
-## 254. feat(juju-lite): Juju Lite 1.4.3 Cinema OS — Unified 1.4.3 SSOT, Film Vault Auto-Ingestor, Upload Cockpit & Live Swarm Mission Control
-
-## Summary — Juju Lite 1.4.3 Cinema OS
-
-
-- **Pillar 0 — Single Unified Version (`1.4.3`) SSOT:** Every backend & web surface (`apps/juju-lite/VERSION`, `__init__.py`, `db.py`, `server.py`, `seals_bridge.py`, `cinema_foundation.py`, `pipeline.py`, `specialist_brains.py`, `llm_bridge.py`, `web/js/state.js`, `web/js/app.js`, `web/index.html`, `web/manifest.webmanifest`, `web/sw.js` `juju-lite-v1.4.3-gold-29`, and `scripts/juju_law_lint.py`) now flows dynamically from `apps/juju-lite/VERSION` (`1.4.3`), eliminating competing user-facing version strings.
-- **Pillar 1 — Production Film Vault Auto-Ingestor & DB Hygiene (`film_vault_sync.py`, `db.py`, `server.py`):** Portable Mac + Windows scanner automatically discovers finished masters (`R-143-A1`, `R-143-A2`, `R-143-A3`, plus future Red/Orange/Yellow batches), upgrades scheduled drafts with real `final.mp4`, `UPLOAD_PACK.md`, `C1/C2/C3` covers & REAV sheets, retires stale duplicate test clutter, releases stale `seal_reservations`, posts an idempotent Studio Director vault brief, and overhauls the Calendar `+ Schedule` picker with rich studio film cards.
-- **Pillar 2 — One-Click Creator Upload Cockpit (`upload_cockpit.js`, `v2_cockpit.css`):** Inline HTML5 `final.mp4` player, clickable REAV Visual Filmstrip + capture-safe Lightbox, Juju 1.4.3 Quality Telemetry bar, `C1/C2/C3` Packaging Deck with `168px` Mobile Dark Feed squint preview, live-parsed `UPLOAD_PACK.md` Copy Station (Title + Alts, Description + Chapters, Tags, Pinned Comment, Copy All), and Sticky Action Dock (`Reveal in Finder` localhost-guarded, `Approve & Schedule`, `Mark Posted + Link YouTube`, `Dog Pound`).
-- **Pillar 3 — Closed-Loop Content Empire Lifecycle (`ideas.js`, `numbers.js`, `seals_bridge.py`, `state.js`):** Automatic Idea graduation across `Ready to Make` / `In Production / Scheduled` (including live overnight swarm `Rendering · %` + `Watch Live Swarm` CTA) / `Posted & Tracked`, `Pick 3 / 6 / 9` batch launch (`POST /api/videos/batch-launch`), `Posted Studio Films & RPM Tracker` shelf in Numbers, and instant reactive channel switching across every view.
-- **Pillar 5 — Juju 1.4.3 Cinema Laws & Natural Human Voice (`pipeline.py`, `specialist_brains.py`, `llm_bridge.py`):** Embeds the Juju 1.4.3 quality laws, natural human co-founder voice, `scripts/heavy`-safe batch launches, and auto Vault registration on render completion.
-
-## Verification
-- `python3 scripts/juju_law_lint.py`: **8/8 PASS** (`1.4.3 unified VERSION parity verified across 6 files`, all 10 protected files intact)
-- `python3 scripts/juju_ui_design_lint.py`: **OK (0 faults)**
-- `node --check` (+ strict ESM) across all `apps/juju-lite/web/js/*.js` + `sw.js`: **PASS**
-- Pytest (10 suites including new `test_living_harness_30_cinema_os.py` 10/10 + `test_unified_version_143_ssot` + Pillar 0 version suites): **111/111 PASSED**
-
-## 253. feat(cinema): JUJU SEAL CADENCE V5 (1.4.3+) — Focal BBox, Voice Breathing, Calm OS Windows, Manuscript Cap, Verbatim Folios & Coherence Gate
-
-## What it adds
-
-Permanent **JUJU SEAL CADENCE V5 (1.4.3+)** upgrades across focal framing, voice breathing, Linux OS window calm cadence, unreadable manuscript capping, strictly verbatim folios, fail-closed whole-film coherence gating, Rust renderer hardening, and 4 aligned doctrine docs:
-
-- **FIX 1 — `<10 ms` Focal BBox + Tall-Image `16:9` Guard + Rust Renderer Verification (`apps/juju-lite/cinema_focal_layout.py`, `crates/juju-potion-fast/src/seal_desk_os.rs`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/seal_desk_engine.py`):**
-  - Added cached `<10 ms` `compute_face_safe_crop_bbox` (Haar face/upper-body with crown headroom → Sobel/Laplacian saliency fallback → safe fallback), `get_image_aspect`, `is_tall_portrait_for_fullbleed` (`natural_aspect < 0.95`), and `select_landscape_candidate` (`>= 1.15` preferred).
-  - Emits `face_safe_crop_bbox` on 100% of `full_bleed_cinema`, `blur_stage_composite` backdrops, and `os_window_over_stage` windows; rejects tall vertical portraits from `full_bleed_cinema`.
-  - Updated Rust `seal_desk_os.rs` to accept both `NormRect {x, y, w, h}` and `[fx0, fy0, fx1, fy1]`, wire `OsBackdropSpec.face_safe_crop_bbox` into `OsStageCache`, and keep faces enclosed throughout Ken Burns zoom (`scale_from -> scale_to`).
-- **FIX 2 — Broadcast-Grade Voice Breathing `0.5s–1.0s` (`apps/juju-lite/cinema_word_clock.py`, `powers/voice/voice_engine.py`, `apps/juju-lite/longform_script_engine.py`, `apps/juju-lite/cinema_foundation.py`):**
-  - Inline `[PAUSE 500ms]` / `[PAUSE 800ms]` / `[PAUSE 1000ms]` tag stripping & clamping (`<= 1.0s`) across all voice providers + `apply_cinematic_breath_pauses(...)` post-splice on pre-voiced masters via `powers/voice/pause_wedge.py` (`-56.8 dBFS` warm 48 kHz room air, zero-crossing snap, `< 0.35s` existing-silence guard, `0.0s` drift shifted `words_tight.json`).
-  - Wired into `prep_unified_film` ahead of Spiritual Ear mixing and manifest compilation, propagating `voice_pauses_spliced` & `voice_pause_splice` metadata.
-- **FIX 3 — Commanding Linux OS Windows + Calm Three Pillars Pacing + Unique Titlebars (`apps/juju-lite/seal_desk_engine.py`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/cinema_bond_director.py`):**
-  - Sized OS windows to `w = 0.50–0.62`, `h = 0.62–0.76`; enforced `<7.5s` max 1 window, `7.5–12.5s` max 2 (`>= 4.0s` gap), `>= 13.0s` max 3 (`>= 4.2s` gap); enforced 100% unique disambiguated titlebars per beat.
-- **FIX 4 — Hard Cap on Unreadable Foreign-Language Manuscripts (`apps/juju-lite/cinema_search_lexicons.py`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/seal_desk_engine.py`):**
-  - Rebalanced `HORIZONTAL_FACET_BANKS[*]["written_record_maps"]` and related banks away from dense foreign-script text walls toward illustrated vignettes/miniatures, antique maps/star charts, carved stone reliefs, and painted friezes.
-  - Added single-source-of-truth `is_unreadable_manuscript_plate` & `beat_explicitly_names_manuscript` enforcing `<= 8%` film cap (max 1/chapter) and `0` in `os_window_over_stage` unless explicitly named.
-- **FIX 5 — Strictly Verbatim `>= 5`-Word Folios Only (`apps/juju-lite/cinema_bond_director.py`, `apps/juju-lite/cinema_auto_folio.py`, `apps/juju-lite/cinema_foundation.py`, `apps/juju-lite/seal_desk_engine.py`):**
-  - Deleted `quote_passage or text` fallback; plain narrator book mentions and 2–4 word scare-quotes never route to `ROLE_QUOTED_TEXT_FOLIO` / `folio_page_live`.
-  - Mixed beats extract, print, and highlight ONLY the exact verbatim text inside quotation marks.
-- **Step 6 — 8-Point Fail-Closed Whole-Film V5 Coherence Gate & Canon Docs (`scripts/cinema_sync_gate.py`, `docs/JUJU-*-143.md`):**
-  - Enforces `fake_narrator_folio_count == 0`, `missing_face_bbox_count == 0`, `tall_portrait_fullbleed_count == 0`, `rapid_os_stack_count == 0`, `small_os_window_count == 0`, `duplicate_os_title_count == 0`, `unreadable_manuscript_ratio <= 0.10` (`manuscript_in_os_window_count == 0`), and `voice_pauses_spliced == True`.
-  - Aligned all 4 JUJU 143 doctrine docs (`JUJU-WORD-PICTURE-BOND-143.md`, `JUJU-3SEAL-7CHAPTER-ATLAS-143.md`, `JUJU-SEARCH-CRAFT-143.md`, `JUJU-FORMULA-PLAYBOOK-143.md`).
-
-## How it was checked
-
-| Gate / Suite | Result |
-| --- | --- |
-| `python3 scripts/juju_law_lint.py` | **8/8 PASS** (35.36 ms) |
-| `.github/scripts/gate_checks.py diff --base origin/main` | **PASS** (`8613 added lines, no key shapes`) |
-| V5 + Cinema + Sync Gate final sweep (`test_v5_{focal_bbox,pause_wedge,strict_folios,os_manuscript_cap,lexicons_rebalance,coherence_gate}.py`, `test_seal_desk_engine_126.py::test_unified_cinema_143_os_cascade_titlebar_resolve_and_grammar_gate`, `test_cinema_foundation_v2.py`, `test_cinema_core_5x_143.py`, `scripts/test_cinema_sync_gate_v2.py`) | **147 passed, 0 failed** (42.71s) |
-| Extended Studio + Cinema + Voice + Seal pytest suite (28 files + `test_script_overlord_141`, `test_seals_138_engine`, `test_channel_dna_wiring_141`) | **525+ passed, 0 V5 regressions** (3 unrelated pre-existing baseline failures in untouched `test_ui_text_economy_126.py`, `test_bench_coherence.py` 30s subprocess timeout, and `harvester/local_ms_index.py`) |
-| Rust `crates/juju-potion-fast` (`./scripts/heavy cargo test` + `--release` rebuild) | **138 passed, 0 failed** (`136` unit + `1` `cli_help` + `1` `still_qa`); release binary rebuilt cleanly |
-| Protected files & portability audit | **0 protected files touched**, **0 added hardcoded user paths**, **0 donor channel leaks** |
-
-## Not verified
-
-- End-to-end 24fps Rust movie re-exports for `R-143-A1`, `R-143-A2`, and `R-143-A3` (scheduled immediately post-merge on `main` via the V5 re-export pipeline).
-- 2 worktree-excluded Rust tests requiring untracked large media assets (`law6_dark_room_highlight_rolloff_and_zero_panic_render`, `test_seal_index_live_repo_counts_and_outside_cwd`).
-
-## 252. feat(cinema): JUJU SEAL CADENCE V2/V3 — Zero-Flash 0.45s Cross-Dissolve, Crisp Focal Art, Museum-First Search Craft, Day-Over-Day Cadence & 12x3 Crew
-
-## Summary
-
-Delivers **Overlord 23 — JUJU SEAL CADENCE V2/V3** + the **Harvest-Boosted `12×3` (`36`-agent) Zero-Idle Lifecycle** cleanly on top of `origin/main` (`b8f87040`):
-
-1. **Zero Intra-Chapter Black Flashes + True `0.45s` Direct Cross-Dissolves (Rust + Python):**
-   - `crates/juju-potion-fast/src/{manifest.rs,render.rs,seal_desk_os.rs}`: Full-bleed hero windows locked to `enter_style="instant"`, `open_dur=0.0`, `fade_in_s=0.0`, `fade_out_s=0.0` on all intra-chapter beats; true `0.45s` smoothstep direct beat-to-beat cross-dissolve (`PrevTailCache` + `blend_rgba_cross_dissolve`); stationary `continuous_chain` anchors; `fade_black` reserved strictly for intentional `thesis_black` chapter breaths.
-2. **Crisp `0–3px` Focal-Point-Aware Art + Zero Opaque Stickers + Stage Rotation:**
-   - `apps/juju-lite/cinema_focal_layout.py`: `<3 ms` OpenCV/NumPy saliency & edge-energy focal detector (`left`/`right`/`center`), opposite negative-space placement, `is_true_transparent_cutout` alpha verifier, `bg_blur_px <= 3.0` (`0.0px` default; `0.12..0.18` scrim only when multi-window OS or centered text needs contrast).
-   - `apps/juju-lite/cinema_bond_director.py` & `apps/juju-lite/cinema_foundation.py`: `max_beats_per_stage = 3` across the entire film & zero cross-chapter stage reuse; zero opaque rectangular stickers over stage backgrounds (promoting non-transparent overlays cleanly to `full_bleed_cinema` while preserving Ch 2–6 framed Linux OS windows); single-named-figure discipline.
-3. **Museum-First Search Craft Engine + Pixel Gates (`search_craft_v3_museum`):**
-   - `apps/juju-lite/cinema_search_lexicons.py`, `docs/JUJU-SEARCH-CRAFT-143.md`, `apps/juju-lite/cinema_entity_harvester.py`, `apps/juju-lite/harvester/pinterest_connector.py`, `packaging/seals_142_archive_harvester.py`: Hard-blocks Pinterest on `SOMATIC_ANATOMY` (Wellcome IIIF + Wikimedia + Gallica ONLY); retires Pinterest-first doodle buckets in favor of tradition-coherent Museum-First `era_mood` / `emotion_mirror` + `continuation` / `text_is_the_picture`; adds deterministic pixel gates (`periodic_checkerboard_tile`, `flat_cartoon_doodle`, `blank_dark_grey_frame`) and `HARVEST_CACHE_VERSION = "search_craft_v3_museum"`.
-4. **Day-Over-Day Cadence Variation Memory:**
-   - `apps/juju-lite/cinema_cadence_rotation.py`: WAL SQLite ledger (`runs/cadence_rotation_ledger.sqlite`, resolved via `git --git-common-dir`) rotating Opening (`O1–O3`), Mid-Act (`M1–M3`), Closer (`C1–C3`), and OS Density (`12%/15%/18%`, `0%` in `0:00–0:35`).
-5. **Harvest-Boosted 3-Phase Zero-Idle `12×3` (`36`-Agent) Lifecycle + 2.89× Faster Harvest:**
-   - 5 sharded harvester lanes (`a4..a8`) + live `a9` Harvest Overseer + memoized pixel/dHash checks (`scripts/formula_harvest.py`, `cinema_entity_harvester.py`, `cinema_foundation.py`, `pipeline.py`, `server.py`, `web/js/app.js`, `GET /api/swarms/live` with `max_agents: 36`).
-6. **Fail-Closed QA Gates & Sovereign Canon Docs:**
-   - `scripts/cinema_sync_gate.py`, `scripts/reav_self_watch.py` (`--vision-mode swarm-native`, zero external Vision keys, zero Anthropic fallback), `scripts/test_cinema_sync_gate_v2.py`, and all 4 sovereign `docs/JUJU-*-143.md` canon docs (zero external donor names, zero `~/` hardcodes, `--codec auto`).
-
-## Verification
-
-- **Law Lint (`python3 scripts/juju_law_lint.py`):** `8/8 passed` in `35.7 ms` (all 10 Tier-0 protected files untouched)
-- **Full 16-file Python pytest suite:** `266 passed, 0 failed` in `55.53s`
-- **Rust renderer (`scripts/heavy cargo test` & `cargo build --release`):** `134 passed`, release binary built cleanly
-- **Live Canary Proof (`R-143-A1`, `0:00–2:30`, `1080p@24fps`, `--codec auto`, `--vision-mode swarm-native`):**
-  - Harvest wall time: **`48.96s`** (down from `141.34s` — **`2.89×` faster**)
-  - Rust `1080p@24fps` render: **`68.55s`** | Post-motion scan: **`1.35s`**
-  - `black_flash_count = 0` (`min_intra_cut_yavg = 43.31` vs `22.0` floor, `18` cuts audited, `3` whitelisted)
-  - `blur_violation_count = 0` (`max_blur_px_seen = 3.0`), `focal_collision_count = 0`, `opaque_sticker_violation_count = 0`, `stage_bg_over_reuse_count = 0`, `duplicate_window_dhash_count = 0`, `opening_35s_os_window_count = 0`, `os_window_beats = 2` (`11.11%`), `lufs = -14.2`, `gray_pct = 6.25%`, `blue_pct = 0.0%`
-  - `reav_self_watch --vision-mode swarm-native`: **`ok = true`, `reav_blockers = 0`**
-  - Direct visual eyeball on `qa_sheet_01..03.jpg` + `cut_transitions_strip.jpg`: approved clean.
