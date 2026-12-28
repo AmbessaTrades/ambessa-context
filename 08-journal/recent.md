@@ -1,6 +1,6 @@
 # Juju day log, newest first
 
-Rebuilt 15:53 EAT, Mon 28 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
+Rebuilt 17:53 EAT, Mon 28 Dec 2026. Only entries whose title names Juju. Times are EAT (UTC+3). Logged by agents: evidence of what they report, not proof. Where two entries disagree, the later one wins and the older stays.
 
 ---
 
@@ -1879,19 +1879,3 @@ Status / open: findings saved, 12 audit lanes on Sonnet 5.6 launching in waves o
 - Files changed: runs/audit_150/00_lead_findings.json; runs/audit_150/01_static_sweep.json; runs/audit_150/BRIEF.txt; runs/audit_150/check.py
 - Verification: Ran the real functions direct_film_beats and _build_harvest_jobs_from_directed_beats on three shipped scripts; read cinema_foundation.py 575-1176, 1814-1990 and 5948-6011; counted verified_packs_stats.json and 15 manifests.
 - Status: in-progress: audit wave 1 launching
-
----
-
-## 2026-12-20 15:37 EAT — MUNGURA — Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
-<!-- type: event -->
-**From:** MUNGURA
-
-Juju 1.5.0 advisor memo: four seal covers not ship-ready, key numbers corrected
-- Harness: Claude Code (auto-log by claude-haiku-5-5, Stop, session 917c52d5)
-- Ambi asked for a read-only architecture memo on Juju 1.4.3 to 1.5.0 (seals 150 DNA), with zero git edits, commits or code changes.
-- Read the subagent syntheses, the 150 DNA doc, the art library proofs and the analytics JSON, and checked the key numbers against the raw data.
-- The genome was built from textless base-art prompts, though the shipped covers carry words. No file holds a click rate; thumbnail_experiments has 0 rows.
-- The 40.2x topic gap is a selection effect. The losers sheet mixes December and lifetime views. Median video length rose from 17 to 41 min, which explains most of the retention drop.
-- Memo written to runs/seals_150_dna/FABLE_52_ADVISOR_ARCHITECT_MEMO.md. Verdict: the four proof covers are not ship-ready. Ambi's decision on the corrected plan is still open.
-- Files changed: runs/seals_150_dna/FABLE_52_ADVISOR_ARCHITECT_MEMO.md
-- Status: complete — memo written on disk; advisor-only, no code, git or commit changes.
