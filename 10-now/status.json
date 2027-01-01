@@ -1,5 +1,5 @@
 {
- "as_of": "10:28 EAT, Fri 01 Jan 2027",
+ "as_of": "12:29 EAT, Fri 01 Jan 2027",
  "workshop": "down",
  "jobs": [],
  "pull_requests": [
@@ -1031,8 +1031,8 @@
  "live_agents": 0,
  "load": [
   4,
-  3,
-  3
+  6,
+  6
  ],
  "sheet_written": false
 }
