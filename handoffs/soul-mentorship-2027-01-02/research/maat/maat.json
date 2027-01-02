@@ -1,0 +1,521 @@
+{
+ "chapter": "maat",
+ "file": "02-kemet/02-maat.md",
+ "kind": "being",
+ "being": {
+  "name": "Ma'at",
+  "script_name": "mꜣꜥt",
+  "other_names": [
+   "Maat",
+   "Righteousness (Faulkner's rendering)",
+   "the feather goddess",
+   "the Two Ma'ats (the doubled name in the judgement hall)"
+  ],
+  "tradition": "Kemet",
+  "place": "Kemet; the Hall of the Two Ma'ats in the judgement scene",
+  "era": "named in the Pyramid Texts (c. 2400 BCE), a goddess in the Coffin Texts (c. 2100 BCE), the feather scale in every Book of Coming Forth by Day from about 1550 BCE"
+ },
+ "what_it_is": "Ma'at is the straightness that is already in things when nothing has been added: a level wall, a true word, a right deed, a sun that rises on time. In this book she is not a law handed down from above. She is what the world is when no one has bent it, and the scale in the judgement scene is the instrument that shows whether a heart has added weight.",
+ "principles": [
+  {
+   "id": "maat:one-word-four-distances",
+   "name": "One straightness, four distances",
+   "nuance": "The same word covers a plumb line, a true sentence, a right action and the sky keeping its schedule. Kemetic thinkers did not split these into separate ideas, so a wall that is level and a life that is honest are the same kind of straight.",
+   "lot_use": "Open on a close shot of a level stone course or a plumb line hanging in a wall, then ask the viewer where else they have felt something sit true. The video widens from building to speech to sleep without changing the word.",
+   "arc_role": "mystery",
+   "connects_to": [
+    "Ra",
+    "Ausar",
+    "Tehuti"
+   ],
+   "verse": {
+    "id": "maat:L109",
+    "original": "wr mAat wAH spdt\nMJN\n88\nTruth is great and (its) effectiveness endures;",
+    "literal": "wr mꜣꜥt wꜣḥ spdt: great is Ma'at; her effectiveness endures.",
+    "reading": "She was not made great by a king. She is great the way a level is level. The next line in the papyrus says she has not been disturbed since the time of Ausar, that is, since before there was a history.",
+    "source_line": "Instruction of Ptahhotep, maxim 5, Papyrus Prisse 6.5, lines 88-89 (St Andrews corpus, Nederhof after Zába)",
+    "source_file": "sources/web/ptahhotep_standrews_text2.txt\nhierofile: sources/web/hierojax_PPrisseTeachingPtahhotep.txt",
+    "translator": "Mark-Jan Nederhof\nhieroglyphs:\n𓇋𓅓𓆑𓅨𓂋𓌳𓐙𓂝𓏏𓏰𓏛𓎝𓎛𓏛𓇮𓏏𓏛𓂜𓂙𓈖𓈖𓏏𓃩𓋴𓇥𓂋𓂋𓎡𓇳𓁹𓊨𓅆𓇋𓅱𓍚𓀜𓏏𓏲𓈖𓏴𓂻𓁷𓏤𓉔𓊪𓅱𓏛𓏤𓏤𓏤𓏴𓏏𓂻",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 109
+   }
+  },
+  {
+   "id": "maat:breath-is-her-first",
+   "name": "The breath is straight before you touch it",
+   "nuance": "In the oldest telling, the first breath and the first truth come out of the same place, at the nose. You do not make your breath straight; you find that it already is, and you can feed on that.",
+   "lot_use": "Pay off the mystery here with a quiet insert: a single slow inhale on screen, then the line that the breath is the first thing that was ever true. Viewers feel the proof in their own nose.",
+   "arc_role": "reveal",
+   "connects_to": [
+    "Atum",
+    "Shu",
+    "Tefnut",
+    "Ra"
+   ],
+   "verse": {
+    "id": "maat:L89",
+    "original": "Nu said to Atum: Kiss your daughter Ma ( et, put her at your nose, that \nyour heart may live, for she 23 will not be far from you ; Ma<et is your daughter \nand your son is Shu whose name lives. Eat of your daughter Ma'et; it is your \nson Shu who will raise you up.",
+    "literal": "Nu said to Atum: kiss your daughter Ma'at, put her at your nose, that your jb [heart] may live; she will not be far from you.\nMa'at is your daughter; your son is Shu, whose name is Life. Eat of your daughter Ma'at; it is your son Shu who will lift you up.",
+    "reading": "Truth at the nose, breath lifting you up. This is what \"Ra lives on Ma'at\" means at its root. Nobody keeps a rule at their nose. You keep what you breathe.",
+    "source_line": "Coffin Texts spell 80 (CT II 35), tr. Faulkner (1973)",
+    "source_file": "sources/web/coffin_texts_faulkner_1_archive.txt",
+    "translator": "R. O. Faulkner",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 89
+   },
+   "meaning": {
+    "plain": "In the oldest telling, the first breath and the first truth come from the same spot, the nose. You don't make your breath straight; you notice it already is, and you can feed on that.",
+    "depth": "In Coffin Texts spell 80, Nu tells Atum to kiss his daughter Ma'at and put her at his nose so his heart may live, while his son Shu, the air, lifts him up. The book reads this as the root of 'Ra lives on Ma'at': truth is food, taken in like breath. A careless reader sees a family tree of gods. The teaching is that nobody keeps a rule at their nose; you keep what you breathe. The sunrise practice turns it into something done with your own body.",
+    "showWays": [
+     {
+      "how": "Breath leaving a mouth on cold morning air, rising in a straight thin column before it spreads",
+      "gives": "The breath is already straight before you do anything to it",
+      "kind": "element"
+     },
+     {
+      "how": "Our figure faces the rising sun; the in-breath travels down from the nose and the chest gently fills and brightens",
+      "gives": "Breathing in feeds the heart, the way the text says Ma'at feeds it",
+      "kind": "scene"
+     },
+     {
+      "how": "A painted Middle Kingdom coffin interior with columns of text; camera moves slowly along the lines",
+      "gives": "This teaching was written where the dead lay, meant for life beyond death",
+      "kind": "art"
+     }
+    ],
+    "objects": [
+     "Coffin Texts spell 80 (CT II 35)"
+    ],
+    "avoid": [
+     "Don't show the judgement scale here; this card is about breath at the nose, not weighing.",
+     "Don't make it a breathing technique to control; the point is noticing, not fixing."
+    ],
+    "uses": [
+     "breath practice",
+     "morning and sunrise rituals",
+     "creation myths",
+     "mindfulness and stress"
+    ],
+    "by": "understanding lane R9 (Opus 5.5 read, Haiku 5.5 checked)"
+   }
+  },
+  {
+   "id": "maat:empty-heart-weighs-feather",
+   "name": "A heart with nothing added weighs what a feather weighs",
+   "nuance": "The balance asks for equality, not emptiness. When a heart carries no lie it sits exactly level with the feather, because nothing has been put on it.",
+   "lot_use": "Show a balance with two pans and let one pan hold a small weight that the viewer adds, one item at a time, as the narrator lists everyday small untruths. The video's stake is that the viewer's own pan is already holding something.",
+   "arc_role": "stake",
+   "connects_to": [
+    "Tehuti",
+    "Ptahhotep"
+   ],
+   "verse": {
+    "id": "maat:L273",
+    "original": "(That)\nhis heart twines his tongue,\n\n (437)  \n (and)\nhis lips (be) precise when he speaks.\n\n (438)  \n That\nhis eyes see !\n\n (439)  \n That\nhis ears be pleased to hear what profits his son.\n\n (440)  \n (For)\nacting with Maat , he is free of falsehood.",
+    "literal": "His heart binds his tongue; his lips are exact when he speaks; his eyes see; his ears are glad to hear what is good for his son.\nDoing Ma'at, he is empty of lying.",
+    "reading": "\"Free of falsehood\" is šw m grg, emptied of lying. The heart that has bound the tongue has nothing false added to it, and so it comes to the weight of the feather.",
+    "source_line": "Instruction of Ptahhotep, epilogue, lines 436-440, tr. van den Dungen (sofiatopia.org)",
+    "source_file": "sources/web/ptahhotep_sofiatopia.txt",
+    "translator": "Wim van den Dungen",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 273
+   }
+  },
+  {
+   "id": "maat:cut-between-heart-and-tongue",
+   "name": "A lie is a cut between the heart and the tongue",
+   "nuance": "The Kemetic picture treats heart and tongue as one organ made by Ptah. A lie opens a gap between what you think and what you say, and that gap is what the scale weighs.",
+   "lot_use": "Use this as the video's central hinge: when a person says one thing and feels another, the camera goes to the throat and then to the chest, showing the gap as a split, before the narrator explains it.",
+   "arc_role": "turn",
+   "connects_to": [
+    "Ptah",
+    "Amenemope"
+   ],
+   "verse": {
+    "id": "maat:L628",
+    "original": "Do not speak falsely to a man,\n\nthe god abhors it !\n\nDo not sever your heart from your tongue, (so)\n\nthat all your strivings may succeed.",
+    "literal": "Do not speak grg [lie] to a man; the neter abhors it.\nDo not cut your heart off from your tongue, so that all you do goes well.",
+    "reading": "Heart and tongue are one organ in Kemet; Ptah made the world with them together. A lie is the cut between them. The scale weighs the cut.",
+    "source_line": "Instruction of Amenemope, ch. 10, tr. van den Dungen (sofiatopia.org)",
+    "source_file": "sources/web/amenemope_sofiatopia.txt",
+    "translator": "Wim van den Dungen\nhierofile: sources/web/oraecuni_Amenemope.txt\nhieroglyphs:\n𓅓𓁹𓌃𓂧𓏭𓀁𓂋𓏤𓅓𓂝𓂋𓍿𓀁𓏥𓈖𓂝𓍑𓄿𓅪\n𓏏𓄿𓃀𓏏𓅱𓆜𓈖𓅯𓄿𓊹𓀭\n𓅓𓁹𓊪𓈙𓈖𓏌𓅱𓀣𓏛𓂽𓄂𓏏𓏭𓄣𓏤𓎡𓂋𓄓𓏏𓏤𓄹𓎡\n𓆣𓂋𓏛𓋴𓐍𓂋𓅱𓏛𓏥𓎡𓎟𓅓𓂝𓂋𓏭𓎝𓏛𓏥",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 628
+   }
+  },
+  {
+   "id": "maat:denials-are-a-test-not-a-defence",
+   "name": "The forty-two denials are a test, not a plea",
+   "nuance": "The dead person does not argue that he was good. He speaks one thing he did not do, to each of forty-two gods, and the scale shows whether his mouth and heart agree. The list is a way of checking, not of excusing.",
+   "lot_use": "This is the turn that flips the viewer's first reading. Most people expect a courtroom confession; the video shows the list as a mirror to read aloud at night, so the viewer hears themselves answer.",
+   "arc_role": "turn",
+   "connects_to": [
+    "Tehuti",
+    "Ausar"
+   ],
+   "verse": {
+    "id": "maat:L324",
+    "original": "21 j wsḫ-nmt.t pri̯ m Jwn.w n jri̯ =j jzf.t\n22 j ḥpt sḏ.t pri̯ m H̱r.j-ꜥḥꜣ n ꜥwꜣi̯ =j\n23 j fnḏ.y pri̯ m Ḫmn.w n jri̯ =j ꜥwn-jb\n24 j ꜥm šw.t. PL pri̯ m qrr.t n ṯꜣw =j",
+    "literal": "O Wide-of-stride, who comes out of Iunu: I have not done jzf.t [wrong, disorder].\nO Flame-embracer, who comes out of Kher-aha: I have not robbed.\nO Nosed-one, who comes out of Khemenu: I have not been ꜥwn-jb [greedy; literally grasping of heart].\nO Shadow-swallower, who comes out of the cavern: I have not stolen.",
+    "reading": "The first thing he denies is the opposite of her name. The third names no act. It names a condition of the heart, and it stands on the same list as robbery.",
+    "source_line": "Book of Coming Forth by Day, ch. 125, Papyrus of Nu, declarations 1-4 (sentences 52-55), TLA, ed. Backes",
+    "source_file": "sources/web/tla_tb125_p6.txt",
+    "translator": "Burkhard Backes (TLA, German)",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 324
+   }
+  },
+  {
+   "id": "maat:silence-makes-the-excellence",
+   "name": "Silence makes your excellence",
+   "nuance": "When an equal argues wrongly, you do not win by answering him. Your standing comes into being because your heart has not been pushed into adding anything, and the quiet itself is the power.",
+   "lot_use": "Stage a scene of two people arguing in a kitchen. The camera holds on the one who does not answer, and the narrator says that the quiet one is the one who wins the room, then cuts to the practice.",
+   "arc_role": "practice",
+   "connects_to": [
+    "Ptah",
+    "Amenemope"
+   ],
+   "verse": {
+    "id": "maat:L168",
+    "original": "DD=k xpr jqr=k r=f m gr\n71\njw=f Hr mdt bjnt\nMJN\n70\nyou will let your worth exceed his by silence,\n71\nwhile he is speaking evil.",
+    "literal": "ḏd=k ḫpr jqr=k r=f m gr: you will cause your excellence to come into being over him by silence [gr],\njw=f ḥr mdt bjnt: while he is on bad speech.",
+    "reading": "The other man is your equal and he is talking wrongly. You do not win by answering. You win by the fact that the heart in you has not been made to add anything. The word gr is the word for the silent man in every later text.",
+    "source_line": "Instruction of Ptahhotep, maxim 3, Papyrus Prisse 5.14, lines 70-71 (St Andrews corpus, Nederhof after Zába)",
+    "source_file": "sources/web/ptahhotep_standrews_text2.txt\nhierofile: sources/web/hierojax_PPrisseTeachingPtahhotep.txt",
+    "translator": "Mark-Jan Nederhof\nhieroglyphs:\n𓅓𓎼𓂋𓀁𓇋𓏲𓆑𓁷𓏤𓌃𓂧𓏏𓀁𓃀𓇋𓈖𓏏𓅪𓅨𓂋𓅱𓆑𓄿𓅬𓀁𓇋𓈖𓄔𓅓𓇋𓇋𓅱𓀀𓏤𓏤𓏤𓂋𓈖𓎡𓄤𓆑𓂋𓅓𓂋𓐍𓏛𓈖𓀙𓅱𓀀𓏤𓏤𓏤",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 168
+   }
+  },
+  {
+   "id": "maat:let-hearing-enter",
+   "name": "Hearing enters; it is not learned",
+   "nuance": "The method is to let hearing go into a person. It is not a skill of the ears; the heart decides whether it hears. A person does not begin with wisdom already in them; it arrives through listening.",
+   "lot_use": "Release the tension after the argument scene. Show a person sitting down and letting the room settle, then the narrator names the moment the heart stops preparing its reply. Three to four seconds of silence on screen follows.",
+   "arc_role": "release",
+   "connects_to": [
+    "Ptahhotep",
+    "Ausar"
+   ],
+   "verse": {
+    "id": "maat:L227",
+    "original": "aq sDm jm=f mtrt-jb nb\nDd n=f\n41\nnn msy sA.w\nMJN\n40\nMay obedience and all sincerity1 enter him. Speak to him,\n41\nfor none is born wise!'",
+    "literal": "ꜥq sḏm jm=f mtrt-jb nb: let hearing [sḏm] enter into him, and all mtrt-jb, whatever that exactly is;\nḏd n=f: speak to him;\nnn msy sꜣ.w: no one is born wise.",
+    "reading": "The whole method in three words: let hearing enter. Not learning; hearing. Nobody is born with it. It enters.",
+    "source_line": "Instruction of Ptahhotep, prologue, Papyrus Prisse 5.6, lines 40-41 (St Andrews corpus, Nederhof after Zába)",
+    "source_file": "sources/web/ptahhotep_standrews_text2.txt\nhierofile: sources/web/hierojax_PPrisseTeachingPtahhotep.txt",
+    "translator": "Mark-Jan Nederhof\nhieroglyphs:\n𓆓𓂧𓈖𓆑𓂜𓈖𓄟𓋴𓇋𓇋𓁓𓋴𓐟𓄿𓏲𓀁𓄂𓂝𓅓𓋭𓊃𓅱𓏛𓏤𓏤𓏤𓈖𓌃𓂧𓏏𓀁𓄤𓆑𓂋𓏏𓆓𓂧𓏏𓈖𓂋𓊪𓂝𓏏𓄂𓂝𓊹𓇋𓏏𓆑𓊹𓌻𓂋𓇋𓇋𓀁𓇓𓏏𓈖𓅭",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 227
+   },
+   "meaning": {
+    "plain": "Nobody is born wise. Wisdom comes in through listening, and it's the heart, not the ears, that decides whether you really hear.",
+    "depth": "Ptahhotep's prologue says: let hearing enter him, speak to him, for no one is born wise. The book calls this the whole method in three words: not learning, hearing. A careless reader thinks of obedience or study. The teaching is quieter. You make room and let something come in. The practice that goes with it is to sit and, when your heart starts building a reply while someone still talks, drop the reply and hear them to the end.",
+    "showWays": [
+     {
+      "how": "Ink dropped into clear water spreads slowly through the whole glass",
+      "gives": "What is heard enters and fills a person; it isn't grabbed",
+      "kind": "element"
+     },
+     {
+      "how": "Our figure sits; a half-formed reply rises near the chest like a small bubble, then fades as sound flows in",
+      "gives": "Letting go of your answer is what lets hearing in",
+      "kind": "scene"
+     },
+     {
+      "how": "Papyrus Prisse, the Ptahhotep page; camera rests on the opening columns",
+      "gives": "This advice is one of the oldest written teachings",
+      "kind": "art"
+     }
+    ],
+    "objects": [
+     "Instruction of Ptahhotep, Papyrus Prisse"
+    ],
+    "avoid": [
+     "Don't frame this as obedience to authority; the point is the heart letting hearing in."
+    ],
+    "uses": [
+     "listening and relationships",
+     "psychology of attention",
+     "teacher and student",
+     "practice videos"
+    ],
+    "by": "understanding lane R9 (Opus 5.5 read, Haiku 5.5 checked)"
+   }
+  },
+  {
+   "id": "maat:heated-mouth-is-the-tree-indoors",
+   "name": "The hot mouth is the tree planted indoors",
+   "nuance": "A heated man shoots up fast and then gets cut and burned. The quiet man is the same tree in an open field, growing slowly, bearing fruit and giving shade. The sap is the same; the place decides whether it is fed.",
+   "lot_use": "Cut between a tree growing in a crowded courtyard and one standing alone in a meadow. Make the viewer feel the heat of the hot mouth as a physical sensation, then show the same energy turned into shade.",
+   "arc_role": "stake",
+   "connects_to": [
+    "Sekhmet",
+    "Ptahhotep"
+   ],
+   "verse": {
+    "id": "maat:L559",
+    "original": "The truly silent, who keeps apart,\n\nhe is like a tree grown in a meadow.\n\nit greens, it doubles its yield,\n\nit stands in front of its Lord,\n\nits fruit is sweet, its shade delightful,",
+    "literal": "The gr mꜣꜥ [the truly silent one], who keeps himself apart, is like a tree grown in the open field:\nit greens, it doubles its fruit, it stands before its lord, its fruit is sweet, its shade is pleasant.",
+    "reading": "The silent man has plenty to say and holds it. He is the tree left to grow where the water is. The heated man is the same tree planted indoors.",
+    "source_line": "Instruction of Amenemope, ch. 4, tr. van den Dungen (sofiatopia.org)",
+    "source_file": "sources/web/amenemope_sofiatopia.txt",
+    "translator": "Wim van den Dungen\nhierofile: sources/web/oraecuni_Amenemope.txt\nhieroglyphs:\n𓎼𓂋𓀁𓀀𓌳𓐙𓂝𓆄𓏛𓂞𓆑𓇓𓅱𓅓𓃭𓏤𓇋𓄿𓂢𓂻\n𓇓𓅱𓏇𓆷𓏏𓏤𓆭𓏥𓂋𓂧𓌗𓅓𓍘𓎛𓈖𓏏𓀗𓏏𓈇𓏤𓏥\n𓇓𓅱𓄿𓐍𓄿𓐍𓇉𓆰𓏥𓈎𓃀𓅱𓄲𓏛𓆑𓈙𓅓𓈗𓌾𓏥𓆑\n𓇓𓅱𓈖𓐍𓆑𓏏𓂧𓁷𓏤𓀗𓈖𓎟𓏤𓀭𓆑\n𓂧𓎼𓄿𓇹𓈒𓏥𓆑𓃀𓇋𓈖𓂋𓇜𓏤𓆭𓏥𓆼𓄿𓃀𓅱𓋺𓇳𓆑𓇛𓅓𓏛",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 559
+   },
+   "meaning": {
+    "plain": "A hothead is like a tree grown indoors: it shoots up fast, then gets cut and burned. The quiet man is the same tree in an open field, slowly bearing sweet fruit and shade.",
+    "depth": "Amenemope pairs a hothead acting up in a sacred building with the truly silent man who keeps apart, a tree in the open that greens and doubles its yield. The book stresses the sap is the same. The silent man has plenty to say and holds it. The fire isn't the problem; where it is planted decides whether it burns you or becomes shade. He advises sleeping on a matter before speaking and stepping back from the hot-mouthed man.",
+    "showWays": [
+     {
+      "how": "One seedling splits in two: one grows thin and fast in a dim room then is cut for firewood; the other spreads leaves and shade in a field",
+      "gives": "Same energy, different place, opposite ending",
+      "kind": "scene"
+     },
+     {
+      "how": "A seed in soil swelling and sprouting slowly in sunlight",
+      "gives": "Held energy grows into something that feeds others",
+      "kind": "element"
+     },
+     {
+      "how": "Camera rises from the field tree's shade to its full fruiting crown",
+      "gives": "Patience turns heat into shelter",
+      "kind": "camera"
+     }
+    ],
+    "objects": [
+     "Instruction of Amenemope, ch. 4"
+    ],
+    "avoid": [
+     "Don't make heat or desire the villain; the source says the same sap thrives when planted well."
+    ],
+    "uses": [
+     "seed and retention: directing energy",
+     "anger and temperament",
+     "patience",
+     "growth over time"
+    ],
+    "by": "understanding lane R9 (Opus 5.5 read, Haiku 5.5 checked)"
+   }
+  },
+  {
+   "id": "maat:tongue-is-the-rudder-not-the-pilot",
+   "name": "The tongue is a rudder; someone else is the pilot",
+   "nuance": "The tongue steers a boat, but it is not the one who knows the course. The author calls that one the Lord of All. When a choice is pressing, a person who stops grabbing the rudder finds the boat already moving straight.",
+   "lot_use": "Show a hand on a boat's tiller that lets go, then a close shot of the bow holding its line. The viewer is asked to notice the impulse to talk themselves into a decision and to wait.",
+   "arc_role": "reveal",
+   "connects_to": [
+    "Neberdjer",
+    "Ptah"
+   ],
+   "verse": {
+    "id": "maat:L654",
+    "original": "Keep firm your mind,\n\n(and) steady your (physical) heart.\n\ndo not steer with your tongue.\n\nIf a man’s tongue is the boat’s rudder, \n\nthe Lord of All is yet its pilot.",
+    "literal": "Make firm your jb; make steady your ḥꜣtj [the physical heart];\ndo not steer with your tongue.\nThe tongue of a man is the rudder of the boat, but the Lord of All [nb-r-ḏr, Neberdjer] is its pilot.",
+    "reading": "Both hearts are named: the thinking heart and the one that beats. Steady both. Then the tongue is a rudder, and the one who holds the rudder is Neberdjer, the lord to the limit, the whole. The practice is to stop grabbing the rudder.",
+    "source_line": "Instruction of Amenemope, ch. 18, tr. van den Dungen (sofiatopia.org)",
+    "source_file": "sources/web/amenemope_sofiatopia.txt",
+    "translator": "Wim van den Dungen\nhierofile: sources/web/oraecuni_Amenemope.txt\nhieroglyphs:\n𓂧𓈖𓋴𓍖𓊌𓏏𓅱𓅓𓄣𓏤𓎡𓋴𓏠𓈖𓍖𓄂𓏏𓏭𓄣𓏤𓄹𓎡\n𓅓𓁹𓁹𓂋𓏭𓈞𓅓𓊦𓂡𓈖𓄓𓏏𓏤𓄹𓎡\n𓇋𓂋𓄓𓏏𓏤𓄹𓈖𓂋𓍿𓀀𓏥𓈞𓅓𓊦𓂡𓈖𓇋𓐛𓅓𓊛\n𓎟𓂋𓇥𓂋𓀭𓅯𓄿𓇋𓇋𓆑𓇋𓂋𓏭𓀸𓄂𓏏𓏤𓊛",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 654
+   }
+  },
+  {
+   "id": "maat:hidden-one-is-her",
+   "name": "The hidden one is the straightness itself",
+   "nuance": "The hymns say the one behind all the gods is hidden as Amun, shown as Ra, and embodied as Ptah. Ma'at is that hidden one's straightness made visible, so the visible face feeds on its own truth.",
+   "lot_use": "Use as a release near the end of the video: three layered images, hidden, face and body, collapsing into one clear image of a balanced scale, and the narrator says the balance was never separate from what it weighs.",
+   "arc_role": "release",
+   "connects_to": [
+    "Amun",
+    "Ra",
+    "Ptah"
+   ],
+   "verse": {
+    "id": "maat:L709",
+    "original": "All the gods are three :\n\n         Amun, Re and Ptah, without their second.\n\n         His identity is hidden as Amun,\n\n 5       He is Re as face, His body is Ptah.",
+    "literal": "All neteru are three: Amun, Ra, Ptah; there is no second to them.\nHis name is hidden as Amun [jmn, hidden]; he is Ra as face; his body is Ptah.",
+    "reading": "One hidden, one face, one body. Ma'at is what the face lives on. The hidden one does not need her; he is her.",
+    "source_line": "Leiden Hymns to Amun (Papyrus Leiden I 350), chapter 300, lines 1-5, tr. van den Dungen (sofiatopia.org)",
+    "source_file": "sources/web/amun_leiden_sofiatopia.txt",
+    "translator": "Wim van den Dungen",
+    "file": "chapters/02-kemet/02-maat.md",
+    "line": 709
+   }
+  }
+ ],
+ "stories": [
+  {
+   "title": "Atum and the two children",
+   "beats": [
+    "Shu, the air, speaks and says he came from the nostrils of Atum, the one who was before anything.",
+    "Atum speaks of Tefnut, his living daughter, and of Life and Righteousness, who surround him with their arms.",
+    "Nu, the water that was before Atum, tells him to kiss his daughter Ma'at and place her at his nose.",
+    "He is told to eat of her, so that the heart may live.",
+    "The text says Ra lives on her, which makes Ma'at the food of the sun."
+   ],
+   "hook": "A god who has been alone is given a daughter who sits at his nose.",
+   "reveal": "Breath and truth come out of one source. The first living thing and the first straightness arrived together, so the viewer's own breathing is the same origin."
+  },
+  {
+   "title": "The heart on the scale",
+   "beats": [
+    "The dead man is brought in to stand before the double hall of Ma'at.",
+    "His heart is set on one pan and the feather on the other, in the Papyrus of Ani from about 1250 BCE.",
+    "Anubis tests the tongue of the balance, and Tehuti reads the result.",
+    "The dead man speaks to forty-two gods, naming each by a place, and denies one act to each.",
+    "The Devourer waits and the verdict is given as settled, with no punishment spoken in the scene."
+   ],
+   "hook": "A heart on one pan, a feather on the other, and a man who is speaking instead of pleading.",
+   "reveal": "The scale does not decide guilt. It shows whether the mouth and the heart agree, and a heart that agrees weighs exactly the feather."
+  },
+  {
+   "title": "The tree indoors and the tree in the field",
+   "beats": [
+    "Amenemope pairs a hothead who acts up in a sacred building with a quiet man who keeps apart.",
+    "The heated man is a tree grown indoors that shoots up fast and ends in the woodshed.",
+    "The silent man is a tree in an open field that greens, doubles its yield and gives shade.",
+    "The author tells the reader to sleep on a matter before speaking and to withdraw from the hot-mouthed man.",
+    "The silent man ends his days in a garden, unburned."
+   ],
+   "hook": "Two trees of the same kind, one burned in a room and one growing in a field.",
+   "reveal": "The fire is not the problem. The same heat turned to shade is the silent man's power, so the video's answer is about where the energy is planted."
+  },
+  {
+   "title": "The wall with holes",
+   "beats": [
+    "The Berlin team publishes a Theban tomb wall where the stone has crumbled and the lines are mostly lost.",
+    "Missing words are restored in square brackets from other copies, including the negation itself.",
+    "Old confident translations are built on walls like this one, with the holes filled in by the translator.",
+    "The book prints the holes so the reader can see the size of the gap."
+   ],
+   "hook": "A line that says the heart was not grasping, with the first half of the sentence eaten away.",
+   "reveal": "What seemed certain was a restoration. The video's own honesty is shown by letting the viewer see the missing stone."
+  }
+ ],
+ "practices": [
+  {
+   "what": "The silent hour",
+   "how": "Take one hour of the day, the first hour if possible, and do not speak in it. If you must speak afterwards, pause first and speak after the pause.",
+   "caution": "Not as a vow and not as a display."
+  },
+  {
+   "what": "The scale at night",
+   "how": "Lie down and say the forty-two declarations, a few or all, plainly and to yourself. Where the heart says you did it, do not argue and do not hate it; name it.",
+   "caution": "If the weighing will not close, or you keep going round the same item, stop and leave it until the morning."
+  },
+  {
+   "what": "Breath at sunrise",
+   "how": "Stand facing east at sunrise. Breathe in and notice the breath is already straight before you do anything to it, then let the in-breath feed the heart.",
+   "caution": ""
+  },
+  {
+   "what": "Hearing before answering",
+   "how": "Sit, and let hearing enter. Listen to the room and to the breath. When the heart starts preparing an answer while the other person still speaks, let the answer go and hear to the end.",
+   "caution": ""
+  }
+ ],
+ "places": [
+  {
+   "name": "Hall of the Two Ma'ats",
+   "why": "Where the heart is weighed against the feather in the judgement scene."
+  },
+  {
+   "name": "Thebes, tomb of Mutirdis (TT 410)",
+   "why": "The damaged wall that shows how much of the declarations is restored rather than read."
+  },
+  {
+   "name": "The temple, and the open field in Amenemope 4",
+   "why": "The two settings of the heated tree and the silent tree, one indoors and one in the open."
+  },
+  {
+   "name": "Kemet",
+   "why": "The whole culture in which the word covers wall, speech, deed and sky."
+  }
+ ],
+ "objects_to_show": [
+  {
+   "object": "Judgement scene with the feather on the scale",
+   "where": "Papyrus of Ani, about 1250 BCE, Budge 1895, plates XXXI-XXXII",
+   "why": "The scale vignette that the whole video's central image comes from."
+  },
+  {
+   "object": "Book of Coming Forth by Day, chapter 125 papyrus",
+   "where": "Papyrus of Nu, British Museum EA 10477",
+   "why": "The earliest copy of the declarations, with the transliteration on screen."
+  },
+  {
+   "object": "Painted coffin text, spell 80",
+   "where": "Coffin Texts spell 80, Middle Kingdom coffins, c. 2100 BCE",
+   "why": "The Atum and two children scene that gives the oldest telling of her birth."
+  },
+  {
+   "object": "Damaged tomb wall of Mutirdis",
+   "where": "Tomb of Mutirdis TT 410, Thebes, west wall",
+   "why": "Shows the holes in the evidence on camera."
+  },
+  {
+   "object": "Ptahhotep papyrus",
+   "where": "Papyrus Prisse, pages 5 to 6",
+   "why": "The source of the silence and hearing maxims on screen."
+  },
+  {
+   "object": "Amenemope papyrus",
+   "where": "Papyrus BM 10474",
+   "why": "The source of the tree and rudder images."
+  }
+ ],
+ "connections": [
+  {
+   "to": "Ausar",
+   "why": "Ma'at has not been disturbed since the time of Ausar, so his death and return are the proof that nothing bent her.",
+   "strength": "strong"
+  },
+  {
+   "to": "Tehuti",
+   "why": "Tehuti reads the balance and writes the settled verdict, so the one who measures and the one who records are the same mind.",
+   "strength": "strong"
+  },
+  {
+   "to": "Ra",
+   "why": "Ra lives on Ma'at, breathing her and eating her, so the sun is the living example of the practice.",
+   "strength": "strong"
+  },
+  {
+   "to": "Ptah",
+   "why": "Ptah made the world with heart and tongue together, so the cut between them is a cut in creation itself.",
+   "strength": "strong"
+  },
+  {
+   "to": "Amun",
+   "why": "The hidden one is not a rule-giver either; Ma'at is his straightness, seen as a face.",
+   "strength": "strong"
+  },
+  {
+   "to": "Sekhmet",
+   "why": "Sekhmet is the heat itself, and the teaching is against heat that has come loose from the heart, not against heat.",
+   "strength": "strong"
+  },
+  {
+   "to": "Shu",
+   "why": "Shu and Tefnut come out of Atum with Ma'at, so the first breath and the first straightness share one origin.",
+   "strength": "loose"
+  }
+ ],
+ "cautions": [
+  "If the weighing of the heart will not close, stop and leave it for the morning.",
+  "Do not argue with the heart when it says you did it, and do not hate it.",
+  "The silent hour is not a vow and not a display."
+ ],
+ "say_it_young": [
+  "Ma'at is one feather on one side of a scale. Your heart goes on the other.",
+  "A lie is a word, and a word has weight. Your heart gets heavier by the amount you add.",
+  "The man who keeps quiet while the other man rants wins the room. He never adds a single word.",
+  "Breathe in at sunrise, facing east. The breath is already straight before you touch it. That straightness is her."
+ ],
+ "units": [
+  "maat"
+ ],
+ "verified": true
+}

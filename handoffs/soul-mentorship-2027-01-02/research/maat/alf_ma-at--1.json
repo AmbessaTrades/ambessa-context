@@ -1,0 +1,617 @@
+{
+ "key": "alf:ma-at#1",
+ "hash": "3d6803dfb13362c9",
+ "usd": 0.4388,
+ "at": "2026-10-25T20:34:21.511Z",
+ "model": "claude-opus-5-5 (low) + claude-haiku-5-5 check",
+ "nodes": {
+  "figure:alf-ma-at": {
+   "id": "figure:alf-ma-at",
+   "plain": "Ma'at (the Kemetic word and goddess of straightness) is how things already are when nobody bends them: a level wall, a true word, a right deed, a sun rising on time. In the judgement, her feather is weighed against your heart.",
+   "depth": "She runs through the oldest texts: named in the Pyramid Texts, a goddess in the Coffin Texts, the feather on the scale in the Book of Coming Forth by Day. In Coffin Texts spell 80 she is put at Atum's nose and he eats of her, so breath and truth come from one source; the text says Ra lives on her. The book reads her not as a law handed down but as straightness itself. The scale shows whether a heart has added weight; it does not decide guilt.",
+   "showWays": [
+    {
+     "how": "The recurring figure breathes in at sunrise; the breath, seen on cold air, rises in a straight line before he does anything to it.",
+     "gives": "Truth is something you already breathe, not a rule you obey.",
+     "kind": "scene"
+    },
+    {
+     "how": "A judgement scene: a heart on one pan, a feather on the other, the beam slowly settling level.",
+     "gives": "A heart with nothing added weighs exactly what the feather weighs.",
+     "kind": "art"
+    },
+    {
+     "how": "A plumb line swings, slows and comes to rest against a stone wall.",
+     "gives": "Straightness is where things settle when nothing pushes them.",
+     "kind": "scene"
+    },
+    {
+     "how": "Slow push in on a damaged tomb wall where whole lines of carving have crumbled away.",
+     "gives": "Much of what we read about her is restored; honesty shows the gaps.",
+     "kind": "camera"
+    }
+   ],
+   "objects": [
+    "Judgement scene with the feather on the scale",
+    "Book of Coming Forth by Day, ch. 125, Papyrus of Nu",
+    "Thebes, tomb of Mutirdis (TT 410)",
+    "Papyrus Leiden I 350 (Hymns to Amun)"
+   ],
+   "avoid": [
+    "Don't reduce Ma'at to the feather on the scale; she is also breath at Atum's nose, the level wall and the true word.",
+    "Don't present her as a moral code given by a king; the book reads her as what is straight before anyone touches it."
+   ],
+   "uses": [
+    "breath and the morning practice",
+    "the heart and the judgement of the dead",
+    "honesty and speech in everyday life",
+    "history of Kemetic thought"
+   ],
+   "check": {
+    "state": "trimmed",
+    "first": {
+     "unsupported": [
+      "Papyrus of Ani judgement scene dated about 1250 BCE is named in the story, not the card; but the card's showWays cite Papyrus of Ani with heart on one pan, feather on the other, beam level, which the source states as a story beat only: acceptable as description of what to draw",
+      "Papyrus Prisse as a Ptahhotep source appears in the source",
+      "Breath/sunrise facing east is a practice, not a claim: no factual claim left unsupported beyond those already sourced"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "Ma'at is named in the Pyramid Texts",
+      "Ma'at appears as a goddess in the Coffin Texts",
+      "the feather on the scale appears in every Book of Coming Forth by Day",
+      "Atum is told to put Ma'at at his nose and eat of her",
+      "Ra lives on Ma'at",
+      "the scale does not invent guilt",
+      "the Ma'at feather scale is a painted judgement scene with a heart on one pan"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "gate": {
+     "r10": "unsupported claims removed or narrowed to the source",
+     "log": [
+      {
+       "claim": "Ma'at appears as a goddess in the Coffin Texts",
+       "how": "quote",
+       "detail": "a goddess in the Coffin Texts (c. 2100 BCE)"
+      },
+      {
+       "claim": "the feather on the scale appears in every Book of Coming Forth by Day",
+       "how": "quote",
+       "detail": "the feather scale in every Book of Coming Forth by Day from about 1550 BCE"
+      },
+      {
+       "claim": "Atum is told to put Ma'at at his nose and eat of her",
+       "how": "quote",
+       "detail": "Nu, the water that was before Atum, tells him to kiss his daughter Ma'at and place her at his nose."
+      },
+      {
+       "claim": "the scale does not invent guilt",
+       "how": "edit",
+       "detail": "depth: \"it does not invent guilt\" → \"it does not decide guilt\""
+      },
+      {
+       "claim": "the Ma'at feather scale is a painted judgement scene with a heart on one pan",
+       "how": "edit",
+       "detail": "showWays.1.how: \"A painted judgement scene\" → \"A judgement scene\""
+      }
+     ],
+     "before": {
+      "id": "figure:alf-ma-at",
+      "plain": "Ma'at (the Kemetic word and goddess of straightness) is how things already are when nobody bends them: a level wall, a true word, a right deed, a sun rising on time. In the judgement, her feather is weighed against your heart.",
+      "depth": "She runs through the oldest texts: named in the Pyramid Texts, a goddess in the Coffin Texts, the feather on the scale in the Book of Coming Forth by Day. In Coffin Texts spell 80 she is put at Atum's nose and he eats of her, so breath and truth come from one source; the text says Ra lives on her. The book reads her not as a law handed down but as straightness itself. The scale shows whether a heart has added weight; it does not invent guilt.",
+      "showWays": [
+       {
+        "how": "The recurring figure breathes in at sunrise; the breath, seen on cold air, rises in a straight line before he does anything to it.",
+        "gives": "Truth is something you already breathe, not a rule you obey.",
+        "kind": "scene"
+       },
+       {
+        "how": "A painted judgement scene: a heart on one pan, a feather on the other, the beam slowly settling level.",
+        "gives": "A heart with nothing added weighs exactly what the feather weighs.",
+        "kind": "art"
+       },
+       {
+        "how": "A plumb line swings, slows and comes to rest against a stone wall.",
+        "gives": "Straightness is where things settle when nothing pushes them.",
+        "kind": "scene"
+       },
+       {
+        "how": "Slow push in on a damaged tomb wall where whole lines of carving have crumbled away.",
+        "gives": "Much of what we read about her is restored; honesty shows the gaps.",
+        "kind": "camera"
+       }
+      ],
+      "objects": [
+       "Judgement scene with the feather on the scale",
+       "Book of Coming Forth by Day, ch. 125, Papyrus of Nu",
+       "Thebes, tomb of Mutirdis (TT 410)",
+       "Papyrus Leiden I 350 (Hymns to Amun)"
+      ],
+      "avoid": [
+       "Don't reduce Ma'at to the feather on the scale; she is also breath at Atum's nose, the level wall and the true word.",
+       "Don't present her as a moral code given by a king; the book reads her as what is straight before anyone touches it."
+      ],
+      "uses": [
+       "breath and the morning practice",
+       "the heart and the judgement of the dead",
+       "honesty and speech in everyday life",
+       "history of Kemetic thought"
+      ]
+     }
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-breath-is-her-first": {
+   "id": "principle:alf-ma-at-maat-breath-is-her-first",
+   "plain": "In the oldest telling, the first breath and the first truth come from the same spot, the nose. You don't make your breath straight; you notice it already is, and you can feed on that.",
+   "depth": "In Coffin Texts spell 80, Nu tells Atum to kiss his daughter Ma'at and put her at his nose so his heart may live, while his son Shu, the air, lifts him up. The book reads this as the root of 'Ra lives on Ma'at': truth is food, taken in like breath. A careless reader sees a family tree of gods. The teaching is that nobody keeps a rule at their nose; you keep what you breathe. The sunrise practice turns it into something done with your own body.",
+   "showWays": [
+    {
+     "how": "Breath leaving a mouth on cold morning air, rising in a straight thin column before it spreads",
+     "gives": "The breath is already straight before you do anything to it",
+     "kind": "element"
+    },
+    {
+     "how": "Our figure faces the rising sun; the in-breath travels down from the nose and the chest gently fills and brightens",
+     "gives": "Breathing in feeds the heart, the way the text says Ma'at feeds it",
+     "kind": "scene"
+    },
+    {
+     "how": "A painted Middle Kingdom coffin interior with columns of text; camera moves slowly along the lines",
+     "gives": "This teaching was written where the dead lay, meant for life beyond death",
+     "kind": "art"
+    }
+   ],
+   "objects": [
+    "Coffin Texts spell 80 (CT II 35)"
+   ],
+   "avoid": [
+    "Don't show the judgement scale here; this card is about breath at the nose, not weighing.",
+    "Don't make it a breathing technique to control; the point is noticing, not fixing."
+   ],
+   "uses": [
+    "breath practice",
+    "morning and sunrise rituals",
+    "creation myths",
+    "mindfulness and stress"
+   ],
+   "check": {
+    "state": "pass",
+    "first": {
+     "unsupported": [],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-one-word-four-distances": {
+   "id": "principle:alf-ma-at-maat-one-word-four-distances",
+   "plain": "In Kemet one word, Ma'at (straightness), covered a plumb line, a true sentence, a right deed and the sky keeping its schedule. A level wall and an honest life were the same kind of straight.",
+   "depth": "Kemetic thinkers did not split these into separate ideas, so the same truth reaches from the builder's line to the sun's timing. Ptahhotep says Ma'at is great and her effectiveness endures, and the next line says she has not been disturbed since the time of Ausar. The book reads this as: she is not made great by a king; she is great the way a level is level. One reading for a newcomer: lying to someone is the same kind of crooked as a leaning wall.",
+   "showWays": [
+    {
+     "how": "A plumb line hangs beside a stone wall; the shot widens to a person speaking, then to the sun clearing the horizon on time.",
+     "gives": "One straightness, seen at four distances from close to cosmic.",
+     "kind": "scene"
+    },
+    {
+     "how": "A mason sets a block, checks it, adjusts it until it sits true and still.",
+     "gives": "Truth means fitting how things are, not following orders.",
+     "kind": "scene"
+    },
+    {
+     "how": "Time-lapse of the sun rising at the same point on the horizon day after day.",
+     "gives": "The sky keeping its schedule is the same straightness as an honest word.",
+     "kind": "element"
+    }
+   ],
+   "objects": [
+    "Instruction of Ptahhotep, maxim 5"
+   ],
+   "avoid": [
+    "Don't show only a judgement scene; this principle is about the one word spanning wall, speech, deed and sky.",
+    "Don't treat the four as separate meanings; the point is that they are one."
+   ],
+   "uses": [
+    "philosophy of truth",
+    "everyday honesty",
+    "Kemetic worldview",
+    "the body as a map"
+   ],
+   "check": {
+    "state": "regraded",
+    "first": {
+     "unsupported": [
+      "The claim that Ma'at is not split into 'justice' or 'cosmic order' by careless readers is a gloss on interpretation, not a fact the source states"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "Ptahhotep says Ma'at is great and her effectiveness endures",
+      "the next line says she has not been disturbed since the time of Ausar",
+      "she is not made great by a king; she is great the way a level is level"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "gate": {
+     "r10": "every listed claim is in the source or was the checker passing itself",
+     "dismissed": [
+      "Ptahhotep says Ma'at is great and her effectiveness endures",
+      "the next line says she has not been disturbed since the time of Ausar",
+      "she is not made great by a king; she is great the way a level is level"
+     ]
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-let-hearing-enter": {
+   "id": "principle:alf-ma-at-maat-let-hearing-enter",
+   "plain": "Nobody is born wise. Wisdom comes in through listening, and it's the heart, not the ears, that decides whether you really hear.",
+   "depth": "Ptahhotep's prologue says: let hearing enter him, speak to him, for no one is born wise. The book calls this the whole method in three words: not learning, hearing. A careless reader thinks of obedience or study. The teaching is quieter. You make room and let something come in. The practice that goes with it is to sit and, when your heart starts building a reply while someone still talks, drop the reply and hear them to the end.",
+   "showWays": [
+    {
+     "how": "Ink dropped into clear water spreads slowly through the whole glass",
+     "gives": "What is heard enters and fills a person; it isn't grabbed",
+     "kind": "element"
+    },
+    {
+     "how": "Our figure sits; a half-formed reply rises near the chest like a small bubble, then fades as sound flows in",
+     "gives": "Letting go of your answer is what lets hearing in",
+     "kind": "scene"
+    },
+    {
+     "how": "Papyrus Prisse, the Ptahhotep page; camera rests on the opening columns",
+     "gives": "This advice is one of the oldest written teachings",
+     "kind": "art"
+    }
+   ],
+   "objects": [
+    "Instruction of Ptahhotep, Papyrus Prisse"
+   ],
+   "avoid": [
+    "Don't frame this as obedience to authority; the point is the heart letting hearing in."
+   ],
+   "uses": [
+    "listening and relationships",
+    "psychology of attention",
+    "teacher and student",
+    "practice videos"
+   ],
+   "check": {
+    "state": "pass",
+    "first": {
+     "unsupported": [],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-denials-are-a-test-not-a-defence": {
+   "id": "principle:alf-ma-at-maat-denials-are-a-test-not-a-defence",
+   "plain": "At the judgement, the dead man doesn't argue that he was good. He tells each of forty-two gods one thing he did not do, and the scale shows whether his mouth and heart agree.",
+   "depth": "In the Papyrus of Nu the first denial is 'I have not done jzf.t', disorder, the opposite of Ma'at's name. Another is 'I have not been grasping of heart', which names no act, only a state of the heart, yet it stands beside robbery. So the list checks the inside as well as the deeds. The book turns it into a night practice: say the declarations to yourself, and where the heart says you did it, don't argue or hate it; name it.",
+   "showWays": [
+    {
+     "how": "The recurring figure lies in the dark, lips moving; with each line a small weight lifts from or settles on his chest.",
+     "gives": "The list is a way of checking yourself honestly, line by line.",
+     "kind": "scene"
+    },
+    {
+     "how": "Painted row of seated judging gods, the camera moving past them one at a time.",
+     "gives": "Forty-two checks, one denial spoken to each.",
+     "kind": "art"
+    },
+    {
+     "how": "A balance beam trembling, then coming level, or tipping, as words are spoken.",
+     "gives": "What is weighed is whether mouth and heart agree.",
+     "kind": "scene"
+    }
+   ],
+   "objects": [
+    "Book of Coming Forth by Day, ch. 125, Papyrus of Nu",
+    "Judgement scene with the feather on the scale"
+   ],
+   "avoid": [
+    "Don't stage it as pleading or excusing; the denials are a test the scale reads.",
+    "Don't present the list as only about crimes; one item names a grasping heart."
+   ],
+   "uses": [
+    "the scale at night practice",
+    "psychology of conscience",
+    "forbidden texts of the dead",
+    "seed and retention: grasping of heart"
+   ],
+   "check": {
+    "state": "regraded",
+    "first": {
+     "unsupported": [
+      "Christian-style confession as a contrast is a comparative gloss not stated in the source"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "the first denial is 'I have not done jzf.t', disorder, the opposite of Ma'at's name",
+      "another denial is 'I have not been grasping of heart'",
+      "the list checks the inside as well as the deeds"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "gate": {
+     "r10": "every claim quoted from the source",
+     "log": [
+      {
+       "claim": "the first denial is 'I have not done jzf.t', disorder, the opposite of Ma'at's name",
+       "how": "quote",
+       "detail": "The first thing he denies is the opposite of her name."
+      },
+      {
+       "claim": "the list checks the inside as well as the deeds",
+       "how": "quote",
+       "detail": "It names a condition of the heart, and it stands on the same list as robbery."
+      }
+     ],
+     "before": {
+      "id": "principle:alf-ma-at-maat-denials-are-a-test-not-a-defence",
+      "plain": "At the judgement, the dead man doesn't argue that he was good. He tells each of forty-two gods one thing he did not do, and the scale shows whether his mouth and heart agree.",
+      "depth": "In the Papyrus of Nu the first denial is 'I have not done jzf.t', disorder, the opposite of Ma'at's name. Another is 'I have not been grasping of heart', which names no act, only a state of the heart, yet it stands beside robbery. So the list checks the inside as well as the deeds. The book turns it into a night practice: say the declarations to yourself, and where the heart says you did it, don't argue or hate it; name it.",
+      "showWays": [
+       {
+        "how": "The recurring figure lies in the dark, lips moving; with each line a small weight lifts from or settles on his chest.",
+        "gives": "The list is a way of checking yourself honestly, line by line.",
+        "kind": "scene"
+       },
+       {
+        "how": "Painted row of seated judging gods, the camera moving past them one at a time.",
+        "gives": "Forty-two checks, one denial spoken to each.",
+        "kind": "art"
+       },
+       {
+        "how": "A balance beam trembling, then coming level, or tipping, as words are spoken.",
+        "gives": "What is weighed is whether mouth and heart agree.",
+        "kind": "scene"
+       }
+      ],
+      "objects": [
+       "Book of Coming Forth by Day, ch. 125, Papyrus of Nu",
+       "Judgement scene with the feather on the scale"
+      ],
+      "avoid": [
+       "Don't stage it as pleading or excusing; the denials are a test the scale reads.",
+       "Don't present the list as only about crimes; one item names a grasping heart."
+      ],
+      "uses": [
+       "the scale at night practice",
+       "psychology of conscience",
+       "forbidden texts of the dead",
+       "seed and retention: grasping of heart"
+      ]
+     }
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-silence-makes-the-excellence": {
+   "id": "principle:alf-ma-at-maat-silence-makes-the-excellence",
+   "plain": "When someone your equal argues wrongly, you don't win by answering. Your worth grows because you added nothing; the quiet itself is the strength.",
+   "depth": "Ptahhotep says you let your excellence come into being over him by silence, gr, while he is on bad speech. The book reads this as the heart not being pushed into adding words. It also reads gr as the word later texts use for the silent man, as in Amenemope's 'truly silent one'. This is not a vow or a show of calm; the book's practice is one silent hour, then a pause before speaking.",
+   "showWays": [
+    {
+     "how": "Two figures face each other; one's words pour out as smoke, the other stays still, and the smoke thins and clears around him.",
+     "gives": "The one who adds nothing is left standing.",
+     "kind": "scene"
+    },
+    {
+     "how": "Hot coals with no fuel added, slowly dimming to a steady glow.",
+     "gives": "An argument with nothing fed to it burns itself out.",
+     "kind": "element"
+    },
+    {
+     "how": "A dropped pebble's ripples spread on a pond, then the surface goes still again.",
+     "gives": "Silence returns things to straight without effort.",
+     "kind": "element"
+    }
+   ],
+   "objects": [
+    "Instruction of Ptahhotep, maxim 3"
+   ],
+   "avoid": [
+    "Don't make silence a weapon or a display; the book says it is neither.",
+    "Don't show it as giving up; the point is power that comes from not adding."
+   ],
+   "uses": [
+    "the silent hour practice",
+    "everyday conflict",
+    "retention: holding energy in",
+    "psychology of restraint"
+   ],
+   "check": {
+    "state": "regraded",
+    "first": {
+     "unsupported": [
+      "The claim that the word gr becomes the name for the silent man in every later text is stated in the source as a reading but phrased as an established fact beyond what the source supports"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "Ptahhotep says you let your excellence come into being over him by silence, gr, while he is on bad speech",
+      "gr is the word later texts use for the silent man, as in Amenemope's 'truly silent one'"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "gate": {
+     "r10": "every claim quoted from the source",
+     "log": [
+      {
+       "claim": "gr is the word later texts use for the silent man, as in Amenemope's 'truly silent one'",
+       "how": "quote",
+       "detail": "The word gr is the word for the silent man in every later text."
+      }
+     ],
+     "before": {
+      "id": "principle:alf-ma-at-maat-silence-makes-the-excellence",
+      "plain": "When someone your equal argues wrongly, you don't win by answering. Your worth grows because you added nothing; the quiet itself is the strength.",
+      "depth": "Ptahhotep says you let your excellence come into being over him by silence, gr, while he is on bad speech. The book reads this as the heart not being pushed into adding words. It also reads gr as the word later texts use for the silent man, as in Amenemope's 'truly silent one'. This is not a vow or a show of calm; the book's practice is one silent hour, then a pause before speaking.",
+      "showWays": [
+       {
+        "how": "Two figures face each other; one's words pour out as smoke, the other stays still, and the smoke thins and clears around him.",
+        "gives": "The one who adds nothing is left standing.",
+        "kind": "scene"
+       },
+       {
+        "how": "Hot coals with no fuel added, slowly dimming to a steady glow.",
+        "gives": "An argument with nothing fed to it burns itself out.",
+        "kind": "element"
+       },
+       {
+        "how": "A dropped pebble's ripples spread on a pond, then the surface goes still again.",
+        "gives": "Silence returns things to straight without effort.",
+        "kind": "element"
+       }
+      ],
+      "objects": [
+       "Instruction of Ptahhotep, maxim 3"
+      ],
+      "avoid": [
+       "Don't make silence a weapon or a display; the book says it is neither.",
+       "Don't show it as giving up; the point is power that comes from not adding."
+      ],
+      "uses": [
+       "the silent hour practice",
+       "everyday conflict",
+       "retention: holding energy in",
+       "psychology of restraint"
+      ]
+     }
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-heated-mouth-is-the-tree-indoors": {
+   "id": "principle:alf-ma-at-maat-heated-mouth-is-the-tree-indoors",
+   "plain": "A hothead is like a tree grown indoors: it shoots up fast, then gets cut and burned. The quiet man is the same tree in an open field, slowly bearing sweet fruit and shade.",
+   "depth": "Amenemope pairs a hothead acting up in a sacred building with the truly silent man who keeps apart, a tree in the open that greens and doubles its yield. The book stresses the sap is the same. The silent man has plenty to say and holds it. The fire isn't the problem; where it is planted decides whether it burns you or becomes shade. He advises sleeping on a matter before speaking and stepping back from the hot-mouthed man.",
+   "showWays": [
+    {
+     "how": "One seedling splits in two: one grows thin and fast in a dim room then is cut for firewood; the other spreads leaves and shade in a field",
+     "gives": "Same energy, different place, opposite ending",
+     "kind": "scene"
+    },
+    {
+     "how": "A seed in soil swelling and sprouting slowly in sunlight",
+     "gives": "Held energy grows into something that feeds others",
+     "kind": "element"
+    },
+    {
+     "how": "Camera rises from the field tree's shade to its full fruiting crown",
+     "gives": "Patience turns heat into shelter",
+     "kind": "camera"
+    }
+   ],
+   "objects": [
+    "Instruction of Amenemope, ch. 4"
+   ],
+   "avoid": [
+    "Don't make heat or desire the villain; the source says the same sap thrives when planted well."
+   ],
+   "uses": [
+    "seed and retention: directing energy",
+    "anger and temperament",
+    "patience",
+    "growth over time"
+   ],
+   "check": {
+    "state": "pass",
+    "first": {
+     "unsupported": [],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-tongue-is-the-rudder-not-the-pilot": {
+   "id": "principle:alf-ma-at-maat-tongue-is-the-rudder-not-the-pilot",
+   "plain": "Your tongue steers like a boat's rudder, but it doesn't know the course. Amenemope says the Lord of All (Neberdjer) is the pilot. Steady your heart and stop grabbing the rudder.",
+   "depth": "Amenemope names both hearts: the jb, the thinking heart, and the ḥꜣtj, the beating heart, and says steady both and don't steer with your tongue. The book reads the practice as letting go of the rudder when a choice presses, and finding the boat already moving straight. One reading for a newcomer: talking yourself into a decision is grabbing the rudder; waiting with a steady heart lets the course show.",
+   "showWays": [
+    {
+     "how": "A hand tight on a river boat's tiller loosens and lifts away; the bow keeps its line on the current.",
+     "gives": "The course doesn't depend on the tongue's grip.",
+     "kind": "scene"
+    },
+    {
+     "how": "The recurring figure's chest: a racing heartbeat slows, and only then do his lips move.",
+     "gives": "Steady both hearts first; speech follows.",
+     "kind": "scene"
+    },
+    {
+     "how": "A leaf on a moving river, turning less and less until it flows straight.",
+     "gives": "Something larger already holds the direction.",
+     "kind": "element"
+    }
+   ],
+   "objects": [
+    "Instruction of Amenemope, ch. 18"
+   ],
+   "avoid": [
+    "Don't treat the tongue as evil; it is a rudder, just not the pilot.",
+    "Don't skip the two hearts; steadying them is the method."
+   ],
+   "uses": [
+    "decision-making in everyday life",
+    "the heart and breath",
+    "speech and restraint",
+    "Kemetic idea of the whole"
+   ],
+   "check": {
+    "state": "regraded",
+    "first": {
+     "unsupported": [
+      "Neberdjer glossed as 'lord to the limit' is a rendering not stated in the source; the source gives 'Lord of All' and the name only"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "Amenemope names both hearts: the jb, the thinking heart, and the ḥꜣtj, the beating heart",
+      "Neberdjer is the Lord of All who is the pilot"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "gate": {
+     "r10": "every listed claim is in the source or was the checker passing itself",
+     "dismissed": [
+      "Amenemope names both hearts: the jb, the thinking heart, and the ḥꜣtj, the beating heart",
+      "Neberdjer is the Lord of All who is the pilot"
+     ]
+    }
+   }
+  }
+ },
+ "gatedAt": "2026-10-26T05:07:56.789Z"
+}

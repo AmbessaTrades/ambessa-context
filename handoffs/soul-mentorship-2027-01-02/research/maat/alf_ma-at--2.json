@@ -1,0 +1,132 @@
+{
+ "key": "alf:ma-at#2",
+ "hash": "0874eb3d7d5e6064",
+ "usd": 0.1927,
+ "at": "2026-10-26T10:47:13.176Z",
+ "model": "claude-opus-5-5 (low) + claude-haiku-5-5 check",
+ "nodes": {
+  "principle:alf-ma-at-maat-cut-between-heart-and-tongue": {
+   "id": "principle:alf-ma-at-maat-cut-between-heart-and-tongue",
+   "plain": "In old Egypt (Kemet), your heart and your tongue were treated as one organ. A lie is not just a wrong word; it cuts what you think off from what you say.",
+   "depth": "The Instruction of Amenemope, chapter 10, says: do not speak falsely to a man, do not sever your heart from your tongue, so that all you do goes well. The book says Kemet saw heart and tongue as one organ made by Ptah, so a lie is a split inside you, not only a wrong done to someone else. One reading the book offers is that this gap is what the judgement scale measures. A careless reader hears a rule against lying. The teaching is about staying whole.",
+   "showWays": [
+    {
+     "how": "Our recurring figure speaks; a single thread runs from the chest up to the mouth, whole while he speaks true, then pulled apart when his words turn false.",
+     "gives": "A lie separates what you feel from what you say.",
+     "kind": "scene"
+    },
+    {
+     "how": "A rope of twisted fibres is slowly cut partway through and starts to fray apart under its own weight.",
+     "gives": "Something that should be one piece is coming apart.",
+     "kind": "scene"
+    },
+    {
+     "how": "Slow push in on the judgement scene with the heart on one pan and the feather on the other.",
+     "gives": "The old picture of the heart being measured.",
+     "kind": "art"
+    },
+    {
+     "how": "Still water holding a clear reflection; a stone drops in and the image breaks into two shaking halves.",
+     "gives": "One true image becomes two when it is disturbed.",
+     "kind": "element"
+    }
+   ],
+   "objects": [
+    "Instruction of Amenemope",
+    "Judgement scene with the feather on the scale"
+   ],
+   "avoid": [
+    "Don't make this a sermon against lying to others; it is about the split inside the speaker.",
+    "Don't claim the source says Ptah made the world with heart and tongue."
+   ],
+   "uses": [
+    "honesty and inner integrity in everyday life",
+    "the body as a map (heart, throat, tongue)",
+    "psychology of saying one thing and feeling another",
+    "Kemetic judgement of the dead"
+   ],
+   "check": {
+    "state": "fixed",
+    "first": {
+     "unsupported": [
+      "the pair Ptah made the world with (Source says heart and tongue are one organ made by Ptah; 'pair' phrasing is not stated.)",
+      "the judgement scale weighs that cut (Source says the scale weighs whether heart and mouth agree; cut-weighing is an interpretation, though supported in spirit.)",
+      "Our recurring figure speaks; a thin thread of light runs (Visual description of what to draw, not a source fact; not a factual claim, so not listed.)"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "Kemet saw heart and tongue as one organ made by Ptah (Source says heart and tongue are one organ made by Ptah, in reading)",
+      "Ptah made the world with heart and tongue (Not stated in source; the reading says only Ptah made them as one organ)"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": "The depth says Ptah made the world with heart and tongue; the source does not say this, so the card contradicts its own source."
+    }
+   }
+  },
+  "principle:alf-ma-at-maat-hidden-one-is-her": {
+   "id": "principle:alf-ma-at-maat-hidden-one-is-her",
+   "plain": "An old hymn says all the gods are really one: hidden as Amun (the name means hidden), seen as Ra, the sun's face, and made solid as Ptah. Ma'at, rightness, is that hidden one's straightness showing.",
+   "depth": "The Leiden Hymns to Amun, Papyrus Leiden I 350, chapter 300, say all the gods are three, Amun, Ra and Ptah, with no second to them: name hidden, face shown, body present. The book reads Ma'at as what the visible face lives on, while the hidden one does not need her; he is her. A careless reader sees three gods. The hymn says one. In this reading, rightness is not a rule placed over the world but the shape of whatever is behind it.",
+   "showWays": [
+    {
+     "how": "Mist over a river at dawn: first nothing is seen, then the sun's disk shows through, then the far bank's solid shape appears, all one scene.",
+     "gives": "One reality: hidden, then shown, then given a body.",
+     "kind": "element"
+    },
+    {
+     "how": "Our recurring figure stands in deep shade; light reaches his face, then his whole body, and he stands perfectly straight.",
+     "gives": "Straightness is the hidden one becoming visible.",
+     "kind": "scene"
+    },
+    {
+     "how": "Slow move across a real page of Papyrus Leiden I 350.",
+     "gives": "This idea comes from a real ancient hymn.",
+     "kind": "art"
+    },
+    {
+     "how": "A plumb line on a string swings, then settles and hangs still, true by itself.",
+     "gives": "Straightness is not added; it is already there.",
+     "kind": "scene"
+    }
+   ],
+   "objects": [
+    "Papyrus Leiden I 350 (Leiden Hymns to Amun)"
+   ],
+   "avoid": [
+    "Don't present Amun, Ra and Ptah as three separate gods; the hymn says there is no second to them.",
+    "Don't cite Coffin Text 80 as the source of this hymn's point; it is a different text."
+   ],
+   "uses": [
+    "Kemetic theology of the one and the many",
+    "philosophy of hidden and visible reality",
+    "the call: what stands behind the gods",
+    "why truth is not imposed but found"
+   ],
+   "check": {
+    "state": "fixed",
+    "first": {
+     "unsupported": [
+      "whose name means 'hidden' (Source gives Amun's hiddenness as the hymn's reading ('name is hidden as Amun [jmn, hidden]'), so it is supported.)",
+      "the sun feeding on truth as Coffin Text 80 says (Source: Ra lives on Ma'at is in the Coffin Texts 80 story, supported.)"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    },
+    "second": {
+     "unsupported": [
+      "Papyrus Leiden I 350, chapter 300 (Source names this hymn, so supported; no unsupported fact here)"
+     ],
+     "plain_ok": true,
+     "show_ok": true,
+     "note": ""
+    }
+   }
+  }
+ }
+}

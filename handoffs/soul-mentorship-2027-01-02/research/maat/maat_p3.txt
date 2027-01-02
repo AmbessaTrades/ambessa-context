@@ -1,0 +1,103 @@
+[unit maat page 3/3]
+     |   reading: The silent man has plenty to say and holds it. He is the tree left to grow where the water is. The heated man is the same tree planted indoors.
+     |   note: The signs above are the Egyptian of Papyrus BM 10474 lines 103 to 107, from ORAEC's published Unicode edition of Serge Rosmorduc's Manuel de Codage text (`sources/web/oraecuni_Amenemope.txt`). The object in the British Museum is a hieratic papyrus: the scribe wrote the cursive hand throughout, and the hieroglyphs printed here are the editor's transcription of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  587| 
+  588| [VERSE id=L588] ref: Instruction of Amenemope, ch. 1, tr. van den Dungen (sofiatopia.org)
+     |   literal: Give your ears; hear what is said; give your jb to understand it.
+It is good to put them in your heart; woe to him who passes them by.
+Let them rest in the box of your belly; let them be bolted in your heart.
+When a whirlwind of words rises, they will be a mooring post for your tongue.
+     |   reading: The belly is a box with a lid, and the words go in it before the wind comes. What is not moored goes with the wind.
+     |   note: The signs above are the Egyptian of Papyrus BM 10474 lines 48 to 55, from ORAEC's published Unicode edition of Serge Rosmorduc's Manuel de Codage text (`sources/web/oraecuni_Amenemope.txt`). The object in the British Museum is a hieratic papyrus: the scribe wrote the cursive hand throughout, and the hieroglyphs printed here are the editor's transcription of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  627| 
+  628| [VERSE id=L628] ref: Instruction of Amenemope, ch. 10, tr. van den Dungen (sofiatopia.org)
+     |   literal: Do not speak grg [lie] to a man; the neter abhors it.
+Do not cut your heart off from your tongue, so that all you do goes well.
+     |   reading: Heart and tongue are one organ in Kemet; Ptah made the world with them together. A lie is the cut between them. The scale weighs the cut.
+     |   note: The signs above are the Egyptian of Papyrus BM 10474 lines 249 to 252, from ORAEC's published Unicode edition of Serge Rosmorduc's Manuel de Codage text (`sources/web/oraecuni_Amenemope.txt`). The object in the British Museum is a hieratic papyrus: the scribe wrote the cursive hand throughout, and the hieroglyphs printed here are the editor's transcription of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  653| 
+  654| [VERSE id=L654] ref: Instruction of Amenemope, ch. 18, tr. van den Dungen (sofiatopia.org)
+     |   literal: Make firm your jb; make steady your ḥꜣtj [the physical heart];
+do not steer with your tongue.
+The tongue of a man is the rudder of the boat, but the Lord of All [nb-r-ḏr, Neberdjer] is its pilot.
+     |   reading: Both hearts are named: the thinking heart and the one that beats. Steady both. Then the tongue is a rudder, and the one who holds the rudder is Neberdjer, the lord to the limit, the whole. The practice is to stop grabbing the rudder.
+     |   note: The signs above are the Egyptian of Papyrus BM 10474 lines 386 to 389, from ORAEC's published Unicode edition of Serge Rosmorduc's Manuel de Codage text (`sources/web/oraecuni_Amenemope.txt`). The object in the British Museum is a hieratic papyrus: the scribe wrote the cursive hand throughout, and the hieroglyphs printed here are the editor's transcription of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  682| 
+  683| [VERSE id=L683] ref: Instruction of Amenemope, prologue, tr. van den Dungen (sofiatopia.org)
+     |   literal: To set him on the ways of life, to make him flourish on earth, to let his jb enter its shrine.
+     |   reading: The heart has a shrine. The book's purpose is to let it go in and sit down. That is the silent man from the inside: a heart that has gone home.
+     |   note: The signs above are the Egyptian of Papyrus BM 10474 lines 8 to 10, from ORAEC's published Unicode edition of Serge Rosmorduc's Manuel de Codage text (`sources/web/oraecuni_Amenemope.txt`). The object in the British Museum is a hieratic papyrus: the scribe wrote the cursive hand throughout, and the hieroglyphs printed here are the editor's transcription of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  704| 
+  705| ### Amun: the hidden one is three
+  706| 
+  707| The Leiden Hymns, c. 1250 BCE, van den Dungen's translation.
+  708| 
+  709| [VERSE id=L709] ref: Leiden Hymns to Amun (Papyrus Leiden I 350), chapter 300, lines 1-5, tr. van den Dungen (sofiatopia.org)
+     |   literal: All neteru are three: Amun, Ra, Ptah; there is no second to them.
+His name is hidden as Amun [jmn, hidden]; he is Ra as face; his body is Ptah.
+     |   reading: One hidden, one face, one body. Ma'at is what the face lives on. The hidden one does not need her; he is her.
+  727| 
+  728| ## What they gave to do
+  729| 
+  730| Ma'at's practice is the oldest in this book and the plainest. It is in Ptahhotep and Amenemope as instruction, and in chapter 125 as a test you can give yourself.
+  731| 
+  732| Silence, gr. The maxim says your excellence comes into being by silence while the other is speaking wrongly. The practice is to take one hour of the day, the first hour if you can, and not speak in it. Not as a vow, not as a display; as a way of letting the heart and the tongue settle back into being one thing. If you must speak, speak after the pause. Amenemope: sleep on it before speaking; pause before speaking is a thing good in the heart of the god. When the whirlwind of words rises, which it does in every conversation and in every night, the words you have put in the heart are the mooring post. The Kemetic silent man is not mute; he is moored.
+  733| 
+  734| Hearing, sḏm. Ptahhotep's prologue asks that hearing enter the son. The ears have no part in it. Sit, and let hearing enter. Listen to the room. Listen to the breath, which in spell 80 is Shu, and to the straightness in it, which is Ma'at. If you have someone to listen to, listen to them the way the text says: let the heart do it, because the heart is what makes its owner a hearer or not. When you notice the heart preparing an answer while the other is still speaking, that is the heated man starting. Let the answer go. Hear to the end.
+  735| 
+  736| The scale, at night. Chapter 125 is a script. Lie down and say the declarations, a few or all, plainly, to yourself. I have not lied. I have not made anyone weep. I have not been hot without cause. I have not multiplied words. I have not closed my ears to Ma'at. Where the heart says "yes, you did", do not argue with it and do not hate it. That is the weight. Name it. The scale in the papyrus does not punish; it shows. Tehuti writes it and the gods say "it is settled". Then breathe; put Ma'at at the nose as Nu told Atum; and sleep. If the weighing will not close, if you find yourself going round the same item, stop and put it in the morning. A scale that will not settle is not measuring; that is the measurer arriving in his bad coming, which the Pyramid Texts name and the Tehuti chapter gives. The weighing is done by yourself, before the morning, so that the morning starts with a heart the weight of a feather.
+  737| 
+  738| Do not steer with the tongue. Amenemope's boat. When a decision is pressing and the tongue wants to steer, keep the mind firm and the physical heart steady, and wait for the pilot. The Lord of All is the pilot. This is not passivity. It is the practice of letting what is already straight show the straight way, instead of bending it by talking.
+  739| 
+  740| Ma'at at the nose. Spell 80 gives the oldest instruction of all: kiss your daughter Ma'at, put her at your nose, that your heart may live. At sunrise, standing facing east, breathe in and notice that the breath is straight before you do anything to it. That is her. Eat of her: let the in-breath feed the heart. Ra rises on this every day. So do you.
+  741| 
+  742| ## The signs in the body
+  743| 
+  744| - silence: the silent man, gr mꜣꜥ, is the ideal from Ptahhotep to Amenemope; your excellence comes into being by silence (Ptahhotep 70-71; maxim 24; Amenemope 4).
+  745| - after-the-fall: the heart is weighed against the feather and the verdict is a report; where the heart says "you did", name it and let the scale show it (ch. 125; Amenemope 18).
+  746| - God-breathes-you: Ma'at is born of Atum's nostrils with Shu; Ra lives on her; the pilot of the tongue is the Lord of All (CT 80; Amenemope 18; Leiden 300).
+  747| - the-witness: it is the heart that makes its owner a hearer or a non-hearer; the heart binds the tongue (Ptahhotep 452; 436).
+  748| - exhale-hold: Ma'at is put at the nose that the heart may live; the breath is where she is kept (CT 80).
+  749| - spine-heat: the heated man, šmm, is the same word as fever; the declaration on anger stands beside Amenemope's whole doctrine of the man who has come loose from his own heart (ch. 125 no. 19; Amenemope 3-4).
+  750| - sunrise: the sun feeds on Ma'at every morning and rises; she embraces Ra at the two seasons (CT 80; Ani plate I).
+  751| - keep-it-quiet: put the sayings in the casket of the belly; bolt them in the heart; do not multiply words (Amenemope 1; ch. 125 no. 32).
+  752| - body-says-yes: the good son does Ma'at and his heart matches his steps (Ptahhotep 528).
+  753| 
+  754| ## The lineage after
+  755| 
+  756| Ma'at's lineage is the vizierate and the scribal school, and then everything the scribal school touched. The sayings of Amenemope stand behind Proverbs 22:17 to 24:22 closely enough that Adolf Erman, setting the two side by side in 1924, took the Hebrew as dependent on the Kemetic. The famous link, "have I not written for you thirty sayings" against Amenemope's thirty chapters, rests on an emendation: the Hebrew's obscure word at 22:20 is usually corrected to "thirty", partly on the strength of Amenemope itself, so it is not independent confirmation. So the silent man walked into the Bible and became the man of few words in Proverbs, and from there into every Christian and Jewish manual of restraint, without anyone knowing his name.
+  757| 
+  758| The Greeks who came to Kemet took her as a philosophical principle. The Stoic idea of living according to nature, kata physin, is not far from doing Ma'at; and the Hermetic texts, discussed in the Tehuti chapter, made Truth one of the ten Powers that drive out the twelve torments in the rebirth of the mind. In the Sekhmet chapter she appears in the epithet of the goddess herself: Sekhmet who loves Ma'at and hates evil.
+  759| 
+  760| The non-dual thread is this. Ma'at was never a law given to the world. She was what the world was when nothing had been added. That reading was kept in the Leiden Hymns, where the hidden one is one with his face and his body, and it was kept by the men who taught silence, because silence is how you stop adding. It was lost wherever she became a set of rules with a devourer at the end for those who broke them; Budge's dualist commentary, and much popular writing after him, read the scale as a court and the Devourer as hell, and this book names that as the later and the popular reading. A balance cannot condemn. It can only show.
+  761| 
+  762| In modern African thought, Maulana Karenga wrote the fullest study of Ma'at as a moral ideal in ancient Egypt; Théophile Obenga placed her at the centre of African philosophy; Muata Ashby made her the first of the principles of Shetaut Neter and the ground of the practice; Ra Un Nefer Amen reads the forty-two as the forty-two ways a heart can add weight. Those are the readers this book follows. And the practitioner who sits in silence at dawn and puts the breath at the nose is in the lineage whether anyone has told him so or not.
+  763| 
+  764| ## The bones
+  765| 
+  766| - Great is Ma'at, and her effectiveness endures; she has not been disturbed since the time of Ausar. (Ptahhotep 88-89)
+  767| - Life is his name; Ma'at is her name; Atum lives with them, their arms around him. (CT 80)
+  768| - Kiss your daughter Ma'at, put her at your nose, that your heart may live; eat of her. (CT 80)
+  769| - Your excellence comes into being by silence while he is speaking wrongly. (Ptahhotep 70-71)
+  770| - Let hearing enter him; no one is born wise. (Ptahhotep 40-41)
+  771| - It is the heart that makes its owner a hearer or a non-hearer. (Ptahhotep 452)
+  772| - I have not been angry and wrathful, says Budge's Ani; the later translators give only "I have not been hot-tempered". (ch. 125 no. 19)
+  773| - I have not multiplied my words. (ch. 125 no. 32)
+  774| - I live on Ma'at; I feed my heart on Ma'at. (ch. 125, Nebseni)
+  775| - The truly silent man is a tree grown in the open field; its fruit is sweet, its shade is pleasant. (Amenemope 4)
+  776| - Do not cut your heart off from your tongue. (Amenemope 10)
+  777| - The tongue is the rudder; the Lord of All is the pilot; do not steer with your tongue. (Amenemope 18)
+  778| - All the gods are three, and there is no second to them: hidden as Amun, face as Ra, body as Ptah. (Leiden 300)
+  779| 
+  780| ## Sources for this chapter
+  781| 
+  782| - Coffin Texts spell 80, Middle Egyptian, c. 2100 BCE, tr. R. O. Faulkner, The Ancient Egyptian Coffin Texts vol. I (1973), archive.org full text: `sources/web/coffin_texts_faulkner_1_archive.txt` (https://archive.org/stream/TheAncientEgyptianCoffin1/The_ancient_Egyptian%20coffin%20texts3_djvu.txt)
+  783| - Instruction of Ptahhotep, Papyrus Prisse, Middle Egyptian, copies c. 1800 BCE, attributed c. 2400: transliteration and English by Mark-Jan Nederhof after Zába (1956), St Andrews corpus: `sources/web/ptahhotep_standrews_text2.txt` (https://mjn.host.cs.st-andrews.ac.uk/ptahhotep/text.pdf); English tr. Battiscombe Gunn (1906), Project Gutenberg: `sources/web/ptahhotep_gutenberg.txt`; English tr. Wim van den Dungen with notes: `sources/web/ptahhotep_sofiatopia.txt` (http://www.sofiatopia.org/maat/ptahhotep.htm)
+  784| - Book of Coming Forth by Day, ch. 125, Papyrus of Ani (c. 1250 BCE) and papyrus of Nebseni, tr. E. A. Wallis Budge (1895): plates XXXI-XXXII `sources/web/ani_plates29_30_budge.txt`; plate XXXII and the Nebseni appendix `sources/web/ani_plate32_negative_confession_budge.txt` (https://archive.sacred-texts.com/egy/ebod/ebod36.htm and ebod37.htm); the on-disk index page `sources/web/maat_125_negative_confession_sacredtexts.txt`
+  785| - Book of Coming Forth by Day, ch. 125, the Egyptian: Thesaurus Linguae Aegyptiae, Corpus edition 20, ed. Tonio Sebastian Richter and Daniel A. Werning for the Berlin-Brandenburgische Akademie der Wissenschaften and Hans-Werner Fischer-Elfert and Peter Dils for the Sächsische Akademie der Wissenschaften zu Leipzig. Papyrus of Nu, BM EA 10477, eighteenth dynasty, text file FGGZPRDYGBHV3AFOH5EXBPKDQY, transliteration and German by Burkhard Backes after Lapp, The Papyrus of Nu (1997): `sources/web/tla_tb125_full.txt` and `sources/web/tla_tb125_p2.txt` through `sources/web/tla_tb125_p11.txt` (https://thesaurus-linguae-aegyptiae.de/text/FGGZPRDYGBHV3AFOH5EXBPKDQY/sentences). Tomb of Mutirdis TT 410, twenty-sixth dynasty, text file PXJRXP3XGJBFJK3RYTSCX652OU, transliteration and German by Doris Topmann after Assmann, Das Grab der Mutirdis (1977), the damaged copy: `sources/web/tla_tb125_42_judges_B.txt`
+  786| - Instruction of Amenemope, Late Egyptian, c. 1100 BCE, tr. Wim van den Dungen: `sources/web/amenemope_sofiatopia.txt`
+  787| - Leiden Hymns to Amun (Papyrus Leiden I 350), c. 1250 BCE, tr. Wim van den Dungen: `sources/web/amun_leiden_sofiatopia.txt`; a second English rendering consulted: `sources/web/leiden_hymns_tianmu.txt`
+  788| - Shabaka Stone, for the heart-and-tongue doctrine referred to here, quoted in full in the Tehuti chapter: `sources/web/shabaka_attalus.txt`
+  789| 
+  790| grounded: 33 · attributed: 0
+  791| 

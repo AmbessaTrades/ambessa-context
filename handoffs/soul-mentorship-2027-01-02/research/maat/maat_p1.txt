@@ -1,0 +1,97 @@
+[unit maat page 1/3]
+===== CHAPTER maat  (02-kemet/02-maat.md, lines 1-791) =====
+    1| # Ma'at · 𓌷𓂝𓏏𓆄 (mꜣꜥt) · what is straight, true, in order; the feather
+    2| 
+    3| Kemet, from the Old Kingdom to the end: the word is in the Pyramid Texts (c. 2400 BCE), the goddess is in the Coffin Texts (c. 2100), and the scene of her feather on the scale is in every Book of Coming Forth by Day from about 1550. Language: Middle Egyptian. Lineage: the viziers who wore her image, the scribes who taught the silent man, the judges of the dead, and every practitioner who has noticed that a light heart is a heart that has stopped lying.
+    4| 
+    5| ## The story
+    6| 
+    7| Ma'at is what the stories are measured against, and she has a birth, a place in the body of the world, and a scene, and those can be told from the oldest texts.
+    8| 
+    9| Her name first. 𓌷𓂝𓏏𓆄: the sign of the sickle or the plinth that a statue stands on, the forearm, the loaf, the feather. Manuel de Codage U5-D36-X1-H6, read mꜣꜥt. The root mꜣꜥ means straight, level, true, in the sense that a plumb line is true and a foundation is level. The feather is her determinative and her image: an ostrich plume, the lightest thing that can be weighed, the thing that a heart must not be heavier than. The word is used of speech (a true word, mꜣꜥ-ḫrw, "true of voice", is what the justified dead are called), of conduct (to do Ma'at is to act rightly), of the order of the world (the sun rising on time is Ma'at), and of the goddess who wears the feather. Nobody in Kemet treated these as four meanings. They are one thing seen at four distances. What is level in a wall, what is straight in a word, what is right in a life, what is in order in the sky, is the same straightness, and the goddess is that straightness seen as a face.
+   10| 
+   11| ### Born of Atum, food of Ra
+   12| 
+   13| The oldest telling of where she comes from is Coffin Texts spell 80, painted inside coffins of the Middle Kingdom, about 2100 BCE, in Faulkner's translation. Shu, the air, speaks. He says he is the son of Atum, the one who was before anything; that Atum fashioned him with his nose, and he came out of his nostrils. Then Atum himself speaks: Tefnut is my living daughter, and she shall be with her brother Shu; "Living One" is his name, "Righteousness" is her name. Faulkner's "Righteousness" is the word Ma'at. So in the first act of creation, when the one who was alone becomes two, the two are Life and Ma'at, breath and truth, and Atum says he lives with them, one within him and one behind him, their arms around him. Then the god Nu, the water that was before Atum, says to Atum: kiss your daughter Ma'at, put her at your nose, that your heart may live; eat of your daughter Ma'at. This is the origin of the phrase that runs through all the later hymns: Ra lives on Ma'at. He does not enforce her. He breathes her and eats her. She is at his nose. The first breath and the first truth are the same breath.
+   14| 
+   15| Read that as a body. When you are alone and still, before anything is said, there is breathing, and there is a kind of straightness in the breathing that you did not put there. That is Shu and Tefnut coming out of Atum's nostrils. The Kemetic word is not "law". It is closer to "the way the breath goes when nothing is bent".
+   16| 
+   17| ### The feather on the scale
+   18| 
+   19| The scene comes later, and it is the one everyone has seen. In the Papyrus of Ani, about 1250 BCE, the dead scribe is led into the Hall of the Two Ma'ats, and there the heart is weighed. The doubling in the name is explained variously, as the two lands, as truth and its double, as the two halves of the judgement; in the vignettes she does appear twice. On one pan the heart, jb, 𓄣. On the other the feather. Anubis tests the tongue of the balance; Tehuti reads it; the Devourer waits. And the dead man does not plead. He speaks. He addresses forty-two gods, each named with a place he comes from, and to each he says one thing he did not do. The number is often linked to the districts of Kemet, but the places in the list do not match the nome roster and the number of nomes itself varied. I have not done iniquity. I have not robbed with violence. I have not stolen. I have done no murder. I have not spoken lies. I have not caused pain. I have not made anyone weep. I have not been angry without cause. I have not multiplied words. Budge's edition of 1895 gives all forty-two, and the words section grounds fourteen of them under The forty-two declarations.
+   20| 
+   21| People call this the Negative Confession, and the name has misled a century of readers into thinking the dead man is denying charges. He is not. Look at the mechanism. The heart is on the scale. The feather is on the scale. The mouth is speaking. If the mouth says "I have not lied" and the heart knows otherwise, the heart is heavier than the feather; the weight of the lie is in it. If the mouth says "I have not lied" and it is so, the heart weighs exactly what the feather weighs, because nothing has been added to it. The forty-two declarations are not a defence. They are a test of whether the tongue and the heart agree, and the scale is the instrument that shows it. Tehuti reads the result. It is settled. A heart that has stopped lying weighs exactly a feather, which is what a balance asks for: not emptiness, equality.
+   22| 
+   23| Then, in the fuller version in the papyrus of Nebseni that Budge prints as an appendix, the dead man says the sentence the whole chapter has been building toward: I live in right and truth, and I feed my heart upon right and truth. The word is Ma'at both times. He lives on her as Ra does. That is what he is claiming. Not that he was good, but that he ate what the sun eats.
+   24| 
+   25| ### The vizier who wears her
+   26| 
+   27| In life she was worn. The vizier, the highest official under the king, is shown in the tombs with a small image of Ma'at hung at his neck on a chain, and the title "priest of Ma'at" was his. The Instruction of Ptahhotep, which claims to be the teaching of a vizier of that name under the Fifth Dynasty king Isesi (c. 2400 BCE), and which survives in copies from about 1800, is the oldest book of what it means to wear her. The frame claims the Fifth Dynasty; the composition is generally placed in the Middle Kingdom, and that holds wherever the chapter names the earlier date. Its most famous line is: great is Ma'at, lasting in effect; she has not been disturbed since the time of Ausar. The vizier's job was not to make people obey. It was to see that what was already straight stayed straight. He wore her because he was supposed to be the place in the state where the scale was.
+   28| 
+   29| And the teaching he gives to his son is not about Ma'at as a rule. It is about listening. Ptahhotep's whole book turns on the word sḏm, to hear, which also means to obey and to understand, and the epilogue is a fugue on that word: he who hears becomes a hearer; hearing is better than anything; it is the heart that makes its owner a hearer or a non-hearer. And beside hearing, silence. The maxim on the disputant says: if you meet an arguer who is your equal, you will make your excellence exceed his by silence, while he is speaking evil. The word is gr, 𓎼𓂋, to be silent, to be still, and the "silent man", gr mꜣꜥ, the truly silent one, is the ideal of the whole wisdom tradition from Ptahhotep to Amenemope a thousand years later.
+   30| 
+   31| Here is what that means when you put the two halves together. Ma'at is the straightness that is already there. The heart that has added nothing weighs what the feather weighs. The way to add nothing is to hear and be silent. Speech, when it goes wrong, is exactly the thing that adds weight. Every lie is a word. Every wound given is a word or an act that started as one. The silent man is not suppressing anything. He is the man in whom the heart and the tongue have gone quiet enough together that when he does speak it is Ma'at speaking. Ptahhotep says of the good son that he does Ma'at and his heart matches his steps.
+   32| 
+   33| ### The heated man and the silent man
+   34| 
+   35| Amenemope, about 1100 BCE, is the last great voice of this tradition, and the one who made the contrast sharpest. Chapter four of his instruction sets two men side by side. The heated man in the temple is like a tree growing indoors: it shoots for a moment and ends in the woodshed, floated away, burned. The truly silent man who keeps to himself is like a tree grown in a meadow: it greens, it doubles its yield, its fruit is sweet, its shade is pleasant, it ends its days in the garden. The word for heated is šmm, hot, the same root as the heat of fever, and the whole book is a manual for not being that man. Do not start a quarrel with the hot-mouthed. Sleep on it before speaking. A storm that bursts like fire in straw, such is the heated man in his hour; withdraw from him, the god knows how to answer him. And then, in chapter ten, the line that ties Amenemope to the Shabaka Stone and to the scale: do not sever your heart from your tongue.
+   36| 
+   37| That line is the whole practice. The heart and the tongue are one organ in the Kemetic picture; Ptah made the world with them together. The heated man is the one in whom they have come apart, so that the tongue runs ahead of the heart, or the belly hides what the mouth says. Amenemope's other picture, in chapter eighteen, is a boat: a man's tongue is the rudder, but the Lord of All is the pilot. Do not steer with your tongue. Keep your mind firm, steady your heart, and let the pilot pilot.
+   38| 
+   39| Sekhmet, in the next chapter, is the heat itself, and the Kemetic people were not against heat; they were against heat that had come loose from the heart. The silent man has the same fire and has turned it. The tree in the meadow is not cold. It is the same sap, growing where it can be fed.
+   40| 
+   41| ### Amun, the hidden one, and Ma'at
+   42| 
+   43| The Leiden Hymns, about 1250 BCE, are the high point of Kemetic thought about the one behind the many, and this book's non-dual reading of Kemet leans on them. They say of Amun that he is hidden even from the gods, that his name is not known, that he is more remote than the sky and deeper than the Duat, and that all the gods are three, Amun, Ra and Ptah, and that these are one: hidden as Amun, face as Ra, body as Ptah. What this has to do with Ma'at is the shape of the relation. Amun is not a rule-giver either. He is what is already the case, so completely that no god can see his face. Ma'at is his straightness, seen. When the hymns say that Ra lives on Ma'at, they are saying that the visible face of the hidden one feeds on its own truth.
+   44| 
+   45| Muata Ashby reads Ma'at as the principle by which the one becomes many without ceasing to be one; Ra Un Nefer Amen reads her as the law of the whole in each part, which is why a heart can be weighed against a feather at all. The book takes both readings and adds its own. The rituals treat her as something given, offered and done: the king holds her out to the god in his palm, the gods live on her, and jrt mꜣꜥt, to do Ma'at, is a transaction between parties in every temple relief in Egypt. I am reading her instead as what is left when nothing has been added, and the offering scenes do not say that.
+   46| 
+   47| ### One more note on where this was written
+   48| 
+   49| The people who wrote these texts, and drew Ma'at with the feather on her head, were the people described in the previous chapter, and the standing view on who they were is stated there once. This chapter refers to it and does not repeat it.
+   50| 
+   51| ## The words
+   52| 
+   53| Ma'at has no sayings of her own. What she has is the declarations spoken before her, the maxims of the men who wore her, the spell in which her father names her, and the hymns that say Ra lives on her. They are given here oldest first: the Coffin Texts, Ptahhotep, the forty-two declarations, Amenemope, the Leiden Hymns. For Ptahhotep the transliteration is from the St Andrews corpus edition of Papyrus Prisse (Nederhof, after Zába), with his English. For chapter 125 the Egyptian is the Berlin and Leipzig Thesaurus Linguae Aegyptiae, which prints the Egyptian word by word with a German rendering under each sentence. For Amenemope and the Leiden Hymns there is no Egyptian on disk, so the literal line there is a re-reading of the named translator's English and of the Kemetic terms behind it. Budge's line numbers in the declarations are the papyrus numbers of his 1895 edition.
+   54| 
+   55| ### What you are looking at
+   56| 
+   57| Some blocks below open with a line of Egyptian in Latin letters. That is a transliteration: one letter for each consonant the scribe wrote, because Egyptian writing did not record most vowels. Signs like ꜣ, ꜥ, ḥ, ẖ, ṯ and ḏ are consonants English has no letter for. Nobody knows how the words were said aloud, so a transliteration is what an Egyptologist reads, not what an Egyptian heard.
+   58| 
+   59| The brackets are the damage. Square brackets hold what is broken away and has been restored by an editor, so [nn] means the papyrus has a hole there and somebody has supplied the negation from a parallel copy. Half-brackets, ⸢like this⸣, mean the signs are there but faint or doubtful. Angle brackets hold what the ancient scribe left out by mistake; braces hold what he wrote and should not have. The German word zerstört, printed in the Egyptian line by the Berlin editors, means destroyed.
+   60| 
+   61| That is why one passage can be turned into English three ways. Each translator decides what the holes held and which grammar to read. So the book names the translator every time, gives its own rendering separately, and where the two differ says so.
+   62| 
+   63| ### Born of Atum
+   64| 
+   65| [VERSE id=L65] ref: Coffin Texts spell 80 (CT II 32-33), tr. Faulkner (The Ancient Egyptian Coffin Texts I, 1973)
+     |   literal: So said Atum: Tefnut is my living daughter and she is with her brother Shu.
+"Life" [ꜥnḫ] is his name; "Ma'at" is her name.
+I live with my two children, my two fledglings; I am between them; they both follow my body;
+I lie down and I live with my daughter Ma'at, one inside me, one behind me; I stand up because of them, their arms around me.
+     |   reading: Before there is a world there is one who is alone, and the first thing he does is breathe, and the breath has two names: life and truth. They are not his laws. They are his children with their arms around him.
+     |   note: Faulkner writes "Righteousness" for mꜣꜥt in the first line and "Ma'et" after; the page numbers and note numbers of the printed book are in the file and are left as they stand.
+   88| 
+   89| [VERSE id=L89] ref: Coffin Texts spell 80 (CT II 35), tr. Faulkner (1973)
+     |   literal: Nu said to Atum: kiss your daughter Ma'at, put her at your nose, that your jb [heart] may live; she will not be far from you.
+Ma'at is your daughter; your son is Shu, whose name is Life. Eat of your daughter Ma'at; it is your son Shu who will lift you up.
+     |   reading: Truth at the nose, breath lifting you up. This is what "Ra lives on Ma'at" means at its root. Nobody keeps a rule at their nose. You keep what you breathe.
+  104| 
+  105| ### Ptahhotep: what is great
+  106| 
+  107| The maxim on the leader. Nederhof's transliteration and English, from the St Andrews edition of Papyrus Prisse; my literal below.
+  108| 
+  109| [VERSE id=L109] ref: Instruction of Ptahhotep, maxim 5, Papyrus Prisse 6.5, lines 88-89 (St Andrews corpus, Nederhof after Zába)
+     |   literal: wr mꜣꜥt wꜣḥ spdt: great is Ma'at; her effectiveness endures.
+     |   reading: She was not made great by a king. She is great the way a level is level. The next line in the papyrus says she has not been disturbed since the time of Ausar, that is, since before there was a history.
+     |   note: Nederhof's "Truth" is mꜣꜥt; spd is literally what is pointed or sharp, but in this idiom it is "effective, efficacious", and Nederhof's "its effectiveness endures" is right. Gunn (1906) has "Great is Truth, appointing a straight path"; the Kemetic says only that she is great and that what she does lasts. The signs above are the Egyptian of the same St Andrews edition, Papyrus Prisse page 6 line 5, from Nederhof's HieroJax Unicode text (`sources/web/hierojax_PPrisseTeachingPtahhotep.txt`). Prisse is written in hieratic, so the hieroglyphs printed here are the editor's normalisation of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  127| 
+  128| [VERSE id=L128] ref: Instruction of Ptahhotep, maxim 5, Papyrus Prisse 6.5, line 89 (St Andrews corpus, Nederhof after Zába)
+     |   literal: n ẖnn.tw=s ḏr rk wsjr: she has not been disturbed since the time of Ausar.
+     |   reading: Ausar is the god who died and was put back together. Since that, nothing has moved her. Even the death of a god did not bend the plumb line.
+     |   note: The signs above are the Egyptian of the same St Andrews edition, Papyrus Prisse page 6 line 5, from Nederhof's HieroJax Unicode text (`sources/web/hierojax_PPrisseTeachingPtahhotep.txt`). Prisse is written in hieratic, so the hieroglyphs printed here are the editor's normalisation of that hieratic into the standard Unicode sign list, not a form the papyrus itself carries.
+  146| 
+  147| The same maxim in Gunn's 1906 English on Project Gutenberg, for comparison.
+  148| 
+  149| [VERSE id=L149] ref: Instruction of Ptahhotep, maxim 5, tr. Gunn (The Instruction of Ptah-hotep and the Instruction of Ke'gemni, 1906)
+     |   literal: Great is Ma'at, whose effectiveness lasts; she has not been disturbed since the time of Ausar. The one who passes over the laws is punished.
