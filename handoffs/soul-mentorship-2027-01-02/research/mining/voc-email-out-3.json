@@ -1,0 +1,723 @@
+{
+  "shard": 3,
+  "total_threads": 143,
+  "bucket_counts": {
+    "seeker_help": 11,
+    "paid_intent_or_money_question": 1,
+    "collab_sponsor_pr": 24,
+    "copyright_strike_legal_security": 21,
+    "fan_gratitude_only": 1,
+    "other_misc": 85
+  },
+  "desires": [
+    {
+      "theme": "Spiritual awakening and self-knowledge",
+      "count_estimate": 4,
+      "quotes": [
+        {
+          "hex": "1a170bb543c24b00",
+          "quote": "profound spiritual awakening I receive from your channel's videos"
+        },
+        {
+          "hex": "194ab4359eaf58b9",
+          "quote": "It’s actually been helping me quite a bit on my recent journey"
+        },
+        {
+          "hex": "191ddfd473b8c7c4",
+          "quote": "your YouTube channel @libraryoftehuti has helped me a lot in multiple ways"
+        },
+        {
+          "hex": "1958634595d62397",
+          "quote": "You've helped me quite a bit in building synchronicity and flow into my journey into Magic and the Mysteries"
+        }
+      ]
+    },
+    {
+      "theme": "Getting back on track after spiritual relapse",
+      "count_estimate": 3,
+      "quotes": [
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "How do I get back on track again? Please help me."
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "I've fallen into my old self and I need to get out of it."
+        },
+        {
+          "hex": "193a97392a96160e",
+          "quote": "I plan on doing at least 90 days"
+        }
+      ]
+    },
+    {
+      "theme": "Manifestation power and rare desires",
+      "count_estimate": 3,
+      "quotes": [
+        {
+          "hex": "18ef3f80c59d0e46",
+          "quote": "What is the law in the universe for manifesting objects that are rare and very valuable, the kind of objects that you don’t get access to so easily"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "I used to be able to think about something, and it would manifest FAST"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "my spiritual connection has diminished a lot, and I hardly ever see number synchronicities like before"
+        }
+      ]
+    },
+    {
+      "theme": "Understanding synchronicity and number patterns",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "19987c11f64d492a",
+          "quote": "I have a few things which I keep seeing/noticing frequently"
+        },
+        {
+          "hex": "19987c11f64d492a",
+          "quote": "nearby vehicles with similar or same numbers"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "Years ago, I would see 11:11 sometimes over 10 times in a day"
+        }
+      ]
+    },
+    {
+      "theme": "Finding a spiritual mentor and words of wisdom",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "Initially my intent my destination was to find a spiritual mentor"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "Any words of wisdom welcomed and accepted with humble gratitude"
+        },
+        {
+          "hex": "1a170bb543c24b00",
+          "quote": "I am writing to express my deepest appreciation"
+        }
+      ]
+    },
+    {
+      "theme": "Spiritual artwork and becoming a teacher/creator",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "191ddfd473b8c7c4",
+          "quote": "one thing seems to be my challenge which is creating visual spiritual Artwork"
+        },
+        {
+          "hex": "191ddfd473b8c7c4",
+          "quote": "I realized I also had so much knowledge to share with the world"
+        },
+        {
+          "hex": "191ddfd473b8c7c4",
+          "quote": "curating myself and practicing being a good orator"
+        }
+      ]
+    },
+    {
+      "theme": "Deeper practice technique (life force, kundalini, retention)",
+      "count_estimate": 3,
+      "quotes": [
+        {
+          "hex": "19c0372c9effb7ae",
+          "quote": "Can you speak in more detailed in piercing the three major knots with the life force and at maximum arousal thrust consciousness through the central channel."
+        },
+        {
+          "hex": "193a97392a96160e",
+          "quote": "treating my body as a temple"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "I had 2 major victories in my past doing nofap for 1 year and then again for 10 months"
+        }
+      ]
+    },
+    {
+      "theme": "Financial help and money breakthrough",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "194814bf5cd89400",
+          "quote": "is there a way you can help me find a solution for this situation"
+        },
+        {
+          "hex": "1a170bb543c24b00",
+          "quote": "I appeal for a token of $99, and may blessings be upon you"
+        }
+      ]
+    },
+    {
+      "theme": "Physical and spiritual healing",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "Determining that perhaps my physical redemption will accompany my spiritual redemption"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "I have a serious respiratory problem approximately 4 years now"
+        }
+      ]
+    },
+    {
+      "theme": "Answers on life trials and 40-year milestone",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "192927973d360502",
+          "quote": "please do the other video. On why we go throw the trails of the 3"
+        }
+      ]
+    },
+    {
+      "theme": "Sacred art for personal altar",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "19269a55164af0a6",
+          "quote": "Do you ever sell or share images? I want to put on my altar."
+        }
+      ]
+    }
+  ],
+  "pains": [
+    {
+      "theme": "Relapse into old habits and addiction",
+      "quotes": [
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "I've been very off track for the last year"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "I've fallen into my old self and I need to get out of it"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "Then I got scared and ran back to my old addictions"
+        },
+        {
+          "hex": "193a97392a96160e",
+          "quote": "Insomnia got me last night, at 56 days in."
+        },
+        {
+          "hex": "193a97392a96160e",
+          "quote": "my previous longest time was ten days"
+        }
+      ]
+    },
+    {
+      "theme": "Lost synchronicities and manifestation ability",
+      "quotes": [
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "my spiritual connection has diminished a lot, and I hardly ever see number synchronicities like before"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "I used to be able to think about something, and it would manifest FAST"
+        },
+        {
+          "hex": "191b5e7e5f308b16",
+          "quote": "Years ago, I would see 11:11 sometimes over 10 times in a day."
+        }
+      ]
+    },
+    {
+      "theme": "Money crisis and all doors locked",
+      "quotes": [
+        {
+          "hex": "194814bf5cd89400",
+          "quote": "ALL THE DOORS ARE LOCKED"
+        },
+        {
+          "hex": "194814bf5cd89400",
+          "quote": "my father got sick lately and he can't afford paying this semester for me"
+        },
+        {
+          "hex": "194814bf5cd89400",
+          "quote": "still have 10 days to pay the next semester and I dont know what to do"
+        },
+        {
+          "hex": "1a170bb543c24b00",
+          "quote": "I have been without employment for almost 6 months now, and it has been very difficult to cope, especially having an infant daughter to care for"
+        }
+      ]
+    },
+    {
+      "theme": "No mentor found, wandering alone",
+      "quotes": [
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "determined that this mentor did not exist and that I was on my own"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "Spent years being angry lost yet always enduring"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "58 years old and still wandering"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "I have felt incomplete in my journey with this teaching"
+        }
+      ]
+    },
+    {
+      "theme": "Serious health crisis and distrust of medicine",
+      "quotes": [
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "I have a serious respiratory problem approximately 4 years now"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "Few years ago doctor gave me three years"
+        },
+        {
+          "hex": "192da4aec3fac05f",
+          "quote": "Obviously my trust in western medicine doesn’t exist"
+        }
+      ]
+    },
+    {
+      "theme": "Sudden loss and unfair system",
+      "quotes": [
+        {
+          "hex": "192927973d360502",
+          "quote": "My life is in prices now my next half was taking away"
+        },
+        {
+          "hex": "192927973d360502",
+          "quote": "I see it as a atact from the system"
+        }
+      ]
+    },
+    {
+      "theme": "Cannot create visuals for their spiritual gifts",
+      "quotes": [
+        {
+          "hex": "191ddfd473b8c7c4",
+          "quote": "one thing seems to be my challenge which is creating visual spiritual Artwork"
+        },
+        {
+          "hex": "1915ceea69198ec6",
+          "quote": "I would appreciate any of your assistance whether it be tips or teaching they would mean a lot to me"
+        }
+      ]
+    },
+    {
+      "theme": "Emotional fear and tension triggers accidents",
+      "quotes": [
+        {
+          "hex": "19987c11f64d492a",
+          "quote": "live, non-fatal accidents - especially when my mind is fearful or tense"
+        }
+      ]
+    },
+    {
+      "theme": "Self-doubt around neurodivergence and awkwardness",
+      "quotes": [
+        {
+          "hex": "193a97392a96160e",
+          "quote": "I am not perfect. My neurodivergent condition - selective mutism - and my thoughts, sometimes lead to awkward or negative interactions."
+        }
+      ]
+    },
+    {
+      "theme": "Feeling blocked from rare opportunities",
+      "quotes": [
+        {
+          "hex": "18ef3f80c59d0e46",
+          "quote": "the kind of objects that you don’t get access to so easily"
+        }
+      ]
+    }
+  ],
+  "in_vivo_phrases": [
+    {
+      "phrase": "profound spiritual awakening",
+      "hex": "1a170bb543c24b00"
+    },
+    {
+      "phrase": "know themselves",
+      "hex": "1a170bb543c24b00"
+    },
+    {
+      "phrase": "get back on track",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "spiritual connection has diminished",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "manifest FAST",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "number synchronicities",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "fallen into my old self",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "get out of it",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "the law in the universe for manifesting",
+      "hex": "18ef3f80c59d0e46"
+    },
+    {
+      "phrase": "rare and very valuable",
+      "hex": "18ef3f80c59d0e46"
+    },
+    {
+      "phrase": "fearful or tense",
+      "hex": "19987c11f64d492a"
+    },
+    {
+      "phrase": "I keep seeing/noticing frequently",
+      "hex": "19987c11f64d492a"
+    },
+    {
+      "phrase": "find a spiritual mentor",
+      "hex": "192da4aec3fac05f"
+    },
+    {
+      "phrase": "words of wisdom",
+      "hex": "192da4aec3fac05f"
+    },
+    {
+      "phrase": "my physical redemption",
+      "hex": "192da4aec3fac05f"
+    },
+    {
+      "phrase": "spiritual redemption",
+      "hex": "192da4aec3fac05f"
+    },
+    {
+      "phrase": "still wandering",
+      "hex": "192da4aec3fac05f"
+    },
+    {
+      "phrase": "piercing the three major knots",
+      "hex": "19c0372c9effb7ae"
+    },
+    {
+      "phrase": "with the life force",
+      "hex": "19c0372c9effb7ae"
+    },
+    {
+      "phrase": "through the central channel",
+      "hex": "19c0372c9effb7ae"
+    },
+    {
+      "phrase": "ALL THE DOORS ARE LOCKED",
+      "hex": "194814bf5cd89400"
+    },
+    {
+      "phrase": "help me find a solution",
+      "hex": "194814bf5cd89400"
+    },
+    {
+      "phrase": "visual spiritual Artwork",
+      "hex": "191ddfd473b8c7c4"
+    },
+    {
+      "phrase": "ignited a sparkle within me",
+      "hex": "191ddfd473b8c7c4"
+    },
+    {
+      "phrase": "practicing being a good orator",
+      "hex": "191ddfd473b8c7c4"
+    },
+    {
+      "phrase": "put on my altar",
+      "hex": "19269a55164af0a6"
+    },
+    {
+      "phrase": "trails of the 3",
+      "hex": "192927973d360502"
+    },
+    {
+      "phrase": "atact from the system",
+      "hex": "192927973d360502"
+    },
+    {
+      "phrase": "treating my body as a temple",
+      "hex": "193a97392a96160e"
+    },
+    {
+      "phrase": "body as an exotic vessel",
+      "hex": "193a97392a96160e"
+    },
+    {
+      "phrase": "direct my life force energies",
+      "hex": "193a97392a96160e"
+    },
+    {
+      "phrase": "I attract positive energies",
+      "hex": "193a97392a96160e"
+    },
+    {
+      "phrase": "Magic and the Mysteries",
+      "hex": "1958634595d62397"
+    },
+    {
+      "phrase": "synchronicity and flow",
+      "hex": "1958634595d62397"
+    },
+    {
+      "phrase": "Please help me",
+      "hex": "191b5e7e5f308b16"
+    },
+    {
+      "phrase": "Please help me.",
+      "hex": "191b5e7e5f308b16"
+    }
+  ],
+  "seeker_questions": [
+    {
+      "hex": "19c0372c9effb7ae",
+      "question": "Can you speak in more detailed in piercing the three major knots with the life force and at maximum arousal thrust consciousness through the central channel."
+    },
+    {
+      "hex": "19987c11f64d492a",
+      "question": "Do you know what it means, implies?"
+    },
+    {
+      "hex": "194814bf5cd89400",
+      "question": "is there a way you can help me find a solution for this situation."
+    },
+    {
+      "hex": "192da4aec3fac05f",
+      "question": "Any words of wisdom welcomed and accepted with humble gratitude"
+    },
+    {
+      "hex": "191b5e7e5f308b16",
+      "question": "How do I get back on track again?"
+    },
+    {
+      "hex": "191b5e7e5f308b16",
+      "question": "Please give me some guidance if you would."
+    },
+    {
+      "hex": "191ddfd473b8c7c4",
+      "question": "Would you be willing to share some tips from your experience?"
+    },
+    {
+      "hex": "1915ceea69198ec6",
+      "question": "I would appreciate any of your assistance whether it be tips or teaching they would mean a lot to me."
+    },
+    {
+      "hex": "18ef3f80c59d0e46",
+      "question": "What is the law in the universe for manifesting objects that are rare and very valuable, the kind of objects that you don’t get access to so easily"
+    },
+    {
+      "hex": "19269a55164af0a6",
+      "question": "Do you ever sell or share images?"
+    },
+    {
+      "hex": "194ab4359eaf58b9",
+      "question": "I just need to follow up if you know of any sources about that?"
+    },
+    {
+      "hex": "18e0bd21039896a8",
+      "question": "Can you please tell me how do you promtite the text in 11labs for such a text reading."
+    },
+    {
+      "hex": "1958634595d62397",
+      "question": "I would love to know what art or ai software your artists use so I can make intro/outro sequences and translucent body models that show organ function."
+    },
+    {
+      "hex": "1a170bb543c24b00",
+      "question": "I appeal for a token of $99, and may blessings be upon you."
+    },
+    {
+      "hex": "192927973d360502",
+      "question": "please do the other video. On why we go throw the trails of the 3"
+    },
+    {
+      "hex": "19f5a24fc460d04d",
+      "question": "Are you open to a paid integration on your channel?"
+    },
+    {
+      "hex": "1938f0398a54b2bf",
+      "question": "Are you available to hop on a call sometime tomorrow or Saturday?"
+    },
+    {
+      "hex": "1923441fefdb81e2",
+      "question": "Would you be open to discussing your typical collaboration rates and formats?"
+    }
+  ],
+  "pay_and_help_signals": [
+    {
+      "hex": "19f5a24fc460d04d",
+      "type": "offered_money",
+      "quote": "Are you open to a paid integration on your channel?"
+    },
+    {
+      "hex": "19269a55164af0a6",
+      "type": "asked_price",
+      "quote": "Do you ever sell or share images? I want to put on my altar."
+    },
+    {
+      "hex": "192da4aec3fac05f",
+      "type": "asked_mentorship",
+      "quote": "Initially my intent my destination was to find a spiritual mentor"
+    },
+    {
+      "hex": "191ddfd473b8c7c4",
+      "type": "asked_mentorship",
+      "quote": "I would appreciate any of your assistance whether it be tips or teachings as they would mean a lot to me."
+    },
+    {
+      "hex": "1a170bb543c24b00",
+      "type": "offered_money",
+      "quote": "I appeal for a token of $99, and may blessings be upon you."
+    }
+  ],
+  "transformations": [
+    {
+      "hex": "193a97392a96160e",
+      "quote": "my previous longest time was ten days, and having experienced the effects of prolonged retention, I feel closer to treating my body as a temple"
+    },
+    {
+      "hex": "193a97392a96160e",
+      "quote": "I can navigate situations, interactions, and conversations with much less difficulty"
+    },
+    {
+      "hex": "193a97392a96160e",
+      "quote": "Tasks that I would not have imagined doing a few months ago feel almost routine."
+    },
+    {
+      "hex": "193a97392a96160e",
+      "quote": "I also feel that I attract positive energies more often."
+    },
+    {
+      "hex": "193a97392a96160e",
+      "quote": "the advice that I put into practice from this channel has, to my knowledge, helped immensely."
+    },
+    {
+      "hex": "191ddfd473b8c7c4",
+      "quote": "your YouTube channel @libraryoftehuti has helped me a lot in multiple ways"
+    },
+    {
+      "hex": "191ddfd473b8c7c4",
+      "quote": "while watching your videos you ignited a sparkle within me, something I had been trying to find for a while"
+    },
+    {
+      "hex": "191ddfd473b8c7c4",
+      "quote": "I realized I also had so much knowledge to share with the world"
+    },
+    {
+      "hex": "1915ceea69198ec6",
+      "quote": "while watching your videos you ignited a sparkle within me"
+    },
+    {
+      "hex": "194ab4359eaf58b9",
+      "quote": "It’s actually been helping me quite a bit on my recent journey."
+    },
+    {
+      "hex": "1a170bb543c24b00",
+      "quote": "Your work is making a whole generation of woke people know themselves, and I am immensely grateful."
+    },
+    {
+      "hex": "1958634595d62397",
+      "quote": "You've helped me quite a bit in building synchronicity and flow into my journey into Magic and the Mysteries."
+    },
+    {
+      "hex": "191b5e7e5f308b16",
+      "quote": "I used to be able to think about something, and it would manifest FAST, like someone would walk into the room and say what I was just thinking about without me telling them."
+    },
+    {
+      "hex": "191b5e7e5f308b16",
+      "quote": "Years ago, I would see 11:11 sometimes over 10 times in a day."
+    },
+    {
+      "hex": "193a97392a96160e",
+      "quote": "I am discovering that I can navigate situations, interactions, and conversations with much less difficulty."
+    }
+  ],
+  "objections_and_fears": [
+    {
+      "hex": "191b5e7e5f308b16",
+      "quote": "Then I got scared and ran back to my old addictions."
+    },
+    {
+      "hex": "191b5e7e5f308b16",
+      "quote": "I've fallen into my old self and I need to get out of it."
+    },
+    {
+      "hex": "192da4aec3fac05f",
+      "quote": "Obviously my trust in western medicine doesn’t exist"
+    },
+    {
+      "hex": "192da4aec3fac05f",
+      "quote": "determined that this mentor did not exist and that I was on my own"
+    },
+    {
+      "hex": "192da4aec3fac05f",
+      "quote": "Spent years being angry lost yet always enduring"
+    },
+    {
+      "hex": "192da4aec3fac05f",
+      "quote": "I have felt incomplete in my journey with this teaching"
+    },
+    {
+      "hex": "193a97392a96160e",
+      "quote": "I am not perfect. My neurodivergent condition - selective mutism - and my thoughts, sometimes lead to awkward or negative interactions."
+    },
+    {
+      "hex": "192927973d360502",
+      "quote": "I see it as a atact from the system."
+    },
+    {
+      "hex": "191ddfd473b8c7c4",
+      "quote": "only one thing seems to be my challenge which is creating visual spiritual Artwork"
+    },
+    {
+      "hex": "18ef3f80c59d0e46",
+      "quote": "the kind of objects that you don’t get access to so easily"
+    }
+  ],
+  "buyer_demographics_clues": [
+    "1a170bb543c24b00: Kenya, unemployed ~6 months, infant daughter, needs a $99 token; writes from personal Gmail.",
+    "194814bf5cd89400: Master's student in Morocco, one semester left, father sick, no income, 10 days to pay tuition.",
+    "192da4aec3fac05f: 58-year-old man living in Costa Rica, former paranormal TV participant, chronic respiratory illness, walked ~8-9k km seeking a mentor, distrusts Western medicine.",
+    "193a97392a96160e: male, neurodivergent (selective mutism), semen-retention practitioner, previous longest streak 10 days, reached 56 days.",
+    "191b5e7e5f308b16: male, prior nofap streaks of 1 year and 10 months, off track 1 year, used to see 11:11 10+ times/day.",
+    "191ddfd473b8c7c4 + 1915ceea69198ec6: same person (Mistura), aspiring spiritual orator/creator asking twice about making spiritual artwork.",
+    "19c0372c9effb7ae: advanced kundalini/life-force practitioner asking for explicit technique detail on the three knots and central channel.",
+    "19987c11f64d492a: Dijo John, likely India (vehicle-number observations), sees live non-fatal accidents when fearful or tense.",
+    "19269a55164af0a6: Amy, keeps a personal altar, wants to buy a print of channel artwork from the video How The Universe Tests You.",
+    "192927973d360502: Jonakia, age ~40, recently lost home/possessions and completed paperwork, frames it as an attack from the system.",
+    "1958634595d62397: Adam, runs a bodybuilding/addiction-recovery channel, long-time viewer since How The Universe TESTS YOU; got a direct reply from Ambessa.",
+    "194ab4359eaf58b9: Aaron, fan verifying the junk DNA antenna claim, wants cited sources."
+  ],
+  "summary_top_findings": [
+    "Only 11 of 143 threads are genuine seeker help requests; 1 explicit paid-integration offer (from a brand, not a seeker), 1 purchase inquiry for artwork, 1 pure gratitude report, 24 collab/sponsor pitches, 21 legal/security notices, 85 vendor/newsletter/billing noise.",
+    "Seekers ask for personal guidance, not information: 'How do I get back on track again? Please help me', 'Please give me some guidance if you would', 'Any words of wisdom welcomed', 'tips or teaching they would mean a lot to me'.",
+    "Core pain is relapse and lost spiritual power: diminished synchronicities, manifestation no longer fast, old addictions returning; they want a structured way back, not shame.",
+    "Money is a live nerve: two seekers (Kenya, Morocco) asked Ambi directly for financial rescue; affordability and payment framing will decide conversion for this audience.",
+    "No seeker explicitly asked price or how to work with Ambi one-on-one in this shard; demand for mentorship exists ('find a spiritual mentor', 58-year-old still wandering) but is unmonetized and unrequested as a paid service.",
+    "Highest-leverage practical esoteric topics from inbound: synchronicity/number-pattern decoding, manifestation of rare goals, kundalini/life-force technique (three knots, central channel), semen retention, and spiritual artwork creation.",
+    "Buyers are global (Kenya, Morocco, Costa Rica, India, US/EU), often in crisis (health, tuition, unemployment, age 40/58) and distrust institutions; they want a direct mentor figure who answers personally.",
+    "Position the $5k/month offer around guided practice and personal correction ('get back on track', 'guidance', 'teachings'), with proof that real people changed habits and synchronicity, and with a clear no-shame tone for relapse."
+  ]
+}

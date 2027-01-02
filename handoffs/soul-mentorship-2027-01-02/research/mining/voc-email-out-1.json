@@ -1,0 +1,512 @@
+{
+  "shard": 1,
+  "total_threads": 143,
+  "bucket_counts": {
+    "seeker_help": 5,
+    "paid_intent_or_money_question": 0,
+    "collab_sponsor_pr": 28,
+    "copyright_strike_legal_security": 13,
+    "fan_gratitude_only": 0,
+    "other_misc": 97
+  },
+  "desires": [
+    {
+      "theme": "Escape / gnosis / understand the Pleroma",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "19f6d20e9ae1a4ed",
+          "quote": "I am interested in the Monad."
+        },
+        {
+          "hex": "19f6d20e9ae1a4ed",
+          "quote": "Is it your understanding the only way out of here is through gnosis? to get to the Pleroma or is this wrong understanding?"
+        }
+      ]
+    },
+    {
+      "theme": "Find a real community and guidance for practice",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "19bcd71ccc12ba13",
+          "quote": "I would like some guidance on where to find a group who is using cannabis in the way that you describe in the video."
+        },
+        {
+          "hex": "194ae1c59316bf5b",
+          "quote": "I am interested in knowing more about the community of people practicing semen retention."
+        }
+      ]
+    },
+    {
+      "theme": "Techniques that actually produce spiritual enlightenment",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "196b453d4b5645a5",
+          "quote": "So do you have any videos on which techniques produce spiritual enlightenment?"
+        },
+        {
+          "hex": "196b453d4b5645a5",
+          "quote": "Which books do you recommend for techniques that produce spiritualenlightenment?"
+        },
+        {
+          "hex": "196b453d4b5645a5",
+          "quote": "Can you do a video on kriya yoga?"
+        }
+      ]
+    },
+    {
+      "theme": "Reassurance and information on wet dreams / retention slip",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "191f9542839a6f97",
+          "quote": "I wanted to know if I have a wet dream, will it be something to be concerned?"
+        },
+        {
+          "hex": "191f9542839a6f97",
+          "quote": "Can you let me know and give me some information?"
+        }
+      ]
+    },
+    {
+      "theme": "Learn how the videos and art are made",
+      "count_estimate": 4,
+      "quotes": [
+        {
+          "hex": "197d02c81341c853",
+          "quote": "Where do you make such art AWESOME"
+        },
+        {
+          "hex": "197d02c81341c853",
+          "quote": "I want to learn"
+        },
+        {
+          "hex": "18ed310026c9f424",
+          "quote": "Do you mind sharing what software you use to design your illustrations?"
+        },
+        {
+          "hex": "199dd2c7631f56d6",
+          "quote": "Would you be kind enough to share what AI software you used?"
+        }
+      ]
+    }
+  ],
+  "pains": [
+    {
+      "theme": "Shame, trauma and fear after a wet dream",
+      "quotes": [
+        {
+          "hex": "191f9542839a6f97",
+          "quote": "I haven't had a wet dream in 5 months"
+        },
+        {
+          "hex": "191f9542839a6f97",
+          "quote": "I feel like it will be the end of the world and I will lose my powers if i have a wet dream."
+        },
+        {
+          "hex": "191f9542839a6f97",
+          "quote": "I am traumatized from my past with medication that will make me ejaculate easily."
+        },
+        {
+          "hex": "191f9542839a6f97",
+          "quote": "The last thing I remember on my meds that when I had a wet dream the next day I felt the world hated me."
+        }
+      ]
+    },
+    {
+      "theme": "Feeling alone in practice, no group or person to talk to",
+      "quotes": [
+        {
+          "hex": "19bcd71ccc12ba13",
+          "quote": "Would love to talk to someone about my experience"
+        },
+        {
+          "hex": "19bcd71ccc12ba13",
+          "quote": "I would like some guidance on where to find a group who is using cannabis in the way that you describe in the video."
+        },
+        {
+          "hex": "194ae1c59316bf5b",
+          "quote": "I am interested in knowing more about the community of people practicing semen retention."
+        }
+      ]
+    },
+    {
+      "theme": "Years lost without understanding",
+      "quotes": [
+        {
+          "hex": "196b453d4b5645a5",
+          "quote": "I wasted 50 yrs of my life what you just summed up in the first 7 minutes of this video!"
+        },
+        {
+          "hex": "196b453d4b5645a5",
+          "quote": "I'm blown away!"
+        }
+      ]
+    },
+    {
+      "theme": "Confusion about the map of gnosis and the Pleroma",
+      "quotes": [
+        {
+          "hex": "19f6d20e9ae1a4ed",
+          "quote": "Is it your understanding the only way out of here is through gnosis? to get to the Pleroma or is this wrong understanding?"
+        }
+      ]
+    },
+    {
+      "theme": "Feeling unheard / not formalized in own experience",
+      "quotes": [
+        {
+          "hex": "18e7e3ae9f0767c4",
+          "quote": "it gave me some positive insights regarding the spiriual aspects I have felt but not heard formalized so well like you have here"
+        }
+      ]
+    },
+    {
+      "theme": "Suspicion that the channel is AI-slop",
+      "quotes": [
+        {
+          "hex": "196d42426a3e6cad",
+          "quote": "The art is very good, but there's a lot of it, so it seemed a bit suspicious."
+        },
+        {
+          "hex": "196d42426a3e6cad",
+          "quote": "Can you confirm if you use AI for your content, or if it's 100% human-made through and through?"
+        }
+      ]
+    }
+  ],
+  "in_vivo_phrases": [
+    {
+      "phrase": "only way out of here is through gnosis",
+      "hex": "19f6d20e9ae1a4ed"
+    },
+    {
+      "phrase": "the only way out of here is through gnosis",
+      "hex": "19f6d20e9ae1a4ed"
+    },
+    {
+      "phrase": "get to the Pleroma",
+      "hex": "19f6d20e9ae1a4ed"
+    },
+    {
+      "phrase": "I am interested in the Monad",
+      "hex": "19f6d20e9ae1a4ed"
+    },
+    {
+      "phrase": "where seeker and sought recognize their non difference",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "techniques produce spiritual enlightenment",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "techniques that produce spiritualenlightenment",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "Can you do a video on kriya yoga?",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "I wasted 50 yrs of my life",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "using cannabis in the way that you describe",
+      "hex": "19bcd71ccc12ba13"
+    },
+    {
+      "phrase": "community of people practicing semen retention",
+      "hex": "194ae1c59316bf5b"
+    },
+    {
+      "phrase": "I will lose my powers if i have a wet dream",
+      "hex": "191f9542839a6f97"
+    },
+    {
+      "phrase": "the end of the world",
+      "hex": "191f9542839a6f97"
+    },
+    {
+      "phrase": "I haven't had a wet dream in 5 months",
+      "hex": "191f9542839a6f97"
+    },
+    {
+      "phrase": "exactly what you describe",
+      "hex": "19bcd71ccc12ba13"
+    },
+    {
+      "phrase": "some guidance on where to find a group",
+      "hex": "19bcd71ccc12ba13"
+    },
+    {
+      "phrase": "I would like some guidance",
+      "hex": "19bcd71ccc12ba13"
+    },
+    {
+      "phrase": "knowing more about the community",
+      "hex": "194ae1c59316bf5b"
+    },
+    {
+      "phrase": "Where do you make such art",
+      "hex": "197d02c81341c853"
+    },
+    {
+      "phrase": "I want to learn",
+      "hex": "197d02c81341c853"
+    },
+    {
+      "phrase": "100% human-made through and through",
+      "hex": "196d42426a3e6cad"
+    },
+    {
+      "phrase": "it seemed a bit suspicious",
+      "hex": "196d42426a3e6cad"
+    },
+    {
+      "phrase": "what AI software you used",
+      "hex": "199dd2c7631f56d6"
+    },
+    {
+      "phrase": "Do you mind sharing what software you use to design your illustrations?",
+      "hex": "18ed310026c9f424"
+    },
+    {
+      "phrase": "tips on the prompts",
+      "hex": "193739d95188603f"
+    },
+    {
+      "phrase": "THE 7 STAGES OF SEMEN RETENTION",
+      "hex": "18e7e3ae9f0767c4"
+    },
+    {
+      "phrase": "the spiriual aspects I have felt but not heard formalized",
+      "hex": "18e7e3ae9f0767c4"
+    },
+    {
+      "phrase": "give you ideas for free",
+      "hex": "1979a01275c36238"
+    },
+    {
+      "phrase": "Can I give you ideas for free",
+      "hex": "1979a01275c36238"
+    },
+    {
+      "phrase": "how god worship itself through you",
+      "hex": "199dd2c7631f56d6"
+    },
+    {
+      "phrase": "love the work you guys are doing",
+      "hex": "193739d95188603f"
+    },
+    {
+      "phrase": "I love that you put your sources",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "So do you have any videos on which techniques produce spiritual enlightenment?",
+      "hex": "196b453d4b5645a5"
+    },
+    {
+      "phrase": "wet dream, will it be something to be concerned",
+      "hex": "191f9542839a6f97"
+    },
+    {
+      "phrase": "Can you let me know and give me some information",
+      "hex": "191f9542839a6f97"
+    },
+    {
+      "phrase": "Would love to talk to someone about my experience",
+      "hex": "19bcd71ccc12ba13"
+    },
+    {
+      "phrase": "thank you for your video on cannabis",
+      "hex": "19bcd71ccc12ba13"
+    },
+    {
+      "phrase": "how it is exactly what you describe",
+      "hex": "19bcd71ccc12ba13"
+    }
+  ],
+  "seeker_questions": [
+    {
+      "hex": "19f6d20e9ae1a4ed",
+      "question": "Is it your understanding the only way out of here is through gnosis? to get to the Pleroma or is this wrong understanding?"
+    },
+    {
+      "hex": "19bcd71ccc12ba13",
+      "question": "I would like some guidance on where to find a group who is using cannabis in the way that you describe in the video."
+    },
+    {
+      "hex": "19bcd71ccc12ba13",
+      "question": "Would love to talk to someone about my experience and how it is exactly what you describe!"
+    },
+    {
+      "hex": "191f9542839a6f97",
+      "question": "I wanted to know if I have a wet dream, will it be something to be concerned?"
+    },
+    {
+      "hex": "191f9542839a6f97",
+      "question": "Can you let me know and give me some information?"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "question": "Which book mentioned \"where seeker and sought recognize their non difference\"?"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "question": "So do you have any videos on which techniques produce spiritual enlightenment?"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "question": "Which books do you recommend for techniques that produce spiritualenlightenment?"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "question": "Can you do a video on kriya yoga?"
+    },
+    {
+      "hex": "194ae1c59316bf5b",
+      "question": "I am interested in knowing more about the community of people practicing semen retention."
+    },
+    {
+      "hex": "196d42426a3e6cad",
+      "question": "Can you confirm if you use AI for your content, or if it's 100% human-made through and through?"
+    },
+    {
+      "hex": "196d42426a3e6cad",
+      "question": "whether you use AI-generated images or scripts for your videos"
+    },
+    {
+      "hex": "199dd2c7631f56d6",
+      "question": "Would you be kind enough to share what AI software you used?"
+    },
+    {
+      "hex": "197d02c81341c853",
+      "question": "Where do you make such art AWESOME"
+    },
+    {
+      "hex": "18ed310026c9f424",
+      "question": "Do you mind sharing what software you use to design your illustrations?"
+    },
+    {
+      "hex": "193739d95188603f",
+      "question": "Was wondering which program do you use for the artwork and if you could give use some tips on the prompts."
+    },
+    {
+      "hex": "1979a01275c36238",
+      "question": "Can I give you ideas for free to make new videos?"
+    }
+  ],
+  "pay_and_help_signals": [
+    {
+      "hex": "19bcd71ccc12ba13",
+      "type": "asked_mentorship",
+      "quote": "I would like some guidance on where to find a group who is using cannabis in the way that you describe in the video."
+    },
+    {
+      "hex": "19bcd71ccc12ba13",
+      "type": "asked_1on1",
+      "quote": "Would love to talk to someone about my experience and how it is exactly what you describe!"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "type": "asked_course_or_book",
+      "quote": "Which books do you recommend for techniques that produce spiritualenlightenment?"
+    },
+    {
+      "hex": "191f9542839a6f97",
+      "type": "asked_1on1",
+      "quote": "Can you let me know and give me some information?"
+    },
+    {
+      "hex": "19f6d20e9ae1a4ed",
+      "type": "asked_mentorship",
+      "quote": "Is it your understanding the only way out of here is through gnosis? to get to the Pleroma or is this wrong understanding?"
+    },
+    {
+      "hex": "194ae1c59316bf5b",
+      "type": "asked_mentorship",
+      "quote": "I am interested in knowing more about the community of people practicing semen retention."
+    }
+  ],
+  "transformations": [
+    {
+      "hex": "196b453d4b5645a5",
+      "quote": "I wasted 50 yrs of my life what you just summed up in the first 7 minutes of this video! I'm blown away!"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "quote": "Those first 7mins actually explained zen buddhism as well!"
+    },
+    {
+      "hex": "196b453d4b5645a5",
+      "quote": "I love that you put your sources!"
+    },
+    {
+      "hex": "19bcd71ccc12ba13",
+      "quote": "how it is exactly what you describe!"
+    },
+    {
+      "hex": "18e7e3ae9f0767c4",
+      "quote": "it gave me some positive insights regarding the spiriual aspects I have felt but not heard formalized so well like you have here"
+    },
+    {
+      "hex": "18ed310026c9f424",
+      "quote": "I am in love with your YouTube channel and I feel inspired by each video you upload."
+    },
+    {
+      "hex": "196d42426a3e6cad",
+      "quote": "It seems like the type of content that would genuinely make a positive difference to someone's life."
+    },
+    {
+      "hex": "193739d95188603f",
+      "quote": "I love the work you guys are doing on your Tehuti library channel on YouTube."
+    }
+  ],
+  "objections_and_fears": [
+    {
+      "hex": "196d42426a3e6cad",
+      "quote": "The art is very good, but there's a lot of it, so it seemed a bit suspicious."
+    },
+    {
+      "hex": "196d42426a3e6cad",
+      "quote": "It wasn't necessarily the quality in itself, it was more about the frequency at which videos were posted."
+    },
+    {
+      "hex": "196d42426a3e6cad",
+      "quote": "Can you confirm if you use AI for your content, or if it's 100% human-made through and through?"
+    },
+    {
+      "hex": "196d42426a3e6cad",
+      "quote": "whether you use AI-generated images or scripts for your videos"
+    },
+    {
+      "hex": "191f9542839a6f97",
+      "quote": "I feel like it will be the end of the world and I will lose my powers if i have a wet dream."
+    }
+  ],
+  "buyer_demographics_clues": [
+    "19f6d20e9ae1a4ed — asks a precise Gnostic theology question (Monad, gnosis, Pleroma); likely a self-read seeker, no location clue.",
+    "19bcd71ccc12ba13 — US-based (Florida phone area code in signature, omitted); male-seeming, personal practice with cannabis, wants a group.",
+    "191f9542839a6f97 — medication history, long-running retention streak (5 months), high anxiety; uses 'since a kid' framing.",
+    "194ae1c59316bf5b — young/curious, single-line ask, wants community around semen retention.",
+    "196b453d4b5645a5 — older seeker (says 'I wasted 50 yrs of my life'), watches full videos, asks for sources and books.",
+    "18e7e3ae9f0767c4 — creator/agency owner who watched 'THE 7 STAGES OF SEMEN RETENTION' and reached out professionally.",
+    "196d42426a3e6cad — regular viewer of two months, watches long-duration uploads, quality-checker / skeptic.",
+    "197d02c81341c853, 199dd2c7631f56d6, 193739d95188603f, 18ed310026c9f424 — creators/artists and a counselling psychologist asking how the art/videos are made, not for spiritual help."
+  ],
+  "summary_top_findings": [
+    "Shard is 143 threads: 97 misc/vendor noise, 28 collab/sponsor pitches, 13 legal/security notices, 5 genuine seeker emails, 0 fan-only gratitude, 0 paid-intent emails. The 00-DEALS label is dominated by vendor receipts and brand pitches, not seekers.",
+    "Only 5 of 143 are real people asking for teaching or help — every one of them asks a spiritual question, and not one asks a price or offers money. Demand exists but nobody yet knows there is something to buy.",
+    "Strongest motive: escape and gnosis. 'only way out of here is through gnosis' and 'get to the Pleroma' show buyers already use advanced esoteric vocabulary and want a map, not a beginner intro.",
+    "Second motive: loneliness in practice. Two seekers ask where to find a group or community (cannabis, semen retention) — a paid container/mentorship answers a real, stated need.",
+    "Third motive: fear and purity anxiety. The wet-dream email ('I will lose my powers', 'the end of the world') is raw fear after a retention slip — a real pain a practical offer can name.",
+    "Objection to pre-empt: AI suspicion. A regular viewer asks you to confirm '100% human-made through and through' and calls frequency 'a bit suspicious'. Proof of human authorship and sources is a selling point.",
+    "Art and tool curiosity is high (4 ask how the art is made, one suggests selling prints). Merch/art store or behind-the-scenes content is an easy adjacent offer, but these are not spiritual-help leads.",
+    "Pair every claim with sources: 'I love that you put your sources!' — sourcing is a differentiator that builds the trust a high-ticket practical esoteric offer needs."
+  ]
+}

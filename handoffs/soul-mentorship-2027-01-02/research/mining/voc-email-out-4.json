@@ -1,0 +1,476 @@
+{
+  "shard": 4,
+  "total_threads": 142,
+  "bucket_counts": {
+    "seeker_help": 7,
+    "paid_intent_or_money_question": 2,
+    "collab_sponsor_pr": 25,
+    "copyright_strike_legal_security": 20,
+    "fan_gratitude_only": 1,
+    "other_misc": 87
+  },
+  "desires": [
+    {
+      "theme": "Mentorship / training in magical and esoteric arts",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "18e2acffe1ae5c67",
+          "quote": "Do you offer any training or mentoring in the magical arts?"
+        },
+        {
+          "hex": "18e073df954d8748",
+          "quote": "According to your youtube video, I want to learn the magic spell of dark magic, where and how to learn it."
+        }
+      ]
+    },
+    {
+      "theme": "Learn the source teachings behind LOT videos",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "191d420b4ead9594",
+          "quote": "I would like to learn more about Sun Simioa where can I find his work and teachings specifically on the 100, 1,000 and 10,000 days of semen retention."
+        },
+        {
+          "hex": "1922ef8712205b48",
+          "quote": "Maybe you could make a video on the Five Rites/Six Rites practice so people know how to channel that energy upward toward magic and creativity."
+        }
+      ]
+    },
+    {
+      "theme": "Practice guidance for their own path",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "18e983ae30fc03ba",
+          "quote": "I have a question regarding your video about semen retention. I know this practice for a while, but it is always described for men."
+        },
+        {
+          "hex": "191ac1c36fc9cee6",
+          "quote": "I would be eternally grateful if you can help me find a spiritual guide."
+        }
+      ]
+    },
+    {
+      "theme": "Custom energy tools (subliminals / frequencies / hypnosis) for a physical outcome",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "18ed6ddc2ed9ca52",
+          "quote": "Can you prepare me a hypnosis or subliminal or a frequency that has nothing to do with beliefs or the subconscious or beliefs to increase the acceleration of blood flow in the lips and mouth"
+        }
+      ]
+    },
+    {
+      "theme": "Acquire the esoteric artwork from LOT videos for their home",
+      "count_estimate": 2,
+      "quotes": [
+        {
+          "hex": "1911739f074ea419",
+          "quote": "I was watching the Semen Retention video and loved the artwork presented. Is the art available for purchase?"
+        },
+        {
+          "hex": "18f0a81079db855f",
+          "quote": "thank you for the opportunity to buy your artworks, I find them incredibly beautiful."
+        }
+      ]
+    },
+    {
+      "theme": "Create own esoteric art (AI prompts, grainy look)",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "1922ef8712205b48",
+          "quote": "Do you mind telling me which AI art site/app you use to create your art and give me a sample of the prompts you use to make it look grainy and esoteric?"
+        }
+      ]
+    },
+    {
+      "theme": "Reciprocity / fund the channel",
+      "count_estimate": 1,
+      "quotes": [
+        {
+          "hex": "191ac1c36fc9cee6",
+          "quote": "I’d also like to make a modest donation and to help you find a way to fund this cause so it can keep going."
+        }
+      ]
+    }
+  ],
+  "pains": [
+    {
+      "theme": "Desperation after years of trying energy tools that did not work",
+      "quotes": [
+        {
+          "hex": "18ed6ddc2ed9ca52",
+          "quote": "I’ve tried and used everything for 5 years now I’ve been using it for years please I’m begging you"
+        },
+        {
+          "hex": "18ed6ddc2ed9ca52",
+          "quote": "I’m already desperate, please, I’m begging"
+        },
+        {
+          "hex": "18ed6ddc2ed9ca52",
+          "quote": "I’d be very happy, I’m already desperate"
+        }
+      ]
+    },
+    {
+      "theme": "No access to teachers or source texts for advanced practices",
+      "quotes": [
+        {
+          "hex": "191d420b4ead9594",
+          "quote": "Hello I’ve seen only part 3 and I would like to learn more about Sun Simioa where can I find his work and teachings"
+        },
+        {
+          "hex": "18e073df954d8748",
+          "quote": "where and how to learn it. Can you give me some hints please."
+        }
+      ]
+    },
+    {
+      "theme": "Material assumes a male practitioner; women unsure if practice applies",
+      "quotes": [
+        {
+          "hex": "18e983ae30fc03ba",
+          "quote": "I know this practice for a while, but it is always described for men."
+        },
+        {
+          "hex": "18e983ae30fc03ba",
+          "quote": "Do you know if it's the same for us women? Can we follow the same path?"
+        }
+      ]
+    },
+    {
+      "theme": "Isolation / no local spiritual guide",
+      "quotes": [
+        {
+          "hex": "191ac1c36fc9cee6",
+          "quote": "I’m currently in Topeka, KS, but Kansas City isn’t far if you know anyone there."
+        },
+        {
+          "hex": "191ac1c36fc9cee6",
+          "quote": "Geography isn’t as important as working with the right person, so I trust your insight."
+        }
+      ]
+    },
+    {
+      "theme": "Wants esoteric art but cannot create or buy it",
+      "quotes": [
+        {
+          "hex": "1922ef8712205b48",
+          "quote": "I've been looking for a way to use AI to create a massive piece of Bear-themed art for the wall in our living room."
+        },
+        {
+          "hex": "1911739f074ea419",
+          "quote": "Is the art available for purchase?"
+        }
+      ]
+    }
+  ],
+  "in_vivo_phrases": [
+    {
+      "phrase": "training or mentoring in the magical arts",
+      "hex": "18e2acffe1ae5c67"
+    },
+    {
+      "phrase": "the magical arts",
+      "hex": "18e2acffe1ae5c67"
+    },
+    {
+      "phrase": "magic spell of dark magic",
+      "hex": "18e073df954d8748"
+    },
+    {
+      "phrase": "give me some hints",
+      "hex": "18e073df954d8748"
+    },
+    {
+      "phrase": "help me find a spiritual guide",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "spiritual guide",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "modest donation",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "fund this cause",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "how I can support you on your path",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "learn more about Sun Simioa",
+      "hex": "191d420b4ead9594"
+    },
+    {
+      "phrase": "100, 1,000 and 10,000 days of semen retention",
+      "hex": "191d420b4ead9594"
+    },
+    {
+      "phrase": "semen retention",
+      "hex": "18e983ae30fc03ba"
+    },
+    {
+      "phrase": "same for us women",
+      "hex": "18e983ae30fc03ba"
+    },
+    {
+      "phrase": "Can we follow the same path?",
+      "hex": "18e983ae30fc03ba"
+    },
+    {
+      "phrase": "art available for purchase",
+      "hex": "1911739f074ea419"
+    },
+    {
+      "phrase": "opportunity to buy your artworks",
+      "hex": "18f0a81079db855f"
+    },
+    {
+      "phrase": "buy your artworks",
+      "hex": "18f0a81079db855f"
+    },
+    {
+      "phrase": "how we can make this happen",
+      "hex": "18f0a81079db855f"
+    },
+    {
+      "phrase": "grainy and esoteric",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "energy upward toward magic and creativity",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "channel that energy upward toward magic and creativity",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "hypnosis or subliminal or a frequency",
+      "hex": "18ed6ddc2ed9ca52"
+    },
+    {
+      "phrase": "desperate, please, I’m begging",
+      "hex": "18ed6ddc2ed9ca52"
+    },
+    {
+      "phrase": "Bear-themed art",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "No-FAP",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "Five Rites/Six Rites practice",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "type out the transcript of the above video",
+      "hex": "1947c19844e7a13a"
+    },
+    {
+      "phrase": "Thank You for the videos",
+      "hex": "1947c19844e7a13a"
+    },
+    {
+      "phrase": "helped me achieve No-FAP",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "has helped me immensely",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "eternally grateful",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "a bit of reciprocity",
+      "hex": "191ac1c36fc9cee6"
+    },
+    {
+      "phrase": "walking the line pretty well",
+      "hex": "1922ef8712205b48"
+    },
+    {
+      "phrase": "Semen Retention video",
+      "hex": "1911739f074ea419"
+    },
+    {
+      "phrase": "ancient wisdom with practical energy work",
+      "hex": "19b60b8dfbfc41cc"
+    }
+  ],
+  "seeker_questions": [
+    {
+      "hex": "18e2acffe1ae5c67",
+      "question": "Do you offer any training or mentoring in the magical arts?"
+    },
+    {
+      "hex": "18e983ae30fc03ba",
+      "question": "Do you know if it's the same for us women?"
+    },
+    {
+      "hex": "18e983ae30fc03ba",
+      "question": "Can we follow the same path?"
+    },
+    {
+      "hex": "1922ef8712205b48",
+      "question": "Do you mind telling me which AI art site/app you use to create your art and give me a sample of the prompts you use to make it look grainy and esoteric?"
+    },
+    {
+      "hex": "1911739f074ea419",
+      "question": "Is the art available for purchase?"
+    },
+    {
+      "hex": "18f0a81079db855f",
+      "question": "Please let me know the conditions and how we can make this happen."
+    },
+    {
+      "hex": "18e073df954d8748",
+      "question": "Can you give me some hints please."
+    },
+    {
+      "hex": "18ed6ddc2ed9ca52",
+      "question": "Can you prepare me a hypnosis or subliminal or a frequency that has nothing to do with beliefs or the subconscious or beliefs to increase the acceleration of blood flow in the lips and mouth"
+    },
+    {
+      "hex": "191d420b4ead9594",
+      "question": "where can I find his work and teachings specifically on the 100, 1,000 and 10,000 days of semen retention"
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "question": "And as for a call, here’s my calendar if you’re open to exploring"
+    }
+  ],
+  "pay_and_help_signals": [
+    {
+      "hex": "191ac1c36fc9cee6",
+      "type": "offered_money",
+      "quote": "I’d also like to make a modest donation and to help you find a way to fund this cause so it can keep going. If you can send me a good way to do that (Cashapp, Venmo, etc.) I’d appreciate it."
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "type": "asked_1on1",
+      "quote": "And as for a call, here’s my calendar if you’re open to exploring:"
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "type": "asked_mentorship",
+      "quote": "Regardless, I would be eternally grateful if you can help me find a spiritual guide."
+    },
+    {
+      "hex": "18e2acffe1ae5c67",
+      "type": "asked_mentorship",
+      "quote": "Do you offer any training or mentoring in the magical arts?"
+    },
+    {
+      "hex": "1911739f074ea419",
+      "type": "asked_price",
+      "quote": "Is the art available for purchase?"
+    },
+    {
+      "hex": "18f0a81079db855f",
+      "type": "asked_price",
+      "quote": "Please let me know the conditions and how we can make this happen."
+    },
+    {
+      "hex": "18f0a81079db855f",
+      "type": "offered_money",
+      "quote": "thank you for the opportunity to buy your artworks, I find them incredibly beautiful."
+    },
+    {
+      "hex": "18e073df954d8748",
+      "type": "asked_mentorship",
+      "quote": "I want to learn the magic spell of dark magic, where and how to learn it."
+    },
+    {
+      "hex": "18ed6ddc2ed9ca52",
+      "type": "asked_reading",
+      "quote": "Can you prepare me a hypnosis or subliminal or a frequency"
+    }
+  ],
+  "transformations": [
+    {
+      "hex": "1922ef8712205b48",
+      "quote": "Also you helped me achieve No-FAP and it's been tremendously beneficial, so thanks for that too!"
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "quote": "I only found you a month or 2 ago and it has helped me immensely."
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "quote": "Can’t thank you enough for this channel, the content, and all the work you’ve put into it."
+    },
+    {
+      "hex": "1947c19844e7a13a",
+      "quote": "I have taken the time to type out the transcript of the above video which I've attached. I hope you will find it useful."
+    },
+    {
+      "hex": "1947c19844e7a13a",
+      "quote": "Thank You for the videos"
+    }
+  ],
+  "objections_and_fears": [
+    {
+      "hex": "18ed6ddc2ed9ca52",
+      "quote": "I’ve tried and used everything for 5 years now I’ve been using it for years please I’m begging you"
+    },
+    {
+      "hex": "18ed6ddc2ed9ca52",
+      "quote": "I’m already desperate, please, I’m begging"
+    },
+    {
+      "hex": "18e983ae30fc03ba",
+      "quote": "I know this practice for a while, but it is always described for men."
+    },
+    {
+      "hex": "18ed6ddc2ed9ca52",
+      "quote": "that has nothing to do with beliefs or the subconscious or beliefs"
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "quote": "Geography isn’t as important as working with the right person, so I trust your insight."
+    },
+    {
+      "hex": "18e073df954d8748",
+      "quote": "Can you give me some hints please."
+    },
+    {
+      "hex": "191ac1c36fc9cee6",
+      "quote": "If you can send me a good way to do that (Cashapp, Venmo, etc.) I’d appreciate it."
+    }
+  ],
+  "buyer_demographics_clues": [
+    "hex 191ac1c36fc9cee6: US-based (Topeka, KS), found the channel 1-2 months ago, keeps a Calendly link, ready to donate via Cashapp/Venmo, seeks a local/remote spiritual guide.",
+    "hex 18e983ae30fc03ba: female practitioner already familiar with semen retention, unsure if the path applies to women.",
+    "hex 191d420b4ead9594: viewer coming in through the 'Stop Cumming part 3' video, writing from an iPhone, hunting primary texts on semen retention.",
+    "hex 1922ef8712205b48: US family household, already using AI art, credits LOT for No-FAP success, requests video on Five Rites/Six Rites.",
+    "hex 18e2acffe1ae5c67: iPhone user, newly discovered the channel, asking about formal training/mentoring in magical arts.",
+    "hex 18e073df954d8748: absolute beginner asking where and how to learn dark magic.",
+    "hex 18ed6ddc2ed9ca52: non-English speaker, desperate after 5 years of subliminals/frequencies, wants a physical result.",
+    "hex 18f0a81079db855f: art buyer asking for purchase conditions on LOT artworks.",
+    "hex 1911739f074ea419: viewer of the Semen Retention video wanting to buy the artwork shown.",
+    "hex 1947c19844e7a13a: detail-oriented fan using LibreOffice to transcribe full videos as a gift back to the channel."
+  ],
+  "summary_top_findings": [
+    "Shard is 142 threads but only 9 are real human outreach: 7 seeker_help, 2 artwork-buyers (paid intent), 1 pure gratitude; 25 collab/sponsor pitches, 20 platform/security/legal notices, 87 misc/newsletter/vendor noise.",
+    "Clearest paid demand is teaching: 'Do you offer any training or mentoring in the magical arts?' and 'I want to learn the magic spell of dark magic, where and how to learn it.'",
+    "A donor-ready fan offers money unprompted ('make a modest donation and ... fund this cause') and shares his calendar for a call: a warm Donate/Apply-to-work signal for the $5,000/month practical-esoteric offer.",
+    "Female seekers feel excluded by male-framed practice ('it is always described for men ... Do you know if it's the same for us women?'): a women's path angle is an open gap.",
+    "Seekers want practical application, not more content: channel retained energy 'upward toward magic and creativity', wants source teachings on 100/1,000/10,000 days, wants custom frequency for a physical outcome.",
+    "No price objections appeared anywhere in this shard; the only friction is lack of access (no guide nearby, no source texts, years of failed free tools).",
+    "Artwork purchase is a ready secondary revenue line: two buyers asked about buying LOT art ('Is the art available for purchase?', 'Please let me know the conditions').",
+    "Position the $5,000/month offer as personal practical-esoteric mentorship with direct access: source teaching, practice correction, and custom energy work, since the exact asks are 'mentoring', 'spiritual guide', and 'learn ... how'."
+  ]
+}
