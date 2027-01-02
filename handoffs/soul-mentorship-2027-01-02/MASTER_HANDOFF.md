@@ -258,18 +258,26 @@ Every file below is inside this folder. Links are clickable directly in this Git
 
 ### G. MAAT Documents
 
-- [00-MAAT-2040-171M-LEDGER.md](./research/maat/00-MAAT-2040-171M-LEDGER.md) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/AUH-Vault/AUH/00-MAAT-2040-171M-LEDGER.md`). Numbers and model logic preserved as-is (credentials redacted only).
-- [00-MAAT-2040-FUNNEL-MAP.excalidraw.md](./research/maat/00-MAAT-2040-FUNNEL-MAP.excalidraw.md) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/AUH-Vault/AUH/00-MAAT-2040-FUNNEL-MAP.excalidraw.md`). Numbers and model logic preserved as-is (credentials redacted only).
-- [alfajiri-maat.json](./research/maat/alfajiri-maat.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Loop/loop/profiles/lot/brain-seed/research/alfajiri-maat.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [maat.json](./research/maat/maat.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Loop/loop/research/alfajiri/cards/maat.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [maat.json](./research/maat/1-maat.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Loop/loop/research/alfajiri/raw/maat.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [maat.md](./research/maat/maat.md) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Loop/loop/research/alfajiri/units/maat.md`). Numbers and model logic preserved as-is (credentials redacted only).
-- [alf_ma-at--1.json](./research/maat/alf_ma-at--1.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Loop/loop/research/understanding/meaning/alf_ma-at--1.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [alf_ma-at--2.json](./research/maat/alf_ma-at--2.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Loop/loop/research/understanding/meaning/alf_ma-at--2.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [02-maat.md](./research/maat/02-maat.md) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Vault/book/chapters/02-kemet/02-maat.md`). Numbers and model logic preserved as-is (credentials redacted only).
-- [ani_plate30_hall_maati_budge.txt](./research/maat/ani_plate30_hall_maati_budge.txt) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Vault/book/sources/web/ani_plate30_hall_maati_budge.txt`). Numbers and model logic preserved as-is (credentials redacted only).
-- [maat_125_negative_confession_sacredtexts.txt](./research/maat/maat_125_negative_confession_sacredtexts.txt) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/AUH/Vault/book/sources/web/maat_125_negative_confession_sacredtexts.txt`). Numbers and model logic preserved as-is (credentials redacted only).
-- [ch17-02-maat.json](./research/maat/ch17-02-maat.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/Documents/Codex/2026-10-07/realtime-voice-chat/work/alfajiri-private/ch17-02-maat.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [1bdb0c5d0f82acfef5751ae238df80043cfda3ca9907565e2945bb6b4ccb81-maath@0.10.8.json](./research/maat/1bdb0c5d0f82acfef5751ae238df80043cfda3ca9907565e2945bb6b4ccb81-maath@0.10.8.json) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/Library/pnpm/store/v10/index/b5/1bdb0c5d0f82acfef5751ae238df80043cfda3ca9907565e2945bb6b4ccb81-maath@0.10.8.json`). Numbers and model logic preserved as-is (credentials redacted only).
-- [maat_p1.txt](./research/maat/maat_p1.txt) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/maat_p1.txt`). Numbers and model logic preserved as-is (credentials redacted only).
-- [maat_p3.txt](./research/maat/maat_p3.txt) — MAAT document from Ambi's local vault/model archive (`/Users/Mungura/maat_p3.txt`). Numbers and model logic preserved as-is (credentials redacted only).
+**MAAT 2040 business, ledger and model files:**
+- [00-MAAT-2040-171M-LEDGER.md](./research/maat/00-MAAT-2040-171M-LEDGER.md) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [00-MAAT-2040-171M-LEDGER.md](./research/maat/00-MAAT-2040-171M-LEDGER.md) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [00-MAAT-2040-FUNNEL-MAP.excalidraw.md](./research/maat/00-MAAT-2040-FUNNEL-MAP.excalidraw.md) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [00-MAAT-2040-FUNNEL-MAP.excalidraw.md](./research/maat/00-MAAT-2040-FUNNEL-MAP.excalidraw.md) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [00-MAAT-2040-FUNNEL-MAP.html](./research/maat/00-MAAT-2040-FUNNEL-MAP.html) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [00-MAAT-2040-FUNNEL-MAP~20261228-003925.png](./research/maat/00-MAAT-2040-FUNNEL-MAP~20261228-003925.png) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [maat_p1.txt](./research/maat/maat_p1.txt) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [maat_p1.txt](./research/maat/maat_p1.txt) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [maat_p3.txt](./research/maat/maat_p3.txt) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+- [maat_p3.txt](./research/maat/maat_p3.txt) — MAAT 2040 ledger, funnel map, model script or model note from Ambi's local archive.
+
+**Ma'at / source-text and related reference files also grouped here:**
+- [02-maat.md](./research/maat/02-maat.md) — Ma'at text, Alfajiri card or related reference data.
+- [1-maat.json](./research/maat/1-maat.json) — Ma'at text, Alfajiri card or related reference data.
+- [alf_ma-at--1.json](./research/maat/alf_ma-at--1.json) — Ma'at text, Alfajiri card or related reference data.
+- [alf_ma-at--2.json](./research/maat/alf_ma-at--2.json) — Ma'at text, Alfajiri card or related reference data.
+- [alfajiri-maat.json](./research/maat/alfajiri-maat.json) — Ma'at text, Alfajiri card or related reference data.
+- [ani_plate30_hall_maati_budge.txt](./research/maat/ani_plate30_hall_maati_budge.txt) — Ma'at text, Alfajiri card or related reference data.
+- [ch17-02-maat.json](./research/maat/ch17-02-maat.json) — Ma'at text, Alfajiri card or related reference data.
+- [maat.json](./research/maat/maat.json) — Ma'at text, Alfajiri card or related reference data.
+- [maat.md](./research/maat/maat.md) — Ma'at text, Alfajiri card or related reference data.
+- [maat_125_negative_confession_sacredtexts.txt](./research/maat/maat_125_negative_confession_sacredtexts.txt) — Ma'at text, Alfajiri card or related reference data.
