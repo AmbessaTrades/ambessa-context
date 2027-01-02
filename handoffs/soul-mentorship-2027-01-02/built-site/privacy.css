@@ -1,0 +1,303 @@
+/* Only for /privacy. Permanent Sleeping-Sun Night #170A07 ground + #24110C copperplate ledger cards + #FEFEFE ink (#F0745A / #FBC9BD hierarchy). */
+body > main { display: flex; flex-direction: column; max-width: none; width: 100%; overflow-x: clip; padding: 0 0 clamp(88px, 12vh, 132px); gap: 0; align-items: stretch; --plate-ink: #FEFEFE; --plate-bg: #24110C; --plate-ground: #170A07; --plate-cut: #170A07; --plate-soft: #FBC9BD }
+.pr-defs { position: absolute; width: 0; height: 0; overflow: hidden; pointer-events: none }
+.pr-wrap { width: 100%; min-width: 0; max-width: 1120px; margin: 0 auto; padding-left: max(clamp(22px, 4vw, 44px), env(safe-area-inset-left, 0px)); padding-right: max(clamp(22px, 4vw, 44px), env(safe-area-inset-right, 0px)); box-sizing: border-box }
+
+/* Fold 1 Cover Hero (<= 13 visible words at rest, calm private-bank proportion) */
+.pr-head {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(220px, 26vw, 290px);
+  gap: 28px clamp(32px, 5vw, 72px);
+  align-items: center;
+  padding: clamp(58px, 8.5vh, 92px) 0 clamp(48px, 6.5vh, 72px);
+  background: var(--rule) 0 100% repeat-x;
+  overflow-x: clip;
+}
+.pr-head-copy { min-width: 0; width: 100%; max-width: 100% }
+.pr-head h1, .pr-head .under, .pr-row-copy, .pr-badge, .pr-card h3, .pr-card p, .pr-foot h2 { max-width: 100%; overflow-wrap: anywhere }
+.pr-head h1 { font-size: clamp(54px, 8vw, 108px); line-height: 1; color: var(--ink) }
+.pr-head .under { min-width: 0; width: 100%; box-sizing: border-box; margin-top: 18px; font-size: clamp(20px, 1.9vw, 23px); line-height: 1.45; color: var(--small); max-width: min(24em, 100%); text-wrap: pretty; overflow-wrap: break-word }
+.pr-seal-art { width: 100%; max-width: 276px; height: auto; justify-self: end; stroke: none }
+
+/* Sections separated by hand-cut hairlines (generous Zara vertical rhythm) */
+.pr-section {
+  width: 100%;
+  min-width: 0;
+  padding: clamp(54px, 7.5vh, 84px) 0;
+  background: var(--hair) 0 100% repeat-x;
+  display: grid;
+  gap: 24px;
+}
+.pr-sec-head { display: flex; align-items: center; gap: 16px; min-width: 0 }
+.pr-sec-head .numeral { width: 42px; height: 42px; flex-shrink: 0; font-size: 18px; color: var(--small) }
+.pr-section h2 { font-size: clamp(28px, 3.2vw, 42px); line-height: 1.1; color: var(--ink); max-width: 22em; overflow-wrap: anywhere }
+
+/* Boxless Hairline Ledger Panels on open #170A07 night sky */
+.pr-ledger {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  padding: 0;
+  background: none;
+  border: 0;
+}
+.pr-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  counter-reset: pr-row;
+}
+.pr-list li {
+  counter-increment: pr-row;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+  font-size: 18px;
+  line-height: 1.56;
+  color: var(--small);
+  padding: 20px 8px;
+  margin-inline: -8px;
+  border-radius: 8px;
+  background: var(--hair) 0 100% repeat-x;
+  transition: background-color 180ms ease;
+}
+ol.pr-list li::before {
+  content: "0" counter(pr-row);
+  font-size: 15px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  color: #F0745A;
+  opacity: 1;
+}
+.pr-list li:last-child { background: none }
+.pr-row-copy { min-width: 0; max-width: min(68ch, 720px); color: var(--ink) }
+
+/* Jurisdiction Badge Strip (Section iii: Regional compliance) */
+.pr-badges {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-width: 0;
+}
+.pr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #24110C;
+  box-shadow: inset 0 0 0 1px rgba(240, 116, 90, 0.36), 0 8px 20px rgba(0, 0, 0, 0.24);
+  font-size: 15px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  color: var(--ink);
+  box-sizing: border-box;
+  transition: box-shadow 180ms ease, transform 180ms ease;
+}
+.pr-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #F0745A;
+  box-shadow: 0 0 0 3px rgba(240, 116, 90, 0.16);
+}
+
+/* 2x2 boxless hairline plates for Client data under Mutual NDA */
+.pr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px clamp(28px, 4.2vw, 48px);
+}
+.pr-card {
+  display: grid;
+  align-content: start;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 0 24px;
+  background: var(--hair) 0 100% repeat-x;
+  border: 0;
+  transition: transform 200ms ease;
+}
+.pr-icon-well {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: #170A07;
+  box-shadow: inset 0 0 0 1px rgba(240, 116, 90, 0.28);
+  margin-bottom: 4px;
+}
+.pr-icon { width: 26px; height: 26px; color: #F0745A; opacity: 1; stroke-width: 2 }
+.pr-card h3 { font-size: clamp(23px, 2.2vw, 28px); line-height: 1.18; color: var(--ink) }
+.pr-card p { font-size: 17px; line-height: 1.54; color: var(--small); max-width: 30em }
+
+/* Calm Boxless Footer Closing Block */
+.pr-foot {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  margin-top: clamp(32px, 5vh, 52px);
+  padding: clamp(24px, 3.5vw, 36px) 0 0;
+  background: none;
+  border: 0;
+  display: grid;
+  justify-items: start;
+  gap: 22px;
+}
+.pr-foot h2 { font-size: clamp(28px, 3.4vw, 44px); line-height: 1.12; color: var(--ink); max-width: 20em }
+.pr-foot .row { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; width: 100% }
+main .press, main .quiet {
+  min-height: 54px;
+  padding: 11px 26px;
+  font-size: 19px;
+  line-height: 1.2;
+  display: inline-grid;
+  place-items: center;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+main .press {
+  font-family: Literata, "Literata Fallback", serif;
+  font-weight: 850;
+  font-variation-settings: "wght" 850;
+  letter-spacing: -.014em;
+}
+
+@media (hover: hover) {
+  .pr-list li:hover {
+    color: #FEFEFE;
+  }
+}
+
+@media (min-width: 1920px) {
+  .pr-wrap { max-width: 1240px }
+}
+
+@media (min-width: 2200px) {
+  .pr-wrap { max-width: 1360px }
+  .pr-head { padding: clamp(72px, 8vh, 108px) 0 clamp(56px, 6vh, 84px) }
+  .pr-list li { font-size: 20px; padding: 24px 10px }
+  .pr-card p { font-size: 19px }
+  .pr-badge { font-size: 16px; padding: 11px 18px }
+}
+
+@media (max-width: 820px) {
+  .pr-head {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    padding: 36px 0 38px;
+    gap: 28px;
+  }
+  .pr-head h1 { font-size: clamp(46px, 13vw, 68px) }
+  .pr-seal-art { max-width: 210px; justify-self: center }
+  .pr-grid { grid-template-columns: minmax(0, 1fr); gap: 20px }
+  .pr-foot .row { flex-direction: column; align-items: stretch }
+  main .press, main .quiet { width: 100%; min-height: 52px; padding: 10px 18px; font-size: 18px }
+}
+
+@media (max-width: 520px) {
+  .pr-wrap { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)) }
+  .pr-head { padding: 28px 0 30px; gap: 22px }
+  .pr-head h1 { font-size: clamp(42px, 12.5vw, 56px) }
+  .pr-head .under { font-size: 18px; margin-top: 12px; min-height: 2.9em; width: 100%; max-width: 100% }
+  .pr-section { padding: 40px 0; gap: 18px }
+  .pr-ledger { padding: 0 }
+  .pr-list li {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 10px;
+    font-size: 16px;
+    padding: 16px 4px;
+    margin-inline: 0;
+  }
+  .pr-list li::before { font-size: 13px }
+  .pr-badges { gap: 9px }
+  .pr-badge { font-size: 14px; padding: 8px 13px; border-radius: 14px }
+  .pr-card { padding: 0 0 20px }
+  .pr-card p { font-size: 16px }
+  .pr-foot { margin-top: 32px; padding: 20px 0 0; gap: 18px }
+  .pr-foot .row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; width: 100% }
+  .pr-foot .row .press, .pr-foot .row .quiet { width: 100%; padding-inline: 18px; font-size: 17px; white-space: nowrap }
+}
+
+@media (max-width: 420px) {
+  .pr-seal-art { max-width: 168px }
+}
+
+@media print {
+  @page {
+    size: letter; margin: 12mm 12mm; background: #FEFEFE;
+    @top-left { content: "AUH \00b7  Privacy & NDA Charter (0.7.0 \00b7  Dec 2026)"; font: 400 8.5pt Literata, serif; color: #8E2312; background: #FEFEFE }
+    @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 400 8.5pt Literata, serif; color: #8E2312; background: #FEFEFE }
+  }
+  @page :first { @top-left { content: none } }
+  html, html.night, html.night.night, body {
+    background: #FEFEFE !important;
+    background-image: none !important;
+    color: #170A07 !important;
+    --ink: #B5301A;
+    --small: #170A07;
+    --muted: #8E2312;
+    --surface: #FEFEFE;
+    --specks: none;
+  }
+  header.top, .skip-link, .pr-foot { display: none !important }
+  body > main { padding: 0 !important; overflow: visible !important; background: #FEFEFE !important; color: #170A07 !important; --plate-ink: #B5301A; --plate-bg: #FEFEFE; --plate-ground: #FEFEFE; --plate-cut: #FEFEFE; --plate-soft: #F0745A }
+  .pr-wrap, .pr-ledger { overflow: visible !important }
+  #pr-hatch .pr-hatch-bg { fill: #FEFEFE }
+  #pr-hatch .pr-hatch-ln { stroke: #FBC9BD; stroke-opacity: 1 }
+  .pr-head {
+    background: none !important; border-bottom: 0.85pt solid #B5301A !important;
+    break-inside: avoid; grid-template-columns: minmax(0, 1fr) 112px !important;
+    gap: 14pt !important; padding: 0 0 10pt !important;
+  }
+  .pr-head h1 { font-size: 36pt !important }
+  .pr-head .under { font-size: 11.5pt !important; margin-top: 6pt !important }
+  .pr-seal-art { max-width: 108px !important; width: 108px !important }
+  .pr-section { background: none !important; padding: 9pt 0 !important; gap: 7pt !important; break-inside: avoid !important; page-break-inside: avoid !important }
+  .pr-sec-head { break-after: avoid; page-break-after: avoid; gap: 10pt !important }
+  .pr-sec-head .numeral { width: 20pt !important; height: 20pt !important; font-size: 9.5pt !important; background: none !important; border: 0.85pt solid #B5301A !important; border-radius: 50% !important; color: #B5301A !important; display: inline-grid !important; place-items: center !important }
+  .pr-section h2 { font-size: 16pt !important; break-after: avoid; page-break-after: avoid }
+  .pr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8pt 16pt !important }
+  .pr-card { padding: 6pt 0 !important; gap: 3pt !important; break-inside: avoid }
+  .pr-card h3 { font-size: 11.5pt !important }
+  .pr-card p { font-size: 10pt !important; line-height: 1.36 !important }
+  .pr-ledger { padding: 2pt 0 !important }
+  .pr-list li {
+    grid-template-columns: 22pt minmax(0, 1fr) !important; padding: 5pt 0 !important; gap: 8pt !important;
+    font-size: 10.5pt !important; line-height: 1.38 !important; break-inside: avoid; background: none !important;
+    border-radius: 0 !important; margin-inline: 0 !important;
+  }
+  .pr-list li:not(:last-child) { border-bottom: 0.5pt solid #FBC9BD !important }
+  .pr-badges { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 4pt 14pt !important }
+  .pr-badge { display: flex !important; width: 100%; padding: 3.5pt 0 !important; border-radius: 0 !important; font-size: 9.5pt !important; border-bottom: 0.5pt solid #FBC9BD !important }
+  .pr-badge:last-child { grid-column: 1 / -1 }
+  body > main::after { content: "Mutual NDA \00b7  AUH Privacy & NDA Charter (0.7.0 \00b7  Dec 2026)"; display: block; margin-top: 14pt; padding-top: 8pt; border-top: 0.85pt solid #B5301A; font: 600 9.5pt/1.35 Literata, serif; letter-spacing: 0.015em; color: #B5301A; break-inside: avoid; page-break-inside: avoid }
+  .pr-head h1, .pr-section h2, .pr-card h3, .pr-card-t { color: #B5301A !important }
+  .pr-head .under, .pr-list li, .pr-row-copy, .pr-card p, .pr-card-d, .pr-chip { color: #170A07 !important }
+  ol.pr-list li::before { color: #8E2312 !important; font-size: 9.5pt !important }
+  .pr-ledger, .pr-card, .pr-badge, .pr-icon-well, .pr-chip { background: #FEFEFE !important; color: #170A07 !important; box-shadow: none !important; border-image: none !important }
+  .pr-card, .pr-badge, .pr-ledger { -webkit-box-decoration-break: clone; box-decoration-break: clone }
+  tfoot { display: table-footer-group }
+  .pr-icon { color: #B5301A !important }
+  .pr-badge::before { background: #B5301A !important; box-shadow: none !important }
+}
+
+@media print and (monochrome) {
+  .pr-list li:not(:last-child), .pr-badge { border-bottom-color: #555 !important }
+  .pr-sec-head .numeral { border-color: #555 !important; color: #170A07 !important }
+  body > main::after { border-top-color: #555 !important; color: #170A07 !important }
+}

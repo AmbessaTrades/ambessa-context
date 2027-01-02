@@ -1,0 +1,110 @@
+/* Only for /process ("The Open Process"). Boxless Sleeping-Sun Night @STARPLATE: starry sky + warm dusk glow, calm hero + demarcated 2-gift email card, two flat-icon visuals, one close. */
+.top .round { display: none }
+body {
+  background:
+    radial-gradient(ellipse 68% 44% at 84% 16%, rgba(181, 48, 26, .22), transparent 66%),
+    radial-gradient(ellipse 52% 40% at 12% 76%, rgba(240, 116, 90, .12), transparent 64%),
+    url(light/specks.png?v=092) #170A07;
+}
+body > main { position: relative; display: flex; flex-direction: column; max-width: none; width: 100%; overflow-x: clip; padding: 0 0 clamp(80px, 10vh, 124px); gap: 0; align-items: stretch; background: transparent }
+.proc-sky { position: fixed; inset: 0; width: 100vw; height: 100svh; z-index: 0; pointer-events: none }
+.proc-wrap { position: relative; z-index: 1; width: 100%; max-width: 980px; margin: 0 auto; padding-left: max(clamp(20px, 4.5vw, 48px), env(safe-area-inset-left, 0px)); padding-right: max(clamp(20px, 4.5vw, 48px), env(safe-area-inset-right, 0px)) }
+
+.proc-hero { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.05fr); gap: clamp(28px, 4.5vw, 56px); align-items: start; padding: clamp(56px, 8vh, 92px) 0 clamp(56px, 8vh, 88px); background: linear-gradient(90deg, transparent, rgba(251, 201, 189, .26) 4%, rgba(251, 201, 189, .26) 96%, transparent) 50% 100%/100% 1.5px no-repeat }
+.proc-intro { display: grid; gap: 16px; align-content: start; padding-top: clamp(24px, 3.2vw, 38px) }
+.proc-hero h1 { font: 400 clamp(42px, 5.2vw, 68px)/1.03 var(--big); color: #FEFEFE; text-wrap: balance }
+.proc-lead { font: 400 clamp(18px, 1.65vw, 21px)/1.5 Literata, "Literata Fallback", serif; color: #FBC9BD; max-width: 34ch }
+.proc-kit { margin-top: 8px; max-width: 330px }
+
+.proc-gate-card { display: grid; padding: clamp(28px, 3.2vw, 40px); border: 0 solid; border-image: url(look/box-paper.svg) 24 fill/24px repeat; background: url(light/specks.png?v=092) 50%/auto, linear-gradient(rgba(36, 17, 12, .74) 0 0) 50%/calc(100% - 10px) calc(100% - 10px) no-repeat }
+#proc-locked-panel, #proc-ready-panel { display: grid; gap: 22px }
+#proc-ready-panel { display: none }
+html[data-op-open="true"] #proc-ready-panel { display: grid }
+html[data-op-open="true"] #proc-locked-panel { display: none }
+.gate-head {
+  display: grid; gap: 14px; padding-bottom: 20px;
+  background: linear-gradient(90deg, rgba(251, 201, 189, .32), rgba(251, 201, 189, .14) 85%, transparent) 0 100%/100% 1.5px no-repeat;
+}
+.proc-gate-card h2 { font: 400 clamp(26px, 2.5vw, 33px)/1.12 var(--big); color: #FEFEFE }
+.gift-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px }
+.gift-list li { display: flex; align-items: center; gap: 10px; font: 400 15.5px/1.38 Literata, "Literata Fallback", serif; font-variant-numeric: lining-nums tabular-nums; font-feature-settings: "lnum" 1, "tnum" 1; color: #FBC9BD; white-space: nowrap }
+.gift-list strong { color: #FEFEFE; font-weight: 600 }
+.gift-ico { width: 18px; height: 18px; flex: none; color: #FEFEFE; stroke-width: 2 }
+.gift-list li.is-bonus .gift-ico { color: #F0745A }
+.bonus-tag { color: #F0745A; font-weight: 600 }
+.gate-cue { font: 400 17px/1.4 Literata, "Literata Fallback", serif; color: #FBC9BD }
+.gate-cue:empty { display: none }
+#proc-email-form { display: grid; gap: 20px; padding-top: 2px }
+#proc-email-form .exit-label { font-size: 18px }
+#proc-email-form .exit-line input { font-family: Literata, "Literata Fallback", serif; font-size: clamp(19px, 1.7vw, 23px); font-variant-numeric: lining-nums tabular-nums; font-feature-settings: "lnum" 1, "tnum" 1 }
+.exit-actions { display: flex; padding-top: 4px }
+.proc-apply { font: 600 17px/1.35 Literata, "Literata Fallback", serif; color: #FBC9BD; text-decoration: underline wavy transparent; text-underline-offset: .28em; transition: color .2s var(--settle), text-decoration-color .2s var(--settle) }
+
+.proc-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; padding-top: 6px }
+main .press, main .quiet {
+  position: relative; isolation: isolate; min-height: 52px; padding: 10px 26px;
+  font: 600 19px/1.22 Literata, "Literata Fallback", serif; display: inline-grid; place-items: center;
+  border: 0 solid; border-image: url(look/pill-paper.svg) 24 fill/22px repeat;
+  transition: color 200ms var(--settle), transform 260ms var(--spring);
+}
+.proc-actions a.press { color: #170A07; font-weight: 850; font-variation-settings: "wght" 850; letter-spacing: -.014em; font-size: 19px }
+.proc-actions .press::before, .proc-actions .quiet::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; border: 0 solid;
+  border-image: url(look/pill-full-paper.svg) 24 fill/22px repeat;
+  background: linear-gradient(#FEFEFE 0 0) 50%/calc(100% - 12px) calc(100% - 12px) no-repeat;
+  transition: opacity 200ms var(--settle);
+}
+.proc-actions .press::before { opacity: 1 }
+.proc-actions .quiet::before { opacity: 0 }
+.proc-actions .quiet { color: #FEFEFE; display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-size: 17px }
+
+.proc-band { display: grid; gap: 24px; padding: clamp(52px, 7.5vh, 84px) 0; background: linear-gradient(90deg, transparent, rgba(251, 201, 189, .26) 4%, rgba(251, 201, 189, .26) 96%, transparent) 50% 100%/100% 1.5px no-repeat }
+.proc-band h2, .proc-close h2 { font: 400 clamp(28px, 3.3vw, 42px)/1.12 var(--big); color: #FEFEFE; max-width: 24em; text-wrap: balance }
+.proc-band h2.proc-single-h { max-width: none; font-size: clamp(26px, 3.1vw, 40px) }
+.proc-fig { margin: 4px 0; width: 100% }
+.proc-punch { font: 400 clamp(16.5px, 1.45vw, 19px)/1.55 Literata, "Literata Fallback", serif; color: #FBC9BD; max-width: 60ch; margin: 0 }
+.proc-svg { display: block; width: 100%; max-width: 1000px; height: auto }
+.proc-svg text { stroke: none; font-variant-numeric: lining-nums tabular-nums; font-feature-settings: "lnum" 1, "tnum" 1 }
+.proc-svg-mob { display: none }
+
+.proc-close { display: grid; gap: 20px; justify-items: start; padding-top: clamp(52px, 7.5vh, 84px) }
+.nda-seal { display: inline-flex; align-items: center; gap: 9px; padding: 2px 0; color: #F0745A; font: 600 18px/1.2 Literata, "Literata Fallback", serif }
+.nda-seal svg { width: 20px; height: 20px; flex: none; stroke-width: 2.2 }
+.proc-links { display: flex; flex-wrap: wrap; gap: 14px 28px; padding-top: 10px }
+.proc-links a { font: 600 16.5px/1.35 Literata, "Literata Fallback", serif; color: #FBC9BD; text-decoration: underline wavy transparent; text-underline-offset: .28em; transition: color .2s var(--settle), text-decoration-color .2s var(--settle) }
+.draw-wire { transition: stroke-dashoffset 620ms cubic-bezier(.25, 1, .5, 1) var(--wd, 0ms) }
+.is-in .draw-wire { stroke-dashoffset: 0 !important }
+.reveal-ready { opacity: .01; transform: translateY(16px); transition: opacity 480ms cubic-bezier(.25, 1, .5, 1), transform 480ms cubic-bezier(.25, 1, .5, 1) }
+.reveal-ready.is-in { opacity: 1; transform: none }
+@media (hover: hover) {
+  .proc-links a:hover, .proc-apply:hover { color: #FEFEFE; text-decoration-color: #FEFEFE }
+  .proc-actions a.press:hover { color: #FEFEFE; transform: translateY(-2px) scale(1.02) rotate(-.6deg) }
+  .proc-actions a.press:hover::before { opacity: 0 }
+  .proc-actions a.quiet:hover { color: #170A07; transform: translateY(-2px) scale(1.02) rotate(-.6deg) }
+  .proc-actions a.quiet:hover::before { opacity: 1 }
+  .proc-actions a.quiet:hover .bonus-tag { color: #B5301A }
+}
+@media (max-width: 860px) {
+  .proc-hero { grid-template-columns: 1fr }
+  .proc-intro { padding-top: 0 }
+}
+@media (max-width: 759px) {
+  .proc-wrap { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)) }
+  .proc-hero { padding: 32px 0 44px; gap: 24px }
+  .proc-hero h1 { font-size: clamp(32px, 8.6vw, 40px); white-space: nowrap }
+  .gift-list li { font-size: 13.5px; gap: 8px }
+  .gift-ico { width: 16px; height: 16px }
+  .proc-kit { display: none }
+  .proc-band { padding: 48px 0; gap: 22px }
+  .proc-actions, .proc-actions a { width: 100% }
+  main .press, main .quiet { font-size: 18px; min-height: 50px; padding: 10px 18px }
+}
+@media (max-width: 680px) {
+  .proc-svg-desk { display: none }
+  .proc-svg-mob { display: block; max-width: 380px }
+}
+@media (prefers-reduced-motion: reduce) {
+  .proc-links a, .proc-apply, .draw-wire, .reveal-ready, main .press, main .quiet, .proc-actions .press::before, .proc-actions .quiet::before { transition: none !important }
+  .reveal-ready { opacity: 1 !important; transform: none !important }
+  .draw-wire { stroke-dashoffset: 0 !important }
+}
